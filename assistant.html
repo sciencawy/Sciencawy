@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مساعد المذاكرة | ساينساوي</title>
+<meta name="description" content="اسأل مساعد ساينساوي من داخل مقررك، مع ذكر مصدر كل إجابة.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطي للمحتوى</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html" aria-label="ساينساوي - الرئيسية">
+<span class="brand-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M22 8c10 9 10 15 0 24S12 47 22 56M42 8c-10 9-10 15 0 24s10 15 0 24M24 18h16M21 32h22M24 46h16"/></svg></span>
+<span>ساينساوي<small>مقررك منظم… ذاكره ببساطة</small></span></a>
+<button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+<nav class="main-nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a>
+<a href="courses.html">المقررات</a>
+<a href="assistant.html" aria-current="page">مساعد المذاكرة</a>
+<a href="questions.html">بنك الأسئلة</a>
+<a href="flashcards.html">البطاقات</a>
+<a href="about.html">من نحن</a>
+<a href="login.html">دخول الطالب</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="container">
+<span class="eyebrow">مساعد المذاكرة</span>
+<h1>اسأل من داخل مقررك</h1>
+<p>المساعد بيجاوب من محتوى المقرر المنشور فقط، وبيذكر مصدر كل إجابة. لو الإجابة مش موجودة في المقرر، هيقول كده بوضوح بدل ما يخترع.</p>
+</div></section>
+<section class="section" style="padding-top:20px"><div class="container">
+<div class="notice" data-service-notice hidden></div>
+<form class="feedback-form" id="ask-form">
+<div class="field"><label for="ask-course">المقرر</label>
+<select id="ask-course" name="course"><option value="">اختر مقررًا منشورًا</option></select>
+<p class="form-note" data-course-hint>المقررات هتظهر هنا بعد نشرها وضبط الاتصال بالخدمة.</p></div>
+<div class="field"><label for="ask-question">سؤالك</label>
+<textarea id="ask-question" name="question" placeholder="اكتب سؤالك من المقرر…" required></textarea></div>
+<div class="hero-actions" style="margin-top:0">
+<button class="btn btn-primary" type="submit">اسأل المساعد</button>
+<button class="btn btn-secondary" type="button" id="voice-question">اسأل بصوتك</button>
+</div>
+<p class="form-status" id="ask-status" role="status" aria-live="polite"></p>
+</form>
+<article class="prose answer-box" id="answer-box" hidden>
+<h2>الإجابة</h2>
+<div id="answer-text"></div>
+<h3 style="margin-top:24px">المصادر</h3>
+<ul id="answer-sources"></ul>
+<div class="hero-actions">
+<button class="btn btn-secondary" type="button" id="listen-answer">اسمع الإجابة</button>
+<button class="btn btn-secondary" type="button" id="stop-listening">إيقاف الصوت</button>
+<button class="btn btn-secondary" type="button" id="report-error">بلّغ عن خطأ</button>
+</div>
+<p class="form-status" id="report-status" role="status" aria-live="polite"></p>
+</article>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">س</span><span>ساينساوي<small>مقررك منظم… ذاكره ببساطة</small></span></a>
+<p>موقع مذاكرة لطلاب كلية العلوم، بيجهز مقررًا مقررًا من مواد حقيقية تتراجع قبل النشر.</p></div>
+<div><h3>الموقع</h3><ul class="footer-links">
+<li><a href="courses.html">المقررات</a></li><li><a href="assistant.html">مساعد المذاكرة</a></li>
+<li><a href="questions.html">بنك الأسئلة</a></li><li><a href="flashcards.html">بطاقات المراجعة</a></li></ul></div>
+<div><h3>معلومات</h3><ul class="footer-links">
+<li><a href="about.html">من نحن وتواصل</a></li><li><a href="privacy.html">الخصوصية</a></li>
+<li><a href="terms.html">الشروط</a></li><li><a href="admin.html">إدارة المقررات</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© <span data-year></span> ساينساوي</span><span>المحتوى التعليمي يُنشر بعد إعداد المقرر ومراجعته.</span></div>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/assistant.js"></script>
+</body></html>
