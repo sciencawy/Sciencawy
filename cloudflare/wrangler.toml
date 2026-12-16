@@ -1,0 +1,28 @@
+# ساينساوي — Cloudflare Worker
+# النشر: cd cloudflare && npx wrangler deploy
+# الأسرار (لا تُكتب هنا): npx wrangler secret put SUPABASE_URL
+#                       npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+#                       npx wrangler secret put ADMIN_API_KEY
+name = "sciencawy-api"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# ربط Workers AI (BGE-M3 + Qwen + Whisper)
+[ai]
+binding = "AI"
+
+# متغيرات عادية قابلة للضبط (مش أسرار)
+[vars]
+EMBED_MODEL = "@cf/baai/bge-m3"
+LLM_MODEL = "@cf/qwen/qwen3-30b-a3b-fp8"
+WHISPER_MODEL = "@cf/openai/whisper-large-v3-turbo"
+DAILY_ASK_LIMIT = "20"
+DAILY_TRANSCRIBE_LIMIT = "20"
+MATCH_COUNT = "6"
+MIN_SIMILARITY = "0.35"
+MAX_QUESTION_CHARS = "1000"
+MAX_AUDIO_BYTES = "8388608"
+MAX_INGEST_CHARS = "200000"
+# أصول مسموح لها تنادي الـWorker (مفصولة بفواصل). ضيف localhost وقت التجربة المحلية بس.
+ALLOWED_ORIGINS = "https://sciencawy.github.io"

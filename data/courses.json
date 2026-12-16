@@ -7,9 +7,14 @@
       "access": "تجريبي مجاني",
       "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
       "lessons": 18,
-      "questions": 92,
+      "questions": 628,
       "flashcards": 72,
-      "data": "data/molecular-biology.json"
+      "data": "data/molecular-biology.json",
+      "title_en": "Molecular Biology",
+      "status_en": "Available now",
+      "access_en": "Free trial",
+      "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
+      "data_en": "data/molecular-biology.en.json"
     }
   ],
   "upcoming": []

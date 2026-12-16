@@ -1,0 +1,297 @@
+// ساينساوي — قاموس ترجمة نصوص الواجهة الثابتة (عربي -> إنجليزي).
+// المحتوى التعليمي نفسه مترجم في data/molecular-biology.en.json،
+// ونظام تبديل اللغة في assets/js/app.js.
+window.SCIENCAWY_I18N = {
+  "ساينساوي": "Sciencawy",
+  "س": "S",
+  "مقررك منظم… ذاكره ببساطة": "Your course, organized… study it simply",
+  "ساينساوي - الرئيسية": "Sciencawy - Home",
+  "فتح القائمة": "Open menu",
+  "التنقل الرئيسي": "Main navigation",
+  "تخطي للمحتوى": "Skip to content",
+  "الرئيسية": "Home",
+  "المقررات": "Courses",
+  "مساعد المذاكرة": "Study Assistant",
+  "بنك الأسئلة": "Question Bank",
+  "البطاقات": "Flashcards",
+  "من نحن": "About",
+  "دخول الطالب": "Student Login",
+  "موقع مذاكرة لطلاب كلية العلوم، بيجهز مقررًا مقررًا من مواد حقيقية تتراجع قبل النشر.":
+    "A study site for Faculty of Science students, building one course at a time from real material reviewed before publishing.",
+  "الموقع": "Site",
+  "بطاقات المراجعة": "Review Flashcards",
+  "معلومات": "Information",
+  "من نحن وتواصل": "About & Contact",
+  "الخصوصية": "Privacy",
+  "الشروط": "Terms",
+  "إدارة المقررات": "Course Management",
+  "المحتوى التعليمي يُنشر بعد إعداد المقرر ومراجعته.":
+    "Educational content is published after each course is prepared and reviewed.",
+  "متاح الآن": "Available now",
+  "تجريبي مجاني": "Free trial",
+  "البيولوجيا الجزيئية": "Molecular Biology",
+  "افتح المقرر": "Open the course",
+
+  // الرئيسية
+  "الرئيسية | ساينساوي": "Home | Sciencawy",
+  "ساينساوي: مقررك منظم… ذاكره ببساطة. شرح مبسط وأسئلة وبطاقات مراجعة ومساعد مذاكرة لطلاب كلية العلوم.":
+    "Sciencawy: your course, organized… study it simply. Simple explanations, questions, review flashcards and a study assistant for Faculty of Science students.",
+  "لطلاب كلية العلوم": "For Faculty of Science students",
+  "مقررك منظم…": "Your course, organized…",
+  "ذاكره ببساطة": "study it simply",
+  "ساينساوي بيجهز لك كل مقرر في مكان واحد: شرح مبسط، أسئلة، بطاقات مراجعة، ومساعد يجاوب من محتوى المقرر نفسه مع ذكر المصدر.":
+    "Sciencawy prepares each course for you in one place: simple explanations, questions, review flashcards, and an assistant that answers from the course content itself and cites its source.",
+  "شوف المقررات": "Browse courses",
+  "قولنا محتاج مقرر إيه": "Tell us which course you need",
+  "المقرر التجريبي المجاني متاح الآن: البيولوجيا الجزيئية بـ18 درسًا و628 سؤالًا و72 بطاقة مراجعة.":
+    "The free trial course is available now: Molecular Biology with 18 lessons, 628 questions and 72 review flashcards.",
+  "أول مقرر قادم": "First course",
+  "المقرر الأول": "First course",
+  "تجريبي مجاني متاح الآن. ملخصات أصلية للمراجعة مبنية على مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
+    "A free trial, available now. Original review summaries based on the course material, with no promises of grades or specific exam questions.",
+  "شرح منظم درسًا درسًا من مادة المقرر": "Organized lesson-by-lesson explanations from the course material",
+  "أسئلة وبطاقات مراجعة مُراجعة قبل النشر": "Questions and review flashcards checked before publishing",
+  "مساعد مذاكرة يجاوب من المقرر ويذكر المصدر": "A study assistant that answers from the course and cites its source",
+  "هتلاقي إيه في ساينساوي؟": "What will you find on Sciencawy?",
+  "المميزات دي شغالة الآن في مقرر البيولوجيا الجزيئية التجريبي، وستتوسع مع إضافة مقررات جديدة.":
+    "These features are live now in the Molecular Biology trial course, and will expand as new courses are added.",
+  "شرح مبسط منظم": "Simple, organized explanations",
+  "الدروس متقسمة ومشروحة بالعربي البسيط مع المصطلح الإنجليزي، من مادة المقرر نفسه بعد مراجعتها.":
+    "Lessons are divided and explained simply, with the English scientific terms, from the course material itself after review.",
+  "متاحة في المقرر التجريبي": "Available in the trial course",
+  "بنك أسئلة": "Question bank",
+  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات فعلية وأسئلة على فكر الدكتور.":
+    "628 questions with instant correction and explanations, including real exam questions and questions in the lecturer's style.",
+  "بطاقات مراجعة": "Review flashcards",
+  "بطاقات قصيرة للمصطلحات والنقاط المهمة، علشان تراجع بسرعة قبل الامتحان.":
+    "Short cards for key terms and points, so you can review quickly before the exam.",
+  "مساعد مذاكرة": "Study assistant",
+  "اسأل من داخل المقرر، والمساعد يجاوب من محتواه فقط ويذكر المصدر، أو يقول بوضوح إن الإجابة مش موجودة.":
+    "Ask from within the course; the assistant answers only from its content and cites the source, or clearly says the answer is not there.",
+  "شرح صوتي": "Audio explanations",
+  "اسمع الشرح والإجابات بصوت المتصفح، واسأل بصوتك لو جهازك بيدعم التعرف على الكلام.":
+    "Listen to explanations and answers in your browser's voice, and ask by voice if your device supports speech recognition.",
+  "تقدمك محفوظ": "Your progress is saved",
+  "تابع الدروس والأسئلة والبطاقات اللي خلصتها، وارجع كمل من مكان ما وقفت.":
+    "Track the lessons, questions and flashcards you have finished, and pick up where you left off.",
+  "بيشتغل إزاي؟": "How does it work?",
+  "من مادة المقرر الحقيقية لحد مراجعتك قبل الامتحان، في أربع خطوات.":
+    "From the real course material to your pre-exam review, in four steps.",
+  "المادة بتوصلنا": "The material reaches us",
+  "محاضرات أو كتاب المقرر أو ملخصات أصلية، بإذن صاحبها عند الحاجة.":
+    "Lectures, the course book, or original summaries, with the owner's permission when needed.",
+  "تتنظم وتتراجع": "It is organized and reviewed",
+  "المحتوى يتقسم دروسًا وأجزاء، والأسئلة والبطاقات تتراجع قبل النشر.":
+    "The content is split into lessons and sections, and questions and flashcards are reviewed before publishing.",
+  "تذاكر وتسأل": "You study and ask",
+  "تقرأ أو تسمع الشرح، وتحل الأسئلة، وتسأل المساعد من داخل المقرر.":
+    "Read or listen to the explanation, solve the questions, and ask the assistant from within the course.",
+  "تراجع وتتابع": "You review and track",
+  "بطاقات سريعة وتقدم محفوظ يساعدوك تركز على اللي لسه ناقصك.":
+    "Quick flashcards and saved progress help you focus on what you still miss.",
+  "رأيك هيحدد المقرر الجاي": "Your feedback decides the next course",
+  "قولنا أنهي مقرر محتاجه، وإنت في فرقة وقسم إيه، وهل مستعد تدفع مقابل مقررات بعد التجربة المجانية. النموذج ده محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك. مفيش حاجة بتتبعت لخادم من الصفحة دي.":
+    "Tell us which course you need, your year and department, and whether you would pay for courses after the free trial. This form is local: it prepares a summary of your feedback and copies it, and you send it yourself. Nothing is sent to a server from this page.",
+  "المقرر اللي محتاجه": "The course you need",
+  "اكتب اسم المقرر": "Type the course name",
+  "الفرقة / القسم": "Year / Department",
+  "مثال: الفرقة التالتة - حيوان وكيمياء": "Example: Third year - Zoology and Chemistry",
+  "لو التجربة المجانية عجبتك، تدفع مقابل مقررات تانية؟":
+    "If you like the free trial, would you pay for other courses?",
+  "اختر إجابة": "Choose an answer",
+  "أيوه، لو السعر مناسب": "Yes, if the price is right",
+  "ممكن، حسب المقرر والسعر": "Maybe, depending on the course and price",
+  "لأ، أفضل المجاني بس": "No, I prefer free only",
+  "لسه مش عارف": "Not sure yet",
+  "أهم ميزة محتاجها": "The feature you need most",
+  "اختر ميزة": "Choose a feature",
+  "شرح مبسط": "Simple explanations",
+  "ملاحظات تانية": "Other notes",
+  "اكتب أي حاجة تحب توصلنا": "Write anything you would like us to know",
+  "انسخ ملخص رأيي": "Copy my feedback summary",
+  "بعد النسخ، الصق الملخص في رسالتك لنا. النموذج لا يرسل بياناتك تلقائيًا.":
+    "After copying, paste the summary into your message to us. The form does not send your data automatically.",
+
+  // المقررات
+  "المقررات | ساينساوي": "Courses | Sciencawy",
+  "مقرر البيولوجيا الجزيئية التجريبي المجاني متاح الآن في ساينساوي.":
+    "The free Molecular Biology trial course is available now on Sciencawy.",
+  "المقررات المتاحة": "Available courses",
+  "أول مقرر متاح الآن مجانًا للتجربة. المحتوى ملخصات أصلية للمراجعة مبنية على مادة المقرر، وكل درس مذكور مصدره.":
+    "The first course is available now as a free trial. The content is original review summaries based on the course material, and every lesson cites its source.",
+  "ابدأ بالمقرر التجريبي المجاني": "Start with the free trial course",
+  "البيولوجيا الجزيئية جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو عايز مقررًا تانيًا يبقى من الأوائل، قولنا في نموذج الرأي.":
+    "Molecular Biology is ready now with lessons, questions, flashcards and the assistant. If you want another course to come next, tell us in the feedback form.",
+  "اطلب مقررك": "Request your course",
+  "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع قسم عملي وأسئلة امتحانات فعلية وعلى فكر الدكتور.":
+    "18 lessons, 628 questions and 72 review flashcards, with a practical section, real exam questions and questions in the lecturer's style.",
+  "18 درسًا": "18 lessons",
+  "628 سؤالًا": "628 questions",
+
+  // صفحة المقرر
+  "المقرر | ساينساوي": "Course | Sciencawy",
+  "مقرر البيولوجيا الجزيئية التجريبي المجاني في ساينساوي: دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "The free Molecular Biology trial course on Sciencawy: lessons, questions, flashcards and a study assistant.",
+  "صفحة مقرر": "Course page",
+  "ملخصات أصلية مبسطة للمراجعة مبنية على مادة المقرر. ابحث في الدروس أو افتح درسًا واسمعه صوتيًا.":
+    "Original, simplified review summaries based on the course material. Search the lessons, or open a lesson and listen to it.",
+  "بنحمّل الدروس…": "Loading lessons…",
+  "لو الدروس ما ظهرتش، حدّث الصفحة أو جرّب متصفحًا آخر.":
+    "If the lessons do not appear, refresh the page or try another browser.",
+  "ابحث في الدروس": "Search the lessons",
+  "مثال: PCR أو التضفير أو أوكازاكي": "Example: PCR, splicing, or Okazaki",
+  "اسأل من داخل المقرر، مع ذكر مصدر كل إجابة.": "Ask from within the course, with a source for every answer.",
+  "افتح المساعد": "Open the assistant",
+  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات فعلية وعلى فكر الدكتور.":
+    "628 questions with instant correction and explanations, including real exam questions and questions in the lecturer's style.",
+  "افتح بنك الأسئلة": "Open the question bank",
+  "بطاقات سريعة للمصطلحات والنقاط المهمة.": "Quick cards for key terms and points.",
+  "افتح البطاقات": "Open the flashcards",
+
+  // الأسئلة
+  "بنك الأسئلة | ساينساوي": "Question Bank | Sciencawy",
+  "بنك أسئلة ساينساوي: تدريب بتصحيح وشرح فوري من محتوى المقرر.":
+    "Sciencawy question bank: practice with instant correction and explanations from the course content.",
+  "اتدرب واعرف غلطك فين": "Practice and see where you went wrong",
+  "628 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات فعلية وأسئلة على فكر الدكتور.":
+    "628 Molecular Biology questions with instant correction and explanations, filterable by lesson, format, source and difficulty, including real exam questions and questions in the lecturer's style.",
+  "بنحمّل الأسئلة…": "Loading questions…",
+  "لو الأسئلة ما ظهرتش، حدّث الصفحة.": "If the questions do not appear, refresh the page.",
+  "نوع الأسئلة": "Question type",
+  "كل الأسئلة (628)": "All questions (628)",
+  "على نمط الامتحان (18)": "Exam-style (18)",
+  "باقي المقرر (50)": "Rest of the course (50)",
+  "الدرس": "Lesson",
+  "الصعوبة": "Difficulty",
+  "شكل السؤال": "Question format",
+  "مصدر السؤال": "Question source",
+
+  // البطاقات
+  "بطاقات المراجعة | ساينساوي": "Review Flashcards | Sciencawy",
+  "بطاقات مراجعة ساينساوي للمصطلحات والنقاط المهمة.":
+    "Sciencawy review flashcards for key terms and points.",
+  "راجع بسرعة، وافتكر أطول": "Review fast, remember longer",
+  "72 بطاقة قصيرة للمصطلحات والنقاط المهمة في البيولوجيا الجزيئية. اضغط البطاقة لقلبها.":
+    "72 short cards for key Molecular Biology terms and points. Click a card to flip it.",
+  "بنحمّل البطاقات…": "Loading flashcards…",
+  "لو البطاقات ما ظهرتش، حدّث الصفحة.": "If the flashcards do not appear, refresh the page.",
+
+  // الدخول
+  "دخول الطالب | ساينساوي": "Student Login | Sciencawy",
+  "تسجيل دخول طالب ساينساوي لحفظ التقدم والمقررات المشترك فيها.":
+    "Sciencawy student login to save your progress and enrolled courses.",
+  "حساب الطالب": "Student account",
+  "حسابك هيحفظ تقدمك والمقررات المشترك فيها. تسجيل الدخول بيتفعّل بعد ضبط خدمة الحسابات.":
+    "Your account will save your progress and enrolled courses. Login will be enabled once the accounts service is set up.",
+  "الاسم (للحساب الجديد)": "Name (for a new account)",
+  "البريد الإلكتروني": "Email",
+  "كلمة المرور": "Password",
+  "تسجيل الدخول": "Log in",
+  "إنشاء حساب": "Create account",
+  "تسجيل الخروج": "Log out",
+  "ليه تعمل حساب؟": "Why create an account?",
+  "علشان تقدمك في الدروس والأسئلة والبطاقات يتحفظ، والمقررات اللي اشتركت فيها تتفتح لك، وحد الأسئلة اليومي للمساعد يتحسب على حسابك.":
+    "So your progress in lessons, questions and flashcards is saved, your enrolled courses open for you, and the assistant's daily question limit is counted on your account.",
+  "مش هنطلب منك بيانات مش محتاجينها، ومش هنبيع بياناتك. التفاصيل في":
+    "We will not ask for data we do not need, and we will not sell your data. Details are on the",
+  "صفحة الخصوصية": "privacy page",
+
+  // الإدارة
+  "إدارة المقررات | ساينساوي": "Course Management | Sciencawy",
+  "رفع مادة مقرر جديد إلى ساينساوي لمعالجتها ومراجعتها قبل النشر.":
+    "Upload new course material to Sciencawy to be processed and reviewed before publishing.",
+  "رفع مادة مقرر": "Upload course material",
+  "الصفحة دي لإدخال مادة مقرر جديد: ملفات PDF أو صور أو نصوص. المادة بتتعالج وتتقسم وتتفهرس، وبعدين تتراجع قبل أي نشر للطلاب.":
+    "This page is for entering new course material: PDF files, images or text. The material is processed, split and indexed, then reviewed before any publishing to students.",
+  "مفتاح الإدارة": "Admin key",
+  "المفتاح بيتبعت لخدمة الإدخال بس، ومش بيتحفظ في المتصفح.":
+    "The key is sent only to the ingestion service and is not stored in the browser.",
+  "اسم المقرر": "Course name",
+  "معرّف المقرر بالإنجليزية (slug)": "Course identifier in English (slug)",
+  "اسم الدرس أو الجزء (اختياري)": "Lesson or section name (optional)",
+  "ملفات المادة": "Material files",
+  "PDF أو صور أو نصوص. الصفحات الممسوحة ضوئيًا بتتقرأ بـOCR عند الحاجة.":
+    "PDF, images or text. Scanned pages are read with OCR when needed.",
+  "المادة دي من حقي أستخدمها، أو معايا إذن صاحبها، أو هي ملخصات أصلية من إعدادنا.":
+    "I have the right to use this material, or I have its owner's permission, or it is original summaries prepared by us.",
+  "ارفع وعالج المادة": "Upload and process the material",
+
+  // من نحن
+  "من نحن | ساينساوي": "About | Sciencawy",
+  "ساينساوي: موقع مذاكرة لطلاب كلية العلوم، مقررك منظم… ذاكره ببساطة.":
+    "Sciencawy: a study site for Faculty of Science students — your course, organized… study it simply.",
+  "ساينساوي معمول لطالب علوم": "Sciencawy is made for a science student",
+  "فكرة بسيطة: مقررك يبقى منظم في مكان واحد، تذاكره ببساطة، وتسأل من داخله، وتراجع بأسئلة وبطاقات، من غير ما تتوه بين ملفات وملخصات متناثرة.":
+    "A simple idea: your course organized in one place, studied simply, with questions from inside it and review through questions and flashcards — without getting lost among scattered files and summaries.",
+  "بنشتغل إزاي؟": "How do we work?",
+  "كل مقرر بيبدأ من مادته الحقيقية. المحتوى بيتنظم ويتراجع قبل النشر، والأسئلة والبطاقات بتتولد من المقرر وتتراجع، ومساعد المذاكرة بيجاوب من محتوى المقرر فقط مع ذكر المصدر.":
+    "Every course starts from its real material. The content is organized and reviewed before publishing, questions and flashcards are generated from the course and reviewed, and the study assistant answers only from the course content, citing its source.",
+  "حدودنا واضحة": "Our limits are clear",
+  "مش بنوعد بدرجات أو تقدير معين.": "We do not promise grades or a specific result.",
+  "مش بنقول إن فيه أسئلة مضمونة في الامتحان.": "We do not claim there are guaranteed exam questions.",
+  "مش بنساعد في الغش أو حل الامتحان أثناء انعقاده؛ مساعدتنا في المذاكرة قبل الامتحان.":
+    "We do not help with cheating or solving an exam while it is running; our help is for studying before the exam.",
+  "مش بننشر كتب أو مذكرات غيرنا من غير إذن صاحبها.":
+    "We do not publish other people's books or notes without their owner's permission.",
+  "تواصل": "Contact",
+  "قنوات التواصل الرسمية هتتعلن هنا أول ما تتجهز. لحد وقتها، تقدر توصلنا رأيك والمقرر اللي محتاجه من نموذج الرأي في":
+    "Official contact channels will be announced here as soon as they are ready. Until then, you can send us your feedback and the course you need through the feedback form on the",
+  "وتبعته بالطريقة اللي وصلتك بيها دعوة التجربة.":
+    "and send it the same way the trial invitation reached you.",
+
+  // الخصوصية
+  "الخصوصية | ساينساوي": "Privacy | Sciencawy",
+  "سياسة خصوصية ساينساوي باختصار وصدق.": "Sciencawy's privacy policy, briefly and honestly.",
+  "خصوصيتك باختصار وصدق": "Your privacy, briefly and honestly",
+  "الصفحة دي بتشرح البيانات اللي الموقع ممكن يجمعها لما الخدمات تتفعّل، وإزاي بتتستخدم.":
+    "This page explains the data the site may collect once the services are enabled, and how it is used.",
+  "نموذج الرأي في الصفحة الرئيسية": "The feedback form on the home page",
+  "النموذج محلي بالكامل: بيجهز ملخص رأيك وينسخه في جهازك، ومش بيبعت أي بيانات لخادم. إنت اللي بتقرر تبعته لمين وإزاي.":
+    "The form is entirely local: it prepares a summary of your feedback and copies it on your device, and sends no data to a server. You decide who to send it to and how.",
+  "لما تسجيل الدخول يتفعّل، هنحفظ بيانات الحساب الأساسية وتقدمك والمقررات المشترك فيها وسجل استخدام مساعد المذاكرة بالقدر اللازم لتشغيل الخدمة وحساب الحد اليومي. مش هنبيع بياناتك.":
+    "When login is enabled, we will store your basic account data, your progress, your enrolled courses and your study-assistant usage log, only as needed to run the service and count the daily limit. We will not sell your data.",
+  "أسئلة المساعد والصوت": "Assistant questions and voice",
+  "سؤالك بيتبعت لخدمة المساعد علشان تجاوب من محتوى المقرر. السؤال الصوتي بالمتصفح ممكن يعالج صوتك عن طريق خدمة التعرف على الكلام في متصفحك حسب إعدادات جهازك، فاستخدمه بس لو مرتاح لكده. سماع الشرح بيتم بأصوات جهازك.":
+    "Your question is sent to the assistant service so it can answer from the course content. The browser voice question may process your voice through your browser's speech-recognition service depending on your device settings, so use it only if you are comfortable with that. Listening to explanations uses your device's voices.",
+  "ملفات المقررات": "Course files",
+  "ملفات المادة اللي بتترفع من صفحة الإدارة بتتعالج وتتخزن علشان تبني محتوى المقرر، ومش بتتنشر للطلاب إلا بعد المراجعة وبالقدر المسموح به حقوقيًا.":
+    "Material files uploaded from the management page are processed and stored to build the course content, and are not published to students except after review and only as far as rights allow.",
+  "حقوقك": "Your rights",
+  "تقدر تطلب معرفة بياناتك أو تصحيحها أو حذف حسابك عن طريق قنوات التواصل الرسمية أول ما تتعلن في صفحة «من نحن».":
+    "You can ask to see your data, correct it, or delete your account through the official contact channels once they are announced on the About page.",
+
+  // الشروط
+  "الشروط | ساينساوي": "Terms | Sciencawy",
+  "شروط استخدام ساينساوي والمقررات المجانية والمدفوعة.":
+    "Terms of using Sciencawy and its free and paid courses.",
+  "شروط استخدام ساينساوي": "Sciencawy terms of use",
+  "شروط مختصرة وواضحة لاستخدام الموقع والمقررات.":
+    "Short, clear terms for using the site and the courses.",
+  "طبيعة الخدمة": "Nature of the service",
+  "ساينساوي أداة مساعدة على المذاكرة والمراجعة. المحتوى منظم من مادة كل مقرر بعد مراجعته، لكنه لا يغني عن محاضرات الكلية وكتاب المقرر، وممكن تظهر أخطاء رغم المراجعة؛ بلّغنا عن أي خطأ تلاقيه.":
+    "Sciencawy is a tool to help with studying and review. The content is organized from each course's material after review, but it does not replace faculty lectures and the course book, and errors may appear despite review; tell us about any error you find.",
+  "لا وعود بالنتائج": "No promises of results",
+  "مش بنوعد بدرجة أو تقدير أو أسئلة مضمونة في الامتحان. نتيجتك بتعتمد على مذاكرتك وظروف الامتحان.":
+    "We do not promise a grade, a result, or guaranteed exam questions. Your result depends on your studying and the exam conditions.",
+  "الاستخدام المسموح": "Allowed use",
+  "استخدم المحتوى لمذاكرتك الشخصية بس، ومتنسخش أو تعيد نشر المحتوى المدفوع.":
+    "Use the content for your personal studying only, and do not copy or republish paid content.",
+  "ممنوع استخدام الموقع في الغش أو حل الامتحان أثناء انعقاده.":
+    "Using the site for cheating or solving an exam while it is running is prohibited.",
+  "ممنوع مشاركة حسابك أو محاولة الوصول لمقررات مش مشترك فيها.":
+    "Sharing your account or trying to access courses you are not enrolled in is prohibited.",
+  "المقررات المجانية والمدفوعة": "Free and paid courses",
+  "أول مقرر تجريبي مجاني. أي مقرر مدفوع بعد كده هيتعلن سعره ومدته وسياسة الاسترداد قبل الدفع، ومش هيتخصم منك حاجة من غير ما تعرف وتوافق.":
+    "The first trial course is free. Any paid course after that will have its price, duration and refund policy announced before payment, and nothing will be charged without your knowledge and agreement.",
+  "حقوق المحتوى": "Content rights",
+  "الشرح والأسئلة والبطاقات الأصلية في ساينساوي ملك للموقع. مواد المقررات الأصلية تفضل ملك أصحابها، ومش بنستخدمها إلا بإذن أو في حدود المسموح.":
+    "The original explanations, questions and flashcards on Sciencawy belong to the site. Original course materials remain their owners' property, and we use them only with permission or within what is allowed.",
+
+  // 404
+  "الصفحة غير موجودة | ساينساوي": "Page not found | Sciencawy",
+  "الصفحة المطلوبة غير موجودة في ساينساوي.": "The requested page does not exist on Sciencawy.",
+  "الصفحة دي مش موجودة": "This page does not exist",
+  "ممكن تكون اتنقلت أو الرابط مكتوب غلط. ارجع للرئيسية أو شوف المقررات.":
+    "It may have moved, or the link may be mistyped. Go back home or browse the courses.",
+  "الصفحة الرئيسية": "Home page"
+};

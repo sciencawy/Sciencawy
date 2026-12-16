@@ -4,35 +4,44 @@
 
 موقع مذاكرة لطلاب كلية العلوم: شرح مبسط، بنك أسئلة، بطاقات مراجعة، مساعد مذاكرة بيجاوب من محتوى المقرر فقط مع ذكر المصدر، وشرح صوتي.
 
-> **الحالة الحالية:** مقرر البيولوجيا الجزيئية التجريبي المجاني منشور من بيانات ثابتة في `data/molecular-biology.json` (18 درسًا و92 سؤالًا و72 بطاقة)، وهي ملخصات أصلية للمراجعة مبنية على مواد المقرر المرسلة، من غير رفع ملفات المواد نفسها. الدروس والأسئلة والبطاقات والمساعد المحلي والشرح الصوتي بالمتصفح شغالة من غير Supabase. الخدمات (Supabase والـBackend) لسه مش متصلة فعليًا لحد ما تتعمل الحسابات وتتضبط المفاتيح ويتنشر الـBackend، ومسارها محفوظ للمستقبل.
+> **الحالة الحالية:** مقرر البيولوجيا الجزيئية التجريبي المجاني منشور من بيانات ثابتة في `data/molecular-biology.json` (18 درسًا و628 سؤالًا و72 بطاقة)، والموقع كله عربي/إنجليزي بزر تبديل في الهيدر (الاختيار يتحفظ في `localStorage` بمفتاح `sciencawy_lang`، والعربي هو الافتراضي) والمحتوى الإنجليزي في `data/molecular-biology.en.json` بنفس البنية والمعرّفات، وهي ملخصات أصلية للمراجعة مبنية على مواد المقرر المرسلة، من غير رفع ملفات المواد نفسها. الدروس والأسئلة والبطاقات والمساعد المحلي والشرح الصوتي بالمتصفح شغالة من غير Supabase. طبقة الربط الحقيقية مجهزة في المشروع (Supabase schema + seed + Cloudflare Worker) لكن لسه مش مفعّلة فعليًا لحد ما يتعمل مشروع Supabase وحساب Cloudflare وتتضبط الأسرار ويتنشر الـWorker.
 
 ---
 
-## المعمارية
+## المعمارية — خطة صفر التكلفة
 
 ```
 طالب (موبايل/متصفح)
    │
    ├── واجهة ثابتة على GitHub Pages (HTML/CSS/JS)
    │      رئيسية، مقررات، صفحة مقرر، مساعد، أسئلة، بطاقات، دخول، إدارة
+   │      والمقرر التجريبي شغال من data/molecular-biology.json
    │
-   ├── Supabase (مشروع مستقل)
+   ├── Supabase Free (مشروع مستقل خاص بساينساوي)
    │      Auth للحسابات + PostgreSQL + pgvector + Storage
    │      جداول: profiles, courses, lessons, documents, chunks(vector 1024),
    │      questions, flashcards, enrollments, progress, feedback,
    │      error_reports, usage_logs — كلها بـRLS
    │
-   └── Backend API (FastAPI، منفصل عن GitHub Pages)
-          /ask        BGE-M3 embedding → بحث pgvector → Qwen بيجاوب من المقاطع فقط
-          /ingest     PDF/صور/نصوص → PyMuPDF (+Docling اختياري) + OCR Tesseract
-                      → تقسيم chunks مع رقم الصفحة → embeddings → Supabase
-          /transcribe Whisper لتحويل السؤال الصوتي لنص (بديل لتعرف المتصفح)
-          /health     فحص حالة من غير تحميل نماذج
+   └── Cloudflare Worker (خادم وسيط) + Workers AI
+          /ask        تحقق جلسة واشتراك وحد يومي → BGE-M3 embedding
+                      → بحث pgvector → Qwen بيجاوب من المقاطع فقط مع مصادر
+          /transcribe Whisper لتحويل السؤال الصوتي لنص
+          /ingest     نصوص جاهزة (إدارة فقط) → تقسيم → embeddings → Supabase
+          /ingest/embeddings  توليد بصمات مقاطع seed الناقصة (إدارة فقط)
+          /error-reports  بلاغات أخطاء المساعد
+          /health     فحص حالة وإعدادات من غير أسرار
 ```
 
-**ليه GitHub Pages لوحده مش كفاية؟** GitHub Pages بيقدم ملفات ثابتة بس؛ مفيش خادم يشغّل نماذج ذكاء اصطناعي، ولا مكان آمن للمفاتيح السرية، ولا معالجة PDF/OCR. علشان كده الواجهة على GitHub Pages، والذكاء والمعالجة في Backend منفصل، والبيانات والحسابات في Supabase.
+**ليه GitHub Pages لوحده مش كفاية؟** GitHub Pages بيقدم ملفات ثابتة بس؛ مفيش خادم يشغّل نماذج ذكاء اصطناعي، ولا مكان آمن للمفاتيح السرية. علشان كده الواجهة على GitHub Pages، والبيانات والحسابات في Supabase، والذكاء في Cloudflare Worker.
 
-**الصوت:** سماع الشرح والسؤال الصوتي بيشتغلوا أولًا بأدوات المتصفح (Web Speech API) من غير تكلفة، وجودتهما حسب جهاز الطالب. Whisper موجود في الـBackend كبديل أدق للسؤال الصوتي. Piper خيار لاحق لصوت عربي محلي، مع مراجعة رخصته ورخص الأصوات قبل الاستخدام التجاري.
+**حدود الخطة المجانية بصراحة:**
+- **Supabase Free:** حوالي 500MB قاعدة بيانات، والمشروع **بيوقف بعد أسبوع من الخمول** وبيحتاج إعادة تشغيل يدوية من اللوحة. راقبه أسبوعيًا وقت الإطلاق، أو انقل لخطة مدفوعة صغيرة من أول دخل.
+- **Workers AI:** ‏10,000 neurons في اليوم مجانًا لكل النماذج مجتمعة. المساعد مضبوط بحد يومي لكل طالب (افتراضيًا 20 سؤالًا و20 تحويل صوت)، ولو الحصة خلصت بيرجع رسالة عربية صادقة بدل ما يفشل بصمت.
+- **النماذج الافتراضية:** `@cf/baai/bge-m3` للبصمات (1024 بعد)، و`@cf/qwen/qwen3-30b-a3b-fp8` للإجابة، و`@cf/openai/whisper-large-v3-turbo` للصوت. كلها قابلة للتغيير من متغيرات `wrangler.toml`، وراجع كتالوج Workers AI قبل النشر لأن النماذج بتتحدث وبتتقاعد.
+- استخراج PDF وOCR مش شغالين داخل الـWorker؛ المادة بتتعالج محليًا أو بخادم FastAPI الاختياري في `backend/` وبعدين تتبعت كنص لـ`/ingest`.
+
+**الصوت:** سماع الشرح والسؤال الصوتي بيشتغلوا أولًا بأدوات المتصفح (Web Speech API) من غير تكلفة، وجودتهما حسب جهاز الطالب. Whisper في الـWorker بديل أدق للسؤال الصوتي. Piper خيار لاحق لصوت عربي محلي، مع مراجعة رخصته ورخص الأصوات قبل الاستخدام التجاري.
 
 ---
 
@@ -48,68 +57,82 @@ sciencawy/
 │   ├── favicon.svg
 │   └── js/  config.js (إعدادات الواجهة) + app/courses/course/assistant/
 │            questions/flashcards/auth/admin
-├── data/courses.json        المقررات المنشورة محليًا
-├── data/molecular-biology.json  دروس وأسئلة وبطاقات البيولوجيا الجزيئية
-├── supabase/schema.sql      جداول + pgvector + RLS + دالة match_chunks + buckets
-└── backend/
-    ├── app/main.py          FastAPI: health/ask/ingest/transcribe/error-reports
-    ├── requirements.txt     (+ requirements-optional.txt لـDocling)
-    ├── Dockerfile           Python + Tesseract عربي/إنجليزي
-    └── .env.example         متغيرات البيئة (من غير مفاتيح حقيقية)
+├── data/courses.json            المقررات المنشورة محليًا
+├── data/molecular-biology.json  دروس وأسئلة وبطاقات البيولوجيا الجزيئية (عربي)
+├── data/molecular-biology.en.json  نفس المحتوى بالإنجليزية
+├── supabase/
+│   ├── schema.sql               جداول + pgvector + RLS + match_chunks
+│   │                            + claim_daily_usage + buckets
+│   └── seed.sql                 مقرر البيولوجيا الجزيئية جاهز للإدخال
+│                                (متولد من scripts/make_seed.py)
+├── scripts/make_seed.py         توليد seed.sql من بيانات المقرر
+├── cloudflare/
+│   ├── wrangler.toml            إعدادات Worker وربط Workers AI والمتغيرات
+│   ├── src/index.js             health/ask/transcribe/ingest/error-reports
+│   └── .dev.vars.example        أسماء الأسرار للتجربة المحلية (من غير قيم)
+└── backend/                     FastAPI اختياري للاستضافة الذاتية لاحقًا
+    ├── app/main.py              health/ask/ingest(PDF+OCR)/transcribe
+    ├── requirements.txt         (+ requirements-optional.txt لـDocling)
+    ├── Dockerfile               Python + Tesseract عربي/إنجليزي
+    └── .env.example             متغيرات البيئة (من غير مفاتيح حقيقية)
 ```
 
 ---
 
-## خطوات التفعيل
+## خطوات التفعيل بالترتيب
 
 ### 1) إنشاء مشروع Supabase مستقل
-1. اعمل مشروع Supabase جديد خاص بساينساوي (مش مشروع NGD Academy).
-2. من **SQL Editor** شغّل ملف `supabase/schema.sql` كله مرة واحدة.
-   - بيفعّل `vector` (pgvector)، وينشئ الجداول وسياسات RLS ودالة `match_chunks`،
-     وينشئ buckets: `course-files` (خاص) و`course-assets` (عام للقراءة).
-3. من إعدادات المشروع خد: `Project URL` و`anon key` و`service_role key`.
-   - `anon key` عام ويتحط في الواجهة. `service_role key` سري ويتحط في الـBackend بس.
+1. اعمل مشروع Supabase جديد خاص بساينساوي بإيميل المشروع (مش مشروع NGD Academy).
+2. من **SQL Editor** شغّل `supabase/schema.sql` كله مرة واحدة، وبعده `supabase/seed.sql`.
+   - الـschema بيفعّل pgvector وينشئ الجداول وRLS ودالتي `match_chunks`
+     و`claim_daily_usage` وbuckets: ‏`course-files` خاص و`course-assets` عام للقراءة.
+   - الـseed بيدخل مقرر البيولوجيا الجزيئية منشورًا: 18 درسًا و628 سؤالًا و72 بطاقة
+     و63 مقطعًا من غير embeddings. إعادة تشغيله آمنة.
+3. من إعدادات المشروع خد `Project URL` و`anon key` و`service_role key`.
+   - `anon key` عام ويتحط في الواجهة. `service_role key` سري ويتحط في الـWorker بس.
+4. فعّل تسجيل الدخول بالبريد في Authentication، وحط عنوان الموقع
+   `https://sciencawy.github.io/Sciencawy/` في Site URL والروابط المسموحة.
 
-### 2) نشر الـBackend
-الـBackend محتاج ذاكرة كافية لنموذج BGE-M3 (وبيتحمل عند أول طلب). خيارات واقعية:
-- **تشغيل محلي للتجربة:** `uvicorn` على جهازك + Ollama لنموذج Qwen.
-- **استضافة حاويات منخفضة التكلفة:** أي منصة بتشغّل Dockerfile (مثل Fly.io أو Railway أو Render أو VPS صغير).
-  - تحذير: الخطط المجانية غالبًا ذاكرتها صغيرة أو بتنام بعد الخمول، وده بيبطّأ أول طلب أو يفشل تحميل النماذج. جرّب بحذر، ولو الطلاب زادوا انقل لخطة مدفوعة صغيرة من دخل المشروع.
-- نموذج الإجابة Qwen: تشغيل ذاتي بـOllama/vLLM، أو خدمة مستضافة بواجهة متوافقة مع OpenAI.
-  اضبط `LLM_BASE_URL` و`LLM_MODEL` و`LLM_API_KEY` لو الخدمة محتاجة مفتاح.
-
+### 2) نشر Cloudflare Worker
 ```bash
-cd backend
-cp .env.example .env   # املأ القيم الحقيقية، ومترفعش .env على GitHub
-pip install -r requirements.txt
-uvicorn app.main:app --host 0.0.0.0 --port 8000
-# فحص: GET http://localhost:8000/health
+cd cloudflare
+npx wrangler login
+npx wrangler secret put SUPABASE_URL
+npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+npx wrangler secret put ADMIN_API_KEY   # مفتاح إدارة طويل عشوائي من عندك
+npx wrangler deploy
+```
+- الأسرار بتتخزن عند Cloudflare ومش بتتكتب في المشروع أو GitHub.
+- النماذج والحدود اليومية والأصول المسموحة (CORS) بتتضبط من `[vars]` في `wrangler.toml`.
+- بعد النشر افتح `https://<worker>.workers.dev/health` واتأكد إن `configured: true`.
+
+### 3) توليد بصمات مقاطع seed
+المقاطع دخلت من غير embeddings، فكرر الطلب ده بمفتاح الإدارة لحد ما `embedded` تبقى صفر:
+```bash
+curl -X POST "$API_BASE_URL/ingest/embeddings" \
+  -H "X-Admin-Key: $ADMIN_API_KEY" -H "Content-Type: application/json" \
+  -d '{"course_slug":"molecular-biology","batch":20}'
 ```
 
-أو بـDocker:
-```bash
-cd backend
-docker build -t sciencawy-api .
-docker run --env-file .env -p 8000:8000 sciencawy-api
-```
-
-### 3) ضبط إعدادات الواجهة
+### 4) ضبط إعدادات الواجهة ونشرها
 في `assets/js/config.js` املأ:
 ```js
 window.SCIENCAWY_CONFIG = {
   SUPABASE_URL: "https://your-project.supabase.co",
   SUPABASE_ANON_KEY: "…",
-  API_BASE_URL: "https://your-api.example.com"
+  API_BASE_URL: "https://sciencawy-api.<account>.workers.dev"
 };
 ```
-لحد ما القيم دي تتملأ، مقرر البيولوجيا الجزيئية بيشتغل من البيانات الثابتة المحلية، والمساعد بيبحث في دروسه المنشورة ويذكر مصدره. عند ضبط Supabase والـBackend ينتقل المساعد لخدمة RAG من غير تغيير واجهة الطالب.
-وفي `CORS_ORIGINS` في الـBackend حط عنوان موقع GitHub Pages بتاعك.
+وبعدين ارفع التعديل على GitHub Pages. لحد ما القيم دي تتملأ، المقرر بيشتغل
+من البيانات الثابتة المحلية والمساعد بيبحث في الدروس المنشورة. بعد التفعيل
+المساعد الذكي بيحتاج تسجيل دخول الطالب، وبيتحقق من اشتراكه وحدّه اليومي.
+جرّب بأسئلة معروفة وأسئلة بره المقرر (لازم يرفض) قبل ما تبعت الرابط للطلاب.
 
-### 4) نشر الواجهة على GitHub Pages
-1. اعمل repository جديد (مثلًا `sciencawy`) وارفع ملفات المشروع.
-2. من إعدادات الـrepository: **Settings → Pages → Deploy from a branch → main / (root)**.
-3. الموقع هيظهر على `https://<username>.github.io/sciencawy/`.
-   - ملحوظة: صفحة `404.html` وروابطها النسبية بتشتغل أحسن مع دومين خاص أو نشر من جذر الموقع.
+### بديل لاحق: FastAPI باستضافة ذاتية
+مجلد `backend/` فيه نفس النقاط تقريبًا مع استخراج PDF وOCR محليًا
+(PyMuPDF وDocling اختياري وTesseract) ونماذج BGE-M3 وQwen وWhisper
+بتتشغل ذاتيًا. ده خيار لو الحصة المجانية ما كفتش أو احتجت معالجة ملفات
+على الخادم، وبيحتاج استضافة بذاكرة كافية ومتغيرات بيئة من `backend/.env.example`.
 
 ---
 
@@ -117,16 +140,14 @@ window.SCIENCAWY_CONFIG = {
 
 1. **المادة توصل:** محاضرات/كتاب/ملخصات أصلية، بإذن صاحبها عند الحاجة.
    ممنوع نشر كتب أو مذكرات الغير من غير إذن، ومراجعة حقوق المادة قبل أي بيع.
-2. **الرفع:** من صفحة `admin.html` بمفتاح الإدارة، أو مباشرة:
+2. **الرفع:** استخرج نص المادة محليًا أو بخادم FastAPI (PDF/OCR)، وبعدين ابعته
+   نصًا جاهزًا للـWorker بمفتاح الإدارة:
    ```bash
    curl -X POST "$API_BASE_URL/ingest" \
-     -H "X-Admin-Key: $ADMIN_API_KEY" \
-     -F "course_title=البيولوجيا الجزيئية" \
-     -F "course_slug=molecular-biology" \
-     -F "lesson_title=اسم الدرس" \
-     -F "files=@lecture1.pdf"
+     -H "X-Admin-Key: $ADMIN_API_KEY" -H "Content-Type: application/json" \
+     -d '{"course_slug":"molecular-biology","lesson_title":"اسم الدرس","source_label":"مصدر المادة","text":"نص الدرس..."}'
    ```
-   المادة بتتعالج (استخراج/OCR/تقسيم/embeddings) وتتحفظ **مسودة**.
+   المقاطع بتتقسم وتتولد بصماتها وتتحفظ في Supabase للمراجعة قبل الاعتماد عليها.
 3. **المراجعة:** راجع الدروس والمقاطع، وجهّز الأسئلة والبطاقات من المحتوى وراجعها،
    وبعدين غيّر حالة المقرر والدروس والأسئلة والبطاقات لـ`published` في Supabase.
 4. **التجربة:** جرّب المساعد بأسئلة معروفة وأسئلة بره المقرر (لازم يرفض)،
@@ -136,9 +157,9 @@ window.SCIENCAWY_CONFIG = {
 
 ## الأمان والرخص
 
-- مفاتيح حقيقية ممنوع تتحط في الكود أو GitHub؛ `service_role` و`ADMIN_API_KEY` في الـBackend بس.
-- RLS مفعّلة: المنشور بس يتشاف من الواجهة، و`documents/chunks` للـBackend فقط.
-- المساعد مقيد بالمقاطع المسترجعة، مع حد يومي للأسئلة وتحقق اشتراك للمقررات المدفوعة عند تفعيله.
+- مفاتيح حقيقية ممنوع تتحط في الكود أو GitHub؛ `service_role` و`ADMIN_API_KEY` أسرار Worker/FastAPI بس.
+- RLS مفعّلة: المنشور بس يتشاف من الواجهة، و`documents/chunks` للخادم فقط، والمستخدم ما يقدرش يرقّي نفسه admin.
+- المساعد مقيد بالمقاطع المسترجعة، مع تحقق جلسة واشتراك وحد يومي ذري عبر `claim_daily_usage`.
 - راجع رخصة نموذج Qwen المحدد اللي هتستخدمه قبل البيع، ورخص Piper والأصوات لو فعّلته لاحقًا،
   وحقوق مواد كل مقرر قبل نشرها أو بيعها.
 - لا وعود بدرجات أو أسئلة مضمونة، ولا مساعدة في الغش.
@@ -148,15 +169,14 @@ window.SCIENCAWY_CONFIG = {
 ## English summary
 
 Sciencawy is a study site for Faculty of Science students. The static frontend
-(GitHub Pages) talks to a separate FastAPI backend and an independent Supabase
-project (Auth + PostgreSQL + pgvector). Course material is ingested via
-PyMuPDF (+ optional Docling) and Tesseract OCR, chunked with page numbers,
-embedded with BGE-M3 (1024-dim), and stored in Supabase. The study assistant
-retrieves course chunks and answers with an open-weight Qwen model strictly
-from those chunks, with citations, refusing when no source is found. Voice
-uses browser speech APIs first, with Whisper in the backend as an option.
-
-**Current state:** technically ready to receive courses; no lessons or
-scientific content are published, and services are not connected until
-accounts/keys are configured and the backend is deployed. See the Arabic
-sections above for setup, deployment, and course-ingestion steps.
+(GitHub Pages) currently serves the free Molecular Biology trial course from
+`data/molecular-biology.json` (18 lessons, 628 questions, 72 flashcards).
+The real integration layer is prepared but not yet activated: an independent
+Supabase project (Auth + PostgreSQL + pgvector, `supabase/schema.sql` +
+`supabase/seed.sql` generated by `scripts/make_seed.py`) and a Cloudflare
+Worker (`cloudflare/`) using Workers AI — BGE-M3 embeddings (1024-dim),
+a Qwen model answering strictly from retrieved course chunks with citations,
+and Whisper for voice questions — with session, enrollment, and atomic
+daily-limit checks. Free-tier limits: Supabase pauses after a week of
+inactivity, and Workers AI allows 10,000 neurons/day. A FastAPI backend in
+`backend/` remains as a self-hosted alternative with local PDF/OCR ingestion.

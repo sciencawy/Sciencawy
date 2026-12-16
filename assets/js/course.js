@@ -17,16 +17,20 @@
     try { return JSON.parse(localStorage.getItem("sciencawy_done_lessons") || "[]"); } catch (e) { return []; }
   }
   function renderProgress() {
-    if (progressEl) progressEl.textContent = "أنهيت " + doneIds().length + " من " + allLessons.length + " درسًا على هذا الجهاز.";
+    if (progressEl) progressEl.textContent = S.t(
+      "أنهيت " + doneIds().length + " من " + allLessons.length + " درسًا على هذا الجهاز.",
+      "You have finished " + doneIds().length + " of " + allLessons.length + " lessons on this device.");
   }
   function lessonText(lesson) {
     return lesson.title + ". " + lesson.objective + " " +
       lesson.sections.map(function (s) { return s[0] + ". " + s[1]; }).join(" ") +
-      " الخلاصة: " + lesson.summary;
+      " " + S.t("الخلاصة: ", "Summary: ") + lesson.summary;
   }
   function render(lessons) {
     if (!lessons.length) {
-      lessonsEl.innerHTML = '<div class="empty-state"><h2>مفيش درس مطابق لبحثك</h2><p>جرّب كلمة أبسط أو مصطلحًا إنجليزيًا.</p></div>';
+      lessonsEl.innerHTML = '<div class="empty-state"><h2>' +
+        S.t("مفيش درس مطابق لبحثك", "No lesson matches your search") + "</h2><p>" +
+        S.t("جرّب كلمة أبسط أو مصطلحًا إنجليزيًا.", "Try a simpler word or an English term.") + "</p></div>";
       return;
     }
     var done = doneIds();
@@ -44,33 +48,50 @@
       }
       return '<details class="lesson-card" id="lesson-' + S.escapeHtml(lesson.id) + '">' +
         "<summary>" + lesson.order + ". " + S.escapeHtml(lesson.title) + "</summary>" +
-        '<div class="lesson-meta"><span class="tag">' + S.escapeHtml(lesson.priority) + '</span>' +
+        '<div class="lesson-meta"><span class="tag">' + S.escapeHtml(lesson.priority) + "</span>" +
         '<span class="tag">' + S.escapeHtml(lesson.chapter) + "</span></div>" +
-        '<div class="lesson-body"><p><strong>هدف الدرس:</strong> ' + S.escapeHtml(lesson.objective) + "</p>" +
+        '<div class="lesson-body"><p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
+        S.escapeHtml(lesson.objective) + "</p>" +
         sections + table +
-        "<h4>نقاط مفتاحية</h4><ul>" + lesson.key.map(function (k) { return "<li>" + S.escapeHtml(k) + "</li>"; }).join("") + "</ul>" +
-        "<h4>مصطلحات</h4><div class=\"term-grid\">" + lesson.terms.map(function (t) {
+        "<h4>" + S.t("نقاط مفتاحية", "Key points") + "</h4><ul>" +
+        lesson.key.map(function (k) { return "<li>" + S.escapeHtml(k) + "</li>"; }).join("") + "</ul>" +
+        "<h4>" + S.t("مصطلحات", "Terms") + '</h4><div class="term-grid">' + lesson.terms.map(function (t) {
           return "<div><strong>" + S.escapeHtml(t[0]) + "</strong><br>" + S.escapeHtml(t[1]) + "</div>";
         }).join("") + "</div>" +
-        "<h4>أخطاء شائعة</h4><ul>" + lesson.mistakes.map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul>" +
-        "<h4>الخلاصة</h4><p>" + S.escapeHtml(lesson.summary) + "</p>" +
-        "<h4>أسئلة سريعة</h4>" + lesson.quick.map(function (q) {
+        "<h4>" + S.t("أخطاء شائعة", "Common mistakes") + "</h4><ul>" +
+        lesson.mistakes.map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul>" +
+        "<h4>" + S.t("الخلاصة", "Summary") + "</h4><p>" + S.escapeHtml(lesson.summary) + "</p>" +
+        "<h4>" + S.t("أسئلة سريعة", "Quick questions") + "</h4>" + lesson.quick.map(function (q) {
           return "<p><strong>" + S.escapeHtml(q[0]) + "</strong><br>" + S.escapeHtml(q[1]) + "</p>";
         }).join("") +
-        '<p class="source-note"><strong>مصدر الدرس:</strong> ' + S.escapeHtml(lesson.source) +
-        "<br>ملخص أصلي للمراجعة مبني على مادة المقرر.</p>" +
-        '<div class="hero-actions"><button class="btn btn-secondary" type="button" data-listen="' + S.escapeHtml(lesson.id) + '">اسمع الدرس</button>' +
-        '<button class="btn btn-secondary" type="button" data-stop>إيقاف الصوت</button>' +
+        '<p class="source-note"><strong>' + S.t("مصدر الدرس:", "Lesson source:") + "</strong> " +
+        S.escapeHtml(lesson.source) + "<br>" +
+        S.t("ملخص أصلي للمراجعة مبني على مادة المقرر.",
+            "An original review summary based on the course material.") + "</p>" +
+        '<div class="hero-actions"><button class="btn btn-secondary" type="button" data-listen="' +
+        S.escapeHtml(lesson.id) + '">' + S.t("اسمع الدرس", "Listen to the lesson") + "</button>" +
+        '<button class="btn btn-secondary" type="button" data-stop>' + S.t("إيقاف الصوت", "Stop audio") + "</button>" +
         '<label class="checkline"><input type="checkbox" data-done="' + S.escapeHtml(lesson.id) + '"' +
-        (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> أنهيت الدرس</label></div>" +
+        (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> " +
+        S.t("أنهيت الدرس", "I finished this lesson") + "</label></div>" +
         "</div></details>";
     }).join("");
+  }
+  function applySearch() {
+    var q = searchEl ? searchEl.value.trim().toLowerCase() : "";
+    if (!q) { render(allLessons); return; }
+    render(allLessons.filter(function (lesson) {
+      return (lesson.title + " " + lesson.keywords + " " + lessonText(lesson)).toLowerCase().indexOf(q) !== -1;
+    }));
   }
   lessonsEl.addEventListener("click", function (event) {
     var listen = event.target.closest("[data-listen]");
     if (listen) {
       var lesson = allLessons.filter(function (l) { return l.id === listen.dataset.listen; })[0];
-      if (lesson && !S.speak(lessonText(lesson))) alert("متصفحك مش بيدعم سماع الشرح صوتيًا.");
+      if (lesson && !S.speak(lessonText(lesson))) {
+        alert(S.t("متصفحك مش بيدعم سماع الشرح صوتيًا.",
+                  "Your browser does not support listening to explanations."));
+      }
     }
     if (event.target.closest("[data-stop]") && "speechSynthesis" in window) speechSynthesis.cancel();
   });
@@ -83,43 +104,52 @@
     localStorage.setItem("sciencawy_done_lessons", JSON.stringify(done));
     renderProgress();
   });
-  if (searchEl) searchEl.addEventListener("input", function () {
-    var q = searchEl.value.trim().toLowerCase();
-    if (!q) { render(allLessons); return; }
-    render(allLessons.filter(function (lesson) {
-      return (lesson.title + " " + lesson.keywords + " " + lessonText(lesson)).toLowerCase().indexOf(q) !== -1;
-    }));
-  });
+  if (searchEl) searchEl.addEventListener("input", applySearch);
 
-  if (slug === "molecular-biology") {
-    S.loadLocalCourse().then(function (data) {
-      titleEl.textContent = data.course.title;
-      descEl.textContent = data.course.description + " " + data.course.coverage;
-      statusEl.textContent = "متاح الآن";
-      accessEl.textContent = data.course.access;
-      if (countsEl) countsEl.textContent = data.lessons.length + " درسًا • " + data.questions.length + " سؤالًا • " + data.flashcards.length + " بطاقة";
-      allLessons = data.lessons;
-      emptyEl.hidden = true;
-      render(allLessons);
-      renderProgress();
-      var hash = location.hash.replace("#lesson-", "");
-      if (hash) {
-        var el = document.getElementById("lesson-" + hash);
-        if (el) { el.open = true; el.scrollIntoView(); }
-      }
-    }).catch(function () {
-      emptyEl.innerHTML = "<h2>مش قادرين نحمّل الدروس</h2><p>حدّث الصفحة أو جرّب بعد قليل.</p>";
-    });
-    return;
+  function load() {
+    if (slug === "molecular-biology") {
+      var openIds = Array.prototype.map.call(
+        lessonsEl.querySelectorAll("details[open]"), function (el) { return el.id; });
+      S.loadLocalCourse().then(function (data) {
+        titleEl.textContent = data.course.title;
+        descEl.textContent = data.course.description + " " + data.course.coverage;
+        statusEl.textContent = S.t("متاح الآن", "Available now");
+        accessEl.textContent = data.course.access;
+        if (countsEl) countsEl.textContent = S.t(
+          data.lessons.length + " درسًا • " + data.questions.length + " سؤالًا • " + data.flashcards.length + " بطاقة",
+          data.lessons.length + " lessons • " + data.questions.length + " questions • " + data.flashcards.length + " flashcards");
+        allLessons = data.lessons;
+        emptyEl.hidden = true;
+        applySearch();
+        renderProgress();
+        openIds.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.open = true;
+        });
+        var hash = location.hash.replace("#lesson-", "");
+        if (hash && !openIds.length) {
+          var target = document.getElementById("lesson-" + hash);
+          if (target) { target.open = true; target.scrollIntoView(); }
+        }
+      }).catch(function () {
+        emptyEl.hidden = false;
+        emptyEl.innerHTML = "<h2>" + S.t("مش قادرين نحمّل الدروس", "We could not load the lessons") +
+          "</h2><p>" + S.t("حدّث الصفحة أو جرّب بعد قليل.", "Refresh the page or try again shortly.") + "</p>";
+      });
+      return;
+    }
+    if (!S.supabaseReady) return;
+    S.supabaseSelect("courses", "select=id,slug,title,description,status,is_free&slug=eq." + encodeURIComponent(slug))
+      .then(function (rows) {
+        if (!rows.length) return;
+        var course = rows[0];
+        titleEl.textContent = course.title;
+        if (course.description) descEl.textContent = course.description;
+        statusEl.textContent = course.status === "published"
+          ? S.t("منشور", "Published") : S.t("قيد الإعداد", "In preparation");
+        accessEl.textContent = course.is_free ? S.t("مجاني", "Free") : S.t("مدفوع", "Paid");
+      }).catch(function () {});
   }
-  if (!S.supabaseReady) return;
-  S.supabaseSelect("courses", "select=id,slug,title,description,status,is_free&slug=eq." + encodeURIComponent(slug))
-    .then(function (rows) {
-      if (!rows.length) return;
-      var course = rows[0];
-      titleEl.textContent = course.title;
-      if (course.description) descEl.textContent = course.description;
-      statusEl.textContent = course.status === "published" ? "منشور" : "قيد الإعداد";
-      accessEl.textContent = course.is_free ? "مجاني" : "مدفوع";
-    }).catch(function () {});
+  load();
+  document.addEventListener("sciencawy:langchange", load);
 })();

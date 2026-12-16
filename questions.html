@@ -27,7 +27,7 @@
 <section class="page-hero"><div class="container">
 <span class="eyebrow">بنك الأسئلة</span>
 <h1>اتدرب واعرف غلطك فين</h1>
-<p>92 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب النوع ومنها أسئلة على نمط الامتحان بصياغة أصلية.</p>
+<p>628 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات فعلية وأسئلة على فكر الدكتور.</p>
 </div></section>
 <section class="section" style="padding-top:20px"><div class="container">
 <div class="notice" data-service-notice hidden></div>
@@ -35,7 +35,13 @@
 <h2>بنحمّل الأسئلة…</h2>
 <p>لو الأسئلة ما ظهرتش، حدّث الصفحة.</p>
 </div>
-<div class="field"><label for="quiz-filter">نوع الأسئلة</label><select id="quiz-filter"><option value="all">كل الأسئلة (92)</option><option value="exam">على نمط الامتحان (18)</option><option value="pcr">PCR (24)</option><option value="course">باقي المقرر (50)</option></select></div><div data-quiz></div>
+<div class="filter-grid">
+<div class="field"><label for="quiz-filter">نوع الأسئلة</label><select id="quiz-filter"></select></div>
+<div class="field"><label for="lesson-filter">الدرس</label><select id="lesson-filter"></select></div>
+<div class="field" data-difficulty-field hidden><label for="difficulty-filter">الصعوبة</label><select id="difficulty-filter"></select></div>
+<div class="field" data-type-field hidden><label for="type-filter">شكل السؤال</label><select id="type-filter"></select></div>
+<div class="field" data-source-field hidden><label for="source-filter">مصدر السؤال</label><select id="source-filter"></select></div>
+</div><p class="form-status" data-quiz-progress></p><div data-quiz></div>
 </div></section>
 </main>
 <footer class="site-footer"><div class="container">
@@ -52,6 +58,7 @@
 <div class="footer-bottom"><span>© <span data-year></span> ساينساوي</span><span>المحتوى التعليمي يُنشر بعد إعداد المقرر ومراجعته.</span></div>
 </div></footer>
 <script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/questions.js"></script>
 </body></html>

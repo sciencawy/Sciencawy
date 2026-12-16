@@ -2,10 +2,90 @@
   "use strict";
   var cfg = window.SCIENCAWY_CONFIG || {};
 
+  // ---------- اللغة: عربي افتراضيًا، والإنجليزية اختيار محفوظ ----------
+  function currentLang() {
+    try { return localStorage.getItem("sciencawy_lang") === "en" ? "en" : "ar"; }
+    catch (e) { return "ar"; }
+  }
+  function t(ar, en) { return currentLang() === "en" ? en : ar; }
+
+  var originalText = new WeakMap();   // عقدة نصية -> نصها العربي الأصلي
+  var originalAttrs = new WeakMap();  // عنصر -> {attr: القيمة العربية الأصلية}
+  var SKIP_SELECTOR = "script, style, [data-no-i18n], [data-lessons], [data-quiz], " +
+    "[data-flashcards], [data-published-courses], #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter";
+
+  function isSkipped(node) {
+    var el = node.nodeType === 1 ? node : node.parentElement;
+    if (!el) return true;
+    if (el.closest(SKIP_SELECTOR)) return true;
+    // صفحة المساعد لها ترجمتها الخاصة؛ هنا نترجم الهيدر والفوتر فقط
+    if (/assistant\.html$/.test(location.pathname) && el.closest("main")) return true;
+    return false;
+  }
+
+  function translateStatic() {
+    var dict = window.SCIENCAWY_I18N || {};
+    var en = currentLang() === "en";
+    document.documentElement.lang = en ? "en" : "ar";
+    document.documentElement.dir = en ? "ltr" : "rtl";
+
+    if (document.title) {
+      if (!translateStatic._title) translateStatic._title = document.title;
+      var arTitle = translateStatic._title;
+      document.title = en && dict[arTitle] ? dict[arTitle] : arTitle;
+    }
+
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      if (isSkipped(node)) continue;
+      if (!originalText.has(node)) originalText.set(node, node.nodeValue);
+      var original = originalText.get(node);
+      var key = original.trim();
+      if (en && dict[key]) {
+        node.nodeValue = original.replace(key, dict[key]);
+      } else if (node.nodeValue !== original) {
+        node.nodeValue = original;
+      }
+    }
+
+    document.querySelectorAll("[aria-label], [placeholder], [title], meta[name='description']").forEach(function (el) {
+      if (isSkipped(el)) return;
+      var attr = el.tagName === "META" ? "content"
+        : el.hasAttribute("aria-label") ? "aria-label"
+        : el.hasAttribute("placeholder") ? "placeholder" : "title";
+      ["aria-label", "placeholder", "title", "content"].forEach(function (name) {
+        if (!el.hasAttribute(name)) return;
+        var store = originalAttrs.get(el) || {};
+        if (!(name in store)) { store[name] = el.getAttribute(name); originalAttrs.set(el, store); }
+        var original = store[name];
+        el.setAttribute(name, en && dict[original] ? dict[original] : original);
+      });
+    });
+
+    var btn = document.querySelector(".lang-toggle");
+    if (btn) {
+      btn.textContent = en ? "العربية" : "English";
+      btn.setAttribute("aria-label", en ? "التبديل إلى العربية" : "Switch to English");
+      btn.setAttribute("lang", en ? "ar" : "en");
+    }
+  }
+
+  function setLang(lang) {
+    try { localStorage.setItem("sciencawy_lang", lang === "en" ? "en" : "ar"); } catch (e) {}
+    translateStatic();
+    document.dispatchEvent(new CustomEvent("sciencawy:langchange", {
+      detail: { lang: currentLang() }
+    }));
+  }
+
   window.Sciencawy = {
     config: cfg,
     supabaseReady: Boolean(cfg.SUPABASE_URL && cfg.SUPABASE_ANON_KEY),
     apiReady: Boolean(cfg.API_BASE_URL),
+    lang: currentLang,
+    t: t,
+    setLang: setLang,
     session: function () {
       try { return JSON.parse(localStorage.getItem("sciencawy_session") || "null"); }
       catch (e) { return null; }
@@ -15,7 +95,7 @@
       else localStorage.removeItem("sciencawy_session");
     },
     escapeHtml: function (value) {
-      return String(value == null ? "" : value).replace(/[&<>"']/g, function (c) {
+      return String(value == null ? "" : value).replace(/[&<>\"']/g, function (c) {
         return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[c];
       });
     },
@@ -31,19 +111,32 @@
       });
     },
     localCourse: null,
+    localCourseCache: {},
     loadLocalCourse: function () {
-      if (window.Sciencawy.localCourse) return Promise.resolve(window.Sciencawy.localCourse);
-      return fetch("data/molecular-biology.json", { cache: "no-store" })
+      var lang = currentLang();
+      var cache = window.Sciencawy.localCourseCache;
+      if (cache[lang]) {
+        window.Sciencawy.localCourse = cache[lang];
+        return Promise.resolve(cache[lang]);
+      }
+      var file = lang === "en" ? "data/molecular-biology.en.json" : "data/molecular-biology.json";
+      return fetch(file, { cache: "no-store" })
         .then(function (r) { if (!r.ok) throw new Error("local data " + r.status); return r.json(); })
-        .then(function (data) { window.Sciencawy.localCourse = data; return data; });
+        .then(function (data) {
+          cache[lang] = data;
+          window.Sciencawy.localCourse = data;
+          return data;
+        });
     },
     speak: function (text) {
       if (!("speechSynthesis" in window)) return false;
       speechSynthesis.cancel();
       var utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "ar-EG";
+      var en = currentLang() === "en";
+      utterance.lang = en ? "en-US" : "ar-EG";
+      var prefix = en ? "en" : "ar";
       var voice = speechSynthesis.getVoices().filter(function (v) {
-        return v.lang && v.lang.toLowerCase().indexOf("ar") === 0;
+        return v.lang && v.lang.toLowerCase().indexOf(prefix) === 0;
       })[0];
       if (voice) utterance.voice = voice;
       speechSynthesis.speak(utterance);
@@ -56,6 +149,33 @@
       });
     }
   };
+
+  // زر تبديل اللغة في الهيدر بكل الصفحات
+  var headerInner = document.querySelector(".header-inner");
+  if (headerInner && !headerInner.querySelector(".lang-toggle")) {
+    var langBtn = document.createElement("button");
+    langBtn.type = "button";
+    langBtn.className = "lang-toggle";
+    langBtn.addEventListener("click", function () {
+      setLang(currentLang() === "en" ? "ar" : "en");
+    });
+    var navToggle = headerInner.querySelector(".nav-toggle");
+    if (navToggle) headerInner.insertBefore(langBtn, navToggle);
+    else headerInner.appendChild(langBtn);
+  }
+
+  // لو ملف القاموس مش محمّل في الصفحة (زي صفحة المساعد) حمّله ثم طبّق اللغة
+  if (window.SCIENCAWY_I18N) {
+    translateStatic();
+  } else {
+    var script = document.createElement("script");
+    script.src = "assets/js/i18n.js";
+    script.onload = translateStatic;
+    document.head.appendChild(script);
+    document.documentElement.lang = currentLang() === "en" ? "en" : "ar";
+    document.documentElement.dir = currentLang() === "en" ? "ltr" : "rtl";
+    translateStatic();
+  }
 
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
@@ -81,22 +201,28 @@
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       var data = new FormData(form);
+      var missing = t("مش محدد", "Not specified");
       var lines = [
-        "رأيي في موقع ساينساوي",
-        "المقرر اللي محتاجه: " + (String(data.get("course") || "").trim() || "مش محدد"),
-        "الفرقة / القسم: " + (String(data.get("cohort") || "").trim() || "مش محدد"),
-        "الاستعداد للدفع لمقررات بعد التجربة المجانية: " + (String(data.get("payment") || "").trim() || "مش محدد"),
-        "أهم ميزة محتاجها: " + (String(data.get("feature") || "").trim() || "مش محدد")
+        t("رأيي في موقع ساينساوي", "My feedback on Sciencawy"),
+        t("المقرر اللي محتاجه: ", "Course I need: ") + (String(data.get("course") || "").trim() || missing),
+        t("الفرقة / القسم: ", "Year / Department: ") + (String(data.get("cohort") || "").trim() || missing),
+        t("الاستعداد للدفع لمقررات بعد التجربة المجانية: ", "Willing to pay for courses after the free trial: ") +
+          (String(data.get("payment") || "").trim() || missing),
+        t("أهم ميزة محتاجها: ", "Feature I need most: ") + (String(data.get("feature") || "").trim() || missing)
       ];
       var notes = String(data.get("notes") || "").trim();
-      if (notes) lines.push("ملاحظات: " + notes);
+      if (notes) lines.push(t("ملاحظات: ", "Notes: ") + notes);
       copyText(lines.join("\n"), document.querySelector("#form-status"));
     });
   }
 
   window.Sciencawy.copyText = copyText;
   function copyText(text, status) {
-    function done() { if (status) status.textContent = "اتنسخ الملخص. الصقه في الرسالة اللي هتبعتها لنا."; }
+    function done() {
+      if (status) status.textContent = t(
+        "اتنسخ الملخص. الصقه في الرسالة اللي هتبعتها لنا.",
+        "Summary copied. Paste it into the message you send us.");
+    }
     function fallback() {
       var area = document.createElement("textarea");
       area.value = text;

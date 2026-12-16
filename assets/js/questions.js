@@ -3,60 +3,317 @@
   var S = window.Sciencawy;
   var empty = document.querySelector("[data-quiz-empty]");
   var wrap = document.querySelector("[data-quiz]");
+  var progressEl = document.querySelector("[data-quiz-progress]");
   var filter = document.querySelector("#quiz-filter");
+  var lessonFilter = document.querySelector("#lesson-filter");
+  var difficultyFilter = document.querySelector("#difficulty-filter");
+  var typeFilter = document.querySelector("#type-filter");
+  var sourceFilter = document.querySelector("#source-filter");
   var allRows = [];
+  var lessonTitles = {};
+  var answers = {}; // id -> {choice, revealed, known}
+  var visibleCount = 50;
+  var PAGE = 50;
 
-  function render(rows) {
-    var score = 0, answered = 0;
-    if (!rows.length) { wrap.innerHTML = ""; empty.hidden = false; return; }
-    empty.hidden = true;
-    wrap.innerHTML = rows.map(function (q, qi) {
-      var tag = q.tag === "exam" ? "على نمط الامتحان" : (q.tag === "pcr" ? "PCR" : q.topic);
-      return '<article class="card" style="margin-bottom:16px"><span class="tag">' + S.escapeHtml(tag) + "</span>" +
-        "<h3>" + (qi + 1) + ". " + S.escapeHtml(q.question) + '</h3><div class="choice-list">' +
-        q.choices.map(function (choice, ci) {
-          return '<button type="button" class="choice" data-q="' + qi + '" data-c="' + ci + '">' +
-            S.escapeHtml(choice) + "</button>";
-        }).join("") + '</div><p class="form-status" data-feedback="' + qi + '"></p></article>';
-    }).join("") + '<p class="form-status" data-score></p>';
-    wrap.onclick = function (event) {
-      var btn = event.target.closest(".choice");
-      if (!btn || btn.disabled) return;
-      var qi = Number(btn.dataset.q), ci = Number(btn.dataset.c), q = rows[qi];
-      var card = btn.closest(".card");
-      card.querySelectorAll(".choice").forEach(function (b) {
-        b.disabled = true;
-        if (Number(b.dataset.c) === q.correctIndex) b.classList.add("correct");
-      });
-      if (ci !== q.correctIndex) btn.classList.add("wrong"); else score += 1;
-      answered += 1;
-      card.querySelector("[data-feedback]").textContent =
-        (ci === q.correctIndex ? "صح. " : "مش صح. ") + (q.explanation || "");
-      wrap.querySelector("[data-score]").textContent = "نتيجتك لحد دلوقتي: " + score + " من " + answered;
-      saveProgress(q.id, ci === q.correctIndex);
-    };
+  function qType(q) { return q.type || "mcq"; }
+  function isChoice(q) { return qType(q) === "mcq" || qType(q) === "true-false"; }
+  function choicesOf(q) {
+    if (Array.isArray(q.choices) && q.choices.length) return q.choices;
+    if (qType(q) === "true-false") return [S.t("صح", "True"), S.t("غلط", "False")];
+    return [];
   }
+  function correctIndexOf(q) {
+    if (typeof q.correctIndex === "number") return q.correctIndex;
+    var raw = q.correctAnswer != null ? q.correctAnswer : q.answer;
+    if (qType(q) === "true-false") {
+      if (raw === true || raw === "true" || raw === "صح" || raw === "True") return 0;
+      if (raw === false || raw === "false" || raw === "غلط" || raw === "خطأ" || raw === "False") return 1;
+    }
+    var choices = choicesOf(q);
+    var idx = choices.indexOf(raw);
+    return idx === -1 ? -1 : idx;
+  }
+  function modelAnswer(q) {
+    return q.modelAnswer || q.correctAnswer || q.answer || q.explanation || "";
+  }
+  function typeLabel(type) {
+    var labels = {
+      "mcq": S.t("اختيار من متعدد", "Multiple choice"),
+      "true-false": S.t("صح / غلط", "True / False"),
+      "completion": S.t("أكمل", "Complete"),
+      "correct-word": S.t("صحّح الكلمة", "Correct the word"),
+      "short-answer": S.t("سؤال مقالي قصير", "Short answer"),
+      "diagram": S.t("سؤال على رسم", "Diagram question")
+    };
+    return labels[type] || type;
+  }
+  function sourceLabel(source) {
+    var labels = {
+      "exam": S.t("من امتحانات فعلية", "From real exams"),
+      "real-exam": S.t("من امتحانات فعلية", "From real exams"),
+      "past-exam": S.t("من امتحانات فعلية", "From real exams"),
+      "doctor-style": S.t("على فكر الدكتور", "In the lecturer's style"),
+      "doctor": S.t("على فكر الدكتور", "In the lecturer's style"),
+      "course": S.t("من المقرر", "From the course"),
+      "practice": S.t("تدريبي", "Practice")
+    };
+    return labels[source] || source;
+  }
+  function sourceCategory(q) {
+    if (q.tag === "exam-style" || q.doctorPattern) return "doctor-style";
+    if (q.source || q.tag === "exam") return "real-exam";
+    return "course";
+  }
+  function difficultyLabel(d) {
+    var labels = {
+      "easy": S.t("سهل", "Easy"), "medium": S.t("متوسط", "Medium"), "hard": S.t("صعب", "Hard"),
+      "سهل": S.t("سهل", "Easy"), "متوسط": S.t("متوسط", "Medium"), "صعب": S.t("صعب", "Hard")
+    };
+    return labels[d] || d;
+  }
+  function tagLabel(q) {
+    if (q.tag === "exam") return S.t("امتحان فعلي", "Real exam");
+    if (q.tag === "exam-style") return S.t("على فكر الدكتور", "Lecturer's style");
+    if (q.tag === "pcr") return "PCR";
+    return q.topic || S.t("المقرر", "Course");
+  }
+
+  function filteredRows() {
+    return allRows.filter(function (q) {
+      if (filter && filter.value !== "all" && q.tag !== filter.value) return false;
+      if (lessonFilter && lessonFilter.value !== "all" && q.lessonId !== lessonFilter.value) return false;
+      if (difficultyFilter && difficultyFilter.value !== "all" &&
+          String(q.difficulty || "") !== difficultyFilter.value) return false;
+      if (typeFilter && typeFilter.value !== "all" && qType(q) !== typeFilter.value) return false;
+      if (sourceFilter && sourceFilter.value !== "all" &&
+          sourceCategory(q) !== sourceFilter.value) return false;
+      return true;
+    });
+  }
+
+  function renderProgress(rows) {
+    if (!progressEl) return;
+    var answered = 0, correct = 0;
+    rows.forEach(function (q) {
+      var a = answers[q.id];
+      if (!a) return;
+      if (isChoice(q) && typeof a.choice === "number") {
+        answered += 1;
+        if (a.choice === correctIndexOf(q)) correct += 1;
+      } else if (!isChoice(q) && typeof a.known === "boolean") {
+        answered += 1;
+        if (a.known) correct += 1;
+      }
+    });
+    progressEl.textContent = S.t(
+      "عرض " + Math.min(visibleCount, rows.length) + " من " + rows.length + " سؤالًا • أجبت عن " +
+        answered + " • صح/عرفتها: " + correct,
+      "Showing " + Math.min(visibleCount, rows.length) + " of " + rows.length +
+        " questions • Answered " + answered + " • Correct/known: " + correct);
+  }
+
+  function questionCard(q, qi) {
+    var a = answers[q.id] || {};
+    var tags = '<span class="tag">' + S.escapeHtml(tagLabel(q)) + "</span> " +
+      '<span class="tag">' + S.escapeHtml(typeLabel(qType(q))) + "</span>" +
+      ' <span class="tag">' + S.escapeHtml(sourceLabel(sourceCategory(q))) + "</span>" +
+      (q.difficulty ? ' <span class="tag">' + S.escapeHtml(difficultyLabel(q.difficulty)) + "</span>" : "");
+    var image = q.image || q.diagramUrl || q.diagram;
+    var body = "";
+    if (q.warning) body += '<p class="notice">' + S.escapeHtml(q.warning) + "</p>";
+    if (q.source) body += '<p class="form-status">' + S.t("المصدر: ", "Source: ") + S.escapeHtml(q.source) + "</p>";
+    if (image) {
+      body += '<p><img src="' + S.escapeHtml(image) + '" alt="' +
+        S.t("رسم السؤال", "Question diagram") + '" style="max-width:100%"></p>';
+    }
+    if (isChoice(q)) {
+      var correct = correctIndexOf(q);
+      var done = typeof a.choice === "number";
+      body += '<div class="choice-list">' + choicesOf(q).map(function (choice, ci) {
+        var cls = "choice";
+        if (done && ci === correct) cls += " correct";
+        if (done && ci === a.choice && ci !== correct) cls += " wrong";
+        return '<button type="button" class="' + cls + '" data-qid="' + S.escapeHtml(q.id) +
+          '" data-c="' + ci + '"' + (done ? " disabled" : "") + ">" + S.escapeHtml(choice) + "</button>";
+      }).join("") + "</div>";
+      if (done) {
+        body += '<p class="form-status">' +
+          (a.choice === correct ? S.t("صح. ", "Correct. ") : S.t("مش صح. ", "Not correct. ")) +
+          S.escapeHtml(q.explanation || "") +
+          (q.doctorPattern ? "<br>" + S.t("نمط الدكتور: ", "Lecturer's pattern: ") + S.escapeHtml(q.doctorPattern) : "") + "</p>";
+      }
+    } else {
+      body += '<div class="field"><label>' + S.t("حاول تجاوب الأول (اختياري)", "Try answering first (optional)") +
+        '</label><textarea data-attempt="' + S.escapeHtml(q.id) + '" rows="2" placeholder="' +
+        S.t("اكتب إجابتك هنا", "Write your answer here") + '">' +
+        S.escapeHtml(a.attempt || "") + "</textarea></div>";
+      if (!a.revealed) {
+        body += '<button type="button" class="btn btn-secondary" data-reveal="' + S.escapeHtml(q.id) + '">' +
+          S.t("اعرض الإجابة النموذجية", "Show the model answer") + "</button>";
+      } else {
+        body += '<div class="notice"><strong>' + S.t("الإجابة النموذجية:", "Model answer:") + "</strong> " +
+          S.escapeHtml(modelAnswer(q)) +
+          (q.explanation && q.explanation !== modelAnswer(q)
+            ? "<br>" + S.escapeHtml(q.explanation) : "") +
+          (q.doctorPattern ? "<br>" + S.t("نمط الدكتور: ", "Lecturer's pattern: ") + S.escapeHtml(q.doctorPattern) : "") + "</div>";
+        if (typeof a.known === "boolean") {
+          body += '<p class="form-status">' + (a.known
+            ? S.t("تمام، علّمتها إنك عرفتها.", "Marked as known.")
+            : S.t("علّمتها إنك لسه محتاج تراجعها.", "Marked as still to review.")) + "</p>";
+        } else {
+          body += '<div class="hero-actions"><button type="button" class="btn btn-primary" data-known="' +
+            S.escapeHtml(q.id) + '">' + S.t("عرفتها", "I knew it") + "</button>" +
+            '<button type="button" class="btn btn-secondary" data-notyet="' + S.escapeHtml(q.id) + '">' +
+            S.t("لسه", "Not yet") + "</button></div>";
+        }
+      }
+    }
+    return '<article class="card" style="margin-bottom:16px">' + tags +
+      "<h3>" + (qi + 1) + ". " + S.escapeHtml(q.question) + "</h3>" + body + "</article>";
+  }
+
+  function render() {
+    var rows = filteredRows();
+    if (!rows.length) {
+      wrap.innerHTML = '<div class="empty-state"><h2>' +
+        S.t("مفيش أسئلة مطابقة للفلاتر", "No questions match these filters") + "</h2><p>" +
+        S.t("غيّر الفلاتر وجرّب تاني.", "Change the filters and try again.") + "</p></div>";
+      empty.hidden = true;
+      renderProgress(rows);
+      return;
+    }
+    empty.hidden = true;
+    var shown = rows.slice(0, visibleCount);
+    wrap.innerHTML = shown.map(questionCard).join("") +
+      (rows.length > visibleCount
+        ? '<p style="text-align:center"><button type="button" class="btn btn-primary" data-more>' +
+          S.t("اعرض أسئلة أكتر", "Show more questions") + " (" +
+          (rows.length - visibleCount) + ")</button></p>"
+        : "");
+    renderProgress(rows);
+  }
+
   function saveProgress(id, correct) {
     var progress = {};
     try { progress = JSON.parse(localStorage.getItem("sciencawy_progress") || "{}"); } catch (e) {}
     progress[id] = correct;
     localStorage.setItem("sciencawy_progress", JSON.stringify(progress));
   }
-  if (filter) filter.addEventListener("change", function () {
-    render(filter.value === "all" ? allRows : allRows.filter(function (q) { return q.tag === filter.value; }));
+
+  wrap.addEventListener("click", function (event) {
+    var more = event.target.closest("[data-more]");
+    if (more) { visibleCount += PAGE; render(); return; }
+    var choiceBtn = event.target.closest(".choice");
+    if (choiceBtn && !choiceBtn.disabled) {
+      var qid = choiceBtn.dataset.qid;
+      var q = allRows.filter(function (r) { return r.id === qid; })[0];
+      if (!q) return;
+      answers[qid] = { choice: Number(choiceBtn.dataset.c) };
+      saveProgress(qid, answers[qid].choice === correctIndexOf(q));
+      render();
+      return;
+    }
+    var reveal = event.target.closest("[data-reveal]");
+    if (reveal) {
+      var rid = reveal.dataset.reveal;
+      var attemptEl = wrap.querySelector('[data-attempt="' + rid + '"]');
+      answers[rid] = { revealed: true, attempt: attemptEl ? attemptEl.value : "" };
+      render();
+      return;
+    }
+    var known = event.target.closest("[data-known]");
+    var notyet = event.target.closest("[data-notyet]");
+    if (known || notyet) {
+      var sid = (known || notyet).dataset.known || (known || notyet).dataset.notyet;
+      answers[sid] = answers[sid] || { revealed: true };
+      answers[sid].known = Boolean(known);
+      saveProgress(sid, Boolean(known));
+      render();
+    }
   });
 
-  S.loadLocalCourse().then(function (data) {
-    allRows = data.questions;
-    render(allRows);
-  }).catch(function () {
-    if (!S.supabaseReady) { S.showNotice("مش قادرين نحمّل بنك الأسئلة دلوقتي."); return; }
-    S.supabaseSelect("questions", "select=id,question,choices,correct_index,explanation&status=eq.published&order=created_at.asc&limit=100")
-      .then(function (rows) {
-        allRows = rows.map(function (q) {
-          return { id: q.id, topic: "المقرر", tag: "course", question: q.question, choices: q.choices, correctIndex: q.correct_index, explanation: q.explanation };
-        });
-        render(allRows);
-      }).catch(function () {});
+  function fillSelect(select, allLabel, options) {
+    if (!select) return;
+    var current = select.value || "all";
+    select.innerHTML = '<option value="all">' + S.escapeHtml(allLabel) + "</option>" +
+      options.map(function (o) {
+        return '<option value="' + S.escapeHtml(o.value) + '">' + S.escapeHtml(o.label) + "</option>";
+      }).join("");
+    select.value = options.some(function (o) { return o.value === current; }) ? current : "all";
+  }
+  function countBy(keyFn) {
+    var counts = {};
+    allRows.forEach(function (q) {
+      var k = keyFn(q);
+      if (k != null && k !== "") counts[k] = (counts[k] || 0) + 1;
+    });
+    return counts;
+  }
+  function buildFilters() {
+    var tagCounts = countBy(function (q) { return q.tag; });
+    fillSelect(filter, S.t("كل الأسئلة", "All questions") + " (" + allRows.length + ")",
+      Object.keys(tagCounts).map(function (tag) {
+        var label = tag === "exam" ? S.t("امتحانات فعلية", "Real exams")
+          : tag === "exam-style" ? S.t("على فكر الدكتور", "Lecturer's style")
+          : tag === "pcr" ? "PCR" : S.t("باقي المقرر", "Rest of the course");
+        return { value: tag, label: label + " (" + tagCounts[tag] + ")" };
+      }));
+    var lessonCounts = countBy(function (q) { return q.lessonId; });
+    fillSelect(lessonFilter, S.t("كل الدروس", "All lessons"),
+      Object.keys(lessonCounts).map(function (id) {
+        return { value: id, label: (lessonTitles[id] || id) + " (" + lessonCounts[id] + ")" };
+      }));
+    var diffCounts = countBy(function (q) { return q.difficulty; });
+    var diffField = document.querySelector("[data-difficulty-field]");
+    if (diffField) diffField.hidden = !Object.keys(diffCounts).length;
+    fillSelect(difficultyFilter, S.t("كل المستويات", "All levels"),
+      Object.keys(diffCounts).map(function (d) {
+        return { value: d, label: difficultyLabel(d) + " (" + diffCounts[d] + ")" };
+      }));
+    var typeCounts = countBy(function (q) { return qType(q); });
+    var typeField = document.querySelector("[data-type-field]");
+    if (typeField) typeField.hidden = Object.keys(typeCounts).length < 2;
+    fillSelect(typeFilter, S.t("كل الأشكال", "All formats"),
+      Object.keys(typeCounts).map(function (type) {
+        return { value: type, label: typeLabel(type) + " (" + typeCounts[type] + ")" };
+      }));
+    var sourceCounts = countBy(function (q) { return sourceCategory(q); });
+    var sourceField = document.querySelector("[data-source-field]");
+    if (sourceField) sourceField.hidden = !Object.keys(sourceCounts).length;
+    fillSelect(sourceFilter, S.t("كل المصادر", "All sources"),
+      Object.keys(sourceCounts).map(function (source) {
+        return { value: source, label: sourceLabel(source) + " (" + sourceCounts[source] + ")" };
+      }));
+  }
+
+  [filter, lessonFilter, difficultyFilter, typeFilter, sourceFilter].forEach(function (select) {
+    if (select) select.addEventListener("change", function () { visibleCount = PAGE; render(); });
   });
+
+  function load() {
+    S.loadLocalCourse().then(function (data) {
+      allRows = data.questions;
+      lessonTitles = {};
+      (data.lessons || []).forEach(function (l) { lessonTitles[l.id] = l.title; });
+      buildFilters();
+      render();
+    }).catch(function () {
+      if (!S.supabaseReady) {
+        S.showNotice(S.t("مش قادرين نحمّل بنك الأسئلة دلوقتي.",
+                         "We could not load the question bank right now."));
+        return;
+      }
+      S.supabaseSelect("questions", "select=id,question,choices,correct_index,explanation&status=eq.published&order=created_at.asc")
+        .then(function (rows) {
+          allRows = rows.map(function (q) {
+            return { id: q.id, topic: S.t("المقرر", "Course"), tag: "course", question: q.question,
+                     choices: q.choices, correctIndex: q.correct_index, explanation: q.explanation };
+          });
+          buildFilters();
+          render();
+        }).catch(function () {});
+    });
+  }
+  load();
+  document.addEventListener("sciencawy:langchange", load);
 })();
