@@ -1,1 +1,16 @@
-{"courses":[],"upcoming":[{"access":"تجريبي مجاني قريبًا","slug":"molecular-biology","status":"قيد الإعداد","title":"البيولوجيا الجزيئية"}]}
+{
+  "courses": [
+    {
+      "slug": "molecular-biology",
+      "title": "البيولوجيا الجزيئية",
+      "status": "متاح الآن",
+      "access": "تجريبي مجاني",
+      "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
+      "lessons": 18,
+      "questions": 92,
+      "flashcards": 72,
+      "data": "data/molecular-biology.json"
+    }
+  ],
+  "upcoming": []
+}

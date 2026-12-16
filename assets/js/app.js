@@ -30,6 +30,25 @@
         return r.json();
       });
     },
+    localCourse: null,
+    loadLocalCourse: function () {
+      if (window.Sciencawy.localCourse) return Promise.resolve(window.Sciencawy.localCourse);
+      return fetch("data/molecular-biology.json", { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error("local data " + r.status); return r.json(); })
+        .then(function (data) { window.Sciencawy.localCourse = data; return data; });
+    },
+    speak: function (text) {
+      if (!("speechSynthesis" in window)) return false;
+      speechSynthesis.cancel();
+      var utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "ar-EG";
+      var voice = speechSynthesis.getVoices().filter(function (v) {
+        return v.lang && v.lang.toLowerCase().indexOf("ar") === 0;
+      })[0];
+      if (voice) utterance.voice = voice;
+      speechSynthesis.speak(utterance);
+      return true;
+    },
     showNotice: function (message) {
       document.querySelectorAll("[data-service-notice]").forEach(function (el) {
         el.hidden = false;
