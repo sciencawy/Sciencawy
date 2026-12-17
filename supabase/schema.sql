@@ -342,3 +342,55 @@ grant select, insert, update on public.profiles, public.progress to authenticate
 grant select on public.enrollments, public.usage_logs to authenticated;
 grant insert on public.feedback, public.error_reports to anon, authenticated;
 grant select on public.feedback to authenticated;
+
+-- ---------- ترقية جدول الأسئلة لبنك الأسئلة الموسع (628 سؤالًا) ----------
+-- نفس محتوى supabase/upgrade-questions.sql، علشان اللي ينشئ مشروع جديد
+-- من schema.sql يبقى جاهز، واللي عنده مشروع حي يشغّل ملف الترقية لوحده.
+alter table public.questions add column if not exists type text not null default 'mcq';
+alter table public.questions add column if not exists answer text;
+alter table public.questions add column if not exists source text;
+alter table public.questions add column if not exists difficulty text;
+alter table public.questions add column if not exists doctor_pattern text;
+alter table public.questions add column if not exists warning text;
+alter table public.questions add column if not exists notes text;
+alter table public.questions add column if not exists legibility text;
+
+-- الأسئلة غير الاختيارية (إكمال/تصحيح كلمة/مقالي/رسم) مفيهاش correct_index
+alter table public.questions alter column correct_index drop not null;
+alter table public.questions alter column choices set default '[]'::jsonb;
+
+do $$
+begin
+  if not exists (
+    select 1 from pg_constraint
+    where conname = 'questions_type_check'
+      and conrelid = 'public.questions'::regclass
+  ) then
+    alter table public.questions
+      add constraint questions_type_check
+      check (type in ('mcq', 'true-false', 'completion', 'correct-word', 'short-answer', 'diagram'));
+  end if;
+  if not exists (
+    select 1 from pg_constraint
+    where conname = 'questions_difficulty_check'
+      and conrelid = 'public.questions'::regclass
+  ) then
+    alter table public.questions
+      add constraint questions_difficulty_check
+      check (difficulty is null or difficulty in ('easy', 'medium', 'hard'));
+  end if;
+end $$;
+
+create index if not exists questions_course_type_idx
+  on public.questions(course_id, type);
+create index if not exists questions_course_difficulty_idx
+  on public.questions(course_id, difficulty);
+
+-- صلاحيات دور الخدمة (الخادم فقط؛ المفتاح السري لا يصل للمتصفح)
+grant usage on schema public to service_role;
+grant all privileges on all tables in schema public to service_role;
+grant all privileges on all sequences in schema public to service_role;
+grant execute on all functions in schema public to service_role;
+alter default privileges in schema public grant all privileges on tables to service_role;
+alter default privileges in schema public grant all privileges on sequences to service_role;
+alter default privileges in schema public grant execute on functions to service_role;

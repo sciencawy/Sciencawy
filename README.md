@@ -83,11 +83,12 @@ sciencawy/
 
 ### 1) إنشاء مشروع Supabase مستقل
 1. اعمل مشروع Supabase جديد خاص بساينساوي بإيميل المشروع (مش مشروع NGD Academy).
-2. من **SQL Editor** شغّل `supabase/schema.sql` كله مرة واحدة، وبعده `supabase/seed.sql`.
+2. من **SQL Editor** شغّل `supabase/schema.sql` كله مرة واحدة، وبعده
+   `supabase/upgrade-questions.sql` مرة واحدة لترقية جدول الأسئلة.
    - الـschema بيفعّل pgvector وينشئ الجداول وRLS ودالتي `match_chunks`
      و`claim_daily_usage` وbuckets: ‏`course-files` خاص و`course-assets` عام للقراءة.
-   - الـseed بيدخل مقرر البيولوجيا الجزيئية منشورًا: 18 درسًا و628 سؤالًا و72 بطاقة
-     و63 مقطعًا من غير embeddings. إعادة تشغيله آمنة.
+   - زرع بيانات المقرر نفسه بيتم من الـWorker في الخطوة 3، لأن SQL Editor
+     لا يدعم استيراد ملفات وملفات seed كبيرة على اللصق اليدوي.
 3. من إعدادات المشروع خد `Project URL` و`anon key` و`service_role key`.
    - `anon key` عام ويتحط في الواجهة. `service_role key` سري ويتحط في الـWorker بس.
 4. فعّل تسجيل الدخول بالبريد في Authentication، وحط عنوان الموقع
@@ -106,8 +107,17 @@ npx wrangler deploy
 - النماذج والحدود اليومية والأصول المسموحة (CORS) بتتضبط من `[vars]` في `wrangler.toml`.
 - بعد النشر افتح `https://<worker>.workers.dev/health` واتأكد إن `configured: true`.
 
-### 3) توليد بصمات مقاطع seed
-المقاطع دخلت من غير embeddings، فكرر الطلب ده بمفتاح الإدارة لحد ما `embedded` تبقى صفر:
+### 3) زرع بيانات المقرر ثم توليد البصمات
+أضف سر `ADMIN_API_KEY` في Cloudflare (مفتاح إدارة طويل عشوائي من عندك؛
+ده سر لا يُنشر ولا يتحط في الكود أو GitHub أو الواجهة)، وبعدين نادِ
+نقطة الإعداد المؤقتة `/setup-seed` بمفتاح الإدارة. هي بتجلب JSON المقرر
+المنشور على GitHub Pages وتمسح أي مقرر بنفس slug وتدخله من جديد:
+18 درسًا و63 مقطعًا و628 سؤالًا و72 بطاقة، وإعادة تشغيلها آمنة.
+```bash
+curl -X POST "$API_BASE_URL/setup-seed" \
+  -H "X-Admin-Key: $ADMIN_API_KEY"
+```
+المقاطع بتدخل من غير embeddings، فكرر الطلب ده بمفتاح الإدارة لحد ما `embedded` تبقى صفر:
 ```bash
 curl -X POST "$API_BASE_URL/ingest/embeddings" \
   -H "X-Admin-Key: $ADMIN_API_KEY" -H "Content-Type: application/json" \

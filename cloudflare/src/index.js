@@ -66,7 +66,7 @@ async function supabase(env, path, options = {}) {
     ...options,
     headers: {
       apikey: env.SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}`,
+      ...(String(env.SUPABASE_SERVICE_ROLE_KEY).startsWith("sb_") ? {} : { Authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` }),
       "Content-Type": "application/json",
       ...(options.headers || {}),
     },
@@ -439,6 +439,198 @@ async function handleEmbedMissing(request, env) {
   });
 }
 
+// ---------- إعداد مؤقت: زرع بيانات المقرر من JSON المنشور ----------
+// SQL Editor في Supabase لا يستورد ملفات، وseed-core.sql حجمه ~183KB،
+// فالنقطة دي بتجلب JSON المقرر المنشور علنًا على GitHub Pages وتزرعه
+// عبر REST بمفتاح service role. محمية بمفتاح الإدارة ADMIN_API_KEY فقط،
+// ولا يوجد أي توكن ثابت في الكود. إعادة التشغيل آمنة: بتمسح المقرر
+// بنفس slug (cascade) وتدخله من جديد.
+const SEED_DATA_URL =
+  "https://sciencawy.github.io/Sciencawy/data/molecular-biology.json";
+
+// نفس منطق lesson_body في scripts/make_seed.py
+function lessonBody(lesson) {
+  const parts = [`# ${lesson.title}`, `الهدف: ${lesson.objective || ""}`];
+  for (const [heading, body] of lesson.sections || []) {
+    parts.push(`## ${heading}\n${body}`);
+  }
+  if (lesson.key && lesson.key.length) {
+    parts.push("## نقاط مفتاحية\n" + lesson.key.map((k) => `- ${k}`).join("\n"));
+  }
+  const table = lesson.table || {};
+  if (table.headers && table.rows) {
+    const rows = [table.headers.join(" | ")].concat(
+      table.rows.map((r) => r.join(" | "))
+    );
+    parts.push("## جدول مقارنة\n" + rows.join("\n"));
+  }
+  if (lesson.terms && lesson.terms.length) {
+    parts.push("## مصطلحات\n" + lesson.terms.map((t) => `- ${t[0]}: ${t[1]}`).join("\n"));
+  }
+  if (lesson.mistakes && lesson.mistakes.length) {
+    parts.push("## أخطاء شائعة\n" + lesson.mistakes.map((m) => `- ${m}`).join("\n"));
+  }
+  if (lesson.summary) parts.push(`## الخلاصة\n${lesson.summary}`);
+  if (lesson.quick && lesson.quick.length) {
+    parts.push("## أسئلة سريعة\n" + lesson.quick.map((q) => `- ${q[0]} ${q[1]}`).join("\n"));
+  }
+  return parts.filter((p) => p.trim()).join("\n\n");
+}
+
+async function insertBatches(env, table, rows, batchSize = 100) {
+  let inserted = 0;
+  for (let i = 0; i < rows.length; i += batchSize) {
+    const batch = rows.slice(i, i + batchSize);
+    await rest(env, table, {
+      method: "POST",
+      headers: { Prefer: "return=minimal" },
+      body: JSON.stringify(batch),
+    });
+    inserted += batch.length;
+  }
+  return inserted;
+}
+
+async function handleSetupSeed(request, env) {
+  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
+    return fail(request, env, 503, "الخدمة لسه مش مفعّلة: ناقص إعدادات Supabase.");
+  }
+  let stage = "جلب بيانات المقرر";
+  try {
+    const dataUrl = cfg(env, "SEED_DATA_URL") || SEED_DATA_URL;
+    const res = await fetch(dataUrl);
+    if (!res.ok) throw new Error(`seed data ${res.status}`);
+    const data = await res.json();
+    const course = data && data.course;
+    if (
+      !course || !course.slug || !course.title ||
+      !Array.isArray(data.lessons) || !data.lessons.length ||
+      !Array.isArray(data.questions) || !Array.isArray(data.flashcards)
+    ) {
+      return fail(request, env, 502, "بيانات المقرر المنشورة ناقصة أو بنيتها غير متوقعة.");
+    }
+    const slug = course.slug;
+
+    stage = "مسح المقرر القديم";
+    const deleted = await rest(env, `courses?slug=eq.${encodeURIComponent(slug)}`, {
+      method: "DELETE",
+      headers: { Prefer: "return=representation" },
+    });
+
+    stage = "إدخال المقرر";
+    const courseRows = await rest(env, "courses", {
+      method: "POST",
+      headers: { Prefer: "return=representation" },
+      body: JSON.stringify({
+        slug,
+        title: course.title,
+        description: course.description || null,
+        status: "published",
+        is_free: true,
+      }),
+    });
+    const courseId = Array.isArray(courseRows) && courseRows[0] && courseRows[0].id;
+    if (!courseId) throw new Error("course insert returned no id");
+
+    stage = "إدخال الدروس";
+    const lessons = [...data.lessons].sort((a, b) => (a.order || 0) - (b.order || 0));
+    const lessonSource = (lesson) =>
+      [lesson.chapter, lesson.pages, lesson.source].filter(Boolean).join(" — ") || null;
+    const lessonRows = await rest(env, "lessons", {
+      method: "POST",
+      headers: { Prefer: "return=representation" },
+      body: JSON.stringify(
+        lessons.map((lesson) => ({
+          course_id: courseId,
+          slug: lesson.id,
+          title: lesson.title,
+          summary: lesson.summary || null,
+          body: lessonBody(lesson),
+          source: lessonSource(lesson),
+          status: "published",
+          sort_order: lesson.order || 0,
+        }))
+      ),
+    });
+    const lessonIds = {};
+    for (const row of Array.isArray(lessonRows) ? lessonRows : []) {
+      lessonIds[row.slug] = row.id;
+    }
+    if (Object.keys(lessonIds).length !== lessons.length) {
+      throw new Error("lesson insert returned incomplete rows");
+    }
+
+    stage = "إدخال مقاطع البحث";
+    const chunkRows = [];
+    for (const lesson of lessons) {
+      const pieces = chunkText(lessonBody(lesson));
+      pieces.forEach((content, i) => {
+        chunkRows.push({
+          course_id: courseId,
+          lesson_id: lessonIds[lesson.id],
+          content,
+          chunk_index: i,
+          heading: lesson.title,
+          source_label: lessonSource(lesson),
+        });
+      });
+    }
+    const chunksInserted = await insertBatches(env, "chunks", chunkRows, 50);
+
+    stage = "إدخال الأسئلة";
+    const questionRows = data.questions.map((q) => ({
+      course_id: courseId,
+      lesson_id: lessonIds[q.lessonId] || null,
+      external_id: q.id,
+      topic: q.topic || null,
+      tag: q.tag || null,
+      type: q.type || "mcq",
+      difficulty: q.difficulty || null,
+      source: q.source || null,
+      question: q.question,
+      choices: Array.isArray(q.choices) ? q.choices : [],
+      correct_index: Number.isInteger(q.correctIndex) ? q.correctIndex : null,
+      answer: q.answer || q.modelAnswer || null,
+      explanation: q.explanation || null,
+      doctor_pattern: q.doctorPattern || null,
+      warning: q.warning || null,
+      notes: q.notes || null,
+      legibility: q.legibility || null,
+      status: "published",
+    }));
+    const questionsInserted = await insertBatches(env, "questions", questionRows, 100);
+
+    stage = "إدخال البطاقات";
+    const cardRows = data.flashcards.map((card) => ({
+      course_id: courseId,
+      lesson_id: lessonIds[card.lessonId] || null,
+      external_id: card.id,
+      front: card.front,
+      back: card.back,
+      status: "published",
+    }));
+    const cardsInserted = await insertBatches(env, "flashcards", cardRows, 100);
+
+    return json(request, env, 200, {
+      ok: true,
+      course_slug: slug,
+      course_id: courseId,
+      replaced_courses: Array.isArray(deleted) ? deleted.length : 0,
+      lessons_inserted: lessons.length,
+      chunks_inserted: chunksInserted,
+      questions_inserted: questionsInserted,
+      flashcards_inserted: cardsInserted,
+      note: "الزرع اكتمل. الخطوة التالية: POST /ingest/embeddings بمفتاح الإدارة وكرره لحد ما embedded تبقى صفر.",
+    });
+  } catch (err) {
+    return fail(
+      request, env, 502,
+      `فشل زرع البيانات في مرحلة «${stage}». إعادة تشغيل /setup-seed آمنة لأنها بتمسح المقرر وتدخله من جديد. (${err&&err.status?err.status:""} ${err&&err.data?JSON.stringify(err.data).slice(0,300):""})`
+    );
+  }
+}
+
 async function handleErrorReports(request, env) {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "خدمة البلاغات لسه مش مفعّلة.");
@@ -495,6 +687,7 @@ export default {
       if (path === "/transcribe" && request.method === "POST") return await handleTranscribe(request, env);
       if (path === "/ingest" && request.method === "POST") return await handleIngest(request, env);
       if (path === "/ingest/embeddings" && request.method === "POST") return await handleEmbedMissing(request, env);
+      if (path === "/setup-seed" && request.method === "POST") return await handleSetupSeed(request, env);
       if (path === "/error-reports" && request.method === "POST") return await handleErrorReports(request, env);
       return fail(request, env, 404, "المسار ده مش موجود.");
     } catch (err) {
