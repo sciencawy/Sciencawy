@@ -15,6 +15,7 @@ window.SCIENCAWY_I18N = {
   "ساينساوي - الرئيسية": "Sciencawy - Home",
   "فتح القائمة": "Open menu",
   "التنقل الرئيسي": "Main navigation",
+  "روابط التذييل": "Footer links",
   "تخطي للمحتوى": "Skip to content",
   "الرئيسية": "Home",
   "المقررات": "Courses",
