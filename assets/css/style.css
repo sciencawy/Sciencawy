@@ -685,3 +685,44 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
   .index-row{gap:8px}
   .bottom-nav{inset-inline:8px}
 }
+
+/* هيدر متوازن: متوسط متناسق لا ضخم ولا صغير */
+.header-inner{min-height:60px;gap:16px}
+.site-header .brand{font-size:1.32rem;gap:10px}
+.site-header .brand-mark{width:38px;height:38px}
+.site-header .brand-mark svg{width:21px;height:21px}
+.main-nav{gap:3px}
+.main-nav a{padding:8px 11px;font-size:.95rem}
+.header-tools{gap:6px}
+.tool-btn{min-width:40px;height:40px;padding:0 10px;font-size:1rem}
+.lang-toggle{height:40px;padding:0 14px;font-size:.92rem}
+.nav-toggle{width:40px;height:40px;font-size:1.1rem}
+@media(max-width:760px){
+  .header-inner{min-height:56px;gap:10px}
+  .site-header .brand{font-size:1.18rem;gap:8px}
+  .site-header .brand-mark{width:34px;height:34px}
+  .site-header .brand-mark svg{width:19px;height:19px}
+  .header-tools{gap:5px}
+  .tool-btn{min-width:38px;width:38px;height:38px;font-size:1rem}
+  .lang-toggle{height:38px;min-height:38px;min-width:48px;padding:0 10px;font-size:.86rem}
+  .nav-toggle{width:38px;height:38px;font-size:1.05rem}
+}
+@media(max-width:380px){
+  .header-inner{gap:7px}
+  .site-header .brand{font-size:1.08rem;gap:7px}
+  .site-header .brand-mark{width:32px;height:32px}
+  .tool-btn{min-width:36px;width:36px;height:36px}
+  .lang-toggle{min-width:44px;padding:0 8px}
+  .nav-toggle{width:36px;height:36px}
+}
+
+/* أدوات التذييل المدمجة */
+.footer-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.footer-tool{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:7px 14px;
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.07);
+  color:#e8f3ee;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.footer-tool:hover{background:rgba(255,255,255,.16);border-color:rgba(242,207,131,.6);color:#f2cf83}
+@media(max-width:760px){
+  .footer-tools{gap:7px}
+  .footer-tool{min-height:40px;padding:8px 13px;font-size:.88rem}
+}

@@ -19,13 +19,14 @@
     document.documentElement.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", theme === "dark" ? "#10201a" : "#17604a");
-    var btn = document.querySelector(".theme-toggle");
-    if (btn) {
-      btn.textContent = theme === "dark" ? "☀" : "☾";
+    document.querySelectorAll(".theme-toggle").forEach(function (btn) {
+      var label = btn.querySelector("[data-theme-label]");
+      if (label) label.textContent = theme === "dark" ? t("نهاري", "Light") : t("ليلي", "Dark");
+      else btn.textContent = theme === "dark" ? "☀" : "☾";
       btn.setAttribute("aria-label", theme === "dark"
         ? t("الوضع النهاري", "Light mode") : t("الوضع الليلي", "Dark mode"));
       btn.setAttribute("aria-pressed", String(theme === "dark"));
-    }
+    });
   }
   function initTheme() {
     var saved = null;
@@ -196,7 +197,7 @@
     });
   };
   document.addEventListener("sciencawy:langchange", function () {
-    searchIndex = null; searchLoading = null; buildHeaderTools(); renderContinueCard();
+    searchIndex = null; searchLoading = null; buildHeaderTools(); buildFooterTools(); renderContinueCard();
   });
 
   function openSearch() {
@@ -277,6 +278,40 @@
     applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
   }
 
+  // ---------- أدوات التذييل المدمجة (من غير تكرار روابط الهيدر) ----------
+  function buildFooterTools() {
+    var footer = document.querySelector(".footer-compact");
+    if (!footer) return;
+    var old = footer.querySelector(".footer-tools");
+    if (old) old.remove();
+    var tools = document.createElement("div");
+    tools.className = "footer-tools";
+    tools.setAttribute("aria-label", t("أدوات سريعة", "Quick tools"));
+    tools.innerHTML =
+      '<button type="button" class="footer-tool footer-search">⌕ <span>' + esc(t("بحث", "Search")) + "</span></button>" +
+      '<button type="button" class="footer-tool theme-toggle">☾ <span data-theme-label>' + esc(t("ليلي", "Dark")) + "</span></button>" +
+      '<button type="button" class="footer-tool footer-lang">' + esc(S.lang() === "en" ? "العربية" : "English") + "</button>" +
+      '<button type="button" class="footer-tool footer-install">⤓ <span>' + esc(t("تثبيت التطبيق", "Install app")) + "</span></button>";
+    var copy = footer.querySelector(".footer-copy");
+    if (copy) footer.insertBefore(tools, copy); else footer.appendChild(tools);
+    tools.querySelector(".footer-search").addEventListener("click", openSearch);
+    tools.querySelector(".theme-toggle").addEventListener("click", S.toggleTheme);
+    tools.querySelector(".footer-lang").addEventListener("click", function () {
+      S.setLang(S.lang() === "en" ? "ar" : "en");
+    });
+    tools.querySelector(".footer-install").addEventListener("click", function () {
+      var btn = this;
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        deferredPrompt.userChoice.then(function () { deferredPrompt = null; });
+      } else {
+        btn.querySelector("span").textContent =
+          t("من قائمة المتصفح: تثبيت التطبيق", "Browser menu: Install app");
+      }
+    });
+    applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
+  }
+
   // ---------- بطاقة «كمّل من حيث وقفت» في الرئيسية ----------
   function renderContinueCard() {
     var main = document.querySelector("main#main");
@@ -324,12 +359,13 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261218b", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261218c", { updateViaCache: "none" }).catch(function () {});
     });
   }
 
   initTheme();
   buildHeaderTools();
+  buildFooterTools();
   renderContinueCard();
   // حفظ الصفحة الحالية كآخر مكان (ما عدا الرئيسية والإدارة والدخول)
   var page = location.pathname.split("/").pop() || "index.html";
