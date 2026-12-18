@@ -12,6 +12,16 @@
   if (S.session()) {
     status.textContent = S.t("إنت مسجل دخولك بالفعل.", "You are already logged in.");
     logoutBtn.hidden = false;
+    // جلسة قديمة مرفوضة ما تفضلش باينة كأنها دخول صالح.
+    if (S.refreshSession) {
+      S.refreshSession().then(function (session) {
+        if (!session) {
+          logoutBtn.hidden = true;
+          status.textContent = S.t("سجّل دخولك الأول علشان تستخدم المساعد الذكي.",
+                                   "Log in first to use the smart assistant.");
+        }
+      }).catch(function () { /* خطأ شبكة: سيب الحالة كما هي */ });
+    }
   }
   form.querySelectorAll("[data-auth-action]").forEach(function (btn) {
     btn.addEventListener("click", function () { action = btn.dataset.authAction; });
@@ -57,7 +67,13 @@
       })
       .then(function (data) {
         if (data.access_token) {
-          S.saveSession({ access_token: data.access_token, refresh_token: data.refresh_token, user: data.user });
+          S.saveSession({
+            access_token: data.access_token,
+            refresh_token: data.refresh_token,
+            user: data.user,
+            expires_at: data.expires_at ||
+              (data.expires_in ? Math.floor(Date.now() / 1000) + Number(data.expires_in) : null)
+          });
           logoutBtn.hidden = false;
           status.textContent = action === "signup" ? S.t("اتعمل حسابك واتسجل دخولك.", "Your account was created and you are logged in.") : S.t("أهلًا بيك، اتسجل دخولك.", "Welcome, you are logged in.");
         } else {

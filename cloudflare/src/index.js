@@ -10,7 +10,8 @@ const DEFAULTS = {
   EMBED_MODEL: "@cf/baai/bge-m3",
   // qwen3-30b-a3b-fp8 تقاعد على Workers AI في 2026-11-20 وطلباته بتفشل.
   // البديل الموصى به من Cloudflare ومتاح على الخطة المجانية ومتعدد اللغات.
-  LLM_MODEL: "@cf/google/gemma-4-26b-a4b-it",
+  LLM_MODEL: "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+  LLM_FALLBACKS: "@cf/qwen/qwen3.8-27b,@cf/google/gemma-4-26b-a4b-it",
   WHISPER_MODEL: "@cf/openai/whisper-large-v3-turbo",
   DAILY_ASK_LIMIT: "20",
   DAILY_TRANSCRIBE_LIMIT: "20",
@@ -245,8 +246,11 @@ async function handleAsk(request, env) {
     .map((m, i) => `[مصدر ${i + 1}] ${m.lesson_title || ""}\n${m.content}`)
     .join("\n\n---\n\n");
   let answer = "";
+  const models = [cfg(env, "LLM_MODEL"), ...cfg(env, "LLM_FALLBACKS").split(",").map((m) => m.trim()).filter(Boolean)];
+  let lastErr = null;
+  for (const model of models) {
   try {
-    const out = await env.AI.run(cfg(env, "LLM_MODEL"), {
+    const out = await env.AI.run(model, {
       messages: [
         {
           role: "system",
@@ -273,11 +277,16 @@ async function handleAsk(request, env) {
       (choice && choice.text) ||
       "";
     answer = String(rawAnswer).replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+    if (answer) break;
   } catch (err) {
+    lastErr = err;
     if (aiQuotaError(err)) {
       return fail(request, env, 429, "حصة الذكاء الاصطناعي المجانية خلصت النهاردة. جرّب بكرة، أو راجع الدروس مباشرة.");
     }
-    return fail(request, env, 502, `فشل النموذج ${cfg(env, "LLM_MODEL")}: ${String((err && err.message) || err).slice(0, 300)}`);
+  }
+  }
+  if (!answer && lastErr) {
+    return fail(request, env, 502, `فشل النموذج: ${String((lastErr && lastErr.message) || lastErr).slice(0, 300)}`);
   }
   if (!answer) {
     return fail(request, env, 502, "المساعد ما قدرش يجهز إجابة دلوقتي. حاول تاني.");

@@ -466,10 +466,96 @@
     return lines;
   }
 
+  // سؤال تلخيص عام عن المقرر كله، زي «اشرحلى المقرر باختصار فى 5 جمل».
+  // ده لازم يتجاوب من الدروس محليًا بشكل منظم، مش يترفض ولا يتعامل كمتابعة.
+  function detectCourseSummary(question) {
+    var q = normalize(question);
+    var ar = /(اشرح|لخص|ملخص|نظره عامه|نبذه|عرض عام|فكره عامه|باختصار)/.test(q) &&
+      /(المقرر|الماده|الكورس|المنهج)/.test(q);
+    var en = /\b(summarize|summarise|summary|overview|explain|describe)\b/.test(q) &&
+      /\b(course|subject|syllabus)\b/.test(q);
+    if (!ar && !en) return null;
+    var count = 6;
+    var digit = q.match(/(\d+)\s*(جمل|جمله|نقاط|نقطه|sentences?|points?|lines?)/);
+    if (digit) count = parseInt(digit[1], 10);
+    else {
+      var words = { "ثلاث": 3, "تلات": 3, "اربع": 4, "خمس": 5, "خمسه": 5, "ست": 6, "سته": 6,
+        "سبع": 7, "ثمان": 8, "تمان": 8, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8 };
+      Object.keys(words).forEach(function (w) {
+        if (new RegExp("(^|\\s)" + w + "(\\s|$)").test(q)) count = words[w];
+      });
+    }
+    if (!isFinite(count)) count = 6;
+    return { count: Math.max(3, Math.min(8, count)) };
+  }
+
+  function courseSummaryAnswer(data, question, lang, count) {
+    var lessons = (data.lessons || []).slice().sort(function (a, b) {
+      return (a.order || 0) - (b.order || 0);
+    });
+    if (!lessons.length) return null;
+    var picked = [], seen = {};
+    for (var i = 0; i < count; i++) {
+      var idx = count === 1 ? 0 : Math.round(i * (lessons.length - 1) / (count - 1));
+      if (!seen[idx]) { seen[idx] = 1; picked.push(lessons[idx]); }
+    }
+    var bullets = picked.map(function (lesson) {
+      var sentence = splitSentences(lesson.summary)[0] || lesson.summary || lesson.objective || "";
+      return { label: lesson.title, text: sentence };
+    });
+    var courseTitle = data.course && data.course.title ? data.course.title : "";
+    var heading = lang === "en"
+      ? (courseTitle ? courseTitle + " in " : "The course in ") + bullets.length + " points"
+      : (courseTitle ? courseTitle + " في " : "المقرر في ") + bullets.length + " نقاط";
+    var blocks = [
+      { heading: heading, bullets: bullets },
+      {
+        heading: lang === "en" ? "Lesson map" : "خريطة الدروس",
+        numbered: lessons.map(function (lesson) { return lesson.title; })
+      }
+    ];
+    var sources = picked.map(function (lesson) {
+      return {
+        lesson_title: lesson.title,
+        document_title: lesson.source,
+        heading: lang === "en" ? "Lesson summary" : "خلاصة الدرس"
+      };
+    });
+    var plain = blocks.map(function (block) {
+      var lines = [block.heading + ":"];
+      (block.bullets || []).forEach(function (b) { lines.push("- " + b.label + ": " + b.text); });
+      (block.numbered || []).forEach(function (n, j) { lines.push((j + 1) + ". " + n); });
+      return lines.join("\n");
+    }).join("\n\n");
+    var L = STRINGS[lang] || STRINGS.ar;
+    return {
+      answer: plain,
+      blocks: blocks,
+      sources: sources,
+      suggestions: L.suggestions.slice(0, 3),
+      intent: "course-summary",
+      followup: null,
+      lang: lang,
+      context: {
+        question: question,
+        lang: lang,
+        intent: "course-summary",
+        concepts: [],
+        lessonIds: picked.map(function (l) { return l.id; }),
+        chunkKeys: [],
+        sources: sources
+      }
+    };
+  }
+
   function composeAnswer(data, question, context, options) {
     options = options || {};
     var lang = options.lang || detectLanguage(question, context && context.lang || options.uiLang);
     var L = STRINGS[lang] || STRINGS.ar;
+    var courseSummary = detectCourseSummary(question);
+    if (courseSummary && data && (data.lessons || []).length) {
+      return courseSummaryAnswer(data, question, lang, courseSummary.count);
+    }
     var followup = detectFollowup(question);
     var baseQuestion = question;
     var usedKeys = {}, contextLessonIds = null;
@@ -677,6 +763,7 @@
     detectFollowup: detectFollowup,
     detectLanguage: detectLanguage,
     detectConcepts: detectConcepts,
+    detectCourseSummary: detectCourseSummary,
     localAnswer: composeAnswer
   };
   if (typeof module !== "undefined" && module.exports) module.exports = engine;
@@ -712,7 +799,11 @@
       refusalHeading: "Not clearly covered in the course",
       refusal: "I could not find a sufficient answer in the published course, so I will not invent one. Try asking with a term from the lesson, or review the lessons on the course page.",
       loadError: "We could not load the course content right now.",
-      apiFallback: "The AI service is unavailable right now or today's limit is used up, so I answered from the published course lessons.",
+      apiFallback: "The AI service is unavailable right now, so I answered from the published course lessons.",
+      serviceUnavailable: "The AI service is unavailable right now, so I answered from the published course lessons.",
+      dailyLimit: "You have reached today's question limit, so I answered from the published course lessons.",
+      loginRequired: "Log in first to use the smart assistant, then ask your question again. Meanwhile, here is an answer from the published course lessons.",
+      loginButton: "Log in",
       englishFallback: "The English edition of the course content is not available yet, so the explanation below is drawn from the Arabic edition.",
       voiceUnsupported: "Your browser does not support voice questions. Type your question instead.",
       listening: "Listening… speak now.",
@@ -722,14 +813,18 @@
       reportSent: "Your report was received. Thank you.",
       reportFailed: "We could not send the report right now."
     } : {
-      hint: "المساعد بيجمع الإجابة من أكثر من درس في البيولوجيا الجزيئية وبيذكر مصادره. تقدر تكمل بسؤال قصير زي «اشرح أكتر» أو «اديني مثال».",
+      hint: "المساعد بيجمع الإجابة من أكثر من درس في المقرر اللي تختاره وبيذكر مصادره. تقدر تكمل بسؤال قصير زي «اشرح أكتر» أو «اديني مثال».",
       searching: "بنجمع الإجابة من دروس المقرر…",
       sources: "المصادر", followups: "كمّل بسؤال قصير",
       noSource: "مفيش مصدر كافٍ في المقرر للإجابة دي.",
       refusalHeading: "مش موجودة بوضوح في المقرر",
       refusal: "مش لاقي إجابة كافية في محتوى المقرر المنشور هنا، فمش هخترع إجابة. جرّب تسأل بمصطلح من الدرس، أو راجع الدروس في صفحة المقرر.",
       loadError: "مش قادرين نحمّل محتوى المقرر دلوقتي.",
-      apiFallback: "خدمة الذكاء الاصطناعي مش متاحة دلوقتي أو حد اليوم خلص، فجاوبتك من دروس الموقع المنشورة.",
+      apiFallback: "خدمة الذكاء الاصطناعي مش متاحة دلوقتي، فجاوبتك من دروس الموقع المنشورة.",
+      serviceUnavailable: "خدمة الذكاء الاصطناعي مش متاحة دلوقتي، فجاوبتك من دروس الموقع المنشورة.",
+      dailyLimit: "وصلت لحد أسئلة اليوم، فجاوبتك من دروس الموقع المنشورة.",
+      loginRequired: "سجّل دخولك الأول علشان تستخدم المساعد الذكي، وبعدين ارجع اسأل سؤالك. ودي إجابة من دروس الموقع المنشورة لحد ما تسجل.",
+      loginButton: "تسجيل الدخول",
       englishFallback: "",
       voiceUnsupported: "متصفحك مش بيدعم السؤال بالصوت. اكتب سؤالك بدل كده.",
       listening: "اسمعك… اتكلم دلوقتي.",
@@ -855,7 +950,27 @@
     answerBox.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
+  // رسالة الدخول مع زر لصفحة الدخول، بتظهر بدل رسالة «الخدمة مش متاحة» المضللة.
+  function showLoginPrompt(lang) {
+    var T = uiText(lang);
+    status.textContent = "";
+    var box = document.createElement("span");
+    box.className = "login-prompt";
+    var text = document.createElement("span");
+    text.textContent = T.loginRequired;
+    var link = document.createElement("a");
+    link.className = "btn btn-primary";
+    link.href = "login.html";
+    link.textContent = T.loginButton;
+    box.appendChild(text);
+    box.appendChild(link);
+    status.appendChild(box);
+  }
+
   function localFallback(question, reason, lang) {
+    // reason ممكن تكون نص ملاحظة، أو { login: true } لعرض زر تسجيل الدخول.
+    var loginPrompt = Boolean(reason && typeof reason === "object" && reason.login);
+    if (loginPrompt) reason = "";
     lang = lang || detectLanguage(question, conversationContext && conversationContext.lang || storedLang());
     var T = uiText(lang);
     return loadCourse(lang).then(function (loaded) {
@@ -873,10 +988,12 @@
           suggestions: STRINGS[lang].starterSuggestions,
           lang: lang
         }, note, lang);
+        if (loginPrompt) showLoginPrompt(lang);
         return;
       }
       conversationContext = result.context || conversationContext;
       showAnswer(result, note, lang);
+      if (loginPrompt) showLoginPrompt(lang);
     }).catch(function () {
       status.textContent = T.loadError;
     });
@@ -903,18 +1020,35 @@
           "\nالإجابة السابقة باختصار: " + String(lastAnswer || "").slice(0, 900) +
           "\nسؤال المتابعة: " + question;
       }
-      var headers = { "Content-Type": "application/json" };
-      var session = S.session();
-      if (session && session.access_token) headers.Authorization = "Bearer " + session.access_token;
-      fetch(S.config.API_BASE_URL.replace(/\/$/, "") + "/ask", {
-        method: "POST", headers: headers,
-        body: JSON.stringify({ course_slug: lastCourse, question: apiQuestion, language: lang })
-      }).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (data) {
-          if (!r.ok) throw new Error(data.detail || "حصلت مشكلة في خدمة المساعد.");
-          return data;
+      // حدّث الجلسة الأول؛ من غير جلسة صالحة ما نبعتش للخادم أصلًا
+      // ونعرض زر تسجيل الدخول مع إجابة محلية من الدروس.
+      var ensureSession = S.refreshSession
+        ? S.refreshSession().catch(function () { return S.session(); })
+        : Promise.resolve(S.session());
+      ensureSession.then(function (session) {
+        if (!session || !session.access_token) {
+          localFallback(question, { login: true }, lang);
+          return null;
+        }
+        var headers = {
+          "Content-Type": "application/json",
+          Authorization: "Bearer " + session.access_token
+        };
+        return fetch(S.config.API_BASE_URL.replace(/\/$/, "") + "/ask", {
+          method: "POST", headers: headers,
+          body: JSON.stringify({ course_slug: lastCourse, question: apiQuestion, language: lang })
+        }).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (data) {
+            if (!r.ok) {
+              var err = new Error(data.detail || "حصلت مشكلة في خدمة المساعد.");
+              err.status = r.status;
+              throw err;
+            }
+            return data;
+          });
         });
       }).then(function (data) {
+        if (!data) return;
         if (!followup) {
           conversationContext = {
             question: question,
@@ -927,8 +1061,16 @@
         data.suggestions = data.suggestions || STRINGS[lang].suggestions.concat(STRINGS[lang].compareSuggestion);
         data.lang = lang;
         showAnswer(data, "", lang);
-      }).catch(function () {
-        localFallback(question, T.apiFallback, lang);
+      }).catch(function (error) {
+        // كل حالة برسالتها الحقيقية: 401 دخول، 429 حد اليوم، غير كده خدمة/شبكة.
+        if (error && error.status === 401) {
+          S.saveSession(null);
+          localFallback(question, { login: true }, lang);
+        } else if (error && error.status === 429) {
+          localFallback(question, T.dailyLimit, lang);
+        } else {
+          localFallback(question, T.serviceUnavailable, lang);
+        }
       });
       return;
     }

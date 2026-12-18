@@ -427,4 +427,18 @@ window.SCIENCAWY_I18N = {
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 
+  // رسائل مساعد المذاكرة حسب الحالة الحقيقية
+  "سجّل دخولك الأول علشان تستخدم المساعد الذكي، وبعدين ارجع اسأل سؤالك. ودي إجابة من دروس الموقع المنشورة لحد ما تسجل.":
+    "Log in first to use the smart assistant, then ask your question again. Meanwhile, here is an answer from the published course lessons.",
+  "سجّل دخولك الأول علشان تستخدم المساعد الذكي.":
+    "Log in first to use the smart assistant.",
+  "خدمة الذكاء الاصطناعي مش متاحة دلوقتي، فجاوبتك من دروس الموقع المنشورة.":
+    "The AI service is unavailable right now, so I answered from the published course lessons.",
+  "وصلت لحد أسئلة اليوم، فجاوبتك من دروس الموقع المنشورة.":
+    "You have reached today's question limit, so I answered from the published course lessons.",
+  "المساعد بيجمع الإجابة من أكثر من درس في المقرر اللي تختاره وبيذكر مصادره. تقدر تكمل بسؤال قصير زي «اشرح أكتر» أو «اديني مثال».":
+    "The assistant gathers each answer from several lessons in the course you choose and cites its sources. You can follow up with “Explain more” or “Give me an example”.",
+  "خريطة الدروس": "Lesson map",
+  "خلاصة الدرس": "Lesson summary",
+
 };

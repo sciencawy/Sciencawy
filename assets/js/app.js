@@ -92,6 +92,49 @@
       if (session) localStorage.setItem("sciencawy_session", JSON.stringify(session));
       else localStorage.removeItem("sciencawy_session");
     },
+    // تحديث جلسة Supabase قبل الطلبات المحمية.
+    // - جلسة صالحة لسه (expires_at بعد أكثر من دقيقة): ترجع كما هي من غير شبكة.
+    // - تجديد ناجح: تحفظ التوكن الجديد وترجّع الجلسة.
+    // - refresh token مرفوض (400/401): تمسح الجلسة القديمة وترجّع null.
+    // - خطأ شبكة/خادم: ترفض (reject) والجلسة القديمة تفضل محفوظة للمحاولة بها.
+    refreshSession: function () {
+      var S = window.Sciencawy;
+      var session = S.session();
+      if (!session || !session.access_token) return Promise.resolve(null);
+      if (!cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return Promise.resolve(session);
+      var expiresAt = Number(session.expires_at || 0);
+      if (expiresAt && expiresAt * 1000 > Date.now() + 60000) return Promise.resolve(session);
+      if (!session.refresh_token) {
+        S.saveSession(null);
+        return Promise.resolve(null);
+      }
+      return fetch(cfg.SUPABASE_URL.replace(/\/$/, "") + "/auth/v1/token?grant_type=refresh_token", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: cfg.SUPABASE_ANON_KEY },
+        body: JSON.stringify({ refresh_token: session.refresh_token })
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (data) {
+          if (r.ok && data.access_token) {
+            var fresh = {
+              access_token: data.access_token,
+              refresh_token: data.refresh_token || session.refresh_token,
+              user: data.user || session.user,
+              expires_at: data.expires_at ||
+                (data.expires_in ? Math.floor(Date.now() / 1000) + Number(data.expires_in) : null)
+            };
+            S.saveSession(fresh);
+            return fresh;
+          }
+          if (r.status === 400 || r.status === 401) {
+            S.saveSession(null);
+            return null;
+          }
+          var err = new Error("refresh " + r.status);
+          err.status = r.status;
+          throw err;
+        });
+      });
+    },
     escapeHtml: function (value) {
       return String(value == null ? "" : value).replace(/[&<>\"']/g, function (c) {
         return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[c];
