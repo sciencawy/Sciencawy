@@ -63,7 +63,9 @@
 
     var btn = document.querySelector(".lang-toggle");
     if (btn) {
-      btn.textContent = en ? "العربية" : "English";
+      // على الهاتف الزر مختصر (EN / ع) عشان الهيدر ما يزحمش ولا يتقص
+      var narrow = window.matchMedia && window.matchMedia("(max-width:760px)").matches;
+      btn.textContent = narrow ? (en ? "ع" : "EN") : (en ? "العربية" : "English");
       btn.setAttribute("aria-label", en ? "التبديل إلى العربية" : "Switch to English");
       btn.setAttribute("lang", en ? "ar" : "en");
     }
@@ -332,11 +334,11 @@
 
   // تنقل سفلي للموبايل: نفس روابط الهيدر الأساسية بأيقونات
   var BOTTOM_LINKS = [
-    ["index.html", '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>'],
-    ["courses.html", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'],
-    ["exam.html", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'],
-    ["plan.html", '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>'],
-    ["assistant.html", '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>']
+    ["index.html", "الرئيسية", "Home", '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>'],
+    ["courses.html", "المقررات", "Courses", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'],
+    ["exam.html", "امتحان", "Exam", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'],
+    ["plan.html", "خطة", "Plan", '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>'],
+    ["assistant.html", "المساعد", "Assistant", '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>']
   ];
   function buildBottomNav() {
     var old = document.querySelector(".bottom-nav");
@@ -353,14 +355,19 @@
       a.href = item[0];
       if (src.hasAttribute("aria-current")) a.setAttribute("aria-current", "page");
       a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
-        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + item[1] + "</svg><span></span>";
-      a.querySelector("span").textContent = src.textContent.trim();
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + item[3] + "</svg><span></span>";
+      a.querySelector("span").textContent = t(item[1], item[2]);
       bar.appendChild(a);
     });
     document.body.appendChild(bar);
   }
   buildBottomNav();
   document.addEventListener("sciencawy:langchange", buildBottomNav);
+  var resizeTimer;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(translateStatic, 150);
+  });
 
   // نموذج رأي/اهتمام الطلاب: محلي بالكامل، بينسخ ملخص بس
   var form = document.querySelector("#interest-form");
