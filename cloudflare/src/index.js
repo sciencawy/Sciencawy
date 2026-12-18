@@ -462,8 +462,10 @@ async function handleEmbedMissing(request, env) {
 // عبر REST بمفتاح service role. محمية بمفتاح الإدارة ADMIN_API_KEY فقط،
 // ولا يوجد أي توكن ثابت في الكود. إعادة التشغيل آمنة: بتمسح المقرر
 // بنفس slug (cascade) وتدخله من جديد.
-const SEED_DATA_URL =
-  "https://sciencawy.github.io/Sciencawy/data/molecular-biology.json";
+const SEED_DATA_URLS = {
+  "molecular-biology": "https://sciencawy.github.io/Sciencawy/data/molecular-biology.json",
+  "entomology-2": "https://sciencawy.github.io/Sciencawy/data/entomology-2.json",
+};
 
 // نفس منطق lesson_body في scripts/make_seed.py
 function lessonBody(lesson) {
@@ -515,7 +517,10 @@ async function handleSetupSeed(request, env) {
   }
   let stage = "جلب بيانات المقرر";
   try {
-    const dataUrl = cfg(env, "SEED_DATA_URL") || SEED_DATA_URL;
+    const seedBody = await request.json().catch(() => ({}));
+    const seedSlug = String(seedBody.slug || "molecular-biology");
+    const dataUrl = SEED_DATA_URLS[seedSlug];
+    if (!dataUrl) return fail(request, env, 400, "مقرر غير معروف للزرع.");
     const res = await fetch(dataUrl);
     if (!res.ok) throw new Error(`seed data ${res.status}`);
     const data = await res.json();

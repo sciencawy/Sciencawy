@@ -68,7 +68,17 @@
     ["double-helix", "اللولب المزدوج", ["double helix", "اللولب المزدوج", "antiparallel", "متعاكس الاتجاه"]],
     ["central-dogma", "العقيدة المركزية", ["central dogma", "العقيده المركزيه", "من الجين الي البروتين"]],
     ["targeting", "توجيه البروتين", ["signal peptide", "ببتيد الاشاره", "توجيه البروتين", "srp"]],
-    ["denaturation", "فك الارتباط", ["denaturation", "فك الارتباط", "annealing", "ارتباط البادئات", "extension", "الاطاله"]]
+    ["denaturation", "فك الارتباط", ["denaturation", "فك الارتباط", "annealing", "ارتباط البادئات", "extension", "الاطاله"]],
+    ["haltere", "Haltere", ["haltere", "halteres", "دبوس التوازن"]],
+    ["elytra", "Elytra", ["elytra", "elytron", "الاغمده", "الأغمدة"]],
+    ["antennae", "Antennae", ["antenna", "antennae", "قرون الاستشعار", "قرن الاستشعار"]],
+    ["mouthparts", "Mouthparts", ["mouthparts", "اجزاء الفم", "أجزاء الفم", "proboscis", "الخرطوم"]],
+    ["metamorphosis", "Metamorphosis", ["metamorphosis", "التحول", "pupa", "العذراء", "larva", "اليرقه"]],
+    ["tracheae", "Tracheae", ["trachea", "tracheae", "القصبات الهوائيه", "spiracles", "الثغور التنفسيه"]],
+    ["hemolymph", "Hemolymph", ["hemolymph", "الهيموليمف", "dorsal vessel", "الوعاء الظهري"]],
+    ["cuticle", "Cuticle", ["cuticle", "الكيوتيكل", "integument", "epicuticle"]],
+    ["compound-eye", "Compound eye", ["compound eye", "العين المركبه", "ommatidia", "ocelli", "العوينات"]],
+    ["cerci", "Cerci", ["cerci", "القرون الشرجيه", "ovipositor", "اله وضع البيض"]],
   ].map(function (c) {
     return { id: c[0], label: c[1], aliases: c[2] };
   });
@@ -695,12 +705,12 @@
   }
   function uiText(lang) {
     return lang === "en" ? {
-      hint: "The assistant gathers each answer from several Molecular Biology lessons and cites its sources. You can follow up with “Explain more” or “Give me an example”.",
+      hint: "The assistant gathers each answer from several course lessons and cites its sources. You can follow up with “Explain more” or “Give me an example”.",
       searching: "Gathering the answer from the course lessons…",
       sources: "Sources", followups: "Continue with a short question",
       noSource: "No sufficient source in the course for this answer.",
       refusalHeading: "Not clearly covered in the course",
-      refusal: "I could not find a sufficient answer in the published Molecular Biology course, so I will not invent one. Try asking with a term from the lesson, or review the lessons on the course page.",
+      refusal: "I could not find a sufficient answer in the published course, so I will not invent one. Try asking with a term from the lesson, or review the lessons on the course page.",
       loadError: "We could not load the course content right now.",
       apiFallback: "The AI service is unavailable right now or today's limit is used up, so I answered from the published course lessons.",
       englishFallback: "The English edition of the course content is not available yet, so the explanation below is drawn from the Arabic edition.",
@@ -717,7 +727,7 @@
       sources: "المصادر", followups: "كمّل بسؤال قصير",
       noSource: "مفيش مصدر كافٍ في المقرر للإجابة دي.",
       refusalHeading: "مش موجودة بوضوح في المقرر",
-      refusal: "مش لاقي إجابة كافية في محتوى مقرر البيولوجيا الجزيئية المنشور هنا، فمش هخترع إجابة. جرّب تسأل بمصطلح من الدرس، أو راجع الدروس في صفحة المقرر.",
+      refusal: "مش لاقي إجابة كافية في محتوى المقرر المنشور هنا، فمش هخترع إجابة. جرّب تسأل بمصطلح من الدرس، أو راجع الدروس في صفحة المقرر.",
       loadError: "مش قادرين نحمّل محتوى المقرر دلوقتي.",
       apiFallback: "خدمة الذكاء الاصطناعي مش متاحة دلوقتي أو حد اليوم خلص، فجاوبتك من دروس الموقع المنشورة.",
       englishFallback: "",
@@ -731,35 +741,31 @@
     };
   }
   function loadCourse(lang) {
-    if (courseCache[lang]) return Promise.resolve(courseCache[lang]);
-    if (lang !== "en") {
-      return S.loadLocalCourse().then(function (data) {
-        courseCache.ar = { data: data, contentLang: "ar" };
-        return courseCache.ar;
-      });
-    }
-    return fetch("data/molecular-biology.en.json", { cache: "no-store" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("english course " + r.status);
-        return r.json();
-      })
-      .then(function (data) {
-        courseCache.en = { data: data, contentLang: "en" };
-        return courseCache.en;
-      })
-      .catch(function () {
-        return S.loadLocalCourse().then(function (data) {
-          courseCache.en = { data: data, contentLang: "ar" };
-          return courseCache.en;
-        });
-      });
+    var slug = courseSelect && courseSelect.value ? courseSelect.value : lastCourse;
+    var key = slug + ":" + lang;
+    if (courseCache[key]) return Promise.resolve(courseCache[key]);
+    return S.loadLocalCourse(slug).then(function (data) {
+      courseCache[key] = { data: data, contentLang: lang };
+      return courseCache[key];
+    });
   }
 
   if (!S.apiReady && hint) hint.textContent = uiText(storedLang() || "ar").hint;
+  S.loadCourseRegistry().then(function (courses) {
+    var lang = storedLang() || "ar";
+    courseSelect.innerHTML = courses.map(function (c) {
+      return '<option value="' + S.escapeHtml(c.slug) + '">' +
+        S.escapeHtml(lang === "en" && c.title_en ? c.title_en : c.title) + "</option>";
+    }).join("");
+    var wanted = new URLSearchParams(location.search).get("slug");
+    if (wanted && courses.some(function (c) { return c.slug === wanted; })) courseSelect.value = wanted;
+  }).catch(function () {});
   if (S.supabaseReady) {
     S.supabaseSelect("courses", "select=slug,title&status=eq.published&order=created_at.asc")
       .then(function (rows) {
-        rows.filter(function (c) { return c.slug !== "molecular-biology"; }).forEach(function (c) {
+        rows.filter(function (c) {
+          return !Array.prototype.some.call(courseSelect.options, function (o) { return o.value === c.slug; });
+        }).forEach(function (c) {
           var opt = document.createElement("option");
           opt.value = c.slug; opt.textContent = c.title; courseSelect.appendChild(opt);
         });

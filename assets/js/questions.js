@@ -9,6 +9,8 @@
   var difficultyFilter = document.querySelector("#difficulty-filter");
   var typeFilter = document.querySelector("#type-filter");
   var sourceFilter = document.querySelector("#source-filter");
+  var courseSelect = document.querySelector("#course-select");
+  var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
   var allRows = [];
   var lessonTitles = {};
   var answers = {}; // id -> {choice, revealed, known}
@@ -291,7 +293,7 @@
   });
 
   function load() {
-    S.loadLocalCourse().then(function (data) {
+    S.loadLocalCourse(courseSlug).then(function (data) {
       allRows = data.questions;
       lessonTitles = {};
       (data.lessons || []).forEach(function (l) { lessonTitles[l.id] = l.title; });
@@ -314,6 +316,20 @@
         }).catch(function () {});
     });
   }
-  load();
-  document.addEventListener("sciencawy:langchange", load);
+  function fillCourses() {
+    if (!courseSelect) { load(); return; }
+    S.loadCourseRegistry().then(function (courses) {
+      courseSelect.innerHTML = courses.map(function (c) {
+        return '<option value="' + S.escapeHtml(c.slug) + '">' +
+          S.escapeHtml(S.lang() === "en" && c.title_en ? c.title_en : c.title) + "</option>";
+      }).join("");
+      courseSelect.value = courseSlug;
+      load();
+    }).catch(load);
+  }
+  if (courseSelect) courseSelect.addEventListener("change", function () {
+    courseSlug = courseSelect.value; answers = {}; visibleCount = PAGE; load();
+  });
+  fillCourses();
+  document.addEventListener("sciencawy:langchange", fillCourses);
 })();

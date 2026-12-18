@@ -15,6 +15,22 @@
       "access_en": "Open to students",
       "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
       "data_en": "data/molecular-biology.en.json"
+    },
+    {
+      "slug": "entomology-2",
+      "title": "علم الحشرات 2 (عملي)",
+      "status": "متاح الآن",
+      "access": "متاح للطلاب",
+      "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
+      "lessons": 17,
+      "questions": 408,
+      "flashcards": 102,
+      "data": "data/entomology-2.json",
+      "title_en": "Entomology II (Practical)",
+      "status_en": "Available now",
+      "access_en": "Open to students",
+      "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
+      "data_en": "data/entomology-2.en.json"
     }
   ],
   "upcoming": []

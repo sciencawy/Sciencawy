@@ -107,10 +107,10 @@
   if (searchEl) searchEl.addEventListener("input", applySearch);
 
   function load() {
-    if (slug === "molecular-biology") {
+    if (true) {
       var openIds = Array.prototype.map.call(
         lessonsEl.querySelectorAll("details[open]"), function (el) { return el.id; });
-      S.loadLocalCourse().then(function (data) {
+      S.loadLocalCourse(slug).then(function (data) {
         titleEl.textContent = data.course.title;
         descEl.textContent = data.course.description + " " + data.course.coverage;
         statusEl.textContent = S.t("متاح الآن", "Available now");

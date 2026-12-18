@@ -110,21 +110,34 @@
     },
     localCourse: null,
     localCourseCache: {},
-    loadLocalCourse: function () {
+    loadLocalCourse: function (slug) {
+      slug = slug || "molecular-biology";
       var lang = currentLang();
       var cache = window.Sciencawy.localCourseCache;
-      if (cache[lang]) {
-        window.Sciencawy.localCourse = cache[lang];
-        return Promise.resolve(cache[lang]);
+      var key = slug + ":" + lang;
+      if (cache[key]) {
+        window.Sciencawy.localCourse = cache[key];
+        return Promise.resolve(cache[key]);
       }
-      var file = lang === "en" ? "data/molecular-biology.en.json" : "data/molecular-biology.json";
-      return fetch(file, { cache: "no-store" })
+      return fetch("data/courses.json", { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
+        .then(function (reg) {
+          var course = (reg.courses || []).filter(function (c) { return c.slug === slug; })[0];
+          if (!course) throw new Error("unknown course " + slug);
+          var file = lang === "en" && course.data_en ? course.data_en : course.data;
+          return fetch(file, { cache: "no-store" });
+        })
         .then(function (r) { if (!r.ok) throw new Error("local data " + r.status); return r.json(); })
         .then(function (data) {
-          cache[lang] = data;
+          cache[key] = data;
           window.Sciencawy.localCourse = data;
           return data;
         });
+    },
+    loadCourseRegistry: function () {
+      return fetch("data/courses.json", { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
+        .then(function (reg) { return reg.courses || []; });
     },
     speak: function (text) {
       if (!("speechSynthesis" in window)) return false;

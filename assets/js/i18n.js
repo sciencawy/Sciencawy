@@ -358,7 +358,7 @@ window.SCIENCAWY_I18N = {
     "Sharing your account or trying to access courses you are not enrolled in is prohibited.",
   "المقررات المجانية والمدفوعة": "Free and paid courses",
   "أي مقرر مدفوع بعد كده هيتعلن سعره ومدته وسياسة الاسترداد قبل الدفع، ومش هيتخصم منك حاجة من غير ما تعرف وتوافق.":
-    "The first trial course is free. Any paid course after that will have its price, duration and refund policy announced before payment, and nothing will be charged without your knowledge and agreement.",
+    "Any paid course will have its price, duration and refund policy announced before payment, and nothing will be charged without your knowledge and agreement.",
   "حقوق المحتوى": "Content rights",
   "الشرح والأسئلة والبطاقات الأصلية في ساينساوي ملك للموقع. مواد المقررات الأصلية تفضل ملك أصحابها، ومش بنستخدمها إلا بإذن أو في حدود المسموح.":
     "The original explanations, questions and flashcards on Sciencawy belong to the site. Original course materials remain their owners' property, and we use them only with permission or within what is allowed.",
@@ -369,5 +369,10 @@ window.SCIENCAWY_I18N = {
   "الصفحة دي مش موجودة": "This page does not exist",
   "ممكن تكون اتنقلت أو الرابط مكتوب غلط. ارجع للرئيسية أو شوف المقررات.":
     "It may have moved, or the link may be mistyped. Go back home or browse the courses.",
-  "الصفحة الرئيسية": "Home page"
+  "الصفحة الرئيسية": "Home page",
+  "أسئلة بتصحيح وشرح فوري، مع تصفية حسب المقرر والدرس والشكل والمصدر والصعوبة.":
+    "Questions with instant correction and explanations, filterable by course, lesson, type, source and difficulty.",
+  "بطاقات قصيرة للمصطلحات والنقاط المهمة. اختر المقرر واضغط البطاقة لقلبها.":
+    "Short flashcards for terms and key points. Choose the course and click a card to flip it.",
+
 };
