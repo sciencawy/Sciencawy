@@ -42,22 +42,8 @@
     return next;
   };
 
-  // ---------- حجم الخط ----------
-  var FONT_STEPS = [0.9, 1, 1.12, 1.25];
-  function fontStep() {
-    var v = parseFloat(localStorage.getItem("sciencawy_font_scale") || "1");
-    var i = FONT_STEPS.indexOf(v);
-    return i === -1 ? 1 : i;
-  }
-  function applyFont() {
-    document.documentElement.style.fontSize = (16 * FONT_STEPS[fontStep()]) + "px";
-  }
-  S.changeFont = function (dir) {
-    var i = Math.min(FONT_STEPS.length - 1, Math.max(0, fontStep() + dir));
-    try { localStorage.setItem("sciencawy_font_scale", String(FONT_STEPS[i])); } catch (e) {}
-    applyFont();
-    return FONT_STEPS[i];
-  };
+
+  try { localStorage.removeItem("sciencawy_font_scale"); } catch (e) {}
 
   // ---------- المفضلة ----------
   S.favorites = {
@@ -280,12 +266,7 @@
     tools.innerHTML =
       '<button type="button" class="tool-btn search-btn" aria-label="' + esc(t("بحث في الموقع", "Search the site")) +
         '" title="' + esc(t("بحث", "Search")) + '">⌕</button>' +
-      '<button type="button" class="tool-btn theme-toggle" aria-label="' + esc(t("الوضع الليلي", "Dark mode")) + '">☾</button>' +
-      '<span class="font-tools" role="group" aria-label="' + esc(t("حجم الخط", "Font size")) + '">' +
-      '<button type="button" class="tool-btn font-btn" data-font="-1" aria-label="' +
-        esc(t("تصغير الخط", "Decrease font size")) + '">A-</button>' +
-      '<button type="button" class="tool-btn font-btn" data-font="1" aria-label="' +
-        esc(t("تكبير الخط", "Increase font size")) + '">A+</button></span>';
+      '<button type="button" class="tool-btn theme-toggle" aria-label="' + esc(t("الوضع الليلي", "Dark mode")) + '">☾</button>';
     var langBtn = headerInner.querySelector(".lang-toggle");
     var navToggle = headerInner.querySelector(".nav-toggle");
     if (langBtn) headerInner.insertBefore(tools, langBtn);
@@ -293,9 +274,6 @@
     else headerInner.appendChild(tools);
     tools.querySelector(".search-btn").addEventListener("click", openSearch);
     tools.querySelector(".theme-toggle").addEventListener("click", S.toggleTheme);
-    tools.querySelectorAll("[data-font]").forEach(function (b) {
-      b.addEventListener("click", function () { S.changeFont(Number(b.dataset.font)); });
-    });
     applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
   }
 
@@ -351,7 +329,6 @@
   }
 
   initTheme();
-  applyFont();
   buildHeaderTools();
   renderContinueCard();
   // حفظ الصفحة الحالية كآخر مكان (ما عدا الرئيسية والإدارة والدخول)

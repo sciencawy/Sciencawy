@@ -422,7 +422,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
 .tool-btn{border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:999px;
   min-width:38px;height:38px;padding:0 10px;font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;box-shadow:var(--shadow-sm)}
 .tool-btn:hover{background:var(--brand-soft);border-color:var(--border-dark)}
-.font-tools{display:inline-flex;gap:4px}
 .search-overlay{position:fixed;inset:0;z-index:80;background:rgba(20,32,26,.55);display:flex;align-items:flex-start;justify-content:center;padding:8vh 16px 16px}
 .search-box{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow);
   width:min(680px,100%);max-height:80vh;display:flex;flex-direction:column;overflow:hidden}
@@ -457,7 +456,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
 .install-banner .btn{min-height:44px;padding:9px 22px}
 .install-close{border:0;background:transparent;color:var(--muted);font-size:1.4rem;cursor:pointer}
 @media(min-width:761px){.install-banner{inset-inline:auto;inset-inline-end:20px;bottom:20px;max-width:460px}}
-@media(max-width:760px){.header-tools .font-tools{display:none}.brand{font-size:1.25rem}}
+@media(max-width:760px){.brand{font-size:1.25rem}}
 
 /* الوضع الليلي */
 [data-theme="dark"]{
@@ -500,3 +499,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
 @media(max-width:760px){[data-theme="dark"] .main-nav{background:#15271e;border-color:var(--border)}}
 [data-theme="dark"] .lang-toggle,[data-theme="dark"] .tool-btn{background:var(--surface);color:var(--ink);border-color:var(--border)}
 [data-theme="dark"] .fav-star.on{background:#3d2f16}
+
+/* هيدر نحيف منظم */
+.site-header{box-shadow:none}
+.site-header::after{height:2px;opacity:.55}
+.header-inner{min-height:52px;gap:14px}
+.site-header .brand{font-size:1.18rem;gap:8px;white-space:nowrap}
+.site-header .brand small{display:none}
+.site-header .brand-mark{width:30px;height:30px}
+.site-header .brand-mark svg{width:17px;height:17px}
+.main-nav{gap:2px;flex-wrap:nowrap}
+.main-nav a{padding:6px 9px;font-size:.9rem;font-weight:600}
+.main-nav a[aria-current="page"]{box-shadow:none}
+.header-tools{gap:4px}
+.tool-btn{min-width:34px;height:34px;padding:0 8px;font-size:.88rem;box-shadow:none}
+.lang-toggle{height:34px;padding:0 12px;font-size:.88rem;box-shadow:none}
+.nav-toggle{width:36px;height:36px}
+@media(max-width:1180px){
+  .nav-toggle{display:grid;place-items:center}
+  .main-nav{display:none;position:absolute;top:calc(100% + 8px);inset-inline:14px;background:var(--surface);
+    border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:8px;flex-direction:column;align-items:stretch;z-index:60}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px 14px;font-size:.98rem;border-radius:10px}
+  [data-theme="dark"] .main-nav{background:#15271e;border-color:var(--border)}
+}

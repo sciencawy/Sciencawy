@@ -19,6 +19,8 @@ window.SCIENCAWY_I18N = {
   "الرئيسية": "Home",
   "المقررات": "Courses",
   "مساعد المذاكرة": "Study Assistant",
+  "المساعد": "Assistant",
+  "دخول": "Login",
   "بنك الأسئلة": "Question Bank",
   "البطاقات": "Flashcards",
   "من نحن": "About",
