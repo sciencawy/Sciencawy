@@ -18,8 +18,6 @@
     var el = node.nodeType === 1 ? node : node.parentElement;
     if (!el) return true;
     if (el.closest(SKIP_SELECTOR)) return true;
-    // صفحة المساعد لها ترجمتها الخاصة؛ هنا نترجم الهيدر والفوتر فقط
-    if (/assistant\.html$/.test(location.pathname) && el.closest("main")) return true;
     return false;
   }
 
@@ -194,6 +192,39 @@
       }
     });
   }
+
+
+  // تنقل سفلي للموبايل: نفس روابط الهيدر الأساسية بأيقونات
+  var BOTTOM_LINKS = [
+    ["index.html", '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>'],
+    ["courses.html", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'],
+    ["questions.html", '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>'],
+    ["flashcards.html", '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/>'],
+    ["assistant.html", '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>']
+  ];
+  function buildBottomNav() {
+    var old = document.querySelector(".bottom-nav");
+    if (old) old.remove();
+    var navEl = document.querySelector(".main-nav");
+    if (!navEl) return;
+    var bar = document.createElement("nav");
+    bar.className = "bottom-nav";
+    bar.setAttribute("aria-label", navEl.getAttribute("aria-label") || "");
+    BOTTOM_LINKS.forEach(function (item) {
+      var src = navEl.querySelector('a[href="' + item[0] + '"]');
+      if (!src) return;
+      var a = document.createElement("a");
+      a.href = item[0];
+      if (src.hasAttribute("aria-current")) a.setAttribute("aria-current", "page");
+      a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + item[1] + "</svg><span></span>";
+      a.querySelector("span").textContent = src.textContent.trim();
+      bar.appendChild(a);
+    });
+    document.body.appendChild(bar);
+  }
+  buildBottomNav();
+  document.addEventListener("sciencawy:langchange", buildBottomNav);
 
   // نموذج رأي/اهتمام الطلاب: محلي بالكامل، بينسخ ملخص بس
   var form = document.querySelector("#interest-form");

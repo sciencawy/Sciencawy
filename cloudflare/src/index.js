@@ -8,7 +8,9 @@
 
 const DEFAULTS = {
   EMBED_MODEL: "@cf/baai/bge-m3",
-  LLM_MODEL: "@cf/qwen/qwen3-30b-a3b-fp8",
+  // qwen3-30b-a3b-fp8 تقاعد على Workers AI في 2026-11-20 وطلباته بتفشل.
+  // البديل الموصى به من Cloudflare ومتاح على الخطة المجانية ومتعدد اللغات.
+  LLM_MODEL: "@cf/google/gemma-4-26b-a4b-it",
   WHISPER_MODEL: "@cf/openai/whisper-large-v3-turbo",
   DAILY_ASK_LIMIT: "20",
   DAILY_TRANSCRIBE_LIMIT: "20",
@@ -192,6 +194,7 @@ async function handleAsk(request, env) {
   const body = await request.json().catch(() => ({}));
   const slug = String(body.course_slug || "molecular-biology").trim();
   const question = String(body.question || "").trim();
+  const language = body.language === "en" ? "en" : "ar";
   if (!question) return fail(request, env, 400, "اكتب سؤالك الأول.");
   if (question.length > intCfg(env, "MAX_QUESTION_CHARS")) {
     return fail(request, env, 400, "السؤال طويل زيادة. اختصره وحاول تاني.");
@@ -222,7 +225,7 @@ async function handleAsk(request, env) {
     if (aiQuotaError(err)) {
       return fail(request, env, 429, "حصة الذكاء الاصطناعي المجانية خلصت النهاردة. جرّب بكرة، أو راجع الدروس مباشرة.");
     }
-    return fail(request, env, 502, "حصلت مشكلة مؤقتة في خدمة المساعد. حاول بعد شوية.");
+    return fail(request, env, 502, `فشل التضمين: ${String((err && err.message) || err).slice(0, 300)}`);
   }
   const matches = await rpc(env, "match_chunks", {
     query_embedding: vectors[0],
@@ -232,7 +235,9 @@ async function handleAsk(request, env) {
   }).catch(() => []);
   if (!Array.isArray(matches) || !matches.length) {
     return json(request, env, 200, {
-      answer: "مش لاقي إجابة كافية في محتوى المقرر المنشور هنا. جرّب تسأل بمصطلح من الدرس، أو راجع الدروس في صفحة المقرر.",
+      answer: language === "en"
+        ? "I could not find a sufficient answer in the published course content. Try a term from the lesson, or review the lessons on the course page."
+        : "مش لاقي إجابة كافية في محتوى المقرر المنشور هنا. جرّب تسأل بمصطلح من الدرس، أو راجع الدروس في صفحة المقرر.",
       sources: [],
     });
   }
@@ -245,22 +250,34 @@ async function handleAsk(request, env) {
       messages: [
         {
           role: "system",
-          content:
-            "إنت مساعد مذاكرة لطلاب كلية العلوم. جاوب بالعربي البسيط من المقاطع المعطاة فقط، " +
-            "من غير أي معلومة من بره المقاطع. لو المقاطع مش كافية للإجابة قول كده صراحة. " +
-            "اذكر المصطلح الإنجليزي بين قوسين عند الحاجة، وخلي الإجابة مركزة ومباشرة.",
+          content: language === "en"
+            ? "You are a study assistant for Faculty of Science students. Answer in simple English using only the supplied course excerpts, with no information from outside them. If the excerpts are not sufficient, say so clearly. Keep the answer focused and direct."
+            : "إنت مساعد مذاكرة لطلاب كلية العلوم. جاوب بالعربي البسيط من المقاطع المعطاة فقط، " +
+              "من غير أي معلومة من بره المقاطع. لو المقاطع مش كافية للإجابة قول كده صراحة. " +
+              "اذكر المصطلح الإنجليزي بين قوسين عند الحاجة، وخلي الإجابة مركزة ومباشرة.",
         },
         { role: "user", content: `المقاطع من المقرر:\n${context}\n\nسؤال الطالب: ${question}` },
       ],
       max_tokens: 700,
       temperature: 0.2,
+      // Gemma 4 نموذج تفكير: من غير تعطيل التفكير ممكن يستهلك حد
+      // التوكنات كله ويرجع محتوى فاضي.
+      chat_template_kwargs: { enable_thinking: false },
     });
-    answer = String((out && (out.response || out.result)) || "").trim();
+    // صيغ الإخراج بتختلف بين النماذج: response المسطحة، أو
+    // choices[0].message.content بصيغة OpenAI (Gemma 4).
+    const choice = out && Array.isArray(out.choices) ? out.choices[0] : null;
+    const rawAnswer =
+      (out && (out.response || out.result)) ||
+      (choice && choice.message && choice.message.content) ||
+      (choice && choice.text) ||
+      "";
+    answer = String(rawAnswer).replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
   } catch (err) {
     if (aiQuotaError(err)) {
       return fail(request, env, 429, "حصة الذكاء الاصطناعي المجانية خلصت النهاردة. جرّب بكرة، أو راجع الدروس مباشرة.");
     }
-    return fail(request, env, 502, "حصلت مشكلة مؤقتة في خدمة المساعد. حاول بعد شوية.");
+    return fail(request, env, 502, `فشل النموذج ${cfg(env, "LLM_MODEL")}: ${String((err && err.message) || err).slice(0, 300)}`);
   }
   if (!answer) {
     return fail(request, env, 502, "المساعد ما قدرش يجهز إجابة دلوقتي. حاول تاني.");

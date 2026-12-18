@@ -112,6 +112,62 @@ window.SCIENCAWY_I18N = {
   "بعد النسخ، الصق الملخص في رسالتك لنا. النموذج لا يرسل بياناتك تلقائيًا.":
     "After copying, paste the summary into your message to us. The form does not send your data automatically.",
 
+  // الرئيسية — التصميم المحدث
+  "شرح مبسط وأسئلة وبطاقات ومساعد يجاوب من مقررك نفسه بالمصدر — كل ده في مكان واحد، من غير ما تتوه بين ملفات متناثرة.":
+    "Simple explanations, questions, flashcards and an assistant that answers from your own course with sources — all in one place, without getting lost among scattered files.",
+  "ابدأ المقرر المجاني": "Start the free course",
+  "جرّب المساعد": "Try the assistant",
+  "أرقام المقرر التجريبي": "Trial course numbers",
+  "درسًا منظمًا": "organized lessons",
+  "سؤالًا بشرح": "questions with explanations",
+  "بطاقة مراجعة": "review flashcards",
+  "متاح الآن مجانًا": "Available now, free",
+  "ملخصات أصلية للمراجعة من مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
+    "Original review summaries from the course material, with no promises of grades or specific exam questions.",
+  "شرح درسًا درسًا بالعربي والإنجليزي": "Lesson-by-lesson explanations in Arabic and English",
+  "أسئلة امتحانات فعلية وعلى فكر الدكتور": "Real exam questions and questions in the lecturer's style",
+  "مساعد يجاوب من المقرر ويذكر المصدر": "An assistant that answers from the course and cites its source",
+  "كل اللي تحتاجه في مكان واحد": "Everything you need in one place",
+  "أربع أدوات شغالة الآن في مقرر البيولوجيا الجزيئية، وهتتوسع مع كل مقرر جديد.":
+    "Four tools live now in the Molecular Biology course, expanding with every new course.",
+  "دروس قصيرة بالعربي البسيط مع المصطلح الإنجليزي وجداول مقارنة وسماع صوتي.":
+    "Short lessons in simple Arabic with English terms, comparison tables and audio.",
+  "افتح الدروس ←": "Open the lessons →",
+  "اتدرب الآن ←": "Practice now →",
+  "628 سؤالًا بتصحيح وشرح فوري، منها امتحانات فعلية وأسئلة على فكر الدكتور.":
+    "628 questions with instant correction and explanations, including real exams and questions in the lecturer's style.",
+  "72 بطاقة قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
+    "72 short cards for key terms and points, for a quick pre-exam review.",
+  "راجع بسرعة ←": "Review fast →",
+  "اسأل بالعربي أو الإنجليزي أو بصوتك، والإجابة من المقرر فقط مع ذكر المصدر.":
+    "Ask in Arabic, English or by voice; answers come only from the course, with sources.",
+  "اسأل المساعد ←": "Ask the assistant →",
+  "ذاكر في 3 خطوات": "Study in 3 steps",
+  "افهم الدرس": "Understand the lesson",
+  "اقرأ أو اسمع الشرح المنظم، وركّز على النقاط المفتاحية والأخطاء الشائعة.":
+    "Read or listen to the organized explanation, focusing on key points and common mistakes.",
+  "اتدرب بالأسئلة": "Practice with questions",
+  "حل أسئلة الدرس واعرف غلطك فين من الشرح الفوري، واسأل المساعد لو وقفت.":
+    "Solve the lesson questions, see where you went wrong from instant explanations, and ask the assistant when stuck.",
+  "راجع بالبطاقات": "Review with flashcards",
+  "ثبّت المصطلحات والنقاط المهمة ببطاقات سريعة، وتقدمك محفوظ ترجع له.":
+    "Lock in terms and key points with quick cards; your progress is saved to return to.",
+  "أسئلة بتتكرر": "Frequently asked questions",
+  "المقرر التجريبي مجاني فعلًا؟": "Is the trial course really free?",
+  "أيوه، البيولوجيا الجزيئية متاحة مجانًا للتجربة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "Yes, Molecular Biology is free to try with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
+  "المحتوى جاي منين؟": "Where does the content come from?",
+  "ملخصات أصلية بصياغتنا مبنية على مادة المقرر، وكل درس مذكور مصدره. مش بننشر كتب أو مذكرات غيرنا من غير إذن.":
+    "Original summaries in our own wording, based on the course material, with a source cited for every lesson. We do not publish others' books or notes without permission.",
+  "المساعد بيجاوب من بره المقرر؟": "Does the assistant answer from outside the course?",
+  "لأ، بيجاوب من محتوى المقرر المنشور فقط ويذكر المصدر، ولو الإجابة مش موجودة بيقول كده بوضوح بدل ما يخترع.":
+    "No, it answers only from the published course content and cites its source; if the answer is not there, it says so clearly instead of inventing.",
+  "فيه وعود بدرجات أو أسئلة امتحان؟": "Any promises of grades or exam questions?",
+  "لأ. بنوعد بمحتوى منظم وواضح بس؛ نتيجتك بتعتمد على مذاكرتك، ومش بنساعد في الغش.":
+    "No. We promise only organized, clear content; your result depends on your studying, and we do not help with cheating.",
+  "قولنا أنهي مقرر محتاجه وفرقتك وقسمك. النموذج محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك — مفيش حاجة بتتبعت لخادم.":
+    "Tell us which course you need, your year and department. The form is local: it prepares a summary of your feedback and copies it, and you send it yourself — nothing is sent to a server.",
+
   // المقررات
   "المقررات | ساينساوي": "Courses | Sciencawy",
   "مقرر البيولوجيا الجزيئية التجريبي المجاني متاح الآن في ساينساوي.":
@@ -175,6 +231,26 @@ window.SCIENCAWY_I18N = {
     "72 short cards for key Molecular Biology terms and points. Click a card to flip it.",
   "بنحمّل البطاقات…": "Loading flashcards…",
   "لو البطاقات ما ظهرتش، حدّث الصفحة.": "If the flashcards do not appear, refresh the page.",
+
+  // المساعد — نصوص ثابتة
+  "مساعد المذاكرة | ساينساوي": "Study Assistant | Sciencawy",
+  "اسأل مساعد ساينساوي من داخل مقررك، مع ذكر مصدر كل إجابة.":
+    "Ask the Sciencawy assistant from within your course, with a source for every answer.",
+  "اسأل من داخل مقررك": "Ask from within your course",
+  "المساعد بيجاوب من محتوى المقرر المنشور فقط، وبيذكر مصدر كل إجابة. لو الإجابة مش موجودة في المقرر، هيقول كده بوضوح بدل ما يخترع.":
+    "The assistant answers only from the published course content and cites every answer's source. If the answer is not in the course, it says so clearly instead of inventing.",
+  "المقرر": "Course",
+  "المساعد يبحث الآن في دروس البيولوجيا الجزيئية المنشورة على الموقع ويذكر مصدره.":
+    "The assistant now searches the published Molecular Biology lessons on the site and cites its source.",
+  "سؤالك": "Your question",
+  "اكتب سؤالك من المقرر…": "Type your question from the course…",
+  "اسأل المساعد": "Ask the assistant",
+  "اسأل بصوتك": "Ask by voice",
+  "الإجابة": "Answer",
+  "المصادر": "Sources",
+  "اسمع الإجابة": "Listen to the answer",
+  "إيقاف الصوت": "Stop audio",
+  "بلّغ عن خطأ": "Report an error",
 
   // الدخول
   "دخول الطالب | ساينساوي": "Student Login | Sciencawy",
