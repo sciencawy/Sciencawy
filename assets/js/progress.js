@@ -304,6 +304,28 @@
     return html;
   }
 
+  function favoritesHtml() {
+    var list = S.favorites ? S.favorites.all() : [];
+    var kindLabel = { lesson: S.t("درس", "Lesson"), question: S.t("سؤال", "Question"),
+                      flashcard: S.t("بطاقة", "Flashcard") };
+    var html = "<h2 style=\"margin:28px 0 14px\">" + S.t("مفضلتي", "My favorites") +
+      " (" + list.length + ")</h2>";
+    if (!list.length) {
+      return html + '<div class="empty-state"><p>' +
+        S.t("لسه ما علّمتش حاجة. دوس النجمة ☆ جنب أي درس أو سؤال وهتلاقيه هنا.",
+            "Nothing starred yet. Tap the ☆ star next to any lesson or question and it will appear here.") +
+        "</p></div>";
+    }
+    return html + list.map(function (f) {
+      return '<article class="card" style="margin-bottom:12px"><span class="tag">' +
+        S.escapeHtml(kindLabel[f.kind] || f.kind) + '</span> <span class="tag">' +
+        S.escapeHtml(courseTitle(f.slug)) + "</span>" +
+        '<h3 style="margin:10px 0"><a href="' + S.escapeHtml(f.href) + '">' +
+        S.escapeHtml(f.title || f.id) + "</a></h3>" +
+        '<button type="button" class="btn btn-secondary" data-fav-remove="' + S.escapeHtml(f.key) + '">' +
+        S.t("شيل من المفضلة", "Remove from favorites") + "</button></article>";
+    }).join("");
+  }
   function renderHero() {
     document.title = S.t("تقدمي وأخطائي | ساينساوي", "My Progress & Mistakes | Sciencawy");
     var eyebrow = document.querySelector("[data-hero-eyebrow]");
@@ -329,7 +351,7 @@
       '<a class="btn btn-secondary" href="questions.html">' + S.t("بنك الأسئلة", "Question bank") + "</a>" +
       '<a class="btn btn-secondary" href="flashcards.html">' + S.t("البطاقات", "Flashcards") + "</a>" +
       '<a class="btn btn-secondary" href="exam.html">' + S.t("امتحان تجريبي", "Mock exam") + "</a></div>";
-    wrap.innerHTML = quickLinks + countersHtml() + mistakesHtml();
+    wrap.innerHTML = quickLinks + countersHtml() + favoritesHtml() + mistakesHtml();
   }
 
   function findStored(slug, qid) {
@@ -340,6 +362,8 @@
   }
 
   wrap.addEventListener("click", function (event) {
+    var favRemove = event.target.closest("[data-fav-remove]");
+    if (favRemove && S.favorites) { S.favorites.remove(favRemove.dataset.favRemove); render(); return; }
     var choiceBtn = event.target.closest("[data-mistake-choice]");
     var reveal = event.target.closest("[data-mistake-reveal]");
     var known = event.target.closest("[data-mistake-known]");

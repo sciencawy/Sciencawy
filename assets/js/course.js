@@ -52,7 +52,9 @@
       return '<details class="lesson-card" id="lesson-' + S.escapeHtml(lesson.id) + '">' +
         "<summary>" + lesson.order + ". " + S.escapeHtml(lesson.title) + "</summary>" +
         '<div class="lesson-meta"><span class="tag">' + S.escapeHtml(lesson.priority) + "</span>" +
-        '<span class="tag">' + S.escapeHtml(lesson.chapter) + "</span></div>" +
+        '<span class="tag">' + S.escapeHtml(lesson.chapter) + "</span>" +
+        (S.favorites ? S.favorites.starHtml("lesson", slug, lesson.id, lesson.title,
+          "course.html?slug=" + slug + "#lesson-" + lesson.id) : "") + "</div>" +
         '<div class="lesson-body"><p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
         S.escapeHtml(lesson.objective) + "</p>" +
         sections + table +
@@ -96,6 +98,15 @@
       return (lesson.title + " " + lesson.keywords + " " + lessonText(lesson)).toLowerCase().indexOf(q) !== -1;
     }));
   }
+  lessonsEl.addEventListener("toggle", function (event) {
+    var card = event.target.closest && event.target.closest(".lesson-card");
+    if (card && card.open && S.rememberPlace) {
+      var id = card.id.replace("lesson-", "");
+      var lesson = allLessons.filter(function (l) { return l.id === id; })[0];
+      S.rememberPlace("course.html?slug=" + slug + "#lesson-" + id,
+        lesson ? lesson.title : document.title, "lesson");
+    }
+  }, true);
   lessonsEl.addEventListener("click", function (event) {
     var listen = event.target.closest("[data-listen]");
     if (listen) {

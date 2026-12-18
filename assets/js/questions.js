@@ -11,6 +11,7 @@
   var sourceFilter = document.querySelector("#source-filter");
   var courseSelect = document.querySelector("#course-select");
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
+  var focusQid = new URLSearchParams(location.search).get("q") || "";
   function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2");}
   applyCourseTheme();
   var allRows = [];
@@ -173,12 +174,21 @@
         }
       }
     }
-    return '<article class="card" style="margin-bottom:16px">' + tags +
+    var tools = '<div class="q-tools">' +
+      (S.favorites ? S.favorites.starHtml("question", courseSlug, q.id, q.question,
+        "questions.html?slug=" + courseSlug + "&q=" + encodeURIComponent(q.id)) : "") +
+      (S.reportBtnHtml ? S.reportBtnHtml(courseSlug, q.question) : "") + "</div>";
+    return '<article class="card' + (q.id === focusQid ? " focus-card" : "") +
+      '" id="q-' + S.escapeHtml(q.id) + '" style="margin-bottom:16px">' + tags + tools +
       "<h3>" + (qi + 1) + ". " + S.escapeHtml(q.question) + "</h3>" + body + "</article>";
   }
 
   function render() {
     var rows = filteredRows();
+    if (focusQid) {
+      var focused = rows.filter(function (q) { return q.id === focusQid; });
+      if (focused.length) rows = focused.concat(rows.filter(function (q) { return q.id !== focusQid; }));
+    }
     if (!rows.length) {
       wrap.innerHTML = '<div class="empty-state"><h2>' +
         S.t("مفيش أسئلة مطابقة للفلاتر", "No questions match these filters") + "</h2><p>" +
@@ -214,6 +224,8 @@
       var q = allRows.filter(function (r) { return r.id === qid; })[0];
       if (!q) return;
       answers[qid] = { choice: Number(choiceBtn.dataset.c) };
+      if (S.rememberPlace) S.rememberPlace(
+        "questions.html?slug=" + courseSlug + "&q=" + encodeURIComponent(qid), q.question, "question");
       var okChoice = answers[qid].choice === correctIndexOf(q);
       saveProgress(qid, okChoice);
       if (S.mistakes) S.mistakes.record(courseSlug,

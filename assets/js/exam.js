@@ -213,6 +213,10 @@
       esc(q.type === "true-false" ? S.t("صح / غلط", "True / False") : S.t("اختيار من متعدد", "Multiple choice")) +
       "</span>" + (exam.flags[exam.current]
         ? ' <span class="tag">⚑ ' + S.t("للمراجعة", "For review") + "</span>" : "") + "</p>";
+    html += '<div class="q-tools">' +
+      (S.favorites ? S.favorites.starHtml("question", exam.slug, q.id, q.question,
+        "questions.html?slug=" + exam.slug + "&q=" + encodeURIComponent(q.id)) : "") +
+      (S.reportBtnHtml ? S.reportBtnHtml(exam.slug, q.question) : "") + "</div>";
     html += "<h3>" + (exam.current + 1) + ". " + esc(q.question) + "</h3>";
     if (q.warning) html += '<p class="notice">' + esc(q.warning) + "</p>";
     var image = q.image || q.diagramUrl || q.diagram;
@@ -391,6 +395,10 @@
         : status === "wrong" ? S.t("غلط", "Wrong") : S.t("متروك", "Skipped");
       var card = '<article class="card" style="margin-bottom:16px"><span class="tag">' + esc(statusLabel) + "</span>" +
         (r.flags[i] ? ' <span class="tag">⚑ ' + S.t("كنت معلّمها للمراجعة", "You flagged it for review") + "</span>" : "") +
+        '<div class="q-tools">' +
+        (S.favorites ? S.favorites.starHtml("question", r.slug, q.id, q.question,
+          "questions.html?slug=" + r.slug + "&q=" + encodeURIComponent(q.id)) : "") +
+        (S.reportBtnHtml ? S.reportBtnHtml(r.slug, q.question) : "") + "</div>" +
         "<h3>" + (i + 1) + ". " + esc(q.question) + "</h3>";
       var image = q.image || q.diagramUrl || q.diagram;
       if (image) {

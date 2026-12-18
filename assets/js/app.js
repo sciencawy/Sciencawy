@@ -12,7 +12,7 @@
   var originalText = new WeakMap();   // عقدة نصية -> نصها العربي الأصلي
   var originalAttrs = new WeakMap();  // عنصر -> {attr: القيمة العربية الأصلية}
   var SKIP_SELECTOR = "script, style, [data-no-i18n], [data-lessons], [data-quiz], " +
-    "[data-flashcards], [data-published-courses], [data-exam], [data-plan], [data-progress-page], [data-admin-dash], #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter, #exam-course, #plan-course";
+    "[data-flashcards], [data-published-courses], [data-exam], [data-plan], [data-progress-page], [data-admin-dash], [data-status-page], .header-tools, .search-overlay, .continue-card, .install-banner, #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter, #exam-course, #plan-course";
 
   function isSkipped(node) {
     var el = node.nodeType === 1 ? node : node.parentElement;
@@ -162,13 +162,12 @@
         window.Sciencawy.localCourse = cache[key];
         return Promise.resolve(cache[key]);
       }
-      return fetch("data/courses.json", { cache: "no-store" })
-        .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
-        .then(function (reg) {
-          var course = (reg.courses || []).filter(function (c) { return c.slug === slug; })[0];
+      return window.Sciencawy.loadCourseRegistry()
+        .then(function (courses) {
+          var course = courses.filter(function (c) { return c.slug === slug; })[0];
           if (!course) throw new Error("unknown course " + slug);
           var file = lang === "en" && course.data_en ? course.data_en : course.data;
-          return fetch(file, { cache: "no-store" });
+          return fetch(file);
         })
         .then(function (r) { if (!r.ok) throw new Error("local data " + r.status); return r.json(); })
         .then(function (data) {
@@ -177,10 +176,16 @@
           return data;
         });
     },
+    _registryPromise: null,
     loadCourseRegistry: function () {
-      return fetch("data/courses.json", { cache: "no-store" })
-        .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
-        .then(function (reg) { return reg.courses || []; });
+      var S = window.Sciencawy;
+      if (!S._registryPromise) {
+        S._registryPromise = fetch("data/courses.json")
+          .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
+          .then(function (reg) { return reg.courses || []; })
+          .catch(function (err) { S._registryPromise = null; throw err; });
+      }
+      return S._registryPromise;
     },
     voiceRate: function () {
       var r = parseFloat(localStorage.getItem("sciencawy_voice_rate") || "1");

@@ -57,6 +57,11 @@
   function load() {
     S.loadLocalCourse(courseSlug).then(function (data) {
       rows = data.flashcards;
+      var wanted = new URLSearchParams(location.search).get("card");
+      if (wanted) {
+        var at = rows.findIndex(function (c) { return c.id === wanted; });
+        if (at !== -1) index = at;
+      }
       if (index >= rows.length) index = 0;
       render();
     }).catch(function () {

@@ -2,6 +2,13 @@
 // المحتوى التعليمي نفسه مترجم في data/molecular-biology.en.json،
 // ونظام تبديل اللغة في assets/js/app.js.
 window.SCIENCAWY_I18N = {
+  "حالة الخدمة": "Service Status",
+  "حالة الخدمة | ساينساوي": "Service Status | Sciencawy",
+  "حالة مساعد ساينساوي الذكي: الخدمة شغالة ولا لأ، والنموذج الحالي، وحد أسئلة اليوم.":
+    "Sciencawy assistant status: whether the service is working, the current model, and your daily question limit.",
+  "المساعد شغال؟": "Is the assistant working?",
+  "حالة المساعد الذكي دلوقتي، والنموذج اللي بيجاوب، وحد أسئلة اليوم بتاعك.":
+    "The assistant status right now, the model answering you, and your daily question limit.",
   "ساينساوي": "Sciencawy",
   "س": "S",
   "مقررك منظم… ذاكره ببساطة": "Your course, organized… study it simply",
