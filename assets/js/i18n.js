@@ -394,31 +394,23 @@ window.SCIENCAWY_I18N = {
   "17 درسًا · 529 أسئلة · 102 بطاقة": "17 lessons · 529 questions · 102 flashcards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
-  "01 — المقررات": "01 — Courses",
-  "مقرران جاهزان للمذاكرة": "Two courses ready to study",
-  "دروس وأسئلة وبطاقات ومساعد لكل مقرر، بالعربي والإنجليزي.":
-    "Lessons, questions, flashcards and an assistant for each course, in Arabic and English.",
-  "من تركيب DNA والتضاعف والنسخ والترجمة، لحد PCR والفصل الكهربائي والبلوتات والتسلسل.":
-    "From DNA structure, replication, transcription and translation, to PCR, electrophoresis, blotting and sequencing.",
-  "من صفات الحشرات والجلد وقرون الاستشعار وأجزاء الفم، لحد التحول واليرقات والتشريح الداخلي.":
-    "From insect traits, integument, antennae and mouthparts, to metamorphosis, larvae and internal anatomy.",
   "درسًا": "lessons",
   "سؤالًا": "questions",
   "أسئلة": "questions",
   "بطاقة": "flashcards",
-  "02 — أدوات المذاكرة": "02 — Study tools",
+  "01 — أدوات المذاكرة": "01 — Study tools",
   "أربع أدوات شغالة في المقررين، بنفس الطريقة.":
     "Four tools that work the same way in both courses.",
   "أسئلة بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
     "Questions with instant correction and explanations, including past exams and extra practice questions.",
   "بطاقات قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
     "Short cards for key terms and points, for a quick pre-exam review.",
-  "03 — طريقة المذاكرة": "03 — How to study",
-  "04 — أسئلة شائعة": "04 — FAQ",
+  "02 — طريقة المذاكرة": "02 — How to study",
+  "03 — أسئلة شائعة": "03 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
   "البيولوجيا الجزيئية وعلم الحشرات 2 متاحان بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
     "Molecular Biology and Entomology 2 are available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
-  "05 — اطلب مقررك": "05 — Request your course",
+  "04 — اطلب مقررك": "04 — Request your course",
   "مقررات ساينساوي: البيولوجيا الجزيئية وعلم الحشرات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
     "Sciencawy courses: Molecular Biology and Entomology 2 — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
@@ -432,7 +424,6 @@ window.SCIENCAWY_I18N = {
   "مقرر تاني؟": "Another course?",
   "البيولوجيا الجزيئية وعلم الحشرات 2 جاهزان الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
     "Molecular Biology and Entomology 2 are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
-  "افتح المقرر ←": "Open the course →",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 
