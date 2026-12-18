@@ -12,7 +12,7 @@
   var originalText = new WeakMap();   // عقدة نصية -> نصها العربي الأصلي
   var originalAttrs = new WeakMap();  // عنصر -> {attr: القيمة العربية الأصلية}
   var SKIP_SELECTOR = "script, style, [data-no-i18n], [data-lessons], [data-quiz], " +
-    "[data-flashcards], [data-published-courses], #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter";
+    "[data-flashcards], [data-published-courses], [data-exam], [data-plan], [data-progress-page], [data-admin-dash], #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter, #exam-course, #plan-course";
 
   function isSkipped(node) {
     var el = node.nodeType === 1 ? node : node.parentElement;
@@ -182,19 +182,94 @@
         .then(function (r) { if (!r.ok) throw new Error("courses " + r.status); return r.json(); })
         .then(function (reg) { return reg.courses || []; });
     },
-    speak: function (text) {
-      if (!("speechSynthesis" in window)) return false;
-      speechSynthesis.cancel();
-      var utterance = new SpeechSynthesisUtterance(text);
-      var en = currentLang() === "en";
-      utterance.lang = en ? "en-US" : "ar-EG";
+    voiceRate: function () {
+      var r = parseFloat(localStorage.getItem("sciencawy_voice_rate") || "1");
+      return isFinite(r) && r >= 0.6 && r <= 1.6 ? r : 1;
+    },
+    setVoiceRate: function (r) {
+      r = Math.min(1.6, Math.max(0.6, parseFloat(r) || 1));
+      try { localStorage.setItem("sciencawy_voice_rate", String(r)); } catch (e) {}
+      return r;
+    },
+    bestVoice: function (en) {
+      if (!("speechSynthesis" in window)) return null;
       var prefix = en ? "en" : "ar";
-      var voice = speechSynthesis.getVoices().filter(function (v) {
+      var scored = speechSynthesis.getVoices().filter(function (v) {
         return v.lang && v.lang.toLowerCase().indexOf(prefix) === 0;
-      })[0];
-      if (voice) utterance.voice = voice;
-      speechSynthesis.speak(utterance);
+      }).map(function (v) {
+        var name = (v.name || "").toLowerCase(), lang = (v.lang || "").toLowerCase(), score = 0;
+        if (!en && lang.indexOf("ar-eg") === 0) score += 40;
+        if (en && lang.indexOf("en-us") === 0) score += 20;
+        if (/natural|neural|premium|enhanced/.test(name)) score += 30;
+        if (/google/.test(name)) score += 25;
+        if (/microsoft/.test(name)) score += 20;
+        if (!v.localService) score += 10;
+        if (v.default) score += 5;
+        return { v: v, score: score };
+      }).sort(function (a, b) { return b.score - a.score; });
+      return scored.length ? scored[0].v : null;
+    },
+    speak: function (text) {
+      if (!("speechSynthesis" in window) || !text) return false;
+      speechSynthesis.cancel();
+      var en = currentLang() === "en";
+      var voice = window.Sciencawy.bestVoice(en);
+      var rate = window.Sciencawy.voiceRate();
+      // تقسيم النص الطويل لجمل حتى لا يقطع المتصفح النطق
+      var chunks = String(text).match(/[^.!؟?\n]+[.!؟?]?/g) || [String(text)];
+      chunks.forEach(function (chunk) {
+        chunk = chunk.trim();
+        if (!chunk) return;
+        var u = new SpeechSynthesisUtterance(chunk);
+        u.lang = en ? "en-US" : "ar-EG";
+        if (voice) { u.voice = voice; u.lang = voice.lang; }
+        u.rate = rate;
+        speechSynthesis.speak(u);
+      });
       return true;
+    },
+    pauseSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.pause(); },
+    resumeSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.resume(); },
+    stopSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.cancel(); },
+    // ---------- تتبع أخطاء الطالب محليًا لكل مقرر ----------
+    mistakes: {
+      all: function () {
+        try { return JSON.parse(localStorage.getItem("sciencawy_mistakes") || "{}"); }
+        catch (e) { return {}; }
+      },
+      save: function (all) {
+        try { localStorage.setItem("sciencawy_mistakes", JSON.stringify(all)); } catch (e) {}
+      },
+      record: function (slug, q, correct) {
+        if (!slug || !q || !q.id) return;
+        var all = this.all();
+        all[slug] = all[slug] || {};
+        if (correct) { delete all[slug][q.id]; }
+        else {
+          var prev = all[slug][q.id] || {};
+          all[slug][q.id] = {
+            id: q.id, lessonId: q.lessonId || prev.lessonId || "",
+            question: q.question || prev.question || "",
+            choices: q.choices || prev.choices || [],
+            correctIndex: typeof q.correctIndex === "number" ? q.correctIndex : prev.correctIndex,
+            explanation: q.explanation || prev.explanation || "",
+            type: q.type || prev.type || "mcq",
+            count: (prev.count || 0) + 1, last: Date.now()
+          };
+        }
+        this.save(all);
+      },
+      list: function (slug) {
+        var all = this.all();
+        if (slug) return Object.values(all[slug] || {});
+        return all;
+      },
+      count: function (slug) { return this.list(slug).length; },
+      clear: function (slug, id) {
+        var all = this.all();
+        if (all[slug]) { if (id) delete all[slug][id]; else delete all[slug]; }
+        this.save(all);
+      }
     },
     showNotice: function (message) {
       document.querySelectorAll("[data-service-notice]").forEach(function (el) {
@@ -254,8 +329,8 @@
   var BOTTOM_LINKS = [
     ["index.html", '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>'],
     ["courses.html", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'],
-    ["questions.html", '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>'],
-    ["flashcards.html", '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/>'],
+    ["exam.html", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'],
+    ["plan.html", '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>'],
     ["assistant.html", '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>']
   ];
   function buildBottomNav() {

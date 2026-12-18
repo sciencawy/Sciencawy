@@ -214,7 +214,11 @@
       var q = allRows.filter(function (r) { return r.id === qid; })[0];
       if (!q) return;
       answers[qid] = { choice: Number(choiceBtn.dataset.c) };
-      saveProgress(qid, answers[qid].choice === correctIndexOf(q));
+      var okChoice = answers[qid].choice === correctIndexOf(q);
+      saveProgress(qid, okChoice);
+      if (S.mistakes) S.mistakes.record(courseSlug,
+        { id: q.id, lessonId: q.lessonId, question: q.question, choices: choicesOf(q),
+          correctIndex: correctIndexOf(q), explanation: q.explanation, type: qType(q) }, okChoice);
       render();
       return;
     }
@@ -233,6 +237,10 @@
       answers[sid] = answers[sid] || { revealed: true };
       answers[sid].known = Boolean(known);
       saveProgress(sid, Boolean(known));
+      var sq = allRows.filter(function (r) { return r.id === sid; })[0];
+      if (sq && S.mistakes) S.mistakes.record(courseSlug,
+        { id: sq.id, lessonId: sq.lessonId, question: sq.question, choices: choicesOf(sq),
+          correctIndex: correctIndexOf(sq), explanation: sq.explanation, type: qType(sq) }, Boolean(known));
       render();
     }
   });

@@ -71,9 +71,18 @@
         S.escapeHtml(lesson.source) + "<br>" +
         S.t("ملخص أصلي للمراجعة مبني على مادة المقرر.",
             "An original review summary based on the course material.") + "</p>" +
-        '<div class="hero-actions"><button class="btn btn-secondary" type="button" data-listen="' +
+        '<div class="hero-actions voice-controls"><button class="btn btn-secondary" type="button" data-listen="' +
         S.escapeHtml(lesson.id) + '">' + S.t("اسمع الدرس", "Listen to the lesson") + "</button>" +
+        '<button class="btn btn-secondary" type="button" data-summary-audio="' +
+        S.escapeHtml(lesson.id) + '">' + S.t("ملخص صوتي", "Audio summary") + "</button>" +
+        '<button class="btn btn-secondary" type="button" data-pause>' + S.t("إيقاف مؤقت", "Pause") + "</button>" +
+        '<button class="btn btn-secondary" type="button" data-resume>' + S.t("استكمال", "Resume") + "</button>" +
         '<button class="btn btn-secondary" type="button" data-stop>' + S.t("إيقاف الصوت", "Stop audio") + "</button>" +
+        '<label class="voice-rate">' + S.t("سرعة الصوت", "Voice speed") +
+        ' <select data-voice-rate>' +
+        [0.75, 0.9, 1, 1.15, 1.3].map(function (r) {
+          return '<option value="' + r + '"' + (S.voiceRate() === r ? " selected" : "") + ">" + r + "×</option>";
+        }).join("") + "</select></label>" +
         '<label class="checkline"><input type="checkbox" data-done="' + S.escapeHtml(lesson.id) + '"' +
         (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> " +
         S.t("أنهيت الدرس", "I finished this lesson") + "</label></div>" +
@@ -96,9 +105,22 @@
                   "Your browser does not support listening to explanations."));
       }
     }
-    if (event.target.closest("[data-stop]") && "speechSynthesis" in window) speechSynthesis.cancel();
+    var summaryBtn = event.target.closest("[data-summary-audio]");
+    if (summaryBtn) {
+      var sl = allLessons.filter(function (l) { return l.id === summaryBtn.dataset.summaryAudio; })[0];
+      if (sl && !S.speak(sl.title + ". " + S.t("الخلاصة: ", "Summary: ") + sl.summary + " " +
+          S.t("النقاط الأساسية: ", "Key points: ") + (sl.key || []).join(". "))) {
+        alert(S.t("متصفحك مش بيدعم سماع الشرح صوتيًا.",
+                  "Your browser does not support listening to explanations."));
+      }
+    }
+    if (event.target.closest("[data-pause]")) S.pauseSpeech();
+    if (event.target.closest("[data-resume]")) S.resumeSpeech();
+    if (event.target.closest("[data-stop]")) S.stopSpeech();
   });
   lessonsEl.addEventListener("change", function (event) {
+    var rate = event.target.closest("[data-voice-rate]");
+    if (rate) { S.setVoiceRate(rate.value); return; }
     var box = event.target.closest("[data-done]");
     if (!box) return;
     var done = doneIds();

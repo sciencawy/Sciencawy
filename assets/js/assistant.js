@@ -1097,8 +1097,12 @@
   document.querySelector("#listen-answer").addEventListener("click", function () {
     if (lastAnswer && !S.speak(lastAnswer)) status.textContent = uiText(storedLang() || "ar").listenUnsupported;
   });
+  var pauseBtn = document.querySelector("#pause-listening");
+  if (pauseBtn) pauseBtn.addEventListener("click", function () { S.pauseSpeech(); });
+  var resumeBtn = document.querySelector("#resume-listening");
+  if (resumeBtn) resumeBtn.addEventListener("click", function () { S.resumeSpeech(); });
   document.querySelector("#stop-listening").addEventListener("click", function () {
-    if ("speechSynthesis" in window) speechSynthesis.cancel();
+    S.stopSpeech();
   });
   document.querySelector("#report-error").addEventListener("click", function () {
     var reportStatus = document.querySelector("#report-status");
