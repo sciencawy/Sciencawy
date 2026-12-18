@@ -275,3 +275,28 @@ a.card{color:inherit;display:block}
 a.card:hover{text-decoration:none}
 
 html,body{overflow-x:hidden}
+
+/* تحسينات إضافية: بطاقة أخف وتسلسل أوضح */
+.hero{padding:56px 0 52px}
+.preview-card{border-radius:26px;padding:28px;box-shadow:0 18px 44px rgba(7,51,46,.20)}
+.preview-card h2{font-size:1.65rem;letter-spacing:-.01em}
+.preview-list{gap:8px;margin-top:18px}
+.preview-list li{background:transparent;border:0;padding:4px 2px;font-size:.97rem}
+.preview-list .check{width:22px;height:22px;flex:0 0 22px;font-size:.8rem}
+.preview-card .btn{margin-top:20px;padding:13px 20px}
+.status-pill{background:rgba(201,236,122,.18);color:var(--lime);border:1px solid rgba(201,236,122,.45)}
+.stats{gap:12px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px 16px}
+.card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(7,51,46,.10);border-color:#cfe3d8}
+.btn{transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.section{padding:52px 0}
+.section-head{margin-bottom:28px}
+.faq details{border-radius:16px}
+@media (max-width:720px){
+  .hero{padding:36px 0 40px}
+  .preview-card{padding:22px;border-radius:22px}
+  .section{padding:40px 0}
+  .stat{padding:12px}
+}

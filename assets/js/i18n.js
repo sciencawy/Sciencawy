@@ -28,7 +28,7 @@ window.SCIENCAWY_I18N = {
   "المحتوى التعليمي يُنشر بعد إعداد المقرر ومراجعته.":
     "Educational content is published after each course is prepared and reviewed.",
   "متاح الآن": "Available now",
-  "تجريبي مجاني": "Free trial",
+  "متاح للطلاب": "Open to students",
   "البيولوجيا الجزيئية": "Molecular Biology",
   "افتح المقرر": "Open the course",
 
@@ -43,25 +43,25 @@ window.SCIENCAWY_I18N = {
     "Sciencawy prepares each course for you in one place: simple explanations, questions, review flashcards, and an assistant that answers from the course content itself and cites its source.",
   "شوف المقررات": "Browse courses",
   "قولنا محتاج مقرر إيه": "Tell us which course you need",
-  "المقرر التجريبي المجاني متاح الآن: البيولوجيا الجزيئية بـ18 درسًا و628 سؤالًا و72 بطاقة مراجعة.":
-    "The free trial course is available now: Molecular Biology with 18 lessons, 628 questions and 72 review flashcards.",
-  "أول مقرر قادم": "First course",
-  "المقرر الأول": "First course",
-  "تجريبي مجاني متاح الآن. ملخصات أصلية للمراجعة مبنية على مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
-    "A free trial, available now. Original review summaries based on the course material, with no promises of grades or specific exam questions.",
+  "البيولوجيا الجزيئية: 18 درسًا و628 سؤالًا و72 بطاقة مراجعة.":
+    "Molecular Biology: 18 lessons, 628 questions and 72 review flashcards.",
+  "بطاقة المقرر": "First course",
+  "مقرر متاح": "First course",
+  "ملخصات أصلية للمراجعة مبنية على مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
+    "Original review summaries based on the course material, with no promises of grades or specific exam questions.",
   "شرح منظم درسًا درسًا من مادة المقرر": "Organized lesson-by-lesson explanations from the course material",
   "أسئلة وبطاقات مراجعة مُراجعة قبل النشر": "Questions and review flashcards checked before publishing",
   "مساعد مذاكرة يجاوب من المقرر ويذكر المصدر": "A study assistant that answers from the course and cites its source",
   "هتلاقي إيه في ساينساوي؟": "What will you find on Sciencawy?",
-  "المميزات دي شغالة الآن في مقرر البيولوجيا الجزيئية التجريبي، وستتوسع مع إضافة مقررات جديدة.":
-    "These features are live now in the Molecular Biology trial course, and will expand as new courses are added.",
+  "المميزات دي شغالة الآن في مقرر البيولوجيا الجزيئية، وستتوسع مع إضافة مقررات جديدة.":
+    "These features are live now in the Molecular Biology course, and will expand as new courses are added.",
   "شرح مبسط منظم": "Simple, organized explanations",
   "الدروس متقسمة ومشروحة بالعربي البسيط مع المصطلح الإنجليزي، من مادة المقرر نفسه بعد مراجعتها.":
     "Lessons are divided and explained simply, with the English scientific terms, from the course material itself after review.",
-  "متاحة في المقرر التجريبي": "Available in the trial course",
+  "متاحة في المقرر": "Available in the course",
   "بنك أسئلة": "Question bank",
-  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات فعلية وأسئلة على فكر الدكتور.":
-    "628 questions with instant correction and explanations, including real exam questions and questions in the lecturer's style.",
+  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "628 questions with instant correction and explanations, including past exam questions and extra practice questions.",
   "بطاقات مراجعة": "Review flashcards",
   "بطاقات قصيرة للمصطلحات والنقاط المهمة، علشان تراجع بسرعة قبل الامتحان.":
     "Short cards for key terms and points, so you can review quickly before the exam.",
@@ -90,14 +90,14 @@ window.SCIENCAWY_I18N = {
   "بطاقات سريعة وتقدم محفوظ يساعدوك تركز على اللي لسه ناقصك.":
     "Quick flashcards and saved progress help you focus on what you still miss.",
   "رأيك هيحدد المقرر الجاي": "Your feedback decides the next course",
-  "قولنا أنهي مقرر محتاجه، وإنت في فرقة وقسم إيه، وهل مستعد تدفع مقابل مقررات بعد التجربة المجانية. النموذج ده محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك. مفيش حاجة بتتبعت لخادم من الصفحة دي.":
-    "Tell us which course you need, your year and department, and whether you would pay for courses after the free trial. This form is local: it prepares a summary of your feedback and copies it, and you send it yourself. Nothing is sent to a server from this page.",
+  "قولنا أنهي مقرر محتاجه، وإنت في فرقة وقسم إيه، وهل مستعد تدفع مقابل مقررات بعد تجربة المحتوى. النموذج ده محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك. مفيش حاجة بتتبعت لخادم من الصفحة دي.":
+    "Tell us which course you need, your year and department, and whether you would pay for courses after trying the content. This form is local: it prepares a summary of your feedback and copies it, and you send it yourself. Nothing is sent to a server from this page.",
   "المقرر اللي محتاجه": "The course you need",
   "اكتب اسم المقرر": "Type the course name",
   "الفرقة / القسم": "Year / Department",
   "مثال: الفرقة التالتة - حيوان وكيمياء": "Example: Third year - Zoology and Chemistry",
-  "لو التجربة المجانية عجبتك، تدفع مقابل مقررات تانية؟":
-    "If you like the free trial, would you pay for other courses?",
+  "لو المحتوى عجبك، تدفع مقابل مقررات تانية؟":
+    "If you like the content, would you pay for other courses?",
   "اختر إجابة": "Choose an answer",
   "أيوه، لو السعر مناسب": "Yes, if the price is right",
   "ممكن، حسب المقرر والسعر": "Maybe, depending on the course and price",
@@ -115,17 +115,17 @@ window.SCIENCAWY_I18N = {
   // الرئيسية — التصميم المحدث
   "شرح مبسط وأسئلة وبطاقات ومساعد يجاوب من مقررك نفسه بالمصدر — كل ده في مكان واحد، من غير ما تتوه بين ملفات متناثرة.":
     "Simple explanations, questions, flashcards and an assistant that answers from your own course with sources — all in one place, without getting lost among scattered files.",
-  "ابدأ المقرر المجاني": "Start the free course",
+  "ابدأ المقرر": "Start the course",
   "جرّب المساعد": "Try the assistant",
-  "أرقام المقرر التجريبي": "Trial course numbers",
+  "أرقام المقرر": "Course numbers",
   "درسًا منظمًا": "organized lessons",
   "سؤالًا بشرح": "questions with explanations",
   "بطاقة مراجعة": "review flashcards",
-  "متاح الآن مجانًا": "Available now, free",
+  "مقرر متاح": "Available course",
   "ملخصات أصلية للمراجعة من مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
     "Original review summaries from the course material, with no promises of grades or specific exam questions.",
   "شرح درسًا درسًا بالعربي والإنجليزي": "Lesson-by-lesson explanations in Arabic and English",
-  "أسئلة امتحانات فعلية وعلى فكر الدكتور": "Real exam questions and questions in the lecturer's style",
+  "أسئلة امتحانات سابقة وأسئلة تدريبية إضافية": "Past exam questions and extra practice questions",
   "مساعد يجاوب من المقرر ويذكر المصدر": "An assistant that answers from the course and cites its source",
   "كل اللي تحتاجه في مكان واحد": "Everything you need in one place",
   "أربع أدوات شغالة الآن في مقرر البيولوجيا الجزيئية، وهتتوسع مع كل مقرر جديد.":
@@ -134,8 +134,8 @@ window.SCIENCAWY_I18N = {
     "Short lessons in simple Arabic with English terms, comparison tables and audio.",
   "افتح الدروس ←": "Open the lessons →",
   "اتدرب الآن ←": "Practice now →",
-  "628 سؤالًا بتصحيح وشرح فوري، منها امتحانات فعلية وأسئلة على فكر الدكتور.":
-    "628 questions with instant correction and explanations, including real exams and questions in the lecturer's style.",
+  "628 سؤالًا بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "628 questions with instant correction and explanations, including past exams and extra practice questions.",
   "72 بطاقة قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
     "72 short cards for key terms and points, for a quick pre-exam review.",
   "راجع بسرعة ←": "Review fast →",
@@ -153,9 +153,9 @@ window.SCIENCAWY_I18N = {
   "ثبّت المصطلحات والنقاط المهمة ببطاقات سريعة، وتقدمك محفوظ ترجع له.":
     "Lock in terms and key points with quick cards; your progress is saved to return to.",
   "أسئلة بتتكرر": "Frequently asked questions",
-  "المقرر التجريبي مجاني فعلًا؟": "Is the trial course really free?",
-  "أيوه، البيولوجيا الجزيئية متاحة مجانًا للتجربة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "Yes, Molecular Biology is free to try with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
+  "المقرر متاح إزاي؟": "How is the course available?",
+  "البيولوجيا الجزيئية متاحة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "Molecular Biology is available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
   "المحتوى جاي منين؟": "Where does the content come from?",
   "ملخصات أصلية بصياغتنا مبنية على مادة المقرر، وكل درس مذكور مصدره. مش بننشر كتب أو مذكرات غيرنا من غير إذن.":
     "Original summaries in our own wording, based on the course material, with a source cited for every lesson. We do not publish others' books or notes without permission.",
@@ -170,24 +170,24 @@ window.SCIENCAWY_I18N = {
 
   // المقررات
   "المقررات | ساينساوي": "Courses | Sciencawy",
-  "مقرر البيولوجيا الجزيئية التجريبي المجاني متاح الآن في ساينساوي.":
-    "The free Molecular Biology trial course is available now on Sciencawy.",
+  "مقرر البيولوجيا الجزيئية في ساينساوي: دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "The Molecular Biology course on Sciencawy: lessons, questions, flashcards and a study assistant.",
   "المقررات المتاحة": "Available courses",
-  "أول مقرر متاح الآن مجانًا للتجربة. المحتوى ملخصات أصلية للمراجعة مبنية على مادة المقرر، وكل درس مذكور مصدره.":
-    "The first course is available now as a free trial. The content is original review summaries based on the course material, and every lesson cites its source.",
-  "ابدأ بالمقرر التجريبي المجاني": "Start with the free trial course",
+  "محتوى منظم للمراجعة: ملخصات أصلية مبنية على مادة المقرر، وكل درس مذكور مصدره.":
+    "Organized review content: original summaries based on the course material, with a source cited for every lesson.",
+  "ابدأ بالمقرر": "Start with the course",
   "البيولوجيا الجزيئية جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو عايز مقررًا تانيًا يبقى من الأوائل، قولنا في نموذج الرأي.":
     "Molecular Biology is ready now with lessons, questions, flashcards and the assistant. If you want another course to come next, tell us in the feedback form.",
   "اطلب مقررك": "Request your course",
-  "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع قسم عملي وأسئلة امتحانات فعلية وعلى فكر الدكتور.":
-    "18 lessons, 628 questions and 72 review flashcards, with a practical section, real exam questions and questions in the lecturer's style.",
+  "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع قسم عملي وأسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "18 lessons, 628 questions and 72 review flashcards, with a practical section, past exam questions and extra practice questions.",
   "18 درسًا": "18 lessons",
   "628 سؤالًا": "628 questions",
 
   // صفحة المقرر
   "المقرر | ساينساوي": "Course | Sciencawy",
-  "مقرر البيولوجيا الجزيئية التجريبي المجاني في ساينساوي: دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "The free Molecular Biology trial course on Sciencawy: lessons, questions, flashcards and a study assistant.",
+  "مقرر البيولوجيا الجزيئية في ساينساوي: دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "The Molecular Biology course on Sciencawy: lessons, questions, flashcards and a study assistant.",
   "صفحة مقرر": "Course page",
   "ملخصات أصلية مبسطة للمراجعة مبنية على مادة المقرر. ابحث في الدروس أو افتح درسًا واسمعه صوتيًا.":
     "Original, simplified review summaries based on the course material. Search the lessons, or open a lesson and listen to it.",
@@ -198,8 +198,8 @@ window.SCIENCAWY_I18N = {
   "مثال: PCR أو التضفير أو أوكازاكي": "Example: PCR, splicing, or Okazaki",
   "اسأل من داخل المقرر، مع ذكر مصدر كل إجابة.": "Ask from within the course, with a source for every answer.",
   "افتح المساعد": "Open the assistant",
-  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات فعلية وعلى فكر الدكتور.":
-    "628 questions with instant correction and explanations, including real exam questions and questions in the lecturer's style.",
+  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "628 questions with instant correction and explanations, including past exam questions and extra practice questions.",
   "افتح بنك الأسئلة": "Open the question bank",
   "بطاقات سريعة للمصطلحات والنقاط المهمة.": "Quick cards for key terms and points.",
   "افتح البطاقات": "Open the flashcards",
@@ -209,8 +209,8 @@ window.SCIENCAWY_I18N = {
   "بنك أسئلة ساينساوي: تدريب بتصحيح وشرح فوري من محتوى المقرر.":
     "Sciencawy question bank: practice with instant correction and explanations from the course content.",
   "اتدرب واعرف غلطك فين": "Practice and see where you went wrong",
-  "628 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات فعلية وأسئلة على فكر الدكتور.":
-    "628 Molecular Biology questions with instant correction and explanations, filterable by lesson, format, source and difficulty, including real exam questions and questions in the lecturer's style.",
+  "628 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "628 Molecular Biology questions with instant correction and explanations, filterable by lesson, format, source and difficulty, including past exam questions and extra practice questions.",
   "بنحمّل الأسئلة…": "Loading questions…",
   "لو الأسئلة ما ظهرتش، حدّث الصفحة.": "If the questions do not appear, refresh the page.",
   "نوع الأسئلة": "Question type",
@@ -357,7 +357,7 @@ window.SCIENCAWY_I18N = {
   "ممنوع مشاركة حسابك أو محاولة الوصول لمقررات مش مشترك فيها.":
     "Sharing your account or trying to access courses you are not enrolled in is prohibited.",
   "المقررات المجانية والمدفوعة": "Free and paid courses",
-  "أول مقرر تجريبي مجاني. أي مقرر مدفوع بعد كده هيتعلن سعره ومدته وسياسة الاسترداد قبل الدفع، ومش هيتخصم منك حاجة من غير ما تعرف وتوافق.":
+  "أي مقرر مدفوع بعد كده هيتعلن سعره ومدته وسياسة الاسترداد قبل الدفع، ومش هيتخصم منك حاجة من غير ما تعرف وتوافق.":
     "The first trial course is free. Any paid course after that will have its price, duration and refund policy announced before payment, and nothing will be charged without your knowledge and agreement.",
   "حقوق المحتوى": "Content rights",
   "الشرح والأسئلة والبطاقات الأصلية في ساينساوي ملك للموقع. مواد المقررات الأصلية تفضل ملك أصحابها، ومش بنستخدمها إلا بإذن أو في حدود المسموح.":

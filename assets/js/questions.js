@@ -49,11 +49,11 @@
   }
   function sourceLabel(source) {
     var labels = {
-      "exam": S.t("من امتحانات فعلية", "From real exams"),
-      "real-exam": S.t("من امتحانات فعلية", "From real exams"),
-      "past-exam": S.t("من امتحانات فعلية", "From real exams"),
-      "doctor-style": S.t("على فكر الدكتور", "In the lecturer's style"),
-      "doctor": S.t("على فكر الدكتور", "In the lecturer's style"),
+      "exam": S.t("من امتحانات فعلية", "From past exams"),
+      "real-exam": S.t("من امتحانات فعلية", "From past exams"),
+      "past-exam": S.t("من امتحانات فعلية", "From past exams"),
+      "doctor-style": S.t("أسئلة تدريبية إضافية", "Extra practice questions"),
+      "doctor": S.t("أسئلة تدريبية إضافية", "Extra practice questions"),
       "course": S.t("من المقرر", "From the course"),
       "practice": S.t("تدريبي", "Practice")
     };
@@ -73,7 +73,7 @@
   }
   function tagLabel(q) {
     if (q.tag === "exam") return S.t("امتحان فعلي", "Real exam");
-    if (q.tag === "exam-style") return S.t("على فكر الدكتور", "Lecturer's style");
+    if (q.tag === "exam-style") return S.t("أسئلة تدريبية إضافية", "Extra practice");
     if (q.tag === "pcr") return "PCR";
     return q.topic || S.t("المقرر", "Course");
   }
@@ -140,7 +140,7 @@
         body += '<p class="form-status">' +
           (a.choice === correct ? S.t("صح. ", "Correct. ") : S.t("مش صح. ", "Not correct. ")) +
           S.escapeHtml(q.explanation || "") +
-          (q.doctorPattern ? "<br>" + S.t("نمط الدكتور: ", "Lecturer's pattern: ") + S.escapeHtml(q.doctorPattern) : "") + "</p>";
+          (q.doctorPattern ? "<br>" + S.t("فكرة السؤال: ", "Question focus: ") + S.escapeHtml(q.doctorPattern) : "") + "</p>";
       }
     } else {
       body += '<div class="field"><label>' + S.t("حاول تجاوب الأول (اختياري)", "Try answering first (optional)") +
@@ -155,7 +155,7 @@
           S.escapeHtml(modelAnswer(q)) +
           (q.explanation && q.explanation !== modelAnswer(q)
             ? "<br>" + S.escapeHtml(q.explanation) : "") +
-          (q.doctorPattern ? "<br>" + S.t("نمط الدكتور: ", "Lecturer's pattern: ") + S.escapeHtml(q.doctorPattern) : "") + "</div>";
+          (q.doctorPattern ? "<br>" + S.t("فكرة السؤال: ", "Question focus: ") + S.escapeHtml(q.doctorPattern) : "") + "</div>";
         if (typeof a.known === "boolean") {
           body += '<p class="form-status">' + (a.known
             ? S.t("تمام، علّمتها إنك عرفتها.", "Marked as known.")
@@ -254,7 +254,7 @@
     fillSelect(filter, S.t("كل الأسئلة", "All questions") + " (" + allRows.length + ")",
       Object.keys(tagCounts).map(function (tag) {
         var label = tag === "exam" ? S.t("امتحانات فعلية", "Real exams")
-          : tag === "exam-style" ? S.t("على فكر الدكتور", "Lecturer's style")
+          : tag === "exam-style" ? S.t("أسئلة تدريبية إضافية", "Extra practice")
           : tag === "pcr" ? "PCR" : S.t("باقي المقرر", "Rest of the course");
         return { value: tag, label: label + " (" + tagCounts[tag] + ")" };
       }));

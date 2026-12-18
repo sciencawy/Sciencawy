@@ -4,7 +4,7 @@
       "slug": "molecular-biology",
       "title": "البيولوجيا الجزيئية",
       "status": "متاح الآن",
-      "access": "تجريبي مجاني",
+      "access": "متاح للطلاب",
       "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
       "lessons": 18,
       "questions": 628,
@@ -12,7 +12,7 @@
       "data": "data/molecular-biology.json",
       "title_en": "Molecular Biology",
       "status_en": "Available now",
-      "access_en": "Free trial",
+      "access_en": "Open to students",
       "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
       "data_en": "data/molecular-biology.en.json"
     }

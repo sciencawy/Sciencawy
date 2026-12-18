@@ -237,7 +237,7 @@
         t("رأيي في موقع ساينساوي", "My feedback on Sciencawy"),
         t("المقرر اللي محتاجه: ", "Course I need: ") + (String(data.get("course") || "").trim() || missing),
         t("الفرقة / القسم: ", "Year / Department: ") + (String(data.get("cohort") || "").trim() || missing),
-        t("الاستعداد للدفع لمقررات بعد التجربة المجانية: ", "Willing to pay for courses after the free trial: ") +
+        t("الاستعداد للدفع لمقررات بعد تجربة المحتوى: ", "Willing to pay for courses after trying the content: ") +
           (String(data.get("payment") || "").trim() || missing),
         t("أهم ميزة محتاجها: ", "Feature I need most: ") + (String(data.get("feature") || "").trim() || missing)
       ];
