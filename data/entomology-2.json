@@ -29,6 +29,10 @@
     [
      "أجهزة مميزة",
      "الهيكل الخارجي الكيتيني يحتاج انسلاخًا للنمو، والدورة الدموية مفتوحة والدم (Hemolymph) يغمر الأعضاء، والتنفس بالقصبات الهوائية يوصل الأكسجين مباشرة للخلايا، والإخراج بأنابيب مالبيجي، والحبل العصبي بطني بينما المخ أمامي ظهري."
+    ],
+    [
+     "الحشرات ونقل الأمراض",
+     "النقل الميكانيكي نقل سلبي للمسبب على جسم الحشرة أو أجزاء فمها دون تطور داخله، كالذبابة المنزلية. النقل البيولوجي يتطور فيه المسبب أو يتكاثر داخل الناقل، كالملاريا في الأنوفيليس والدنج في Aedes. العائل الخازن يحفظ المسبب في الطبيعة، والنهائي يكتمل فيه نضج الطفيل."
     ]
    ],
    "key": [
@@ -869,6 +873,10 @@
     [
      "أنواع للإمساك",
      "Raptorial أمامية للإمساك بالفريسة كما في فرس النبي. الرسم في المادة يلخص أيضًا أرجل جري وقفز وحفر وإمساك وصيد ومشي وحفر ورجل ذكر معدلة للإمساك بالأنثى أثناء التزاوج."
+    ],
+    [
+     "أرجل نحل العسل وحبوب اللقاح",
+     "الأرجل الخلفية للنحلة متخصصة لجمع حبوب اللقاح: ضاغطة اللقاح pollen press عند مفصل الساق والـbasitarsus، وسلة اللقاح corbicula على السطح الخارجي للساق tibia تحمل كتلة اللقاح."
     ]
    ],
    "key": [
@@ -1394,6 +1402,10 @@
     [
      "الجيوب والهيموليمف",
      "حجابان ظهري وبطني يقسمان التجويف لجيوب Pericardial وPerivisceral وPerineural. الهيموليمف 90% بلازما غنية بالأحماض الأمينية والسكريات مثل Trehalose، و10% خلايا Hemocytes للتجلط والبلعمة والتغليف. لا هيموجلوبين غالبًا؛ الأكسجين بالقصبات لا بالدم."
+    ],
+    [
+     "خلايا الدم haemocytes",
+     "خلايا الدم تشمل prohaemocytes الجذعية، وplasmatocytes وgranulocytes للبلعمة وتغليف الأجسام الغريبة، وspherulocytes للنقل والإفراز، وoenocytoids للإنزيمات والتخثر، وadipohaemocytes للدهون."
     ]
    ],
    "key": [
@@ -8256,6 +8268,1918 @@
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
+  },
+  {
+   "id": "ent-exam1",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "اكتب بالتفصيل عن النقل البيولوجي والميكانيكي للأمراض بواسطة الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الميكانيكي: نقل سلبي للمسبب على الجسم أو أجزاء الفم أو بالقيء والبراز دون تطور أو تكاثر داخل الحشرة، مثل الذبابة المنزلية ونقل بكتيريا التيفوئيد والدوسنتاريا. البيولوجي: يتطور المسبب و/أو يتكاثر داخل الناقل ويلزم فترة حضانة خارجية قبل العدوى، مثل بلازموديوم الملاريا في أنثى الأنوفيليس وفيروس الدنج في Aedes؛ ويكون حقنيًا باللعاب أثناء العض أو تلويثيًا بالبراز أو سحق الناقل.",
+   "explanation": "الميكانيكي: نقل سلبي للمسبب على الجسم أو أجزاء الفم أو بالقيء والبراز دون تطور أو تكاثر داخل الحشرة، مثل الذبابة المنزلية ونقل بكتيريا التيفوئيد والدوسنتاريا. البيولوجي: يتطور المسبب و/أو يتكاثر داخل الناقل ويلزم فترة حضانة خارجية قبل العدوى، مثل بلازموديوم الملاريا في أنثى الأنوفيليس وفيروس الدنج في Aedes؛ ويكون حقنيًا باللعاب أثناء العض أو تلويثيًا بالبراز أو سحق الناقل.",
+   "difficulty": "hard",
+   "source": "امتحان 2024 ص11؛ وتكرر 2026 ص5"
+  },
+  {
+   "id": "ent-exam2",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "اكتب خطوات عملية الانسلاخ في الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "انفصال البشرة عن الكيوتيكل القديم (apolysis) ← إفراز سائل الانسلاخ وهضم الطبقة الداخلية القديمة ← تكوين كيوتيكل جديد ← انشقاق القديم وخلعه (ecdysis) ← تمدد الجسم وتصلب الكيوتيكل الجديد ودباغته؛ بتنظيم هرمون الانسلاخ ecdysone وهرمون الحداثة juvenile hormone.",
+   "explanation": "انفصال البشرة عن الكيوتيكل القديم (apolysis) ← إفراز سائل الانسلاخ وهضم الطبقة الداخلية القديمة ← تكوين كيوتيكل جديد ← انشقاق القديم وخلعه (ecdysis) ← تمدد الجسم وتصلب الكيوتيكل الجديد ودباغته؛ بتنظيم هرمون الانسلاخ ecdysone وهرمون الحداثة juvenile hormone.",
+   "difficulty": "hard",
+   "source": "امتحان 2024 ص11؛ وتكرر 2026 ص5 و2023 و2025 ص1"
+  },
+  {
+   "id": "ent-exam3",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "اكتب عن أنواع النواقل والعوائل.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "النواقل ميكانيكية وبيولوجية، وقد تكون أساسية أو ثانوية. العوائل: نهائي definitive يكتمل فيه الطور الجنسي أو النضج، ووسيط intermediate، وخازن reservoir يحفظ المسبب في الطبيعة، وطريق مسدود dead-end لا ينقل العدوى لغيره.",
+   "explanation": "النواقل ميكانيكية وبيولوجية، وقد تكون أساسية أو ثانوية. العوائل: نهائي definitive يكتمل فيه الطور الجنسي أو النضج، ووسيط intermediate، وخازن reservoir يحفظ المسبب في الطبيعة، وطريق مسدود dead-end لا ينقل العدوى لغيره.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam4",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "ناقش الحرب البيولوجية باستخدام الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "استخدام الحشرات عمدًا كنواقل لأمراض الإنسان أو الحيوان أو كآفات لتدمير المحاصيل في الحروب؛ خطورتها في الانتشار وصعوبة التحكم، وهي محظورة دوليًا باتفاقية الأسلحة البيولوجية، وتختلف عن المكافحة البيولوجية النافعة للآفات.",
+   "explanation": "استخدام الحشرات عمدًا كنواقل لأمراض الإنسان أو الحيوان أو كآفات لتدمير المحاصيل في الحروب؛ خطورتها في الانتشار وصعوبة التحكم، وهي محظورة دوليًا باتفاقية الأسلحة البيولوجية، وتختلف عن المكافحة البيولوجية النافعة للآفات.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam5",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "اكتب عن أنواع رأس الحشرة.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "حسب اتجاه أجزاء الفم: hypognathous لأسفل كما في الجندب، وprognathous للأمام كما في كثير من الخنافس وجنود النمل الأبيض، وopisthognathous للخلف أو لأسفل مائلًا كما في الصرصور وحشرات نصفية الأجنحة.",
+   "explanation": "حسب اتجاه أجزاء الفم: hypognathous لأسفل كما في الجندب، وprognathous للأمام كما في كثير من الخنافس وجنود النمل الأبيض، وopisthognathous للخلف أو لأسفل مائلًا كما في الصرصور وحشرات نصفية الأجنحة.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11؛ وتكرر 2026 ص5"
+  },
+  {
+   "id": "ent-exam6",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "اكتب وظائف جدار جسم الحشرة (الجلد/الإنتيجمنت).",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "حماية ميكانيكية وكيميائية ومن الميكروبات، منع فقد الماء، دعم الجسم ونقطة اتصال للعضلات، حمل أعضاء الحس واللون والتمويه، والمساعدة في الإخراج والتخزين وإفراز مواد دفاعية أو فيرومونات.",
+   "explanation": "حماية ميكانيكية وكيميائية ومن الميكروبات، منع فقد الماء، دعم الجسم ونقطة اتصال للعضلات، حمل أعضاء الحس واللون والتمويه، والمساعدة في الإخراج والتخزين وإفراز مواد دفاعية أو فيرومونات.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam7",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "ارسم واشرح وظيفة الجهاز الإخراجي في الحشرات.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "أنابيب مالبيجي Malpighian tubules ترشح الفضلات من الهيموليمف وتفرزها في القناة الهضمية عند اتصال المعي الأوسط بالخلفي، والمستقيم يعيد امتصاص الماء والأملاح؛ الناتج الأساسي حمض اليوريك قليل الذوبان توفيرًا للماء، ويشارك الجسم الدهني وخلايا nephrocytes في التخزين وإزالة السموم.",
+   "explanation": "أنابيب مالبيجي Malpighian tubules ترشح الفضلات من الهيموليمف وتفرزها في القناة الهضمية عند اتصال المعي الأوسط بالخلفي، والمستقيم يعيد امتصاص الماء والأملاح؛ الناتج الأساسي حمض اليوريك قليل الذوبان توفيرًا للماء، ويشارك الجسم الدهني وخلايا nephrocytes في التخزين وإزالة السموم.",
+   "difficulty": "hard",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam8",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "ارسم واشرح وظيفة الجهاز التنفسي في الحشرات.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "ثغور تنفسية spiracles تفتح على قصيبات هوائية tracheae متفرعة إلى tracheoles تصل الأكسجين مباشرة للأنسجة بالانتشار وبحركات التهوية البطنية، وتساعد الأكياس الهوائية air sacs في الحشرات النشيطة؛ الدم لا ينقل الأكسجين أساسًا.",
+   "explanation": "ثغور تنفسية spiracles تفتح على قصيبات هوائية tracheae متفرعة إلى tracheoles تصل الأكسجين مباشرة للأنسجة بالانتشار وبحركات التهوية البطنية، وتساعد الأكياس الهوائية air sacs في الحشرات النشيطة؛ الدم لا ينقل الأكسجين أساسًا.",
+   "difficulty": "hard",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam9",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "اشرح تحور الأرجل الأمامية لفرس النبي لاصطياد الفريسة.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "أرجل قابضة raptorial: ورك coxa طويل، فخذ femur سميك مسلح بأشواك وبه مجرى، وساق tibia تنطوي عليه كالمطواة فتُحبس الفريسة بين الأشواك.",
+   "explanation": "أرجل قابضة raptorial: ورك coxa طويل، فخذ femur سميك مسلح بأشواك وبه مجرى، وساق tibia تنطوي عليه كالمطواة فتُحبس الفريسة بين الأشواك.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11؛ وبصياغة أعم 2026 ص5"
+  },
+  {
+   "id": "ent-exam10",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "تُستخدم قرون استشعار الحشرات في إدراك الصوت بواسطة ذكور البعوض.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "قرنا الاستشعار الريشيان وعضو جونستون في الـpedicel يلتقطان طنين الأنثى.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam11",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "الغدد الجلدية مسؤولة عن معالجة الدهون وإزالة السموم.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "معالجة الدهون وإزالة السموم وظيفة الجسم الدهني؛ الغدد الجلدية تفرز مكونات سطحية كالطبقة الأسمنتية.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam12",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "يتميز التحول الناقص بثلاثة أطوار: بيضة وحورية وبالغ.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "بيضة ثم حورية ثم بالغ، بلا عذراء.",
+   "difficulty": "easy",
+   "source": "امتحان 2024 ص11؛ وتكرر 2023 ص2"
+  },
+  {
+   "id": "ent-exam13",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "تسمى الصفائح الظهرية لعقل جسم الحشرات terga.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "المفرد tergum، والبطنية sterna.",
+   "difficulty": "easy",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam14",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "خلية trichogen تكوّن التجويف حول قاعدة الشعرة.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "الـtormogen تكوّن التجويف، والـtrichogen تكوّن الشعرة نفسها.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam15",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "تحورات الأرجل الخلفية لنحل العسل لحمل حبوب اللقاح توجد عند مفصل الساق والـbasitarsus.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "عند المفصل توجد ضاغطة حبوب اللقاح pollen press، أما سلة حبوب اللقاح فعلى السطح الخارجي للساق.",
+   "difficulty": "hard",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam16",
+   "lessonId": "mouthparts-1",
+   "topic": "أجزاء الفم: القارضة والماصة والإسفنجية",
+   "question": "تمتص الذبابة المنزلية الغذاء بخرطوم طويل من أجزاء الفم.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "أجزاء فمها ماصة إسفنجية لعقية قصيرة بشفتين labella، لا خرطوم طويل ثاقب.",
+   "difficulty": "easy",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam17",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "كل مفصليات الأرجل لها ثلاثة أزواج من الأرجل.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "ثلاثة أزواج للحشرات فقط؛ العناكب أربعة أزواج والقشريات أكثر.",
+   "difficulty": "easy",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam18",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "للحشرات زوجا أجنحة ما عدا أعضاء رتبة Diptera.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "بصياغتها المطلقة خطأ: توجد حشرات عديمة الأجنحة أو مختزلة الأجنحة خارج Diptera أيضًا، وثنائية الأجنحة لها زوج أمامي ودبوسا توازن.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam19",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "الألوان الكيميائية في الحشرات تنتجها تراكيب دقيقة على الجلد.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "الألوان الكيميائية من صبغات؛ التراكيب الدقيقة تنتج الألوان التركيبية.",
+   "difficulty": "medium",
+   "source": "امتحان 2024 ص11"
+  },
+  {
+   "id": "ent-exam20",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "أكمل: مخ الحشرات يقع في الجهة ____ من جسم الحشرة.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الظهرية (dorsal)، فوق المريء في الرأس.",
+   "explanation": "الظهرية (dorsal)، فوق المريء في الرأس.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4"
+  },
+  {
+   "id": "ent-exam21",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أكمل: حمى الدنج يسببها ____ وتنقلها ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "فيروس الدنج، وتنقلها أنثى بعوضة Aedes خاصة Aedes aegypti.",
+   "explanation": "فيروس الدنج، وتنقلها أنثى بعوضة Aedes خاصة Aedes aegypti.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4؛ وناقلها في 2023 ص2"
+  },
+  {
+   "id": "ent-exam22",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "أكمل: تتصل الأجنحة بعقلتي ____ و____ من الصدر.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الصدر الأوسط mesothorax والصدر الخلفي metathorax.",
+   "explanation": "الصدر الأوسط mesothorax والصدر الخلفي metathorax.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4"
+  },
+  {
+   "id": "ent-exam23",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أكمل: تنقسم طائفة الحشرات Insecta إلى تحت طائفتين هما ____ و____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Apterygota عديمة الأجنحة أصلًا وPterygota المجنحة أو المنحدرة من أسلاف مجنحة، بالتقسيم التقليدي.",
+   "explanation": "Apterygota عديمة الأجنحة أصلًا وPterygota المجنحة أو المنحدرة من أسلاف مجنحة، بالتقسيم التقليدي.",
+   "difficulty": "medium",
+   "source": "امتحان 2026 ص4"
+  },
+  {
+   "id": "ent-exam24",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أكمل: الأرجل الأمامية للحفّار mole cricket متحورة لـ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الحفر digging: ساق عريضة مفلطحة مسننة كالمجرفة.",
+   "explanation": "الحفر digging: ساق عريضة مفلطحة مسننة كالمجرفة.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4 وص5"
+  },
+  {
+   "id": "ent-exam25",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أكمل: تشترك الحشرات مع باقي مفصليات الأرجل في وجود ____ كيتيني.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "هيكل خارجي exoskeleton.",
+   "explanation": "هيكل خارجي exoskeleton.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4"
+  },
+  {
+   "id": "ent-exam26",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "أكمل: تسمى الصفائح البطنية للصدر ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "sterna، والمفرد sternum.",
+   "explanation": "sterna، والمفرد sternum.",
+   "difficulty": "easy",
+   "source": "امتحان 2026 ص4"
+  },
+  {
+   "id": "ent-exam27",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "ضع بيانات على رسم القناة الهضمية المرقم من 1 إلى 5 في امتحان 2026.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "بيانات مرجحة من شكل الرسم: 1 المريء، 2 القانصة/المعدة الأمامية، 3 المحصول، 4 المعي الأوسط، 5 قناة المحصول.",
+   "explanation": "بيانات مرجحة من شكل الرسم: 1 المريء، 2 القانصة/المعدة الأمامية، 3 المحصول، 4 المعي الأوسط، 5 قناة المحصول.",
+   "difficulty": "hard",
+   "source": "امتحان 2026 ص4",
+   "warning": "بيانات هذا الرسم غير مؤكدة من الصورة وحدها؛ راجعها مع رسم مادة المقرر."
+  },
+  {
+   "id": "ent-exam28",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "اكتب عن التحول في الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "عديم التحول ametabolous الصغار تشبه البالغ، وناقص hemimetabolous بيضة–حورية–بالغ، وكامل holometabolous بيضة–يرقة–عذراء–بالغ.",
+   "explanation": "عديم التحول ametabolous الصغار تشبه البالغ، وناقص hemimetabolous بيضة–حورية–بالغ، وكامل holometabolous بيضة–يرقة–عذراء–بالغ.",
+   "difficulty": "medium",
+   "source": "امتحان 2026 ص5"
+  },
+  {
+   "id": "ent-exam29",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "ناقش التحورات التركيبية في أرجل التشبث clinging legs.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "كما في القمل: رسغ قصير ينتهي بمخلب قوي يقابل نتوءًا إبهاميًا في الساق، فيعملان ككماشة تمسك شعرة العائل وتمنع الانزلاق.",
+   "explanation": "كما في القمل: رسغ قصير ينتهي بمخلب قوي يقابل نتوءًا إبهاميًا في الساق، فيعملان ككماشة تمسك شعرة العائل وتمنع الانزلاق.",
+   "difficulty": "medium",
+   "source": "امتحان 2026 ص5"
+  },
+  {
+   "id": "ent-exam30",
+   "lessonId": "circulatory",
+   "topic": "الجهاز الدوري والهيموليمف",
+   "question": "صف أنواع خلايا الدم haemocytes في الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "prohaemocytes خلايا جذعية، وplasmatocytes وgranulocytes للبلعمة وتغليف الأجسام الغريبة، وspherulocytes لنقل وإفراز مواد، وoenocytoids للإنزيمات والتخثر، وadipohaemocytes للدهون؛ والأسماء تختلف قليلًا بين المراجع.",
+   "explanation": "prohaemocytes خلايا جذعية، وplasmatocytes وgranulocytes للبلعمة وتغليف الأجسام الغريبة، وspherulocytes لنقل وإفراز مواد، وoenocytoids للإنزيمات والتخثر، وadipohaemocytes للدهون؛ والأسماء تختلف قليلًا بين المراجع.",
+   "difficulty": "hard",
+   "source": "امتحان فاينل 2026 ص2"
+  },
+  {
+   "id": "ent-exam31",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "ارسم عشرة أنواع من قرون استشعار الحشرات.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "أي عشرة من: خيطي filiform، شعري setaceous، سبحي moniliform، منشاري serrate، مشطي pectinate، هراوي clavate، رأسي capitate، صفائحي lamellate، ريشي plumose، أريستي aristate، مرفقي geniculate، مروحي flabellate، مع مثال لكل نوع.",
+   "explanation": "أي عشرة من: خيطي filiform، شعري setaceous، سبحي moniliform، منشاري serrate، مشطي pectinate، هراوي clavate، رأسي capitate، صفائحي lamellate، ريشي plumose، أريستي aristate، مرفقي geniculate، مروحي flabellate، مع مثال لكل نوع.",
+   "difficulty": "hard",
+   "source": "امتحان فاينل 2026 ص2"
+  },
+  {
+   "id": "ent-exam32",
+   "lessonId": "mouthparts-1",
+   "topic": "أجزاء الفم: القارضة والماصة والإسفنجية",
+   "question": "قارن بين أجزاء الفم القارضة والماصة في الحشرات بالشرح والرسم.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "القارضة: شفة عليا وفكان علويان قويان للقطع وفكان سفليان وشفة سفلى ولسان. الماصة تحورات من نفس الأجزاء لامتصاص السوائل: خرطوم ملتف في الفراشات، أو إسفنجية لعقية في الذبابة، أو stylets ثاقبة في البعوض والبق.",
+   "explanation": "القارضة: شفة عليا وفكان علويان قويان للقطع وفكان سفليان وشفة سفلى ولسان. الماصة تحورات من نفس الأجزاء لامتصاص السوائل: خرطوم ملتف في الفراشات، أو إسفنجية لعقية في الذبابة، أو stylets ثاقبة في البعوض والبق.",
+   "difficulty": "hard",
+   "source": "امتحان فاينل 2026 ص2"
+  },
+  {
+   "id": "ent-exam33",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "ارسم الجناح النموذجي للحشرة مبينًا البيانات.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "يبين الرسم الحواف costal الأمامية والخارجية وanal، والعروق الطولية costa وsubcosta وradius وmedia وcubitus وanal، والعروق العرضية والخلايا ومناطق الجناح وقاعدته المفصلية.",
+   "explanation": "يبين الرسم الحواف costal الأمامية والخارجية وanal، والعروق الطولية costa وsubcosta وradius وmedia وcubitus وanal، والعروق العرضية والخلايا ومناطق الجناح وقاعدته المفصلية.",
+   "difficulty": "hard",
+   "source": "امتحان فاينل 2026 ص2"
+  },
+  {
+   "id": "ent-exam34",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "صف تركيب مخ الحشرات وأنواع النيورونات حسب الشكل والوظيفة.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "المخ فوق المريء: protocerebrum للعينين المركبتين والبسيطة، وdeutocerebrum لقرني الاستشعار، وtritocerebrum للشفة العليا والجهاز الودي. النيورونات شكلًا أحادية وثنائية ومتعددة الأقطاب، ووظيفة حسية وحركية وبينية.",
+   "explanation": "المخ فوق المريء: protocerebrum للعينين المركبتين والبسيطة، وdeutocerebrum لقرني الاستشعار، وtritocerebrum للشفة العليا والجهاز الودي. النيورونات شكلًا أحادية وثنائية ومتعددة الأقطاب، ووظيفة حسية وحركية وبينية.",
+   "difficulty": "hard",
+   "source": "امتحان فاينل 2026 ص2"
+  },
+  {
+   "id": "ent-exam35",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "ناقش بالتفصيل توصيل النبضات في الجهاز العصبي.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "جهد راحة داخل الخلية سالب، ثم إزالة استقطاب بدخول Na+ وتكون جهد فعل ينتقل على المحور، ثم إعادة استقطاب بخروج K+ وفترة امتناع؛ وعبر المشبك كيميائيًا بالناقل العصبي، أسيتيل كولين غالبًا في الحشرات.",
+   "explanation": "جهد راحة داخل الخلية سالب، ثم إزالة استقطاب بدخول Na+ وتكون جهد فعل ينتقل على المحور، ثم إعادة استقطاب بخروج K+ وفترة امتناع؛ وعبر المشبك كيميائيًا بالناقل العصبي، أسيتيل كولين غالبًا في الحشرات.",
+   "difficulty": "hard",
+   "source": "امتحان 2023 ص1؛ وبصياغة المشبك 2025 ص1"
+  },
+  {
+   "id": "ent-exam36",
+   "lessonId": "mouthparts-2",
+   "topic": "أجزاء الفم: الثاقبة الماصة والقارضة اللاعقة",
+   "question": "اكتب التحورات التركيبية لأجزاء الفم القارضة اللاعقة التي تجعلها متكيفة مع طريقة التغذية.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "في نحل العسل الفكوك العلوية قوية للمضغ وتشكيل الشمع وحبوب اللقاح، بينما استطالت galea وglossa وlabial palps مكونة خرطومًا وقناة غذاء للعق وامتصاص الرحيق.",
+   "explanation": "في نحل العسل الفكوك العلوية قوية للمضغ وتشكيل الشمع وحبوب اللقاح، بينما استطالت galea وglossa وlabial palps مكونة خرطومًا وقناة غذاء للعق وامتصاص الرحيق.",
+   "difficulty": "hard",
+   "source": "امتحان 2023 ص1"
+  },
+  {
+   "id": "ent-exam37",
+   "lessonId": "circulatory",
+   "topic": "الجهاز الدوري والهيموليمف",
+   "question": "اكتب آلية الانبساط والانقباض في الدورة الدموية.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "في القلب الأنبوبي الظهري: الانبساط ارتخاء عضلات القلب والعضلات الجناحية فتفتح ostia ويدخل الهيموليمف، والانقباض تنقبض العضلات فتغلق الفتحات ويدفع الهيموليمف موجيًا للأمام نحو الأورطى والرأس، وبينهما سكون diastasis.",
+   "explanation": "في القلب الأنبوبي الظهري: الانبساط ارتخاء عضلات القلب والعضلات الجناحية فتفتح ostia ويدخل الهيموليمف، والانقباض تنقبض العضلات فتغلق الفتحات ويدفع الهيموليمف موجيًا للأمام نحو الأورطى والرأس، وبينهما سكون diastasis.",
+   "difficulty": "hard",
+   "source": "امتحان 2023 ص1"
+  },
+  {
+   "id": "ent-exam38",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "أكمل: البيانات على العقد الكبيرة في الحبل العصبي البطني في رسم الجهاز العصبي هي ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "العقد الصدرية thoracic ganglia.",
+   "explanation": "العقد الصدرية thoracic ganglia.",
+   "difficulty": "medium",
+   "source": "امتحان 2023 ص1"
+  },
+  {
+   "id": "ent-exam39",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "أكمل: الخلية عند قاعدة الشعرة في قطاع جدار الجسم هي ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الخلية مولدة الشعرة trichogen cell.",
+   "explanation": "الخلية مولدة الشعرة trichogen cell.",
+   "difficulty": "medium",
+   "source": "امتحان 2023 ص1؛ وتكرر 2025 ص1"
+  },
+  {
+   "id": "ent-exam40",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "أكمل: الطبقة السميكة السفلى من الكيوتيكل هي ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الكيوتيكل الداخلي endocuticle.",
+   "explanation": "الكيوتيكل الداخلي endocuticle.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص1؛ وتكرر 2025 ص1"
+  },
+  {
+   "id": "ent-exam41",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "أكمل: عنوان قطاع جدار الجسم في الرسم هو ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "جدار الجسم integument.",
+   "explanation": "جدار الجسم integument.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص1؛ وتكرر 2025 ص1"
+  },
+  {
+   "id": "ent-exam42",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "أكمل: الجزء الملتف المتقارب من القناة الهضمية في حشرات Homoptera هو ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الغرفة المرشحة filter chamber.",
+   "explanation": "الغرفة المرشحة filter chamber.",
+   "difficulty": "medium",
+   "source": "امتحان 2023 ص1"
+  },
+  {
+   "id": "ent-exam43",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "أكمل: ____ تمتص الفضلات النيتروجينية من سائل الهيموليمف.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "أنابيب مالبيجي Malpighian tubules.",
+   "explanation": "أنابيب مالبيجي Malpighian tubules.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam44",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "أكمل: تتجمع أجسام الخلايا العصبية لتكوّن ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "عقدًا عصبية ganglia.",
+   "explanation": "عقدًا عصبية ganglia.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam45",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "أكمل: ____ لها زوج واحد فقط من الأجنحة.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "رتبة ذات الجناحين Diptera.",
+   "explanation": "رتبة ذات الجناحين Diptera.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam46",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "أكمل: ____ تقلل الكثافة النوعية للحشرات الطائرة.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الأكياس الهوائية air sacs.",
+   "explanation": "الأكياس الهوائية air sacs.",
+   "difficulty": "medium",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam47",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "بعوض الأنوفيليس هو ناقل مرض التيفوس.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "الأنوفيليس ينقل الملاريا؛ التيفوس ينقله قمل الجسم أساسًا.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam48",
+   "lessonId": "mouthparts-1",
+   "topic": "أجزاء الفم: القارضة والماصة والإسفنجية",
+   "question": "أجزاء الفم الماصة في الحشرات مزودة بفكوك علوية متطورة جيدًا.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "الفكوك العلوية مختزلة أو غائبة في النوع الماص بالمفهوم المقرر.",
+   "difficulty": "medium",
+   "source": "امتحان 2023 ص2؛ وتكرر 2025 ص2"
+  },
+  {
+   "id": "ent-exam49",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "الجزء الظهري من عقلة الحشرة هو sternum.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "الظهري tergum والبطني sternum.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam50",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "الرأس prognathous على محور الجسم الطولي.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "أجزاء الفم متجهة للأمام على محور الجسم.",
+   "difficulty": "easy",
+   "source": "امتحان 2023 ص2"
+  },
+  {
+   "id": "ent-exam51",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "اكتب عن أنواع التلوين في الحشرات.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "تلوين صبغي كيميائي كالميلانين والكاروتينويدات، وتلوين تركيبي فيزيائي بتداخل وانكسار وتشتت الضوء في الكيوتيكل والقشور، وتلوين مركب منهما؛ ويوظف في التخفي والتحذير والمحاكاة.",
+   "explanation": "تلوين صبغي كيميائي كالميلانين والكاروتينويدات، وتلوين تركيبي فيزيائي بتداخل وانكسار وتشتت الضوء في الكيوتيكل والقشور، وتلوين مركب منهما؛ ويوظف في التخفي والتحذير والمحاكاة.",
+   "difficulty": "medium",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam52",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "ضع بيانات رسم الجهاز القصبي: الوصلات العرضية والجذوع الطولية والفتحات التنفسية وعنوان الرسم.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الوصلات القصبية العرضية transverse commissures، والجذع الطولي الجانبي والداخلي longitudinal trunks، والفتحات التنفسية spiracles وفروعها، والعنوان الجهاز القصبي التنفسي.",
+   "explanation": "الوصلات القصبية العرضية transverse commissures، والجذع الطولي الجانبي والداخلي longitudinal trunks، والفتحات التنفسية spiracles وفروعها، والعنوان الجهاز القصبي التنفسي.",
+   "difficulty": "hard",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam53",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "أكمل: الطبقة الرقيقة العليا من الكيوتيكل هي ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الكيوتيكل الخارجي السطحي epicuticle.",
+   "explanation": "الكيوتيكل الخارجي السطحي epicuticle.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam54",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "أكمل: الطبقة العليا المتصلبة من procuticle هي ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الكيوتيكل الخارجي exocuticle.",
+   "explanation": "الكيوتيكل الخارجي exocuticle.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam55",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "أكمل: اقتران الأجنحة ____ يتصل بصف من الخطاطيف.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "النوع الخطافي hamulate، بخطاطيف hamuli على الجناح الخلفي تمسك حافة الأمامي.",
+   "explanation": "النوع الخطافي hamulate، بخطاطيف hamuli على الجناح الخلفي تمسك حافة الأمامي.",
+   "difficulty": "medium",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam56",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أكمل: العائل الخازن ينقل المسبب إلى العائل ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "القابل للإصابة susceptible، وتنقله الحشرة الناقلة إليه.",
+   "explanation": "القابل للإصابة susceptible، وتنقله الحشرة الناقلة إليه.",
+   "difficulty": "medium",
+   "source": "امتحان 2025 ص1"
+  },
+  {
+   "id": "ent-exam57",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "أكمل: يتحرك الماء من المعي الأوسط إلى الخلفي في Homoptera المغذية على عصارة النبات على تدرج ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "أسموزي osmotic عبر الغرفة المرشحة.",
+   "explanation": "أسموزي osmotic عبر الغرفة المرشحة.",
+   "difficulty": "medium",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam58",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أكمل: ____ مثال لمرض وبائي.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الطاعون plague، وأي مرض وبائي مقبول كالتيفوس أو الكوليرا.",
+   "explanation": "الطاعون plague، وأي مرض وبائي مقبول كالتيفوس أو الكوليرا.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam59",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أكمل: في نحل العسل الأرجل ____ متخصصة لجمع حبوب اللقاح.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "الخلفية hind، وبها سلة حبوب اللقاح corbicula.",
+   "explanation": "الخلفية hind، وبها سلة حبوب اللقاح corbicula.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam60",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "في النقل الميكانيكي يمر المسبب بدورة تطور داخل الناقل.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "لا يتطور داخل الناقل في النقل الميكانيكي؛ التطور في النقل البيولوجي.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam61",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "في نوع الرأس prognathous تتجه أجزاء الفم لأسفل.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 1,
+   "explanation": "تتجه للأمام؛ الاتجاه لأسفل hypognathous.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam62",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "تلعب الأجسام الدهنية في الحشرات دورًا في الإخراج والتخزين.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "صح",
+    "غلط"
+   ],
+   "correctIndex": 0,
+   "explanation": "تخزن الدهون والجليكوجين والبروتين وفضلات نيتروجينية كإخراج تخزيني.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam63",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "توجد قرون الاستشعار المرفقية geniculate في:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "النمل",
+    "الصراصير",
+    "العث",
+    "الذباب"
+   ],
+   "correctIndex": 0,
+   "explanation": "النمل.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam64",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "بعوض الأنوفيليس ناقل لمرض:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "التيفوس",
+    "الطاعون",
+    "الملاريا",
+    "الليشمانيا"
+   ],
+   "correctIndex": 2,
+   "explanation": "الملاريا. في ورقة الامتحان لم تكن الملاريا بين الاختيارات، فصححنا الاختيار هنا.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2",
+   "warning": "اختيارات ورقة الامتحان لم تتضمن الإجابة الصحيحة؛ صُححت هنا."
+  },
+  {
+   "id": "ent-exam65",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "دبابيس التوازن halteres أجنحة خلفية مختزلة توجد في:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "نصفية الأجنحة",
+    "ذات الجناحين Diptera",
+    "غمدية الأجنحة",
+    "النحل"
+   ],
+   "correctIndex": 1,
+   "explanation": "ذات الجناحين، وهي الجناحان الخلفيان المختزلان لا الأماميان كما وردت الصياغة.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam66",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "في النوع holopneustic من الجهاز التنفسي:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "كل الفتحات التنفسية عاملة",
+    "كل الفتحات مغلقة",
+    "آخر زوج فقط مفتوح",
+    "فتحات الصدر فقط مفتوحة"
+   ],
+   "correctIndex": 0,
+   "explanation": "كل الفتحات التنفسية مفتوحة وعاملة.",
+   "difficulty": "medium",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-exam67",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "الطور الغائب في الحشرات ذات التحول الناقص هو:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "البيضة",
+    "الحورية",
+    "العذراء",
+    "البالغ"
+   ],
+   "correctIndex": 2,
+   "explanation": "العذراء.",
+   "difficulty": "easy",
+   "source": "امتحان 2025 ص2"
+  },
+  {
+   "id": "ent-extra1",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "أي حشرة تنقل الملاريا؟",
+   "choices": [
+    "أنثى الأنوفيليس",
+    "الذبابة المنزلية",
+    "قمل الجسم",
+    "برغوث الفأر"
+   ],
+   "correctIndex": 0,
+   "explanation": "أنثى الأنوفيليس تنقل بلازموديوم الملاريا بيولوجيًا.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra2",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "النقل الميكانيكي يتميز بأن المسبب:",
+   "choices": [
+    "يتكاثر في الناقل",
+    "لا يتطور في الناقل",
+    "يحتاج عائلًا وسيطًا",
+    "يدخل باللعاب دائمًا"
+   ],
+   "correctIndex": 1,
+   "explanation": "نقل سلبي دون تطور أو تكاثر.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra3",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "ناقل حمى الدنج الأساسي هو:",
+   "choices": [
+    "ذبابة الرمل",
+    "Anopheles",
+    "Aedes",
+    "Culex فقط"
+   ],
+   "correctIndex": 2,
+   "explanation": "خاصة Aedes aegypti.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra4",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "العائل الخازن reservoir وظيفته:",
+   "choices": [
+    "منع العدوى",
+    "قتل الناقل",
+    "إنهاء دورة الطفيل",
+    "حفظ المسبب في الطبيعة"
+   ],
+   "correctIndex": 3,
+   "explanation": "مصدر مستمر للعدوى.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra5",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "التيفوس الوبائي ينقله أساسًا:",
+   "choices": [
+    "قمل الجسم",
+    "الأنوفيليس",
+    "Aedes",
+    "الذبابة المنزلية"
+   ],
+   "correctIndex": 0,
+   "explanation": "قمل الجسم الناقل الأساسي.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra6",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "الطاعون ينقله عادة:",
+   "choices": [
+    "الذباب",
+    "البراغيث",
+    "القمل",
+    "البعوض"
+   ],
+   "correctIndex": 1,
+   "explanation": "براغيث الفئران خاصة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra7",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "هرمون الانسلاخ هو:",
+   "choices": [
+    "الفيرومون",
+    "juvenile hormone",
+    "ecdysone",
+    "bursicon فقط"
+   ],
+   "correctIndex": 2,
+   "explanation": "الإكديسون يحفز الانسلاخ.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra8",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "انفصال البشرة عن الكيوتيكل القديم يسمى:",
+   "choices": [
+    "sclerotization",
+    "tanning",
+    "ecdysis",
+    "apolysis"
+   ],
+   "correctIndex": 3,
+   "explanation": "Apolysis بداية الانسلاخ.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra9",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "خلع الجلد القديم نفسه يسمى:",
+   "choices": [
+    "ecdysis",
+    "osmosis",
+    "diapause",
+    "apolysis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ecdysis هو الطرح الفعلي.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra10",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "الطبقة المسؤولة أساسًا عن منع فقد الماء:",
+   "choices": [
+    "endocuticle",
+    "epicuticle الشمعية",
+    "epidermis",
+    "basement membrane"
+   ],
+   "correctIndex": 1,
+   "explanation": "شمع epicuticle يقلل التبخر.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra11",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "خلية تكوين الشعرة هي:",
+   "choices": [
+    "nephrocyte",
+    "tormogen",
+    "trichogen",
+    "oenocyte"
+   ],
+   "correctIndex": 2,
+   "explanation": "Trichogen تكون الشعرة وtormogen التجويف.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra12",
+   "lessonId": "integument",
+   "topic": "الجلد والكيوتيكل والتلوين والزوائد الكيوتيكلية",
+   "question": "ألوان قشور الفراشات اللامعة غالبًا:",
+   "choices": [
+    "من الدم",
+    "من الغذاء مباشرة",
+    "صبغية فقط",
+    "تركيبية"
+   ],
+   "correctIndex": 3,
+   "explanation": "تداخل الضوء في تراكيب دقيقة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra13",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "رأس الجندب من نوع:",
+   "choices": [
+    "hypognathous",
+    "opisthognathous",
+    "لا رأس له",
+    "prognathous"
+   ],
+   "correctIndex": 0,
+   "explanation": "أجزاء الفم لأسفل.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra14",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "أجزاء الفم للأمام تعني رأسًا:",
+   "choices": [
+    "hypognathous",
+    "prognathous",
+    "opisthognathous",
+    "sessile"
+   ],
+   "correctIndex": 1,
+   "explanation": "Prognathous للأمام.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra15",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "الصفائح الظهرية تسمى:",
+   "choices": [
+    "coxae",
+    "sterna",
+    "terga",
+    "pleura"
+   ],
+   "correctIndex": 2,
+   "explanation": "Terga ظهرية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra16",
+   "lessonId": "body-regions",
+   "topic": "تقسيم الجسم ومناطق السطح والرأس",
+   "question": "الصفائح الجانبية للعقلة تسمى:",
+   "choices": [
+    "sutures",
+    "terga",
+    "sterna",
+    "pleura"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pleura جانبية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra17",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "قرون استشعار ذكر البعوض:",
+   "choices": [
+    "ريشية plumose",
+    "منشارية",
+    "صفائحية",
+    "هراوية"
+   ],
+   "correctIndex": 0,
+   "explanation": "ريشية لالتقاط صوت الأنثى.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra18",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "قرون استشعار النمل:",
+   "choices": [
+    "سبحية دائمًا",
+    "مرفقية geniculate",
+    "ريشية",
+    "أريستية"
+   ],
+   "correctIndex": 1,
+   "explanation": "مرفقية بانحناء واضح.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra19",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "عضو جونستون يوجد في:",
+   "choices": [
+    "العين",
+    "scape",
+    "pedicel",
+    "flagellum الأخير"
+   ],
+   "correctIndex": 2,
+   "explanation": "في pedicel ويدرك الاهتزاز والصوت.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra20",
+   "lessonId": "antennae",
+   "topic": "قرون الاستشعار وأشكالها",
+   "question": "قرون الاستشعار الصفائحية lamellate توجد في:",
+   "choices": [
+    "الذباب",
+    "النمل",
+    "الصراصير",
+    "الجعال Scarabaeidae"
+   ],
+   "correctIndex": 3,
+   "explanation": "صفائح قابلة للفتح كالمروحة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra21",
+   "lessonId": "mouthparts-1",
+   "topic": "أجزاء الفم: القارضة والماصة والإسفنجية",
+   "question": "أجزاء فم الفراشة البالغة:",
+   "choices": [
+    "ماصة بخرطوم ملتف",
+    "ثاقبة",
+    "إسفنجية",
+    "قارضة"
+   ],
+   "correctIndex": 0,
+   "explanation": "خرطوم من galea الفكين السفليين.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra22",
+   "lessonId": "mouthparts-1",
+   "topic": "أجزاء الفم: القارضة والماصة والإسفنجية",
+   "question": "أجزاء فم الذبابة المنزلية:",
+   "choices": [
+    "قارضة قوية",
+    "إسفنجية لعقية",
+    "ثاقبة ماصة",
+    "قارضة لاعقة"
+   ],
+   "correctIndex": 1,
+   "explanation": "Labella إسفنجية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra23",
+   "lessonId": "mouthparts-2",
+   "topic": "أجزاء الفم: الثاقبة الماصة والقارضة اللاعقة",
+   "question": "أجزاء فم نحل العسل:",
+   "choices": [
+    "ثاقبة",
+    "ماصة ملتف",
+    "قارضة لاعقة",
+    "إسفنجية فقط"
+   ],
+   "correctIndex": 2,
+   "explanation": "فكوك للمضغ ولسان للعق.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra24",
+   "lessonId": "mouthparts-2",
+   "topic": "أجزاء الفم: الثاقبة الماصة والقارضة اللاعقة",
+   "question": "الـstylets في البعوضة أصلها:",
+   "choices": [
+    "قرون الاستشعار",
+    "الأجنحة",
+    "الأرجل",
+    "أجزاء فم متحورة"
+   ],
+   "correctIndex": 3,
+   "explanation": "تحورات شفة عليا وفكوك ولسان.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra25",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "دبوس التوازن في Diptera هو:",
+   "choices": [
+    "جناح خلفي مختزل",
+    "رجل مختزلة",
+    "قرن استشعار",
+    "جناح أمامي"
+   ],
+   "correctIndex": 0,
+   "explanation": "للتوازن أثناء الطيران.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra26",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "الأجنحة تتصل بعقلتي الصدر:",
+   "choices": [
+    "الأولى والثانية",
+    "الثانية والثالثة",
+    "الأولى والثالثة",
+    "البطن"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mesothorax وmetathorax.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra27",
+   "lessonId": "thorax-wings",
+   "topic": "الصدر والأجنحة وتعديلاتها",
+   "question": "خطاطيف hamuli توجد في اقتران أجنحة:",
+   "choices": [
+    "الخنافس",
+    "الجراد",
+    "غشائية الأجنحة",
+    "الذباب"
+   ],
+   "correctIndex": 2,
+   "explanation": "على حافة الجناح الخلفي.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra28",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أرجل الحفار الأمامية من نوع:",
+   "choices": [
+    "تشبث",
+    "قفز",
+    "قابضة",
+    "حفارة fossorial"
+   ],
+   "correctIndex": 3,
+   "explanation": "عريضة مسننة كالمجرفة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra29",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أرجل فرس النبي الأمامية:",
+   "choices": [
+    "قابضة raptorial",
+    "سباحة",
+    "جمع لقاح",
+    "حفارة"
+   ],
+   "correctIndex": 0,
+   "explanation": "فخذ وساق بأشواك كالمطواة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra30",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أرجل القمل للتشبث تنتهي بـ:",
+   "choices": [
+    "سلة لقاح",
+    "مخلب ونتوء إبهامي",
+    "مجرفة",
+    "زعانف"
+   ],
+   "correctIndex": 1,
+   "explanation": "كماشة تمسك الشعر.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra31",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "سلة حبوب اللقاح في النحلة على:",
+   "choices": [
+    "الرسغ الأوسط",
+    "الصدر",
+    "الساق الخلفية tibia",
+    "الفخذ الأمامي"
+   ],
+   "correctIndex": 2,
+   "explanation": "Corbicula على السطح الخارجي للساق الخلفية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra32",
+   "lessonId": "legs",
+   "topic": "الأرجل وأنواعها ووظائفها",
+   "question": "أرجل الجندب الخلفية متحورة لـ:",
+   "choices": [
+    "التشبث",
+    "السباحة",
+    "الحفر",
+    "القفز"
+   ],
+   "correctIndex": 3,
+   "explanation": "فخذ ضخم بعضلات قوية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra33",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "التحول الكامل أطواره:",
+   "choices": [
+    "بيضة يرقة عذراء بالغ",
+    "يرقة بالغ فقط",
+    "بيضة بالغ",
+    "بيضة حورية بالغ"
+   ],
+   "correctIndex": 0,
+   "explanation": "أربعة أطوار.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra34",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "الطور الغائب في التحول الناقص:",
+   "choices": [
+    "البالغ",
+    "العذراء",
+    "الحورية",
+    "البيضة"
+   ],
+   "correctIndex": 1,
+   "explanation": "لا عذراء.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra35",
+   "lessonId": "metamorphosis",
+   "topic": "التحول وأنواعه",
+   "question": "حورية اليعسوب المائية مثال لتحول:",
+   "choices": [
+    "لا تحول",
+    "كامل",
+    "ناقص hemimetabolous",
+    "عديم"
+   ],
+   "correctIndex": 2,
+   "explanation": "حورية مائية ثم بالغ طائر.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra36",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "أنابيب مالبيجي تصب عند اتصال:",
+   "choices": [
+    "المستقيم والشرج",
+    "البلعوم والمعي",
+    "المريء والمحصول",
+    "المعي الأوسط والخلفي"
+   ],
+   "correctIndex": 3,
+   "explanation": "عند بداية المعي الخلفي.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra37",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "الناتج الإخراجي الأساسي للحشرات:",
+   "choices": [
+    "حمض يوريك",
+    "أمونيا فقط",
+    "كرياتينين",
+    "يوريا"
+   ],
+   "correctIndex": 0,
+   "explanation": "قليل الذوبان توفيرًا للماء.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra38",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "الغرفة المرشحة توجد في مغذيات:",
+   "choices": [
+    "الدم",
+    "عصارة النبات Homoptera",
+    "الرحيق فقط",
+    "اللحم"
+   ],
+   "correctIndex": 1,
+   "explanation": "تختصر مرور الماء الزائد.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra39",
+   "lessonId": "digestive",
+   "topic": "الجهاز الهضمي",
+   "question": "الجسم الدهني وظيفته:",
+   "choices": [
+    "إنتاج الصوت",
+    "الرؤية",
+    "تخزين وإخراج تخزيني",
+    "ضخ الدم"
+   ],
+   "correctIndex": 2,
+   "explanation": "يخزن غذاء وفضلات.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra40",
+   "lessonId": "circulatory",
+   "topic": "الجهاز الدوري والهيموليمف",
+   "question": "قلب الحشرة يقع:",
+   "choices": [
+    "في الرأس",
+    "في الأرجل",
+    "بطنيًا",
+    "ظهريًا"
+   ],
+   "correctIndex": 3,
+   "explanation": "أنبوب ظهري فوق القناة الهضمية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra41",
+   "lessonId": "circulatory",
+   "topic": "الجهاز الدوري والهيموليمف",
+   "question": "فتحات دخول الهيموليمف للقلب:",
+   "choices": [
+    "ostia",
+    "tracheoles",
+    "nephridia",
+    "spiracles"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ostia تفتح في الانبساط.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra42",
+   "lessonId": "circulatory",
+   "topic": "الجهاز الدوري والهيموليمف",
+   "question": "خلايا بلعمة الأجسام الغريبة:",
+   "choices": [
+    "prohaemocytes فقط",
+    "plasmatocytes",
+    "oenocytoids فقط",
+    "spherulocytes فقط"
+   ],
+   "correctIndex": 1,
+   "explanation": "مع granulocytes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra43",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "الأكسجين يصل للأنسجة أساسًا عبر:",
+   "choices": [
+    "الجلد فقط",
+    "الدم",
+    "القصيبات tracheoles",
+    "الأمعاء"
+   ],
+   "correctIndex": 2,
+   "explanation": "توصيل مباشر للخلايا.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra44",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "الأكياس الهوائية تساعد في:",
+   "choices": [
+    "الهضم",
+    "الإخراج",
+    "التكاثر",
+    "تقليل الكثافة والتهوية"
+   ],
+   "correctIndex": 3,
+   "explanation": "خاصة الحشرات الطائرة النشيطة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra45",
+   "lessonId": "respiratory",
+   "topic": "الجهاز التنفسي القصبي",
+   "question": "holopneustic تعني:",
+   "choices": [
+    "كل الفتحات عاملة",
+    "لا فتحات",
+    "زوج واحد",
+    "فتحات صدرية فقط"
+   ],
+   "correctIndex": 0,
+   "explanation": "كل الأزواج مفتوحة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra46",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "جزء المخ المسؤول عن قرني الاستشعار:",
+   "choices": [
+    "protocerebrum",
+    "deutocerebrum",
+    "tritocerebrum",
+    "الحبل البطني"
+   ],
+   "correctIndex": 1,
+   "explanation": "Deutocerebrum.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra47",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "جزء المخ المرتبط بالعيون:",
+   "choices": [
+    "tritocerebrum",
+    "العقدة الصدرية",
+    "protocerebrum",
+    "deutocerebrum"
+   ],
+   "correctIndex": 2,
+   "explanation": "Protocerebrum.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra48",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "الناقل العصبي الشائع في مشابك الحشرات المركزية:",
+   "choices": [
+    "أدرينالين فقط",
+    "إنسولين",
+    "هيستامين فقط",
+    "أسيتيل كولين"
+   ],
+   "correctIndex": 3,
+   "explanation": "أسيتيل كولين غالبًا.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra49",
+   "lessonId": "nervous",
+   "topic": "الجهاز العصبي",
+   "question": "الحبل العصبي الرئيسي في الحشرات:",
+   "choices": [
+    "بطني",
+    "جانبي",
+    "داخل القلب",
+    "ظهري"
+   ],
+   "correctIndex": 0,
+   "explanation": "حبل بطني بعقد.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra50",
+   "lessonId": "intro",
+   "topic": "مدخل إلى علم الحشرات وصفاتها العامة",
+   "question": "تحت طائفة Apterygota تعني:",
+   "choices": [
+    "مجنحة",
+    "عديمة الأجنحة أصلًا",
+    "ذات جناح واحد",
+    "مائية"
+   ],
+   "correctIndex": 1,
+   "explanation": "بلا أجنحة في الأصل.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra51",
+   "lessonId": "eyes",
+   "topic": "العيون المركبة والبسيطة",
+   "question": "العيون المركبة تتكون من وحدات تسمى:",
+   "choices": [
+    "retinulae فقط",
+    "cornea واحدة",
+    "ommatidia",
+    "ocelli فقط"
+   ],
+   "correctIndex": 2,
+   "explanation": "كل وحدة بصرية ommatidium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra52",
+   "lessonId": "abdomen",
+   "topic": "البطن وزوائده والأعضاء التناسلية الخارجية",
+   "question": "أعضاء وضع البيض في الأنثى تسمى:",
+   "choices": [
+    "aedeagus",
+    "cerci فقط",
+    "stylets",
+    "ovipositor"
+   ],
+   "correctIndex": 3,
+   "explanation": "Ovipositor لوضع البيض.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra53",
+   "lessonId": "larvae-pupae",
+   "topic": "أنواع اليرقات والعذارى",
+   "question": "يرقة الفراشة من نوع:",
+   "choices": [
+    "eruciform",
+    "vermiform",
+    "scarabaeiform",
+    "campodeiform"
+   ],
+   "correctIndex": 0,
+   "explanation": "أسطوانية بأرجل صدرية وبطنية كاذبة.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra54",
+   "lessonId": "reproductive",
+   "topic": "الجهاز التناسلي والتكاثر",
+   "question": "إخصاب بيض الحشرات غالبًا:",
+   "choices": [
+    "خارجي في الماء",
+    "داخلي",
+    "بلا إخصاب دائمًا",
+    "في التربة"
+   ],
+   "correctIndex": 1,
+   "explanation": "داخلي مع تخزين حيوانات منوية.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
   }
  ],
  "flashcards": [

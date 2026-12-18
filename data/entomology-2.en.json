@@ -29,6 +29,10 @@
     [
      "Distinctive systems",
      "The chitinous exoskeleton requires molting for growth, circulation is open with hemolymph bathing the organs, tracheae deliver oxygen directly to cells, Malpighian tubules excrete nitrogenous waste, and the nerve cord is ventral with an anterior dorsal brain."
+    ],
+    [
+     "Insects and disease transmission",
+     "Mechanical transmission is passive carriage on the body or mouthparts without development, as in housefly. Biological transmission involves development/multiplication in the vector, as malaria in Anopheles and dengue in Aedes. Reservoir hosts maintain pathogens in nature; definitive hosts complete parasite maturity."
     ]
    ],
    "key": [
@@ -869,6 +873,10 @@
     [
      "Grasping types",
      "Raptorial fore legs grasp prey, as in praying mantids. The material figure also summarizes running, jumping, digging, grasping, catching, walking-and-digging legs and a male leg modified to grasp the female during mating."
+    ],
+    [
+     "Honeybee legs and pollen",
+     "Hind legs collect pollen: pollen press at tibia–basitarsus joint and corbicula pollen basket on outer tibia carrying pollen load."
     ]
    ],
    "key": [
@@ -1394,6 +1402,10 @@
     [
      "Sinuses and hemolymph",
      "Dorsal and ventral diaphragms divide the cavity into pericardial, perivisceral and perineural sinuses. Hemolymph is about 90% plasma rich in amino acids and sugars such as trehalose, and 10% hemocytes for clotting, phagocytosis and encapsulation. Usually no hemoglobin; oxygen is delivered by tracheae, not blood."
+    ],
+    [
+     "Haemocytes",
+     "Haemocytes include stem prohaemocytes, plasmatocytes and granulocytes for phagocytosis/encapsulation, spherulocytes for transport/secretion, oenocytoids for enzymes/clotting, and adipohaemocytes for lipids."
     ]
    ],
    "key": [
@@ -8256,6 +8268,1918 @@
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
+  },
+  {
+   "id": "ent-exam1",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Write in detail on biological and mechanical transmission of diseases by insects.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Mechanical: passive carriage on the body or mouthparts, or in vomit/faeces, with no development or multiplication in the insect, e.g. housefly and typhoid/dysentery bacteria. Biological: the pathogen develops and/or multiplies in the vector and needs an extrinsic incubation period, e.g. malaria Plasmodium in female Anopheles and dengue virus in Aedes; inoculative through saliva or contaminative through faeces/crushing.",
+   "explanation": "Mechanical: passive carriage on the body or mouthparts, or in vomit/faeces, with no development or multiplication in the insect, e.g. housefly and typhoid/dysentery bacteria. Biological: the pathogen develops and/or multiplies in the vector and needs an extrinsic incubation period, e.g. malaria Plasmodium in female Anopheles and dengue virus in Aedes; inoculative through saliva or contaminative through faeces/crushing.",
+   "difficulty": "hard",
+   "source": "Exam 2024 p.11؛ repeated 2026 p.5"
+  },
+  {
+   "id": "ent-exam2",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Write the steps of the molting process in insects.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Apolysis (epidermis separates from old cuticle) → molting fluid digests inner old layers → new cuticle is formed → old cuticle splits and is shed (ecdysis) → body expands and new cuticle hardens/tans; regulated by ecdysone and juvenile hormone.",
+   "explanation": "Apolysis (epidermis separates from old cuticle) → molting fluid digests inner old layers → new cuticle is formed → old cuticle splits and is shed (ecdysis) → body expands and new cuticle hardens/tans; regulated by ecdysone and juvenile hormone.",
+   "difficulty": "hard",
+   "source": "Exam 2024 p.11؛ repeated 2026 p.5 و2023 و2025 p.1"
+  },
+  {
+   "id": "ent-exam3",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Write on types of vectors and hosts.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Vectors are mechanical or biological, and may be primary or secondary. Hosts: definitive (sexual stage/maturity completed), intermediate, reservoir (maintains the pathogen in nature), and dead-end (does not pass infection on).",
+   "explanation": "Vectors are mechanical or biological, and may be primary or secondary. Hosts: definitive (sexual stage/maturity completed), intermediate, reservoir (maintains the pathogen in nature), and dead-end (does not pass infection on).",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam4",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Discuss biological war.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Deliberate use of insects as vectors of human/animal diseases or as crop-destroying pests in war; dangerous because spread is hard to control, banned internationally by the Biological Weapons Convention, and different from beneficial biological pest control.",
+   "explanation": "Deliberate use of insects as vectors of human/animal diseases or as crop-destroying pests in war; dangerous because spread is hard to control, banned internationally by the Biological Weapons Convention, and different from beneficial biological pest control.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam5",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Write on types of insect head.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "By mouthpart direction: hypognathous downward (grasshopper), prognathous forward (many beetles, termite soldiers), and opisthognathous backward/obliquely downward (cockroach, Hemiptera).",
+   "explanation": "By mouthpart direction: hypognathous downward (grasshopper), prognathous forward (many beetles, termite soldiers), and opisthognathous backward/obliquely downward (cockroach, Hemiptera).",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11؛ repeated 2026 p.5"
+  },
+  {
+   "id": "ent-exam6",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Write the functions of the insect's body wall (integument).",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Mechanical, chemical and microbial protection; preventing water loss; body support and muscle attachment; carrying sense organs, colour and camouflage; helping excretion/storage and secreting defensive substances or pheromones.",
+   "explanation": "Mechanical, chemical and microbial protection; preventing water loss; body support and muscle attachment; carrying sense organs, colour and camouflage; helping excretion/storage and secreting defensive substances or pheromones.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam7",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Illustrate and explain the functions of the excretory system of insects.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Malpighian tubules filter wastes from hemolymph and discharge them into the gut at the midgut–hindgut junction; the rectum reabsorbs water and salts. Main product is poorly soluble uric acid, saving water; fat body and nephrocytes help storage/detoxification.",
+   "explanation": "Malpighian tubules filter wastes from hemolymph and discharge them into the gut at the midgut–hindgut junction; the rectum reabsorbs water and salts. Main product is poorly soluble uric acid, saving water; fat body and nephrocytes help storage/detoxification.",
+   "difficulty": "hard",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam8",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Illustrate and explain the functions of the respiratory system of insects.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Spiracles open into tracheae branching to tracheoles that deliver oxygen directly to tissues by diffusion and abdominal ventilation; air sacs help active insects. Blood does not mainly carry oxygen.",
+   "explanation": "Spiracles open into tracheae branching to tracheoles that deliver oxygen directly to tissues by diffusion and abdominal ventilation; air sacs help active insects. Blood does not mainly carry oxygen.",
+   "difficulty": "hard",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam9",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Explain modification of fore legs of praying mantis for catching prey.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Raptorial legs: long coxa, thick spined femur with a groove, and tibia folding against it like a jackknife so prey is trapped between spines.",
+   "explanation": "Raptorial legs: long coxa, thick spined femur with a groove, and tibia folding against it like a jackknife so prey is trapped between spines.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11؛ وبp.ياغة أعم 2026 p.5"
+  },
+  {
+   "id": "ent-exam10",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Insect antennae are used for perception of sound by male mosquitoes.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Feathery antennae and Johnston organ in the pedicel detect female wingbeat.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam11",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Dermal glands are responsible for lipid processing and detoxification.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lipid processing/detoxification is fat-body work; dermal glands secrete surface/cement components.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam12",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "Hemimetabolous metamorphosis is marked by three life stages: egg, nymph, and adult.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Egg, nymph, adult; no pupa.",
+   "difficulty": "easy",
+   "source": "Exam 2024 p.11؛ repeated 2023 p.2"
+  },
+  {
+   "id": "ent-exam13",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Dorsal sclerites of the body segments of insects are called terga.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Singular tergum; ventral ones are sterna.",
+   "difficulty": "easy",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam14",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Trichogen cell forms a socket around the base of the hair.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tormogen forms the socket; trichogen forms the hair/seta.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam15",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Hindleg modifications of honeybee for carrying pollen grains are found at the junction of tibia and basitarsus.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "The pollen press is at that joint; the pollen basket is on the outer tibia.",
+   "difficulty": "hard",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam16",
+   "lessonId": "mouthparts-1",
+   "topic": "Mouthparts: Chewing, Siphoning and Sponging",
+   "question": "Housefly sucks food by a long proboscis of mouth parts.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Its mouthparts are short sponging/lapping labella, not a long piercing proboscis.",
+   "difficulty": "easy",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam17",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "All arthropods are provided with three pairs of legs.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Three pairs is insects only; spiders have four, crustaceans more.",
+   "difficulty": "easy",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam18",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Insects have two pairs of wings except members of order Diptera.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "As an absolute statement it is false: wingless/reduced-wing insects exist outside Diptera too; Diptera have forewings plus halteres.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam19",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Chemical colors in insects are produced by minute structures on the integument.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Chemical colours come from pigments; minute structures produce structural colours.",
+   "difficulty": "medium",
+   "source": "Exam 2024 p.11"
+  },
+  {
+   "id": "ent-exam20",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Complete: Brain of insects is located at the ____ side of insect body.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Dorsal side, above the oesophagus in the head.",
+   "explanation": "Dorsal side, above the oesophagus in the head.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4"
+  },
+  {
+   "id": "ent-exam21",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Complete: Dengue fever is caused by ____ and transmitted by ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Dengue virus, transmitted by female Aedes mosquitoes, especially Aedes aegypti.",
+   "explanation": "Dengue virus, transmitted by female Aedes mosquitoes, especially Aedes aegypti.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4؛ vector in 2023 p.2"
+  },
+  {
+   "id": "ent-exam22",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Complete: Wings are attached to the ____ and ____ segments of the thorax.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Mesothorax and metathorax.",
+   "explanation": "Mesothorax and metathorax.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4"
+  },
+  {
+   "id": "ent-exam23",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Complete: Class Insecta is divided into two subclasses, namely ____ and ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Apterygota and Pterygota in the traditional classification.",
+   "explanation": "Apterygota and Pterygota in the traditional classification.",
+   "difficulty": "medium",
+   "source": "Exam 2026 p.4"
+  },
+  {
+   "id": "ent-exam24",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Complete: Forelegs of mole crickets are modified for ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Digging: broad flattened toothed tibia like a shovel.",
+   "explanation": "Digging: broad flattened toothed tibia like a shovel.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4 وp.5"
+  },
+  {
+   "id": "ent-exam25",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Complete: Insects share with other arthropods in having a chitinous ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Exoskeleton.",
+   "explanation": "Exoskeleton.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4"
+  },
+  {
+   "id": "ent-exam26",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Complete: Ventral sclerites of thorax are called ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Sterna, singular sternum.",
+   "explanation": "Sterna, singular sternum.",
+   "difficulty": "easy",
+   "source": "Exam 2026 p.4"
+  },
+  {
+   "id": "ent-exam27",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Label the numbered digestive-system diagram (1–5) in the 2026 exam.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Probable labels from the figure: 1 oesophagus, 2 proventriculus, 3 crop, 4 midgut, 5 crop duct.",
+   "explanation": "Probable labels from the figure: 1 oesophagus, 2 proventriculus, 3 crop, 4 midgut, 5 crop duct.",
+   "difficulty": "hard",
+   "source": "Exam 2026 p.4",
+   "warning": "These labels are not certain from the image alone; check against the course figure."
+  },
+  {
+   "id": "ent-exam28",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "Write on metamorphosis in insects.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Ametabolous young resemble adults; hemimetabolous egg–nymph–adult; holometabolous egg–larva–pupa–adult.",
+   "explanation": "Ametabolous young resemble adults; hemimetabolous egg–nymph–adult; holometabolous egg–larva–pupa–adult.",
+   "difficulty": "medium",
+   "source": "Exam 2026 p.5"
+  },
+  {
+   "id": "ent-exam29",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Discuss structural modifications in clinging legs.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "As in lice: short tarsus ending in a strong claw opposing a thumb-like tibial process, forming a pincer gripping host hair.",
+   "explanation": "As in lice: short tarsus ending in a strong claw opposing a thumb-like tibial process, forming a pincer gripping host hair.",
+   "difficulty": "medium",
+   "source": "Exam 2026 p.5"
+  },
+  {
+   "id": "ent-exam30",
+   "lessonId": "circulatory",
+   "topic": "Circulatory System and Hemolymph",
+   "question": "Describe types of haemocytes of insects.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Prohaemocytes (stem cells), plasmatocytes and granulocytes (phagocytosis/encapsulation), spherulocytes (transport/secretion), oenocytoids (enzymes/clotting), adipohaemocytes (lipids); names vary slightly by reference.",
+   "explanation": "Prohaemocytes (stem cells), plasmatocytes and granulocytes (phagocytosis/encapsulation), spherulocytes (transport/secretion), oenocytoids (enzymes/clotting), adipohaemocytes (lipids); names vary slightly by reference.",
+   "difficulty": "hard",
+   "source": "Final exam 2026 p.2"
+  },
+  {
+   "id": "ent-exam31",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Draw ten types of insect antennae.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Any ten of filiform, setaceous, moniliform, serrate, pectinate, clavate, capitate, lamellate, plumose, aristate, geniculate, flabellate, with an example each.",
+   "explanation": "Any ten of filiform, setaceous, moniliform, serrate, pectinate, clavate, capitate, lamellate, plumose, aristate, geniculate, flabellate, with an example each.",
+   "difficulty": "hard",
+   "source": "Final exam 2026 p.2"
+  },
+  {
+   "id": "ent-exam32",
+   "lessonId": "mouthparts-1",
+   "topic": "Mouthparts: Chewing, Siphoning and Sponging",
+   "question": "Compare chewing and sucking mouthparts of insects by explanation and drawing.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Chewing: labrum, strong mandibles, maxillae, labium, hypopharynx. Sucking types are modifications for liquids: coiled proboscis in butterflies, sponging labella in flies, piercing stylets in mosquitoes/bugs.",
+   "explanation": "Chewing: labrum, strong mandibles, maxillae, labium, hypopharynx. Sucking types are modifications for liquids: coiled proboscis in butterflies, sponging labella in flies, piercing stylets in mosquitoes/bugs.",
+   "difficulty": "hard",
+   "source": "Final exam 2026 p.2"
+  },
+  {
+   "id": "ent-exam33",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Draw the typical insect wing with labels.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Show costal, outer and anal margins; longitudinal veins costa, subcosta, radius, media, cubitus, anal; cross-veins, cells, wing regions and articulated base.",
+   "explanation": "Show costal, outer and anal margins; longitudinal veins costa, subcosta, radius, media, cubitus, anal; cross-veins, cells, wing regions and articulated base.",
+   "difficulty": "hard",
+   "source": "Final exam 2026 p.2"
+  },
+  {
+   "id": "ent-exam34",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Describe insect brain composition and types of neurons according to morphology and function.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Brain above oesophagus: protocerebrum (compound/simple eyes), deutocerebrum (antennae), tritocerebrum (labrum/sympathetic). Neurons by shape uni-, bi-, multipolar; by function sensory, motor, interneurons.",
+   "explanation": "Brain above oesophagus: protocerebrum (compound/simple eyes), deutocerebrum (antennae), tritocerebrum (labrum/sympathetic). Neurons by shape uni-, bi-, multipolar; by function sensory, motor, interneurons.",
+   "difficulty": "hard",
+   "source": "Final exam 2026 p.2"
+  },
+  {
+   "id": "ent-exam35",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Discuss in detail conduction of impulses in the nervous system.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Resting potential, depolarization by Na+ influx forming an action potential along the axon, repolarization by K+ efflux and refractory period; across synapses chemically by neurotransmitter, often acetylcholine in insects.",
+   "explanation": "Resting potential, depolarization by Na+ influx forming an action potential along the axon, repolarization by K+ efflux and refractory period; across synapses chemically by neurotransmitter, often acetylcholine in insects.",
+   "difficulty": "hard",
+   "source": "Exam 2023 p.1؛ وبp.ياغة المشبك 2025 p.1"
+  },
+  {
+   "id": "ent-exam36",
+   "lessonId": "mouthparts-2",
+   "topic": "Mouthparts: Piercing-Sucking and Chewing-Lapping",
+   "question": "Write on structural modifications of chewing-lapping mouth parts adapted to mode of feeding.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "In honeybee, mandibles are strong for chewing/wax and pollen handling, while elongated galea, glossa and labial palps form a proboscis/food canal for lapping nectar.",
+   "explanation": "In honeybee, mandibles are strong for chewing/wax and pollen handling, while elongated galea, glossa and labial palps form a proboscis/food canal for lapping nectar.",
+   "difficulty": "hard",
+   "source": "Exam 2023 p.1"
+  },
+  {
+   "id": "ent-exam37",
+   "lessonId": "circulatory",
+   "topic": "Circulatory System and Hemolymph",
+   "question": "Write on mechanism of diastole and systole in blood circulation.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Dorsal tubular heart: diastole relaxes heart/alar muscles, ostia open and hemolymph enters; systole contracts, ostia close and hemolymph is pumped forward to aorta/head; diastasis between.",
+   "explanation": "Dorsal tubular heart: diastole relaxes heart/alar muscles, ostia open and hemolymph enters; systole contracts, ostia close and hemolymph is pumped forward to aorta/head; diastasis between.",
+   "difficulty": "hard",
+   "source": "Exam 2023 p.1"
+  },
+  {
+   "id": "ent-exam38",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Complete: Labels on the large ganglia of the ventral nerve cord are ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Thoracic ganglia.",
+   "explanation": "Thoracic ganglia.",
+   "difficulty": "medium",
+   "source": "Exam 2023 p.1"
+  },
+  {
+   "id": "ent-exam39",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Complete: The cell at the base of the seta in body-wall section is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Trichogen cell.",
+   "explanation": "Trichogen cell.",
+   "difficulty": "medium",
+   "source": "Exam 2023 p.1؛ repeated 2025 p.1"
+  },
+  {
+   "id": "ent-exam40",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Complete: The thick lower layer of cuticle is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Endocuticle.",
+   "explanation": "Endocuticle.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.1؛ repeated 2025 p.1"
+  },
+  {
+   "id": "ent-exam41",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Complete: The title under the body-wall section diagram is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Integument / body wall.",
+   "explanation": "Integument / body wall.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.1؛ repeated 2025 p.1"
+  },
+  {
+   "id": "ent-exam42",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Complete: The coiled apposed part of gut in Homoptera is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Filter chamber.",
+   "explanation": "Filter chamber.",
+   "difficulty": "medium",
+   "source": "Exam 2023 p.1"
+  },
+  {
+   "id": "ent-exam43",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Complete: ____ absorb nitrogenous wastes from the hemolymph.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Malpighian tubules.",
+   "explanation": "Malpighian tubules.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam44",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Complete: Bodies of nerve cells are grouped to form ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Ganglia.",
+   "explanation": "Ganglia.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam45",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Complete: ____ have only one pair of wings.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Diptera.",
+   "explanation": "Diptera.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam46",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Complete: ____ lower specific gravity of flying insects.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Air sacs.",
+   "explanation": "Air sacs.",
+   "difficulty": "medium",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam47",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Anopheles mosquitoes are vectors of typhus disease.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Anopheles transmits malaria; typhus is mainly body-louse borne.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam48",
+   "lessonId": "mouthparts-1",
+   "topic": "Mouthparts: Chewing, Siphoning and Sponging",
+   "question": "Insect sucking mouth parts are provided with well-developed mandibles.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mandibles are reduced/absent in sucking type as taught.",
+   "difficulty": "medium",
+   "source": "Exam 2023 p.2؛ repeated 2025 p.2"
+  },
+  {
+   "id": "ent-exam49",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Dorsal part of the insect segment is sternum.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dorsal is tergum; ventral is sternum.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam50",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Prognathous head is in line with long axis of the body.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mouthparts point forward along body axis.",
+   "difficulty": "easy",
+   "source": "Exam 2023 p.2"
+  },
+  {
+   "id": "ent-exam51",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Write on types of coloration in insects.",
+   "tag": "exam",
+   "type": "short-answer",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Pigmentary colouration (melanin, carotenoids), structural colouration (interference/refraction/scattering in cuticle/scales), and combined; used in camouflage, warning and mimicry.",
+   "explanation": "Pigmentary colouration (melanin, carotenoids), structural colouration (interference/refraction/scattering in cuticle/scales), and combined; used in camouflage, warning and mimicry.",
+   "difficulty": "medium",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam52",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Label tracheal system diagram: transverse commissures, longitudinal trunks, spiracles and title.",
+   "tag": "exam",
+   "type": "diagram",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Transverse tracheal commissures, lateral/inner longitudinal trunks, spiracles and spiracular tracheae; title: tracheal respiratory system.",
+   "explanation": "Transverse tracheal commissures, lateral/inner longitudinal trunks, spiracles and spiracular tracheae; title: tracheal respiratory system.",
+   "difficulty": "hard",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam53",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Complete: The thin upper layer of cuticle is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Epicuticle.",
+   "explanation": "Epicuticle.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam54",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Complete: The upper sclerotized layer of procuticle is ____.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Exocuticle.",
+   "explanation": "Exocuticle.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam55",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Complete: ____ wing coupling is connected by a row of hooks.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Hamulate type, hamuli hooks on hindwing grip forewing margin.",
+   "explanation": "Hamulate type, hamuli hooks on hindwing grip forewing margin.",
+   "difficulty": "medium",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam56",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Complete: Reservoir host transmits the pathogen to the ____ host.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Susceptible host, via the vector.",
+   "explanation": "Susceptible host, via the vector.",
+   "difficulty": "medium",
+   "source": "Exam 2025 p.1"
+  },
+  {
+   "id": "ent-exam57",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Complete: Water moves from midgut to hindgut in plant-fluid-feeding Homoptera along an ____ gradient.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Osmotic gradient through filter chamber.",
+   "explanation": "Osmotic gradient through filter chamber.",
+   "difficulty": "medium",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam58",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Complete: ____ is an example of an epidemic disease.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Plague; any epidemic disease such as typhus/cholera is acceptable.",
+   "explanation": "Plague; any epidemic disease such as typhus/cholera is acceptable.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam59",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Complete: In honeybees, ____ legs are specialized for collecting pollen grains.",
+   "tag": "exam",
+   "type": "completion",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Hind legs, with pollen basket corbicula.",
+   "explanation": "Hind legs, with pollen basket corbicula.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam60",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "In mechanical transmission, the pathogen undergoes a developmental cycle inside the vector.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "No development in mechanical transmission; development is biological transmission.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam61",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "In the prognathous head type, mouthparts are directed downward.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Forward; downward is hypognathous.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam62",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Fat bodies in insects play a role in excretion and storage.",
+   "tag": "exam",
+   "type": "true-false",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Stores lipids, glycogen, protein and nitrogenous waste as storage excretion.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam63",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Geniculate antennae are found in:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "ants",
+    "cockroaches",
+    "moths",
+    "flies"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ants.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam64",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Anopheles mosquitoes are vectors of:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "typhus",
+    "plague",
+    "malaria",
+    "leishmaniasis"
+   ],
+   "correctIndex": 2,
+   "explanation": "Malaria. The exam paper omitted malaria from options, corrected here.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2",
+   "warning": "Original options omitted the correct answer; corrected here."
+  },
+  {
+   "id": "ent-exam65",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Halteres are reduced hind wings found in:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "Hemiptera",
+    "Diptera",
+    "Coleoptera",
+    "bees"
+   ],
+   "correctIndex": 1,
+   "explanation": "Diptera; they are reduced hind wings, not fore wings as worded.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam66",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "In the holopneustic type of respiratory system:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "all spiracles are functional",
+    "all spiracles are closed",
+    "only the last pair are open",
+    "the thoracic spiracles only open"
+   ],
+   "correctIndex": 0,
+   "explanation": "All spiracles are open/functional.",
+   "difficulty": "medium",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-exam67",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "The absent stage in insects undergoing hemimetabolous metamorphosis is:",
+   "tag": "exam",
+   "type": "mcq",
+   "choices": [
+    "egg",
+    "nymph",
+    "pupa",
+    "adult"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pupa.",
+   "difficulty": "easy",
+   "source": "Exam 2025 p.2"
+  },
+  {
+   "id": "ent-extra1",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Which insect transmits malaria?",
+   "choices": [
+    "female Anopheles",
+    "housefly",
+    "body louse",
+    "rat flea"
+   ],
+   "correctIndex": 0,
+   "explanation": "Female Anopheles biologically transmits Plasmodium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra2",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Mechanical transmission is characterized by the pathogen:",
+   "choices": [
+    "multiplying in vector",
+    "not developing in vector",
+    "needing intermediate host",
+    "always entering in saliva"
+   ],
+   "correctIndex": 1,
+   "explanation": "Passive carriage without development/multiplication.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra3",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Main dengue vector is:",
+   "choices": [
+    "sandfly",
+    "Anopheles",
+    "Aedes",
+    "only Culex"
+   ],
+   "correctIndex": 2,
+   "explanation": "Especially Aedes aegypti.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra4",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Reservoir host function is:",
+   "choices": [
+    "preventing infection",
+    "killing vector",
+    "ending parasite cycle",
+    "maintaining pathogen in nature"
+   ],
+   "correctIndex": 3,
+   "explanation": "Continuous source of infection.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra5",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Epidemic typhus is mainly transmitted by:",
+   "choices": [
+    "body louse",
+    "Anopheles",
+    "Aedes",
+    "housefly"
+   ],
+   "correctIndex": 0,
+   "explanation": "Body louse is main vector.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra6",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Plague is usually transmitted by:",
+   "choices": [
+    "flies",
+    "fleas",
+    "lice",
+    "mosquitoes"
+   ],
+   "correctIndex": 1,
+   "explanation": "Especially rat fleas.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra7",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Molting hormone is:",
+   "choices": [
+    "pheromone",
+    "juvenile hormone",
+    "ecdysone",
+    "only bursicon"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ecdysone triggers molting.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra8",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Separation of epidermis from old cuticle is:",
+   "choices": [
+    "sclerotization",
+    "tanning",
+    "ecdysis",
+    "apolysis"
+   ],
+   "correctIndex": 3,
+   "explanation": "Apolysis starts molting.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra9",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Shedding old skin itself is:",
+   "choices": [
+    "ecdysis",
+    "osmosis",
+    "diapause",
+    "apolysis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ecdysis is actual shedding.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra10",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Layer mainly preventing water loss:",
+   "choices": [
+    "endocuticle",
+    "waxy epicuticle",
+    "epidermis",
+    "basement membrane"
+   ],
+   "correctIndex": 1,
+   "explanation": "Epicuticular wax reduces evaporation.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra11",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Seta-forming cell is:",
+   "choices": [
+    "nephrocyte",
+    "tormogen",
+    "trichogen",
+    "oenocyte"
+   ],
+   "correctIndex": 2,
+   "explanation": "Trichogen makes seta, tormogen socket.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra12",
+   "lessonId": "integument",
+   "topic": "Integument, Cuticle, Coloration and Cuticular Extensions",
+   "question": "Iridescent butterfly scale colours are usually:",
+   "choices": [
+    "from blood",
+    "directly from food",
+    "only pigmentary",
+    "structural"
+   ],
+   "correctIndex": 3,
+   "explanation": "Light interference in minute structures.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra13",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Grasshopper head type:",
+   "choices": [
+    "hypognathous",
+    "opisthognathous",
+    "headless",
+    "prognathous"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mouthparts downward.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra14",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Forward mouthparts mean head is:",
+   "choices": [
+    "hypognathous",
+    "prognathous",
+    "opisthognathous",
+    "sessile"
+   ],
+   "correctIndex": 1,
+   "explanation": "Prognathous forward.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra15",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Dorsal sclerites are:",
+   "choices": [
+    "coxae",
+    "sterna",
+    "terga",
+    "pleura"
+   ],
+   "correctIndex": 2,
+   "explanation": "Terga dorsal.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra16",
+   "lessonId": "body-regions",
+   "topic": "Segmentation, Body Regions and the Head",
+   "question": "Lateral sclerites are:",
+   "choices": [
+    "sutures",
+    "terga",
+    "sterna",
+    "pleura"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pleura lateral.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra17",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Male mosquito antennae are:",
+   "choices": [
+    "plumose",
+    "serrate",
+    "lamellate",
+    "clavate"
+   ],
+   "correctIndex": 0,
+   "explanation": "Plumose to detect female sound.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra18",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Ant antennae are:",
+   "choices": [
+    "always moniliform",
+    "geniculate",
+    "plumose",
+    "aristate"
+   ],
+   "correctIndex": 1,
+   "explanation": "Elbowed geniculate.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra19",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Johnston organ is in:",
+   "choices": [
+    "eye",
+    "scape",
+    "pedicel",
+    "last flagellomere"
+   ],
+   "correctIndex": 2,
+   "explanation": "In pedicel, senses vibration/sound.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra20",
+   "lessonId": "antennae",
+   "topic": "Antennae and Their Shapes",
+   "question": "Lamellate antennae occur in:",
+   "choices": [
+    "flies",
+    "ants",
+    "cockroaches",
+    "scarab beetles"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fan-like plates.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra21",
+   "lessonId": "mouthparts-1",
+   "topic": "Mouthparts: Chewing, Siphoning and Sponging",
+   "question": "Adult butterfly mouthparts:",
+   "choices": [
+    "siphoning coiled proboscis",
+    "piercing",
+    "sponging",
+    "chewing"
+   ],
+   "correctIndex": 0,
+   "explanation": "Proboscis from maxillary galeae.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra22",
+   "lessonId": "mouthparts-1",
+   "topic": "Mouthparts: Chewing, Siphoning and Sponging",
+   "question": "Housefly mouthparts:",
+   "choices": [
+    "strong chewing",
+    "sponging-lapping",
+    "piercing-sucking",
+    "chewing-lapping"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sponging labella.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra23",
+   "lessonId": "mouthparts-2",
+   "topic": "Mouthparts: Piercing-Sucking and Chewing-Lapping",
+   "question": "Honeybee mouthparts:",
+   "choices": [
+    "piercing",
+    "coiled siphoning",
+    "chewing-lapping",
+    "only sponging"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mandibles chew, tongue laps.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra24",
+   "lessonId": "mouthparts-2",
+   "topic": "Mouthparts: Piercing-Sucking and Chewing-Lapping",
+   "question": "Mosquito stylets derive from:",
+   "choices": [
+    "antennae",
+    "wings",
+    "legs",
+    "modified mouthparts"
+   ],
+   "correctIndex": 3,
+   "explanation": "Modified labrum, jaws, hypopharynx.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra25",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Haltere in Diptera is:",
+   "choices": [
+    "reduced hindwing",
+    "reduced leg",
+    "antenna",
+    "forewing"
+   ],
+   "correctIndex": 0,
+   "explanation": "For balance in flight.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra26",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Wings attach to thoracic segments:",
+   "choices": [
+    "first and second",
+    "second and third",
+    "first and third",
+    "abdomen"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mesothorax and metathorax.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra27",
+   "lessonId": "thorax-wings",
+   "topic": "Thorax, Wings and Their Modifications",
+   "question": "Hamuli occur in wing coupling of:",
+   "choices": [
+    "beetles",
+    "grasshoppers",
+    "Hymenoptera",
+    "flies"
+   ],
+   "correctIndex": 2,
+   "explanation": "On hindwing margin.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra28",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Mole cricket forelegs are:",
+   "choices": [
+    "clinging",
+    "jumping",
+    "raptorial",
+    "fossorial digging"
+   ],
+   "correctIndex": 3,
+   "explanation": "Broad toothed shovel-like.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra29",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Praying mantis forelegs:",
+   "choices": [
+    "raptorial grasping",
+    "swimming",
+    "pollen collecting",
+    "digging"
+   ],
+   "correctIndex": 0,
+   "explanation": "Spined femur/tibia jackknife.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra30",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Louse clinging legs end with:",
+   "choices": [
+    "pollen basket",
+    "claw and thumb process",
+    "shovel",
+    "fins"
+   ],
+   "correctIndex": 1,
+   "explanation": "Pincer gripping hair.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra31",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Pollen basket in bee is on:",
+   "choices": [
+    "middle tarsus",
+    "thorax",
+    "hind tibia",
+    "fore femur"
+   ],
+   "correctIndex": 2,
+   "explanation": "Corbicula on outer hind tibia.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra32",
+   "lessonId": "legs",
+   "topic": "Legs, Their Types and Functions",
+   "question": "Grasshopper hindlegs modified for:",
+   "choices": [
+    "clinging",
+    "swimming",
+    "digging",
+    "jumping"
+   ],
+   "correctIndex": 3,
+   "explanation": "Enlarged femur with strong muscles.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra33",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "Holometabolous stages:",
+   "choices": [
+    "egg larva pupa adult",
+    "larva adult only",
+    "egg adult",
+    "egg nymph adult"
+   ],
+   "correctIndex": 0,
+   "explanation": "Four stages.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra34",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "Absent stage in hemimetabolous:",
+   "choices": [
+    "adult",
+    "pupa",
+    "nymph",
+    "egg"
+   ],
+   "correctIndex": 1,
+   "explanation": "No pupa.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra35",
+   "lessonId": "metamorphosis",
+   "topic": "Metamorphosis and Its Types",
+   "question": "Aquatic dragonfly nymph exemplifies:",
+   "choices": [
+    "none",
+    "complete",
+    "hemimetabolous",
+    "ametabolous"
+   ],
+   "correctIndex": 2,
+   "explanation": "Aquatic nymph to flying adult.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra36",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Malpighian tubules open at junction of:",
+   "choices": [
+    "rectum/anus",
+    "pharynx/gut",
+    "oesophagus/crop",
+    "midgut/hindgut"
+   ],
+   "correctIndex": 3,
+   "explanation": "At start of hindgut.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra37",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Main insect excretory product:",
+   "choices": [
+    "uric acid",
+    "only ammonia",
+    "creatinine",
+    "urea"
+   ],
+   "correctIndex": 0,
+   "explanation": "Poorly soluble, water saving.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra38",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Filter chamber occurs in feeders on:",
+   "choices": [
+    "blood",
+    "plant sap Homoptera",
+    "only nectar",
+    "meat"
+   ],
+   "correctIndex": 1,
+   "explanation": "Short-circuits excess water.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra39",
+   "lessonId": "digestive",
+   "topic": "The Digestive System",
+   "question": "Fat body function:",
+   "choices": [
+    "sound production",
+    "vision",
+    "storage and storage excretion",
+    "pumping blood"
+   ],
+   "correctIndex": 2,
+   "explanation": "Stores nutrients and wastes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra40",
+   "lessonId": "circulatory",
+   "topic": "Circulatory System and Hemolymph",
+   "question": "Insect heart lies:",
+   "choices": [
+    "in head",
+    "in legs",
+    "ventrally",
+    "dorsally"
+   ],
+   "correctIndex": 3,
+   "explanation": "Dorsal tube above gut.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra41",
+   "lessonId": "circulatory",
+   "topic": "Circulatory System and Hemolymph",
+   "question": "Openings for hemolymph into heart:",
+   "choices": [
+    "ostia",
+    "tracheoles",
+    "nephridia",
+    "spiracles"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ostia open in diastole.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra42",
+   "lessonId": "circulatory",
+   "topic": "Circulatory System and Hemolymph",
+   "question": "Phagocytic haemocytes include:",
+   "choices": [
+    "only prohaemocytes",
+    "plasmatocytes",
+    "only oenocytoids",
+    "only spherulocytes"
+   ],
+   "correctIndex": 1,
+   "explanation": "With granulocytes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra43",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Oxygen reaches tissues mainly via:",
+   "choices": [
+    "only skin",
+    "blood",
+    "tracheoles",
+    "gut"
+   ],
+   "correctIndex": 2,
+   "explanation": "Direct delivery to cells.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra44",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Air sacs help in:",
+   "choices": [
+    "digestion",
+    "excretion",
+    "reproduction",
+    "lowering density and ventilation"
+   ],
+   "correctIndex": 3,
+   "explanation": "Especially active flying insects.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra45",
+   "lessonId": "respiratory",
+   "topic": "The Tracheal Respiratory System",
+   "question": "Holopneustic means:",
+   "choices": [
+    "all spiracles functional",
+    "no spiracles",
+    "one pair",
+    "only thoracic"
+   ],
+   "correctIndex": 0,
+   "explanation": "All pairs open.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra46",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Brain part for antennae:",
+   "choices": [
+    "protocerebrum",
+    "deutocerebrum",
+    "tritocerebrum",
+    "ventral cord"
+   ],
+   "correctIndex": 1,
+   "explanation": "Deutocerebrum.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra47",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Brain part associated with eyes:",
+   "choices": [
+    "tritocerebrum",
+    "thoracic ganglion",
+    "protocerebrum",
+    "deutocerebrum"
+   ],
+   "correctIndex": 2,
+   "explanation": "Protocerebrum.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra48",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Common central synapse transmitter in insects:",
+   "choices": [
+    "only adrenaline",
+    "insulin",
+    "only histamine",
+    "acetylcholine"
+   ],
+   "correctIndex": 3,
+   "explanation": "Often acetylcholine.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra49",
+   "lessonId": "nervous",
+   "topic": "The Nervous System",
+   "question": "Main nerve cord in insects is:",
+   "choices": [
+    "ventral",
+    "lateral",
+    "inside heart",
+    "dorsal"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ventral cord with ganglia.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra50",
+   "lessonId": "intro",
+   "topic": "Introduction to Entomology and General Insect Traits",
+   "question": "Apterygota means:",
+   "choices": [
+    "winged",
+    "primitively wingless",
+    "one-winged",
+    "aquatic"
+   ],
+   "correctIndex": 1,
+   "explanation": "Primitively wingless.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra51",
+   "lessonId": "eyes",
+   "topic": "Compound and Simple Eyes",
+   "question": "Compound eyes consist of units called:",
+   "choices": [
+    "only retinulae",
+    "single cornea",
+    "ommatidia",
+    "only ocelli"
+   ],
+   "correctIndex": 2,
+   "explanation": "Each visual unit ommatidium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "ent-extra52",
+   "lessonId": "abdomen",
+   "topic": "Abdomen, Appendages and External Genitalia",
+   "question": "Female egg-laying organ is:",
+   "choices": [
+    "aedeagus",
+    "only cerci",
+    "stylets",
+    "ovipositor"
+   ],
+   "correctIndex": 3,
+   "explanation": "Ovipositor lays eggs.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra53",
+   "lessonId": "larvae-pupae",
+   "topic": "Types of Larvae and Pupae",
+   "question": "Butterfly larva type:",
+   "choices": [
+    "eruciform",
+    "vermiform",
+    "scarabaeiform",
+    "campodeiform"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cylindrical with thoracic and prolegs.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "ent-extra54",
+   "lessonId": "reproductive",
+   "topic": "Reproductive System and Reproduction",
+   "question": "Insect egg fertilization is usually:",
+   "choices": [
+    "external in water",
+    "internal",
+    "always none",
+    "in soil"
+   ],
+   "correctIndex": 1,
+   "explanation": "Internal with sperm storage.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "easy"
   }
  ],
  "flashcards": [

@@ -23,7 +23,7 @@
       "access": "متاح للطلاب",
       "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
       "lessons": 17,
-      "questions": 408,
+      "questions": 529,
       "flashcards": 102,
       "data": "data/entomology-2.json",
       "title_en": "Entomology 2",

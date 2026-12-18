@@ -382,7 +382,7 @@ window.SCIENCAWY_I18N = {
   "المقررات المتاحة": "Available courses",
   "علم الحشرات 2": "Entomology 2",
   "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 flashcards",
-  "17 درسًا · 408 أسئلة · 102 بطاقة": "17 lessons · 408 questions · 102 flashcards",
+  "17 درسًا · 529 أسئلة · 102 بطاقة": "17 lessons · 529 questions · 102 flashcards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
   "01 — المقررات": "01 — Courses",
@@ -414,11 +414,11 @@ window.SCIENCAWY_I18N = {
     "Sciencawy courses: Molecular Biology and Entomology 2 — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
-  "17 درسًا و408 أسئلة و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
-    "17 lessons, 408 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
+  "17 درسًا و529 أسئلة و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
+    "17 lessons, 529 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
   "72 بطاقة": "72 flashcards",
   "17 درسًا": "17 lessons",
-  "408 أسئلة": "408 questions",
+  "529 أسئلة": "529 questions",
   "102 بطاقة": "102 flashcards",
   "مقرر تاني؟": "Another course?",
   "البيولوجيا الجزيئية وعلم الحشرات 2 جاهزان الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
