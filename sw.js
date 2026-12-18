@@ -7,7 +7,7 @@ var SHELL = [
   "progress.html", "status.html", "about.html", "login.html",
   "privacy.html", "terms.html", "404.html",
   "assets/css/style.css", "assets/favicon.svg",
-  "assets/icon-192.png", "assets/icon-512.png",
+  "assets/icon.svg", "assets/icon.svg",
   "assets/js/config.js", "assets/js/i18n.js", "assets/js/app.js",
   "assets/js/features.js", "manifest.webmanifest"
 ];
