@@ -7,6 +7,8 @@
   var courseSelect = document.querySelector("#course-select");
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
   var index = 0, flipped = false;
+  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2");}
+  applyCourseTheme();
 
   function knownIds() {
     try { return JSON.parse(localStorage.getItem("sciencawy_known_cards") || "[]"); }
@@ -21,6 +23,7 @@
       '<p class="form-status" style="text-align:center">' + S.t(
         "عرفت " + known.length + " من " + rows.length + " بطاقة على هذا الجهاز.",
         "You know " + known.length + " of " + rows.length + " flashcards on this device.") + "</p>" +
+      '<div class="progress-track" aria-hidden="true"><span style="width:' + (rows.length ? Math.round(known.length / rows.length * 100) : 0) + '%"></span></div>' +
       '<div class="flashcard" role="button" tabindex="0" aria-label="' +
       S.t("اقلب البطاقة", "Flip the card") + '">' +
       '<span class="tag">' + S.t("بطاقة " + (index + 1) + " من " + rows.length,
@@ -78,7 +81,7 @@
     }).catch(load);
   }
   if (courseSelect) courseSelect.addEventListener("change", function () {
-    courseSlug = courseSelect.value; index = 0; flipped = false; load();
+    courseSlug = courseSelect.value; applyCourseTheme(); index = 0; flipped = false; load();
   });
   fillCourses();
   document.addEventListener("sciencawy:langchange", fillCourses);

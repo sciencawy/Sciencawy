@@ -774,6 +774,7 @@
   var form = document.querySelector("#ask-form");
   if (!form) return;
   var courseSelect = document.querySelector("#ask-course");
+  function applyCourseTheme(slug){document.body.classList.toggle("course-theme-entomology",slug==="entomology-2");document.body.classList.toggle("course-theme-molecular",slug!=="entomology-2");}
   var hint = document.querySelector("[data-course-hint]");
   var status = document.querySelector("#ask-status");
   var answerBox = document.querySelector("#answer-box");
@@ -854,6 +855,8 @@
     }).join("");
     var wanted = new URLSearchParams(location.search).get("slug");
     if (wanted && courses.some(function (c) { return c.slug === wanted; })) courseSelect.value = wanted;
+    applyCourseTheme(courseSelect.value);
+    courseSelect.addEventListener("change", function () { applyCourseTheme(courseSelect.value); });
   }).catch(function () {});
   if (S.supabaseReady) {
     S.supabaseSelect("courses", "select=slug,title&status=eq.published&order=created_at.asc")

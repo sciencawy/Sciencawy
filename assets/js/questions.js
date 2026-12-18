@@ -11,6 +11,8 @@
   var sourceFilter = document.querySelector("#source-filter");
   var courseSelect = document.querySelector("#course-select");
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
+  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2");}
+  applyCourseTheme();
   var allRows = [];
   var lessonTitles = {};
   var answers = {}; // id -> {choice, revealed, known}
@@ -107,6 +109,7 @@
         if (a.known) correct += 1;
       }
     });
+    progressEl.style.setProperty("--progress", (rows.length ? Math.round(answered / rows.length * 100) : 0) + "%");
     progressEl.textContent = S.t(
       "عرض " + Math.min(visibleCount, rows.length) + " من " + rows.length + " سؤالًا • أجبت عن " +
         answered + " • صح/عرفتها: " + correct,
@@ -328,7 +331,7 @@
     }).catch(load);
   }
   if (courseSelect) courseSelect.addEventListener("change", function () {
-    courseSlug = courseSelect.value; answers = {}; visibleCount = PAGE; load();
+    courseSlug = courseSelect.value; applyCourseTheme(); answers = {}; visibleCount = PAGE; load();
   });
   fillCourses();
   document.addEventListener("sciencawy:langchange", fillCourses);

@@ -12,12 +12,15 @@
   var searchEl = document.querySelector("#lesson-search");
   var progressEl = document.querySelector("[data-lesson-progress]");
   var allLessons = [];
+  document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : "course-theme-molecular");
 
   function doneIds() {
     try { return JSON.parse(localStorage.getItem("sciencawy_done_lessons") || "[]"); } catch (e) { return []; }
   }
   function renderProgress() {
-    if (progressEl) progressEl.textContent = S.t(
+    if (!progressEl) return;
+    progressEl.style.setProperty("--progress", (allLessons.length ? Math.round(doneIds().length / allLessons.length * 100) : 0) + "%");
+    progressEl.textContent = S.t(
       "أنهيت " + doneIds().length + " من " + allLessons.length + " درسًا على هذا الجهاز.",
       "You have finished " + doneIds().length + " of " + allLessons.length + " lessons on this device.");
   }
