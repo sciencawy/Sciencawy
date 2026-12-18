@@ -50,7 +50,8 @@
   if (published && S.supabaseReady) {
     S.supabaseSelect("courses", "select=slug,title,description,is_free&status=eq.published&order=created_at.asc")
       .then(function (rows) {
-        remoteCourses = rows.filter(function (c) { return c.slug !== "molecular-biology"; });
+        var localSlugs = (localCourses || []).map(function (c) { return c.slug; });
+        remoteCourses = rows.filter(function (c) { return localSlugs.indexOf(c.slug) === -1 && c.slug !== "molecular-biology" && c.slug !== "entomology-2"; });
         render();
       })
       .catch(function () {});

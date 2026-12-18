@@ -1,11 +1,11 @@
 {
  "course": {
   "slug": "entomology-2",
-  "title": "علم الحشرات 2 (عملي)",
+  "title": "علم الحشرات 2",
   "subtitle": "محتوى منظم للمراجعة",
   "status": "published",
   "access": "متاح للطلاب",
-  "description": "ملخصات أصلية مبسطة للمراجعة مبنية على مادة Entomology II العملية، مع أسئلة وبطاقات ومساعد يجاوب من محتوى الدروس ويذكر مصدره.",
+  "description": "ملخصات أصلية مبسطة للمراجعة مبنية على مادة المقرر، مع أسئلة وبطاقات ومساعد يجاوب من محتوى الدروس ويذكر مصدره.",
   "notice": "المحتوى ملخصات أصلية للمراجعة مبنية على مادة المقرر، وليس نسخًا من ملف المادة. لا توجد وعود بدرجات أو بأسئلة امتحان بعينها.",
   "coverage": "يغطي التركيب الخارجي والداخلي للحشرات والتحول واليرقات والعذارى في مادة الفرقة الثانية بيولوجي، بصورة مركزة للمراجعة."
  },
@@ -113,7 +113,7 @@
    ],
    "keywords": "entomology insect characteristics tagmata Introduction to Entomology and General Insect Traits",
    "order": 1,
-   "source": "مادة Entomology II (عملي)، ص2–5"
+   "source": "مادة علم الحشرات 2، ص2–5"
   },
   {
    "id": "integument",
@@ -218,7 +218,7 @@
    ],
    "keywords": "integument cuticle epicuticle setae sclerotization Integument, Cuticle, Coloration and Cuticular Extensions",
    "order": 2,
-   "source": "مادة Entomology II (عملي)، ص5–8"
+   "source": "مادة علم الحشرات 2، ص5–8"
   },
   {
    "id": "body-regions",
@@ -323,7 +323,7 @@
    ],
    "keywords": "tergum sternum pleura frons vertex gena clypeus Segmentation, Body Regions and the Head",
    "order": 3,
-   "source": "مادة Entomology II (عملي)، ص9–12"
+   "source": "مادة علم الحشرات 2، ص9–12"
   },
   {
    "id": "antennae",
@@ -428,7 +428,7 @@
    ],
    "keywords": "antennae scape pedicel flagellum plumose geniculate Antennae and Their Shapes",
    "order": 4,
-   "source": "مادة Entomology II (عملي)، ص13–18"
+   "source": "مادة علم الحشرات 2، ص13–18"
   },
   {
    "id": "mouthparts-1",
@@ -533,7 +533,7 @@
    ],
    "keywords": "mouthparts mandibles maxillae labium proboscis labella Mouthparts: Chewing, Siphoning and Sponging",
    "order": 5,
-   "source": "مادة Entomology II (عملي)، ص18–22"
+   "source": "مادة علم الحشرات 2، ص18–22"
   },
   {
    "id": "mouthparts-2",
@@ -638,7 +638,7 @@
    ],
    "keywords": "mosquito stylets hypopharynx honey bee glossa Mouthparts: Piercing-Sucking and Chewing-Lapping",
    "order": 6,
-   "source": "مادة Entomology II (عملي)، ص22–25"
+   "source": "مادة علم الحشرات 2، ص22–25"
   },
   {
    "id": "eyes",
@@ -743,7 +743,7 @@
    ],
    "keywords": "compound eye ommatidium ocelli stemmata Compound and Simple Eyes",
    "order": 7,
-   "source": "مادة Entomology II (عملي)، ص26–27"
+   "source": "مادة علم الحشرات 2، ص26–27"
   },
   {
    "id": "thorax-wings",
@@ -848,7 +848,7 @@
    ],
    "keywords": "thorax wings elytra hemelytra haltere tegmina Thorax, Wings and Their Modifications",
    "order": 8,
-   "source": "مادة Entomology II (عملي)، ص28–31"
+   "source": "مادة علم الحشرات 2، ص28–31"
   },
   {
    "id": "legs",
@@ -953,7 +953,7 @@
    ],
    "keywords": "legs coxa femur tibia tarsus raptorial saltatorial Legs, Their Types and Functions",
    "order": 9,
-   "source": "مادة Entomology II (عملي)، ص32–35"
+   "source": "مادة علم الحشرات 2، ص32–35"
   },
   {
    "id": "abdomen",
@@ -1058,7 +1058,7 @@
    ],
    "keywords": "abdomen cerci ovipositor collophore furcula Abdomen, Appendages and External Genitalia",
    "order": 10,
-   "source": "مادة Entomology II (عملي)، ص36–38"
+   "source": "مادة علم الحشرات 2، ص36–38"
   },
   {
    "id": "metamorphosis",
@@ -1163,7 +1163,7 @@
    ],
    "keywords": "metamorphosis nymph naiad larva pupa imago Metamorphosis and Its Types",
    "order": 11,
-   "source": "مادة Entomology II (عملي)، ص39–42"
+   "source": "مادة علم الحشرات 2، ص39–42"
   },
   {
    "id": "larvae-pupae",
@@ -1268,7 +1268,7 @@
    ],
    "keywords": "larvae eruciform vermiform pupae obtect coarctate exarate Types of Larvae and Pupae",
    "order": 12,
-   "source": "مادة Entomology II (عملي)، ص43–44"
+   "source": "مادة علم الحشرات 2، ص43–44"
   },
   {
    "id": "digestive",
@@ -1373,7 +1373,7 @@
    ],
    "keywords": "digestive stomodaeum mesenteron proctodaeum crop The Digestive System",
    "order": 13,
-   "source": "مادة Entomology II (عملي)، ص45–47"
+   "source": "مادة علم الحشرات 2، ص45–47"
   },
   {
    "id": "circulatory",
@@ -1478,7 +1478,7 @@
    ],
    "keywords": "circulatory hemolymph dorsal vessel ostia hemocytes Circulatory System and Hemolymph",
    "order": 14,
-   "source": "مادة Entomology II (عملي)، ص48–50"
+   "source": "مادة علم الحشرات 2، ص48–50"
   },
   {
    "id": "respiratory",
@@ -1583,7 +1583,7 @@
    ],
    "keywords": "respiratory spiracles tracheae tracheoles taenidia The Tracheal Respiratory System",
    "order": 15,
-   "source": "مادة Entomology II (عملي)، ص51–52"
+   "source": "مادة علم الحشرات 2، ص51–52"
   },
   {
    "id": "reproductive",
@@ -1688,7 +1688,7 @@
    ],
    "keywords": "reproductive testes ovariole spermatheca micropyle Reproductive System and Reproduction",
    "order": 16,
-   "source": "مادة Entomology II (عملي)، ص53–56"
+   "source": "مادة علم الحشرات 2، ص53–56"
   },
   {
    "id": "nervous",
@@ -1793,7 +1793,7 @@
    ],
    "keywords": "nervous neuron ganglion protocerebrum stomodaeal The Nervous System",
    "order": 17,
-   "source": "مادة Entomology II (عملي)، ص57–59"
+   "source": "مادة علم الحشرات 2، ص57–59"
   }
  ],
  "questions": [

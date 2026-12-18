@@ -1,11 +1,11 @@
 {
  "course": {
   "slug": "entomology-2",
-  "title": "Entomology II (Practical)",
+  "title": "Entomology 2",
   "subtitle": "Organized review content",
   "status": "published",
   "access": "Open to students",
-  "description": "Original simplified review summaries based on the Entomology II practical material, with questions, flashcards and an assistant answering from the lessons with sources.",
+  "description": "Original simplified review summaries based on the course material, with questions, flashcards and an assistant answering from the lessons with sources.",
   "notice": "Original review summaries based on the course material, not a copy of the material file. No promises of grades or specific exam questions.",
   "coverage": "Covers external and internal insect morphology, metamorphosis, larvae and pupae for second-year Biology, in focused review form."
  },
@@ -13,7 +13,7 @@
   {
    "id": "intro",
    "title": "Introduction to Entomology and General Insect Traits",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.2–5",
    "priority": "Core",
    "objective": "Learn the origin of the word entomology and the traits that distinguish insects.",
@@ -113,12 +113,12 @@
    ],
    "keywords": "entomology insect characteristics tagmata Introduction to Entomology and General Insect Traits",
    "order": 1,
-   "source": "Entomology II (Practical) material, pp.2–5"
+   "source": "Entomology 2 material, pp.2–5"
   },
   {
    "id": "integument",
    "title": "Integument, Cuticle, Coloration and Cuticular Extensions",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.5–8",
    "priority": "Core",
    "objective": "Distinguish integument and cuticle layers, sclerotization, coloration and extension types.",
@@ -218,12 +218,12 @@
    ],
    "keywords": "integument cuticle epicuticle setae sclerotization Integument, Cuticle, Coloration and Cuticular Extensions",
    "order": 2,
-   "source": "Entomology II (Practical) material, pp.5–8"
+   "source": "Entomology 2 material, pp.5–8"
   },
   {
    "id": "body-regions",
    "title": "Segmentation, Body Regions and the Head",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.9–12",
    "priority": "Core",
    "objective": "Know body surface names, sclerites of each segment, head capsule parts and orientations.",
@@ -323,12 +323,12 @@
    ],
    "keywords": "tergum sternum pleura frons vertex gena clypeus Segmentation, Body Regions and the Head",
    "order": 3,
-   "source": "Entomology II (Practical) material, pp.9–12"
+   "source": "Entomology 2 material, pp.9–12"
   },
   {
    "id": "antennae",
    "title": "Antennae and Their Shapes",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.13–18",
    "priority": "Core",
    "objective": "Know antennal parts and distinguish the twelve shapes with examples.",
@@ -428,12 +428,12 @@
    ],
    "keywords": "antennae scape pedicel flagellum plumose geniculate Antennae and Their Shapes",
    "order": 4,
-   "source": "Entomology II (Practical) material, pp.13–18"
+   "source": "Entomology 2 material, pp.13–18"
   },
   {
    "id": "mouthparts-1",
    "title": "Mouthparts: Chewing, Siphoning and Sponging",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.18–22",
    "priority": "Core",
    "objective": "Understand the basic chewing pattern and its siphoning and sponging modifications.",
@@ -533,12 +533,12 @@
    ],
    "keywords": "mouthparts mandibles maxillae labium proboscis labella Mouthparts: Chewing, Siphoning and Sponging",
    "order": 5,
-   "source": "Entomology II (Practical) material, pp.18–22"
+   "source": "Entomology 2 material, pp.18–22"
   },
   {
    "id": "mouthparts-2",
    "title": "Mouthparts: Piercing-Sucking and Chewing-Lapping",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.22–25",
    "priority": "Core",
    "objective": "Distinguish female and male mosquito and honey bee mouthparts and each part's role.",
@@ -638,12 +638,12 @@
    ],
    "keywords": "mosquito stylets hypopharynx honey bee glossa Mouthparts: Piercing-Sucking and Chewing-Lapping",
    "order": 6,
-   "source": "Entomology II (Practical) material, pp.22–25"
+   "source": "Entomology 2 material, pp.22–25"
   },
   {
    "id": "eyes",
    "title": "Compound and Simple Eyes",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.26–27",
    "priority": "Core",
    "objective": "Understand ommatidium structure and compound versus dorsal and lateral ocelli.",
@@ -743,12 +743,12 @@
    ],
    "keywords": "compound eye ommatidium ocelli stemmata Compound and Simple Eyes",
    "order": 7,
-   "source": "Entomology II (Practical) material, pp.26–27"
+   "source": "Entomology 2 material, pp.26–27"
   },
   {
    "id": "thorax-wings",
    "title": "Thorax, Wings and Their Modifications",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.28–31",
    "priority": "Core",
    "objective": "Know thoracic segments, sclerites and modified wing types with examples.",
@@ -848,12 +848,12 @@
    ],
    "keywords": "thorax wings elytra hemelytra haltere tegmina Thorax, Wings and Their Modifications",
    "order": 8,
-   "source": "Entomology II (Practical) material, pp.28–31"
+   "source": "Entomology 2 material, pp.28–31"
   },
   {
    "id": "legs",
    "title": "Legs, Their Types and Functions",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.32–35",
    "priority": "Core",
    "objective": "Memorize leg parts in order and distinguish modified leg types.",
@@ -953,12 +953,12 @@
    ],
    "keywords": "legs coxa femur tibia tarsus raptorial saltatorial Legs, Their Types and Functions",
    "order": 9,
-   "source": "Entomology II (Practical) material, pp.32–35"
+   "source": "Entomology 2 material, pp.32–35"
   },
   {
    "id": "abdomen",
    "title": "Abdomen, Appendages and External Genitalia",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.36–38",
    "priority": "Core",
    "objective": "Know abdominal segments, larval appendages, cerci and genital positions.",
@@ -1058,12 +1058,12 @@
    ],
    "keywords": "abdomen cerci ovipositor collophore furcula Abdomen, Appendages and External Genitalia",
    "order": 10,
-   "source": "Entomology II (Practical) material, pp.36–38"
+   "source": "Entomology 2 material, pp.36–38"
   },
   {
    "id": "metamorphosis",
    "title": "Metamorphosis and Its Types",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.39–42",
    "priority": "Core",
    "objective": "Distinguish ametabolous, gradual, incomplete and complete metamorphosis.",
@@ -1163,12 +1163,12 @@
    ],
    "keywords": "metamorphosis nymph naiad larva pupa imago Metamorphosis and Its Types",
    "order": 11,
-   "source": "Entomology II (Practical) material, pp.39–42"
+   "source": "Entomology 2 material, pp.39–42"
   },
   {
    "id": "larvae-pupae",
    "title": "Types of Larvae and Pupae",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.43–44",
    "priority": "Core",
    "objective": "Distinguish five larval forms from the figure and three pupal types.",
@@ -1268,12 +1268,12 @@
    ],
    "keywords": "larvae eruciform vermiform pupae obtect coarctate exarate Types of Larvae and Pupae",
    "order": 12,
-   "source": "Entomology II (Practical) material, pp.43–44"
+   "source": "Entomology 2 material, pp.43–44"
   },
   {
    "id": "digestive",
    "title": "The Digestive System",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.45–47",
    "priority": "Core",
    "objective": "Trace food from mouth to anus and each region's function and lining.",
@@ -1373,12 +1373,12 @@
    ],
    "keywords": "digestive stomodaeum mesenteron proctodaeum crop The Digestive System",
    "order": 13,
-   "source": "Entomology II (Practical) material, pp.45–47"
+   "source": "Entomology 2 material, pp.45–47"
   },
   {
    "id": "circulatory",
    "title": "Circulatory System and Hemolymph",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.48–50",
    "priority": "Core",
    "objective": "Understand open circulation, dorsal vessel, sinuses and hemolymph functions.",
@@ -1478,12 +1478,12 @@
    ],
    "keywords": "circulatory hemolymph dorsal vessel ostia hemocytes Circulatory System and Hemolymph",
    "order": 14,
-   "source": "Entomology II (Practical) material, pp.48–50"
+   "source": "Entomology 2 material, pp.48–50"
   },
   {
    "id": "respiratory",
    "title": "The Tracheal Respiratory System",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.51–52",
    "priority": "Core",
    "objective": "Trace air from spiracles to cells and the role of air sacs and ventilation.",
@@ -1583,12 +1583,12 @@
    ],
    "keywords": "respiratory spiracles tracheae tracheoles taenidia The Tracheal Respiratory System",
    "order": 15,
-   "source": "Entomology II (Practical) material, pp.51–52"
+   "source": "Entomology 2 material, pp.51–52"
   },
   {
    "id": "reproductive",
    "title": "Reproductive System and Reproduction",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.53–56",
    "priority": "Core",
    "objective": "Trace sperm and egg formation, mating, fertilization and oviposition.",
@@ -1688,12 +1688,12 @@
    ],
    "keywords": "reproductive testes ovariole spermatheca micropyle Reproductive System and Reproduction",
    "order": 16,
-   "source": "Entomology II (Practical) material, pp.53–56"
+   "source": "Entomology 2 material, pp.53–56"
   },
   {
    "id": "nervous",
    "title": "The Nervous System",
-   "chapter": "Entomology II (Practical)",
+   "chapter": "Entomology 2",
    "pages": "pp.57–59",
    "priority": "Core",
    "objective": "Distinguish neuron types, brain parts, ventral cord and stomodaeal system.",
@@ -1793,7 +1793,7 @@
    ],
    "keywords": "nervous neuron ganglion protocerebrum stomodaeal The Nervous System",
    "order": 17,
-   "source": "Entomology II (Practical) material, pp.57–59"
+   "source": "Entomology 2 material, pp.57–59"
   }
  ],
  "questions": [

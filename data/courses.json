@@ -18,7 +18,7 @@
     },
     {
       "slug": "entomology-2",
-      "title": "علم الحشرات 2 (عملي)",
+      "title": "علم الحشرات 2",
       "status": "متاح الآن",
       "access": "متاح للطلاب",
       "description": "دروس مركزة وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
@@ -26,7 +26,7 @@
       "questions": 408,
       "flashcards": 102,
       "data": "data/entomology-2.json",
-      "title_en": "Entomology II (Practical)",
+      "title_en": "Entomology 2",
       "status_en": "Available now",
       "access_en": "Open to students",
       "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
