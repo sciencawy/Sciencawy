@@ -559,3 +559,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
   .nav-toggle{width:30px;height:30px}
   .bottom-nav a{font-size:.64rem}
 }
+
+/* أدوات المذاكرة على الهاتف: بطاقات متراكبة ظاهرة كاملة */
+@media(max-width:760px){
+  .section-tint-mint,.tool-rows{display:block}
+  .tool-rows{display:grid;grid-template-columns:1fr;gap:12px}
+  .tool-row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:6px 12px;align-items:start;
+    width:100%;margin-inline:0;padding:16px}
+  .tool-no{width:36px;height:36px}
+  .tool-main{min-width:0}
+  .tool-main strong{font-size:1.08rem}
+  .tool-main small{display:block;font-size:.92rem;line-height:1.7}
+  .tool-go{grid-column:2;white-space:normal}
+}
