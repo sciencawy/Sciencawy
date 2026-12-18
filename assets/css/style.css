@@ -443,12 +443,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
 .report-btn:hover:not(:disabled){color:#9a4a42;border-color:#d9a49b;background:#f8e4e0}
 .report-btn:disabled{opacity:.75;cursor:default}
 .focus-card{outline:3px solid var(--teal);outline-offset:2px}
-.continue-wrap{padding:22px 0 0}
-.continue-card{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;background:linear-gradient(120deg,var(--teal-soft),#fff7e3);
-  border:1px solid #bcd8d2;border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:20px 24px;color:var(--ink)}
-.continue-card:hover{text-decoration:none;box-shadow:var(--shadow)}
-.continue-card strong{font-family:var(--serif);font-size:1.25rem;flex:1;min-width:200px}
-.continue-kicker{font-size:.82rem;font-weight:800;letter-spacing:.05em;color:var(--teal-dark)}
 .install-banner{position:fixed;z-index:70;bottom:calc(86px + env(safe-area-inset-bottom));inset-inline:12px;
   display:flex;align-items:center;gap:12px;background:var(--surface);color:var(--ink);
   border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);padding:14px 18px;font-weight:700}
@@ -492,7 +486,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
 [data-theme="dark"] .flashcard{background:radial-gradient(circle at 50% 0,var(--course-soft),var(--surface) 62%)}
 [data-theme="dark"] .index-arrow{background:var(--surface)}
 [data-theme="dark"] .course-facts li{background:rgba(255,255,255,.06)}
-[data-theme="dark"] .continue-card{background:linear-gradient(120deg,#17393a,#2a2413);border-color:var(--border)}
 [data-theme="dark"] .qnav button{background:var(--surface);color:var(--ink);border-color:var(--border)}
 [data-theme="dark"] .progress-bar,[data-theme="dark"] .progress-track{background:#22352c}
 [data-theme="dark"] .main-nav{background:transparent}
@@ -654,10 +647,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:rgba(20
   .qnav{gap:6px}
   .qnav button{min-width:40px;height:40px}
   .plan-day{padding:14px}
-  .continue-wrap{padding-top:16px}
-  .continue-card{padding:16px 18px;gap:8px 14px}
-  .continue-card strong{font-size:1.1rem;min-width:0;flex:1 1 100%}
-  .continue-card .btn{width:100%}
   .search-overlay{padding:3vh 10px 10px}
   .search-head{padding:12px;gap:8px}
   .search-close{width:42px;height:42px}

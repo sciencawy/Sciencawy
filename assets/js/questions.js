@@ -224,8 +224,6 @@
       var q = allRows.filter(function (r) { return r.id === qid; })[0];
       if (!q) return;
       answers[qid] = { choice: Number(choiceBtn.dataset.c) };
-      if (S.rememberPlace) S.rememberPlace(
-        "questions.html?slug=" + courseSlug + "&q=" + encodeURIComponent(qid), q.question, "question");
       var okChoice = answers[qid].choice === correctIndexOf(q);
       saveProgress(qid, okChoice);
       if (S.mistakes) S.mistakes.record(courseSlug,

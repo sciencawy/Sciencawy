@@ -93,12 +93,7 @@
     document.dispatchEvent(new CustomEvent("sciencawy:favchange"));
   }, true);
 
-  // ---------- رجوع لآخر مكان ----------
-  S.rememberPlace = function (href, title, kind) {
-    if (!href || /index\.html$/.test(href)) return;
-    save("sciencawy_last_place", { href: href, title: title || document.title, kind: kind || "page", ts: Date.now() });
-  };
-  S.lastPlace = function () { return store("sciencawy_last_place", null); };
+  try { localStorage.removeItem("sciencawy_last_place"); } catch (e) {}
 
   // ---------- بلاغ خطأ بضغطة واحدة ----------
   S.reportError = function (payload, btn) {
@@ -312,24 +307,6 @@
     applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
   }
 
-  // ---------- بطاقة «كمّل من حيث وقفت» في الرئيسية ----------
-  function renderContinueCard() {
-    var main = document.querySelector("main#main");
-    var page = location.pathname.split("/").pop() || "index.html";
-    if (!main || (page !== "index.html" && page !== "")) return;
-    var old = main.querySelector(".continue-card");
-    if (old) old.remove();
-    var last = S.lastPlace();
-    if (!last || !last.href) return;
-    var card = document.createElement("section");
-    card.className = "section continue-wrap";
-    card.innerHTML = '<div class="container"><a class="continue-card" href="' + esc(last.href) + '">' +
-      '<span class="continue-kicker">' + esc(t("كمّل من حيث وقفت", "Continue where you left off")) + "</span>" +
-      "<strong>" + esc(last.title || last.href) + "</strong>" +
-      '<span class="text-link">' + esc(t("كمّل ←", "Continue →")) + "</span></a></div>";
-    main.insertBefore(card, main.firstChild);
-  }
-
   // ---------- PWA: تثبيت كتطبيق ----------
   var deferredPrompt = null;
   window.addEventListener("beforeinstallprompt", function (e) {
@@ -359,17 +336,11 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261218c", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261218d", { updateViaCache: "none" }).catch(function () {});
     });
   }
 
   initTheme();
   buildHeaderTools();
   buildFooterTools();
-  renderContinueCard();
-  // حفظ الصفحة الحالية كآخر مكان (ما عدا الرئيسية والإدارة والدخول)
-  var page = location.pathname.split("/").pop() || "index.html";
-  if (["index.html", "", "admin.html", "login.html", "404.html"].indexOf(page) === -1) {
-    S.rememberPlace(page + location.search + location.hash, document.title.replace(/\s*\|\s*ساينساوي.*$/, ""), "page");
-  }
 })();

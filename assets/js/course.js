@@ -98,15 +98,6 @@
       return (lesson.title + " " + lesson.keywords + " " + lessonText(lesson)).toLowerCase().indexOf(q) !== -1;
     }));
   }
-  lessonsEl.addEventListener("toggle", function (event) {
-    var card = event.target.closest && event.target.closest(".lesson-card");
-    if (card && card.open && S.rememberPlace) {
-      var id = card.id.replace("lesson-", "");
-      var lesson = allLessons.filter(function (l) { return l.id === id; })[0];
-      S.rememberPlace("course.html?slug=" + slug + "#lesson-" + id,
-        lesson ? lesson.title : document.title, "lesson");
-    }
-  }, true);
   lessonsEl.addEventListener("click", function (event) {
     var listen = event.target.closest("[data-listen]");
     if (listen) {

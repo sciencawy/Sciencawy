@@ -12,7 +12,7 @@
   var originalText = new WeakMap();   // عقدة نصية -> نصها العربي الأصلي
   var originalAttrs = new WeakMap();  // عنصر -> {attr: القيمة العربية الأصلية}
   var SKIP_SELECTOR = "script, style, [data-no-i18n], [data-lessons], [data-quiz], " +
-    "[data-flashcards], [data-published-courses], [data-exam], [data-plan], [data-progress-page], [data-admin-dash], [data-status-page], .header-tools, .search-overlay, .continue-card, .install-banner, #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter, #exam-course, #plan-course";
+    "[data-flashcards], [data-published-courses], [data-exam], [data-plan], [data-progress-page], [data-admin-dash], [data-status-page], .header-tools, .search-overlay, .install-banner, #quiz-filter, #lesson-filter, #difficulty-filter, #type-filter, #source-filter, #exam-course, #plan-course";
 
   function isSkipped(node) {
     var el = node.nodeType === 1 ? node : node.parentElement;
