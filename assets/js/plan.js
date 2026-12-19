@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var COURSES = ["molecular-biology", "entomology-2"];
+  var COURSES = ["molecular-biology", "entomology-2", "invertebrates-2"];
   var DEFAULT_EXAM_DATE = "2027-01-02";
   var DEFAULT_HOURS = 3;
   // تقديرات وقت تقريبية بالدقائق لحساب حمل اليوم وتنبيه التكثيف.
@@ -208,7 +208,7 @@
   function courseTitle(slug) {
     var c = registry.filter(function (r) { return r.slug === slug; })[0];
     if (c) return S.lang() === "en" && c.title_en ? c.title_en : c.title;
-    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2")
+    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2") : slug === "invertebrates-2" ? S.t("اللافقاريات 2", "Invertebrates 2")
       : S.t("البيولوجيا الجزيئية", "Molecular Biology");
   }
   function fmtDate(key) {
@@ -285,7 +285,8 @@
   function render() {
     renderHero();
     document.body.classList.toggle("course-theme-entomology", state.slug === "entomology-2");
-    document.body.classList.toggle("course-theme-molecular", state.slug !== "entomology-2");
+    document.body.classList.toggle("course-theme-invertebrates", state.slug === "invertebrates-2");
+    document.body.classList.toggle("course-theme-molecular", state.slug !== "entomology-2" && state.slug !== "invertebrates-2");
     if (!courseData) {
       wrap.innerHTML = '<div class="empty-state"><h2>' + S.t("بنجهّز خطتك…", "Preparing your plan…") +
         "</h2><p>" + S.t("لو الخطة ما ظهرتش، حدّث الصفحة.", "If the plan does not appear, refresh the page.") + "</p></div>";

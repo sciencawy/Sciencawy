@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var COURSES = ["molecular-biology", "entomology-2"];
+  var COURSES = ["molecular-biology", "entomology-2", "invertebrates-2"];
   var FINAL_TASK_COUNT = 4; // زي plan.js: مراجعة + أخطائي + امتحان تجريبي + بطاقات
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------
@@ -92,7 +92,7 @@
   function courseTitle(slug) {
     var c = registry.filter(function (r) { return r.slug === slug; })[0];
     if (c) return S.lang() === "en" && c.title_en ? c.title_en : c.title;
-    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2")
+    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2") : slug === "invertebrates-2" ? S.t("اللافقاريات 2", "Invertebrates 2")
       : S.t("البيولوجيا الجزيئية", "Molecular Biology");
   }
   function fmtDate(ts) {

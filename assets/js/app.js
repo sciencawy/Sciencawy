@@ -189,55 +189,6 @@
       }
       return S._registryPromise;
     },
-    voiceRate: function () {
-      var r = parseFloat(localStorage.getItem("sciencawy_voice_rate") || "1");
-      return isFinite(r) && r >= 0.6 && r <= 1.6 ? r : 1;
-    },
-    setVoiceRate: function (r) {
-      r = Math.min(1.6, Math.max(0.6, parseFloat(r) || 1));
-      try { localStorage.setItem("sciencawy_voice_rate", String(r)); } catch (e) {}
-      return r;
-    },
-    bestVoice: function (en) {
-      if (!("speechSynthesis" in window)) return null;
-      var prefix = en ? "en" : "ar";
-      var scored = speechSynthesis.getVoices().filter(function (v) {
-        return v.lang && v.lang.toLowerCase().indexOf(prefix) === 0;
-      }).map(function (v) {
-        var name = (v.name || "").toLowerCase(), lang = (v.lang || "").toLowerCase(), score = 0;
-        if (!en && lang.indexOf("ar-eg") === 0) score += 40;
-        if (en && lang.indexOf("en-us") === 0) score += 20;
-        if (/natural|neural|premium|enhanced/.test(name)) score += 30;
-        if (/google/.test(name)) score += 25;
-        if (/microsoft/.test(name)) score += 20;
-        if (!v.localService) score += 10;
-        if (v.default) score += 5;
-        return { v: v, score: score };
-      }).sort(function (a, b) { return b.score - a.score; });
-      return scored.length ? scored[0].v : null;
-    },
-    speak: function (text) {
-      if (!("speechSynthesis" in window) || !text) return false;
-      speechSynthesis.cancel();
-      var en = currentLang() === "en";
-      var voice = window.Sciencawy.bestVoice(en);
-      var rate = window.Sciencawy.voiceRate();
-      // تقسيم النص الطويل لجمل حتى لا يقطع المتصفح النطق
-      var chunks = String(text).match(/[^.!؟?\n]+[.!؟?]?/g) || [String(text)];
-      chunks.forEach(function (chunk) {
-        chunk = chunk.trim();
-        if (!chunk) return;
-        var u = new SpeechSynthesisUtterance(chunk);
-        u.lang = en ? "en-US" : "ar-EG";
-        if (voice) { u.voice = voice; u.lang = voice.lang; }
-        u.rate = rate;
-        speechSynthesis.speak(u);
-      });
-      return true;
-    },
-    pauseSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.pause(); },
-    resumeSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.resume(); },
-    stopSpeech: function () { if ("speechSynthesis" in window) speechSynthesis.cancel(); },
     // ---------- تتبع أخطاء الطالب محليًا لكل مقرر ----------
     mistakes: {
       all: function () {

@@ -774,7 +774,7 @@
   var form = document.querySelector("#ask-form");
   if (!form) return;
   var courseSelect = document.querySelector("#ask-course");
-  function applyCourseTheme(slug){document.body.classList.toggle("course-theme-entomology",slug==="entomology-2");document.body.classList.toggle("course-theme-molecular",slug!=="entomology-2");}
+  function applyCourseTheme(slug){document.body.classList.toggle("course-theme-entomology",slug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",slug==="invertebrates-2");document.body.classList.toggle("course-theme-molecular",slug!=="entomology-2"&&slug!=="invertebrates-2");}
   var hint = document.querySelector("[data-course-hint]");
   var status = document.querySelector("#ask-status");
   var answerBox = document.querySelector("#answer-box");
@@ -806,11 +806,6 @@
       loginRequired: "Log in first to use the smart assistant, then ask your question again. Meanwhile, here is an answer from the published course lessons.",
       loginButton: "Log in",
       englishFallback: "The English edition of the course content is not available yet, so the explanation below is drawn from the Arabic edition.",
-      voiceUnsupported: "Your browser does not support voice questions. Type your question instead.",
-      listening: "Listening… speak now.",
-      heard: "I heard you. Review the question and press “Ask the assistant”.",
-      voiceError: "We could not hear you right now. Try typing the question.",
-      listenUnsupported: "Your browser does not support listening to the explanation.",
       reportSent: "Your report was received. Thank you.",
       reportFailed: "We could not send the report right now."
     } : {
@@ -827,11 +822,6 @@
       loginRequired: "سجّل دخولك الأول علشان تستخدم المساعد الذكي، وبعدين ارجع اسأل سؤالك. ودي إجابة من دروس الموقع المنشورة لحد ما تسجل.",
       loginButton: "تسجيل الدخول",
       englishFallback: "",
-      voiceUnsupported: "متصفحك مش بيدعم السؤال بالصوت. اكتب سؤالك بدل كده.",
-      listening: "اسمعك… اتكلم دلوقتي.",
-      heard: "سمعتك. راجع السؤال واضغط «اسأل المساعد».",
-      voiceError: "مش قادرين نسمعك دلوقتي. جرّب تكتب السؤال.",
-      listenUnsupported: "متصفحك مش بيدعم سماع الشرح صوتيًا.",
       reportSent: "وصلنا بلاغك، شكرًا.",
       reportFailed: "مش قادرين نبعت البلاغ دلوقتي."
     };
@@ -1080,30 +1070,6 @@
     localFallback(question, "", lang);
   });
 
-  var voiceBtn = document.querySelector("#voice-question");
-  voiceBtn.addEventListener("click", function () {
-    var Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!Recognition) { status.textContent = uiText(storedLang() || "ar").voiceUnsupported; return; }
-    var recognition = new Recognition();
-    recognition.lang = (storedLang() || (conversationContext && conversationContext.lang) || "ar") === "en" ? "en-US" : "ar-EG"; recognition.interimResults = false;
-    status.textContent = uiText(storedLang() || "ar").listening;
-    recognition.onresult = function (event) {
-      questionInput.value = event.results[0][0].transcript;
-      status.textContent = uiText(storedLang() || "ar").heard;
-    };
-    recognition.onerror = function () { status.textContent = uiText(storedLang() || "ar").voiceError; };
-    recognition.start();
-  });
-  document.querySelector("#listen-answer").addEventListener("click", function () {
-    if (lastAnswer && !S.speak(lastAnswer)) status.textContent = uiText(storedLang() || "ar").listenUnsupported;
-  });
-  var pauseBtn = document.querySelector("#pause-listening");
-  if (pauseBtn) pauseBtn.addEventListener("click", function () { S.pauseSpeech(); });
-  var resumeBtn = document.querySelector("#resume-listening");
-  if (resumeBtn) resumeBtn.addEventListener("click", function () { S.resumeSpeech(); });
-  document.querySelector("#stop-listening").addEventListener("click", function () {
-    S.stopSpeech();
-  });
   document.querySelector("#report-error").addEventListener("click", function () {
     var reportStatus = document.querySelector("#report-status");
     var summary = "بلاغ عن خطأ في مساعد ساينساوي\nالمقرر: " + lastCourse + "\nالسؤال: " + lastQuestion + "\nالإجابة: " + lastAnswer;

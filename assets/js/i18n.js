@@ -78,9 +78,6 @@ window.SCIENCAWY_I18N = {
   "مساعد مذاكرة": "Study assistant",
   "اسأل من داخل المقرر، والمساعد يجاوب من محتواه فقط ويذكر المصدر، أو يقول بوضوح إن الإجابة مش موجودة.":
     "Ask from within the course; the assistant answers only from its content and cites the source, or clearly says the answer is not there.",
-  "شرح صوتي": "Audio explanations",
-  "اسمع الشرح والإجابات بصوت المتصفح، واسأل بصوتك لو جهازك بيدعم التعرف على الكلام.":
-    "Listen to explanations and answers in your browser's voice, and ask by voice if your device supports speech recognition.",
   "تقدمك محفوظ": "Your progress is saved",
   "تابع الدروس والأسئلة والبطاقات اللي خلصتها، وارجع كمل من مكان ما وقفت.":
     "Track the lessons, questions and flashcards you have finished, and pick up where you left off.",
@@ -94,8 +91,8 @@ window.SCIENCAWY_I18N = {
   "المحتوى يتقسم دروسًا وأجزاء، والأسئلة والبطاقات تتراجع قبل النشر.":
     "The content is split into lessons and sections, and questions and flashcards are reviewed before publishing.",
   "تذاكر وتسأل": "You study and ask",
-  "تقرأ أو تسمع الشرح، وتحل الأسئلة، وتسأل المساعد من داخل المقرر.":
-    "Read or listen to the explanation, solve the questions, and ask the assistant from within the course.",
+  "تقرأ الشرح، وتحل الأسئلة، وتسأل المساعد من داخل المقرر.":
+    "Read the explanation, solve the questions, and ask the assistant from within the course.",
   "تراجع وتتابع": "You review and track",
   "بطاقات سريعة وتقدم محفوظ يساعدوك تركز على اللي لسه ناقصك.":
     "Quick flashcards and saved progress help you focus on what you still miss.",
@@ -140,8 +137,8 @@ window.SCIENCAWY_I18N = {
   "كل اللي تحتاجه في مكان واحد": "Everything you need in one place",
   "أربع أدوات شغالة الآن في مقرر البيولوجيا الجزيئية، وهتتوسع مع كل مقرر جديد.":
     "Four tools live now in the Molecular Biology course, expanding with every new course.",
-  "دروس قصيرة بالعربي البسيط مع المصطلح الإنجليزي وجداول مقارنة وسماع صوتي.":
-    "Short lessons in simple Arabic with English terms, comparison tables and audio.",
+  "دروس قصيرة بالعربي البسيط مع المصطلح الإنجليزي وجداول مقارنة وصور من المادة.":
+    "Short lessons in simple Arabic with English terms, comparison tables and images from the material.",
   "افتح الدروس ←": "Open the lessons →",
   "اتدرب الآن ←": "Practice now →",
   "628 سؤالًا بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
@@ -149,13 +146,13 @@ window.SCIENCAWY_I18N = {
   "72 بطاقة قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
     "72 short cards for key terms and points, for a quick pre-exam review.",
   "راجع بسرعة ←": "Review fast →",
-  "اسأل بالعربي أو الإنجليزي أو بصوتك، والإجابة من المقرر فقط مع ذكر المصدر.":
-    "Ask in Arabic, English or by voice; answers come only from the course, with sources.",
+  "اسأل بالعربي أو الإنجليزي، والإجابة من المقرر فقط مع ذكر المصدر.":
+    "Ask in Arabic or English; answers come only from the course, with sources.",
   "اسأل المساعد ←": "Ask the assistant →",
   "ذاكر في 3 خطوات": "Study in 3 steps",
   "افهم الدرس": "Understand the lesson",
-  "اقرأ أو اسمع الشرح المنظم، وركّز على النقاط المفتاحية والأخطاء الشائعة.":
-    "Read or listen to the organized explanation, focusing on key points and common mistakes.",
+  "اقرأ الشرح المنظم، وركّز على النقاط المفتاحية والأخطاء الشائعة.":
+    "Read the organized explanation, focusing on key points and common mistakes.",
   "اتدرب بالأسئلة": "Practice with questions",
   "حل أسئلة الدرس واعرف غلطك فين من الشرح الفوري، واسأل المساعد لو وقفت.":
     "Solve the lesson questions, see where you went wrong from instant explanations, and ask the assistant when stuck.",
@@ -201,8 +198,8 @@ window.SCIENCAWY_I18N = {
   "صفحة مقرر": "Course page",
   "صفحة مقرر في ساينساوي: دروس وأسئلة وبطاقات ومساعد مذاكرة.":
     "A course page on Sciencawy: lessons, questions, flashcards and a study assistant.",
-  "ملخصات أصلية مبسطة للمراجعة مبنية على مادة المقرر. ابحث في الدروس أو افتح درسًا واسمعه صوتيًا.":
-    "Original, simplified review summaries based on the course material. Search the lessons, or open a lesson and listen to it.",
+  "ملخصات أصلية مبسطة للمراجعة مبنية على مادة المقرر. ابحث في الدروس أو افتح درسًا وابدأ المذاكرة.":
+    "Original, simplified review summaries based on the course material. Search the lessons, or open a lesson and start studying.",
   "بنحمّل الدروس…": "Loading lessons…",
   "لو الدروس ما ظهرتش، حدّث الصفحة أو جرّب متصفحًا آخر.":
     "If the lessons do not appear, refresh the page or try another browser.",
@@ -257,11 +254,8 @@ window.SCIENCAWY_I18N = {
   "سؤالك": "Your question",
   "اكتب سؤالك من المقرر…": "Type your question from the course…",
   "اسأل المساعد": "Ask the assistant",
-  "اسأل بصوتك": "Ask by voice",
   "الإجابة": "Answer",
   "المصادر": "Sources",
-  "اسمع الإجابة": "Listen to the answer",
-  "إيقاف الصوت": "Stop audio",
   "بلّغ عن خطأ": "Report an error",
 
   // الدخول
@@ -338,9 +332,9 @@ window.SCIENCAWY_I18N = {
     "The form is entirely local: it prepares a summary of your feedback and copies it on your device, and sends no data to a server. You decide who to send it to and how.",
   "لما تسجيل الدخول يتفعّل، هنحفظ بيانات الحساب الأساسية وتقدمك والمقررات المشترك فيها وسجل استخدام مساعد المذاكرة بالقدر اللازم لتشغيل الخدمة وحساب الحد اليومي. مش هنبيع بياناتك.":
     "When login is enabled, we will store your basic account data, your progress, your enrolled courses and your study-assistant usage log, only as needed to run the service and count the daily limit. We will not sell your data.",
-  "أسئلة المساعد والصوت": "Assistant questions and voice",
-  "سؤالك بيتبعت لخدمة المساعد علشان تجاوب من محتوى المقرر. السؤال الصوتي بالمتصفح ممكن يعالج صوتك عن طريق خدمة التعرف على الكلام في متصفحك حسب إعدادات جهازك، فاستخدمه بس لو مرتاح لكده. سماع الشرح بيتم بأصوات جهازك.":
-    "Your question is sent to the assistant service so it can answer from the course content. The browser voice question may process your voice through your browser's speech-recognition service depending on your device settings, so use it only if you are comfortable with that. Listening to explanations uses your device's voices.",
+  "أسئلة المساعد": "Assistant questions",
+  "سؤالك بيتبعت لخدمة المساعد علشان تجاوب من محتوى المقرر وتذكر مصدر الإجابة.":
+    "Your question is sent to the assistant service so it can answer from the course content and cite its source.",
   "ملفات المقررات": "Course files",
   "ملفات المادة اللي بتترفع من صفحة الإدارة بتتعالج وتتخزن علشان تبني محتوى المقرر، ومش بتتنشر للطلاب إلا بعد المراجعة وبالقدر المسموح به حقوقيًا.":
     "Material files uploaded from the management page are processed and stored to build the course content, and are not published to students except after review and only as far as rights allow.",
@@ -391,6 +385,8 @@ window.SCIENCAWY_I18N = {
   "منصة مذاكرة لطلاب كلية العلوم": "A study platform for Faculty of Science students",
   "المقررات المتاحة": "Available courses",
   "علم الحشرات 2": "Entomology 2",
+  "اللافقاريات 2": "Invertebrates 2",
+  "22 درسًا · 865 سؤالًا · 132 بطاقة": "22 lessons · 865 questions · 132 flashcards",
   "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 flashcards",
   "17 درسًا · 529 أسئلة · 102 بطاقة": "17 lessons · 529 questions · 102 flashcards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
@@ -400,8 +396,8 @@ window.SCIENCAWY_I18N = {
   "أسئلة": "questions",
   "بطاقة": "flashcards",
   "01 — أدوات المذاكرة": "01 — Study tools",
-  "أربع أدوات شغالة في المقررين، بنفس الطريقة.":
-    "Four tools that work the same way in both courses.",
+  "أربع أدوات شغالة في المقررات، بنفس الطريقة.":
+    "Four tools that work the same way in all courses.",
   "أسئلة بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
     "Questions with instant correction and explanations, including past exams and extra practice questions.",
   "بطاقات قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
@@ -409,11 +405,11 @@ window.SCIENCAWY_I18N = {
   "02 — طريقة المذاكرة": "02 — How to study",
   "03 — أسئلة شائعة": "03 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
-  "البيولوجيا الجزيئية وعلم الحشرات 2 متاحان بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "Molecular Biology and Entomology 2 are available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
+  "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 متاحة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "Molecular Biology, Entomology 2 and Invertebrates 2 are available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
   "04 — اطلب مقررك": "04 — Request your course",
-  "مقررات ساينساوي: البيولوجيا الجزيئية وعلم الحشرات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "Sciencawy courses: Molecular Biology and Entomology 2 — lessons, questions, flashcards and a study assistant.",
+  "مقررات ساينساوي: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "Sciencawy courses: Molecular Biology, Entomology 2 and Invertebrates 2 — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و529 أسئلة و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
@@ -422,9 +418,14 @@ window.SCIENCAWY_I18N = {
   "17 درسًا": "17 lessons",
   "529 أسئلة": "529 questions",
   "102 بطاقة": "102 flashcards",
+  "22 درسًا و865 سؤالًا و132 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
+    "22 lessons, 865 questions and 132 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
+  "22 درسًا": "22 lessons",
+  "865 سؤالًا": "865 questions",
+  "132 بطاقة": "132 flashcards",
   "مقرر تاني؟": "Another course?",
-  "البيولوجيا الجزيئية وعلم الحشرات 2 جاهزان الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
-    "Molecular Biology and Entomology 2 are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
+  "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
+    "Molecular Biology, Entomology 2 and Invertebrates 2 are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 
@@ -456,8 +457,6 @@ window.SCIENCAWY_I18N = {
   "اعمل خطتك ←": "Make your plan →",
   "شوف تقدمك، وارجع للأسئلة اللي غلطت فيها لحد ما تتقنها.": "See your progress and revisit the questions you got wrong until you master them.",
   "شوف تقدمك ←": "See your progress →",
-  "إيقاف مؤقت": "Pause",
-  "استكمال الصوت": "Resume audio",
   "١": "1",
   "٢": "2",
   "٣": "3",

@@ -31,6 +31,22 @@
       "access_en": "Open to students",
       "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
       "data_en": "data/entomology-2.en.json"
+    },
+    {
+      "slug": "invertebrates-2",
+      "title": "اللافقاريات 2",
+      "status": "متاح الآن",
+      "access": "متاح للطلاب",
+      "description": "دروس مركزة وصور تعليمية وأسئلة وبطاقات ومساعد مذاكرة من مادة المقرر.",
+      "lessons": 22,
+      "questions": 865,
+      "flashcards": 132,
+      "data": "data/invertebrates-2.json",
+      "title_en": "Invertebrates 2",
+      "status_en": "Available now",
+      "access_en": "Open to students",
+      "description_en": "Focused lessons, educational figures, questions, flashcards and a study assistant from the course material.",
+      "data_en": "data/invertebrates-2.en.json"
     }
   ],
   "upcoming": []

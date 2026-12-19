@@ -12,7 +12,7 @@
   var courseSelect = document.querySelector("#course-select");
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
   var focusQid = new URLSearchParams(location.search).get("q") || "";
-  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2");}
+  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",courseSlug==="invertebrates-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2"&&courseSlug!=="invertebrates-2");}
   applyCourseTheme();
   var allRows = [];
   var lessonTitles = {};

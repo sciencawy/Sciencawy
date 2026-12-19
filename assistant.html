@@ -6,7 +6,7 @@
 <title>مساعد المذاكرة | ساينساوي</title>
 <meta name="description" content="اسأل مساعد ساينساوي من داخل مقررك، مع ذكر مصدر كل إجابة.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=20261218d">
+<link rel="stylesheet" href="assets/css/style.css?v=20261219a">
 <link rel="canonical" href="https://sciencawy.github.io/Sciencawy/assistant.html">
 <meta name="theme-color" content="#17604a">
 <meta name="mobile-web-app-capable" content="yes">
@@ -56,13 +56,12 @@
 <div class="notice" data-service-notice hidden></div>
 <form class="feedback-form" id="ask-form">
 <div class="field"><label for="ask-course">المقرر</label>
-<select id="ask-course" name="course"><option value="molecular-biology">البيولوجيا الجزيئية</option><option value="entomology-2">علم الحشرات 2</option></select>
+<select id="ask-course" name="course"><option value="molecular-biology">البيولوجيا الجزيئية</option><option value="entomology-2">علم الحشرات 2</option><option value="invertebrates-2">اللافقاريات 2</option></select>
 <p class="form-note" data-course-hint>المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.</p></div>
 <div class="field"><label for="ask-question">سؤالك</label>
 <textarea id="ask-question" name="question" placeholder="اكتب سؤالك من المقرر…" required></textarea></div>
 <div class="hero-actions" style="margin-top:0">
 <button class="btn btn-primary" type="submit">اسأل المساعد</button>
-<button class="btn btn-secondary" type="button" id="voice-question">اسأل بصوتك</button>
 </div>
 <p class="form-status" id="ask-status" role="status" aria-live="polite"></p>
 </form>
@@ -73,10 +72,6 @@
 <h3 id="sources-heading" style="margin-top:24px">المصادر</h3>
 <ul id="answer-sources"></ul>
 <div class="hero-actions">
-<button class="btn btn-secondary" type="button" id="listen-answer">اسمع الإجابة</button>
-<button class="btn btn-secondary" type="button" id="pause-listening">إيقاف مؤقت</button>
-<button class="btn btn-secondary" type="button" id="resume-listening">استكمال الصوت</button>
-<button class="btn btn-secondary" type="button" id="stop-listening">إيقاف الصوت</button>
 <button class="btn btn-secondary" type="button" id="report-error">بلّغ عن خطأ</button>
 </div>
 <p class="form-status" id="report-status" role="status" aria-live="polite"></p>
@@ -89,8 +84,8 @@
 <nav class="footer-links-inline" aria-label="روابط التذييل"><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="status.html">حالة الخدمة</a></nav>
 <span class="footer-copy">© <span data-year></span> ساينساوي</span>
 </div></footer>
-<script defer src="assets/js/config.js?v=20261218d"></script>
-<script defer src="assets/js/app.js?v=20261218d"></script>
-<script defer src="assets/js/features.js?v=20261218d"></script>
-<script defer src="assets/js/assistant.js?v=20261218d"></script>
+<script defer src="assets/js/config.js?v=20261219a"></script>
+<script defer src="assets/js/app.js?v=20261219a"></script>
+<script defer src="assets/js/features.js?v=20261219a"></script>
+<script defer src="assets/js/assistant.js?v=20261219a"></script>
 </body></html>

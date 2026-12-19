@@ -5,10 +5,11 @@
   if (!S || !root) return;
 
   var ATTEMPTS_KEY = "sciencawy_exam_attempts";
-  var ALLOWED = ["molecular-biology", "entomology-2"];
+  var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2"];
   var FALLBACK_COURSES = [
     { slug: "molecular-biology", title: "البيولوجيا الجزيئية", title_en: "Molecular Biology" },
-    { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2" }
+    { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2" },
+    { slug: "invertebrates-2", title: "اللافقاريات 2", title_en: "Invertebrates 2" }
   ];
 
   var courses = FALLBACK_COURSES.slice();
@@ -36,7 +37,8 @@
   function applyCourseTheme() {
     if (!document.body || !document.body.classList) return;
     document.body.classList.toggle("course-theme-entomology", selectedSlug === "entomology-2");
-    document.body.classList.toggle("course-theme-molecular", selectedSlug !== "entomology-2");
+    document.body.classList.toggle("course-theme-invertebrates", selectedSlug === "invertebrates-2");
+    document.body.classList.toggle("course-theme-molecular", selectedSlug !== "entomology-2" && selectedSlug !== "invertebrates-2");
   }
 
   // ---------- اختيار الأسئلة المؤهلة ----------

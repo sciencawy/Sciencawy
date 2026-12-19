@@ -44,7 +44,7 @@
   };
 
 
-  try { localStorage.removeItem("sciencawy_font_scale"); } catch (e) {}
+  try { localStorage.removeItem("sciencawy_font_scale"); localStorage.removeItem("sciencawy_voice_rate"); } catch (e) {}
 
   // ---------- المفضلة ----------
   S.favorites = {
@@ -208,7 +208,7 @@
       '" aria-label="' + esc(t("بحث", "Search")) + '">' +
       '<button type="button" class="search-close" aria-label="' + esc(t("إغلاق", "Close")) + '">×</button></div>' +
       '<div class="search-results"><p class="form-note">' +
-      esc(t("اكتب كلمتين على الأقل وهنبحث في المقررين.", "Type at least two characters and we will search both courses.")) +
+      esc(t("اكتب كلمتين على الأقل وهنبحث في المقررات.", "Type at least two characters and we will search all courses.")) +
       "</p></div></div>";
     document.body.appendChild(overlay);
     var input = overlay.querySelector(".search-input");
@@ -336,7 +336,7 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261218d", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261219a", { updateViaCache: "none" }).catch(function () {});
     });
   }
 

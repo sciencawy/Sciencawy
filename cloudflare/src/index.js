@@ -10,15 +10,12 @@ const DEFAULTS = {
   EMBED_MODEL: "@cf/baai/bge-m3",
   // qwen3-30b-a3b-fp8 تقاعد على Workers AI في 2026-11-20 وطلباته بتفشل.
   // البديل الموصى به من Cloudflare ومتاح على الخطة المجانية ومتعدد اللغات.
-  LLM_MODEL: "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
-  LLM_FALLBACKS: "@cf/qwen/qwen3.8-27b,@cf/google/gemma-4-26b-a4b-it",
-  WHISPER_MODEL: "@cf/openai/whisper-large-v3-turbo",
+  LLM_MODEL: "@cf/qwen/qwen3.8-27b",
+  LLM_FALLBACKS: "@cf/google/gemma-4-26b-a4b-it",
   DAILY_ASK_LIMIT: "20",
-  DAILY_TRANSCRIBE_LIMIT: "20",
   MATCH_COUNT: "6",
   MIN_SIMILARITY: "0.35",
   MAX_QUESTION_CHARS: "1000",
-  MAX_AUDIO_BYTES: String(8 * 1024 * 1024),
   MAX_INGEST_CHARS: "200000",
   ALLOWED_ORIGINS: "https://sciencawy.github.io",
 };
@@ -307,52 +304,6 @@ async function handleAsk(request, env) {
   return json(request, env, 200, { answer, sources });
 }
 
-async function handleTranscribe(request, env) {
-  if (!configured(env)) {
-    return fail(request, env, 503, "خدمة تحويل الصوت لسه مش مفعّلة. اكتب سؤالك أو استخدم صوت المتصفح.");
-  }
-  const user = await getUser(request, env);
-  if (!user) return fail(request, env, 401, "سجّل دخولك الأول علشان تستخدم تحويل الصوت.");
-  const allowed = await rpc(env, "claim_daily_usage", {
-    p_user_id: user.id,
-    p_course_id: null,
-    p_action: "transcribe",
-    p_limit: intCfg(env, "DAILY_TRANSCRIBE_LIMIT"),
-  }).catch(() => null);
-  if (allowed !== true) {
-    return fail(request, env, 429, "وصلت لحد تحويل الصوت النهاردة. اكتب سؤالك أو ارجع بكرة.");
-  }
-  let buffer = null;
-  const contentType = request.headers.get("Content-Type") || "";
-  if (contentType.includes("multipart/form-data")) {
-    const form = await request.formData().catch(() => null);
-    const file = form && (form.get("audio") || form.get("file"));
-    if (file && typeof file.arrayBuffer === "function") buffer = await file.arrayBuffer();
-  } else {
-    buffer = await request.arrayBuffer().catch(() => null);
-  }
-  if (!buffer || !buffer.byteLength) return fail(request, env, 400, "مفيش ملف صوت وصلنا.");
-  if (buffer.byteLength > intCfg(env, "MAX_AUDIO_BYTES")) {
-    return fail(request, env, 413, "ملف الصوت كبير زيادة. سجّل سؤال أقصر وحاول تاني.");
-  }
-  try {
-    const out = await env.AI.run(cfg(env, "WHISPER_MODEL"), {
-      audio: base64FromBuffer(buffer),
-      task: "transcribe",
-      language: "ar",
-      vad_filter: true,
-    });
-    const text = String((out && out.text) || "").trim();
-    if (!text) return fail(request, env, 422, "مش قادرين نفهم التسجيل. قرّب من المايك وحاول تاني.");
-    return json(request, env, 200, { text });
-  } catch (err) {
-    if (aiQuotaError(err)) {
-      return fail(request, env, 429, "حصة الذكاء الاصطناعي المجانية خلصت النهاردة. اكتب سؤالك أو جرّب بكرة.");
-    }
-    return fail(request, env, 502, "حصلت مشكلة مؤقتة في تحويل الصوت. حاول بعد شوية.");
-  }
-}
-
 async function handleIngest(request, env) {
   if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
   if (!configured(env)) return fail(request, env, 503, "الخدمة لسه مش مفعّلة: ناقص إعدادات Supabase أو Workers AI.");
@@ -474,6 +425,7 @@ async function handleEmbedMissing(request, env) {
 const SEED_DATA_URLS = {
   "molecular-biology": "https://sciencawy.github.io/Sciencawy/data/molecular-biology.json",
   "entomology-2": "https://sciencawy.github.io/Sciencawy/data/entomology-2.json",
+  "invertebrates-2": "https://sciencawy.github.io/Sciencawy/data/invertebrates-2.json",
 };
 
 // نفس منطق lesson_body في scripts/make_seed.py
@@ -706,16 +658,13 @@ export default {
           models: {
             embedding: cfg(env, "EMBED_MODEL"),
             llm: cfg(env, "LLM_MODEL"),
-            whisper: cfg(env, "WHISPER_MODEL"),
           },
           daily_limits: {
             ask: intCfg(env, "DAILY_ASK_LIMIT"),
-            transcribe: intCfg(env, "DAILY_TRANSCRIBE_LIMIT"),
           },
         });
       }
       if (path === "/ask" && request.method === "POST") return await handleAsk(request, env);
-      if (path === "/transcribe" && request.method === "POST") return await handleTranscribe(request, env);
       if (path === "/ingest" && request.method === "POST") return await handleIngest(request, env);
       if (path === "/ingest/embeddings" && request.method === "POST") return await handleEmbedMissing(request, env);
       if (path === "/setup-seed" && request.method === "POST") return await handleSetupSeed(request, env);

@@ -33,7 +33,8 @@
     var links = [
       { href: "https://sciencawy.github.io/Sciencawy/", ar: "الموقع المنشور", en: "Live site", ext: true },
       { href: "course.html?slug=molecular-biology", ar: "مقرر البيولوجيا الجزيئية", en: "Molecular Biology course" },
-      { href: "course.html?slug=entomology-2", ar: "مقرر علم الحشرات 2", en: "Entomology 2 course" }
+      { href: "course.html?slug=entomology-2", ar: "مقرر علم الحشرات 2", en: "Entomology 2 course" },
+      { href: "course.html?slug=invertebrates-2", ar: "مقرر اللافقاريات 2", en: "Invertebrates 2 course" }
     ];
     // رابط مشروع Supabase مشتق من عنوانه العام في الإعدادات (مش سر).
     var ref = String((S.config && S.config.SUPABASE_URL) || "")
