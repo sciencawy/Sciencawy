@@ -98,7 +98,7 @@
       "source": "Chapter One + Chapter 16/17 — Core material pp. 2–4; Lecture summaries Lecture 1",
       "images": [
         {
-          "src": "assets/img/molecular-biology/intro-molecular-biology.jpg",
+          "src": "assets/img/molecular-biology/intro-molecular-biology.svg",
           "caption": "Molecular biology linking genes, proteins and function",
           "alt": "Molecular biology linking genes, proteins and function",
           "width": 640,
@@ -194,14 +194,14 @@
       "source": "Chapter Two + Chapter 16 — Core material pp. 5–9; Chapter 16 pp. 4–18; Summary Lecture 1",
       "images": [
         {
-          "src": "assets/img/molecular-biology/griffith.jpg",
+          "src": "assets/img/molecular-biology/griffith.svg",
           "caption": "Griffith experiment: bacterial transformation",
           "alt": "Griffith experiment: bacterial transformation",
           "width": 900,
           "height": 657
         },
         {
-          "src": "assets/img/molecular-biology/hershey-chase.jpg",
+          "src": "assets/img/molecular-biology/hershey-chase.svg",
           "caption": "Hershey–Chase experiment: viral DNA enters the bacterium",
           "alt": "Hershey–Chase experiment: viral DNA enters the bacterium",
           "width": 450,
@@ -310,14 +310,14 @@
       "source": "Chapter Three — Core material pp. 11–14; Chapter 16 pp. 12–15; Lecture 2",
       "images": [
         {
-          "src": "assets/img/molecular-biology/nucleic-acid-components.jpg",
+          "src": "assets/img/molecular-biology/nucleic-acid-components.svg",
           "caption": "Components of nucleic acids in DNA and RNA",
           "alt": "Components of nucleic acids in DNA and RNA",
           "width": 659,
           "height": 431
         },
         {
-          "src": "assets/img/molecular-biology/nitrogen-bases.jpg",
+          "src": "assets/img/molecular-biology/nitrogen-bases.svg",
           "caption": "Nitrogen bases: pyrimidines and purines",
           "alt": "Nitrogen bases: pyrimidines and purines",
           "width": 873,
@@ -412,14 +412,14 @@
       "source": "Chapter Three + Chapter 16 — Core material pp. 15–19; Chapter 16 pp. 19–31; Lecture 2",
       "images": [
         {
-          "src": "assets/img/molecular-biology/double-helix.jpg",
+          "src": "assets/img/molecular-biology/double-helix.svg",
           "caption": "The double helix and its major and minor grooves",
           "alt": "The double helix and its major and minor grooves",
           "width": 531,
           "height": 518
         },
         {
-          "src": "assets/img/molecular-biology/base-pairs.jpg",
+          "src": "assets/img/molecular-biology/base-pairs.svg",
           "caption": "Hydrogen bonding in G–C and A–T base pairs",
           "alt": "Hydrogen bonding in G–C and A–T base pairs",
           "width": 728,
@@ -539,14 +539,14 @@
       "source": "Chapter Three + Chapter 16 — Core material pp. 20–24; Chapter 16 pp. 32–72; Lecture 3; Exam memo",
       "images": [
         {
-          "src": "assets/img/molecular-biology/replication-fork.jpg",
+          "src": "assets/img/molecular-biology/replication-fork.svg",
           "caption": "Replication fork with leading and lagging strands",
           "alt": "Replication fork with leading and lagging strands",
           "width": 661,
           "height": 263
         },
         {
-          "src": "assets/img/molecular-biology/new-strand.jpg",
+          "src": "assets/img/molecular-biology/new-strand.svg",
           "caption": "A new complementary strand forming on the template",
           "alt": "A new complementary strand forming on the template",
           "width": 620,
@@ -646,7 +646,7 @@
       "source": "Chapter 16 — Chapter 16 pp. 73–95; Core material p. 24; Lecture 3",
       "images": [
         {
-          "src": "assets/img/molecular-biology/cell-to-dna.jpg",
+          "src": "assets/img/molecular-biology/cell-to-dna.svg",
           "caption": "From cell to chromosome, histones and DNA",
           "alt": "From cell to chromosome, histones and DNA",
           "width": 608,
@@ -746,14 +746,14 @@
       "source": "Chapter Four + Chapter 17 — core material pp. 25–29; Chapter 17 pp. 2–31",
       "images": [
         {
-          "src": "assets/img/molecular-biology/central-dogma.jpg",
+          "src": "assets/img/molecular-biology/central-dogma.svg",
           "caption": "From DNA to RNA to protein",
           "alt": "From DNA to RNA to protein",
           "width": 899,
           "height": 356
         },
         {
-          "src": "assets/img/molecular-biology/central-dogma-variants.jpg",
+          "src": "assets/img/molecular-biology/central-dogma-variants.svg",
           "caption": "The central dogma and its viral exceptions",
           "alt": "The central dogma and its viral exceptions",
           "width": 233,
@@ -849,7 +849,7 @@
       "source": "Chapter Four + Chapter 17 — core material pp. 26–29; Chapter 17 pp. 32–45; scanned file pp. 8–9",
       "images": [
         {
-          "src": "assets/img/molecular-biology/transcription.jpg",
+          "src": "assets/img/molecular-biology/transcription.svg",
           "caption": "Transcription: the bubble and mRNA formation",
           "alt": "Transcription: the bubble and mRNA formation",
           "width": 712,
@@ -1041,14 +1041,14 @@
       "source": "Chapter Four + Chapter 17 — core material pp. 30–34; Chapter 17 pp. 60–91; scanned file pp. 10–11",
       "images": [
         {
-          "src": "assets/img/molecular-biology/codon-table.jpg",
+          "src": "assets/img/molecular-biology/codon-table.svg",
           "caption": "The genetic code table and codons",
           "alt": "The genetic code table and codons",
           "width": 600,
           "height": 400
         },
         {
-          "src": "assets/img/molecular-biology/trna.jpg",
+          "src": "assets/img/molecular-biology/trna.svg",
           "caption": "Transfer RNA molecules and the anticodon region",
           "alt": "Transfer RNA molecules and the anticodon region",
           "width": 560,
@@ -1136,7 +1136,7 @@
       "source": "Chapter Four + Chapter 17 — core material pp. 35–38; Chapter 17 pp. 92–97; scanned file p. 11",
       "images": [
         {
-          "src": "assets/img/molecular-biology/insulin-processing.jpg",
+          "src": "assets/img/molecular-biology/insulin-processing.svg",
           "caption": "Protein processing: preproinsulin to insulin",
           "alt": "Protein processing: preproinsulin to insulin",
           "width": 600,
@@ -1328,14 +1328,14 @@
       "source": "Chapter Five + Practical — Core material pp. 39–44; Expanded file pp. 39–91",
       "images": [
         {
-          "src": "assets/img/molecular-biology/plasmid-maps.jpg",
+          "src": "assets/img/molecular-biology/plasmid-maps.svg",
           "caption": "Plasmid maps and multiple cloning sites",
           "alt": "Plasmid maps and multiple cloning sites",
           "width": 600,
           "height": 351
         },
         {
-          "src": "assets/img/molecular-biology/cloning-flow.jpg",
+          "src": "assets/img/molecular-biology/cloning-flow.svg",
           "caption": "Cloning steps from gene to expression and purification",
           "alt": "Cloning steps from gene to expression and purification",
           "width": 477,
@@ -1444,14 +1444,14 @@
       "source": "Chapter Five + PCR Questions — Core material pp. 45–50; PCR file pp. 1–15; Scanned file pp. 12–16",
       "images": [
         {
-          "src": "assets/img/molecular-biology/pcr-cycle.jpg",
+          "src": "assets/img/molecular-biology/pcr-cycle.svg",
           "caption": "PCR cycle: denaturation, annealing and extension",
           "alt": "PCR cycle: denaturation, annealing and extension",
           "width": 900,
           "height": 527
         },
         {
-          "src": "assets/img/molecular-biology/pcr-amplification.jpg",
+          "src": "assets/img/molecular-biology/pcr-amplification.svg",
           "caption": "DNA copies multiplying over PCR cycles",
           "alt": "DNA copies multiplying over PCR cycles",
           "width": 410,
@@ -1559,14 +1559,14 @@
       "source": "Practical Section + Chapter Five — PAGE pp. 2–6; Core material pp. 50–53; PCR questions pp. 7–9, 16",
       "images": [
         {
-          "src": "assets/img/molecular-biology/agarose-gel.jpg",
+          "src": "assets/img/molecular-biology/agarose-gel.svg",
           "caption": "Agarose gel electrophoresis",
           "alt": "Agarose gel electrophoresis",
           "width": 881,
           "height": 632
         },
         {
-          "src": "assets/img/molecular-biology/page-setup.jpg",
+          "src": "assets/img/molecular-biology/page-setup.svg",
           "caption": "PAGE gel setup and stained protein bands",
           "alt": "PAGE gel setup and stained protein bands",
           "width": 320,
@@ -1675,14 +1675,14 @@
       "source": "Chapter Five — Core material pp. 54–68; Scanned file pp. 17–20",
       "images": [
         {
-          "src": "assets/img/molecular-biology/blotting-compass.jpg",
+          "src": "assets/img/molecular-biology/blotting-compass.svg",
           "caption": "Blotting types and what each detects",
           "alt": "Blotting types and what each detects",
           "width": 720,
           "height": 540
         },
         {
-          "src": "assets/img/molecular-biology/western-transfer.jpg",
+          "src": "assets/img/molecular-biology/western-transfer.svg",
           "caption": "Transferring proteins to the membrane in a Western blot",
           "alt": "Transferring proteins to the membrane in a Western blot",
           "width": 484,
@@ -1778,7 +1778,7 @@
       "source": "Chapter Five — Core material pp. 69–78",
       "images": [
         {
-          "src": "assets/img/molecular-biology/sequencing-chromatogram.jpg",
+          "src": "assets/img/molecular-biology/sequencing-chromatogram.svg",
           "caption": "A DNA sequencing chromatogram",
           "alt": "A DNA sequencing chromatogram",
           "width": 690,
@@ -1873,14 +1873,14 @@
       "source": "Chapter Five + Practical — Core material pp. 79–85; Expanded file pp. 138–156",
       "images": [
         {
-          "src": "assets/img/molecular-biology/five-prime-overhang.jpg",
+          "src": "assets/img/molecular-biology/five-prime-overhang.svg",
           "caption": "5′ overhanging sticky ends",
           "alt": "5′ overhanging sticky ends",
           "width": 900,
           "height": 668
         },
         {
-          "src": "assets/img/molecular-biology/three-prime-overhang.jpg",
+          "src": "assets/img/molecular-biology/three-prime-overhang.svg",
           "caption": "3′ overhanging sticky ends",
           "alt": "3′ overhanging sticky ends",
           "width": 772,

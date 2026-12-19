@@ -98,7 +98,7 @@
       "source": "الفصل الأول + Chapter 16/17 — المادة الأساسية ص2–4؛ ملخص المحاضرات Lecture 1",
       "images": [
         {
-          "src": "assets/img/molecular-biology/intro-molecular-biology.jpg",
+          "src": "assets/img/molecular-biology/intro-molecular-biology.svg",
           "caption": "البيولوجيا الجزيئية بين الجينات والبروتينات والوظيفة",
           "alt": "البيولوجيا الجزيئية بين الجينات والبروتينات والوظيفة",
           "width": 640,
@@ -194,14 +194,14 @@
       "source": "الفصل الثاني + Chapter 16 — المادة الأساسية ص5–9؛ Chapter 16 ص4–18؛ ملخص Lecture 1",
       "images": [
         {
-          "src": "assets/img/molecular-biology/griffith.jpg",
+          "src": "assets/img/molecular-biology/griffith.svg",
           "caption": "تجربة جريفيث: التحول البكتيري",
           "alt": "تجربة جريفيث: التحول البكتيري",
           "width": 900,
           "height": 657
         },
         {
-          "src": "assets/img/molecular-biology/hershey-chase.jpg",
+          "src": "assets/img/molecular-biology/hershey-chase.svg",
           "caption": "تجربة هيرشي–تشيس: DNA الفيروس يدخل البكتيريا",
           "alt": "تجربة هيرشي–تشيس: DNA الفيروس يدخل البكتيريا",
           "width": 450,
@@ -310,14 +310,14 @@
       "source": "الفصل الثالث — المادة الأساسية ص11–14؛ Chapter 16 ص12–15؛ Lecture 2",
       "images": [
         {
-          "src": "assets/img/molecular-biology/nucleic-acid-components.jpg",
+          "src": "assets/img/molecular-biology/nucleic-acid-components.svg",
           "caption": "مكونات الأحماض النووية في DNA وRNA",
           "alt": "مكونات الأحماض النووية في DNA وRNA",
           "width": 659,
           "height": 431
         },
         {
-          "src": "assets/img/molecular-biology/nitrogen-bases.jpg",
+          "src": "assets/img/molecular-biology/nitrogen-bases.svg",
           "caption": "القواعد النيتروجينية: بيريميدينات وبيورينات",
           "alt": "القواعد النيتروجينية: بيريميدينات وبيورينات",
           "width": 873,
@@ -412,14 +412,14 @@
       "source": "الفصل الثالث + Chapter 16 — المادة الأساسية ص15–19؛ Chapter 16 ص19–31؛ Lecture 2",
       "images": [
         {
-          "src": "assets/img/molecular-biology/double-helix.jpg",
+          "src": "assets/img/molecular-biology/double-helix.svg",
           "caption": "اللولب المزدوج والأخدودان الكبير والصغير",
           "alt": "اللولب المزدوج والأخدودان الكبير والصغير",
           "width": 531,
           "height": 518
         },
         {
-          "src": "assets/img/molecular-biology/base-pairs.jpg",
+          "src": "assets/img/molecular-biology/base-pairs.svg",
           "caption": "الروابط الهيدروجينية بين G–C وA–T",
           "alt": "الروابط الهيدروجينية بين G–C وA–T",
           "width": 728,
@@ -539,14 +539,14 @@
       "source": "الفصل الثالث + Chapter 16 — المادة الأساسية ص20–24؛ Chapter 16 ص32–72؛ Lecture 3؛ مذكرة الامتحانات",
       "images": [
         {
-          "src": "assets/img/molecular-biology/replication-fork.jpg",
+          "src": "assets/img/molecular-biology/replication-fork.svg",
           "caption": "شوكة التضاعف والشريطان القائد والمتأخر",
           "alt": "شوكة التضاعف والشريطان القائد والمتأخر",
           "width": 661,
           "height": 263
         },
         {
-          "src": "assets/img/molecular-biology/new-strand.jpg",
+          "src": "assets/img/molecular-biology/new-strand.svg",
           "caption": "تكوّن شريط جديد مكمل على القالب",
           "alt": "تكوّن شريط جديد مكمل على القالب",
           "width": 620,
@@ -646,7 +646,7 @@
       "source": "Chapter 16 — Chapter 16 ص73–95؛ المادة الأساسية ص24؛ Lecture 3",
       "images": [
         {
-          "src": "assets/img/molecular-biology/cell-to-dna.jpg",
+          "src": "assets/img/molecular-biology/cell-to-dna.svg",
           "caption": "من الخلية إلى الكروموسوم والهستونات وDNA",
           "alt": "من الخلية إلى الكروموسوم والهستونات وDNA",
           "width": 608,
@@ -746,14 +746,14 @@
       "source": "الفصل الرابع + Chapter 17 — المادة الأساسية ص25–29؛ Chapter 17 ص2–31",
       "images": [
         {
-          "src": "assets/img/molecular-biology/central-dogma.jpg",
+          "src": "assets/img/molecular-biology/central-dogma.svg",
           "caption": "من DNA إلى RNA إلى البروتين",
           "alt": "من DNA إلى RNA إلى البروتين",
           "width": 899,
           "height": 356
         },
         {
-          "src": "assets/img/molecular-biology/central-dogma-variants.jpg",
+          "src": "assets/img/molecular-biology/central-dogma-variants.svg",
           "caption": "العقيدة المركزية واستثناءاتها في الفيروسات",
           "alt": "العقيدة المركزية واستثناءاتها في الفيروسات",
           "width": 233,
@@ -849,7 +849,7 @@
       "source": "الفصل الرابع + Chapter 17 — المادة الأساسية ص26–29؛ Chapter 17 ص32–45؛ الملف الممسوح ص8–9",
       "images": [
         {
-          "src": "assets/img/molecular-biology/transcription.jpg",
+          "src": "assets/img/molecular-biology/transcription.svg",
           "caption": "النسخ: فقاعة النسخ وتكوّن mRNA",
           "alt": "النسخ: فقاعة النسخ وتكوّن mRNA",
           "width": 712,
@@ -1041,14 +1041,14 @@
       "source": "الفصل الرابع + Chapter 17 — المادة الأساسية ص30–34؛ Chapter 17 ص60–91؛ الملف الممسوح ص10–11",
       "images": [
         {
-          "src": "assets/img/molecular-biology/codon-table.jpg",
+          "src": "assets/img/molecular-biology/codon-table.svg",
           "caption": "جدول الشفرة الوراثية والكودونات",
           "alt": "جدول الشفرة الوراثية والكودونات",
           "width": 600,
           "height": 400
         },
         {
-          "src": "assets/img/molecular-biology/trna.jpg",
+          "src": "assets/img/molecular-biology/trna.svg",
           "caption": "جزيئات tRNA ومنطقة الأنتيكودون",
           "alt": "جزيئات tRNA ومنطقة الأنتيكودون",
           "width": 560,
@@ -1136,7 +1136,7 @@
       "source": "الفصل الرابع + Chapter 17 — المادة الأساسية ص35–38؛ Chapter 17 ص92–97؛ الملف الممسوح ص11",
       "images": [
         {
-          "src": "assets/img/molecular-biology/insulin-processing.jpg",
+          "src": "assets/img/molecular-biology/insulin-processing.svg",
           "caption": "معالجة البروتين: من بري بروإنسولين إلى الإنسولين",
           "alt": "معالجة البروتين: من بري بروإنسولين إلى الإنسولين",
           "width": 600,
@@ -1328,14 +1328,14 @@
       "source": "الفصل الخامس + عملي — المادة الأساسية ص39–44؛ الملف الموسع ص39–91",
       "images": [
         {
-          "src": "assets/img/molecular-biology/plasmid-maps.jpg",
+          "src": "assets/img/molecular-biology/plasmid-maps.svg",
           "caption": "خرائط بلازميدات ومواقع الاستنساخ المتعددة",
           "alt": "خرائط بلازميدات ومواقع الاستنساخ المتعددة",
           "width": 600,
           "height": 351
         },
         {
-          "src": "assets/img/molecular-biology/cloning-flow.jpg",
+          "src": "assets/img/molecular-biology/cloning-flow.svg",
           "caption": "خطوات الاستنساخ من الجين إلى التعبير والتنقية",
           "alt": "خطوات الاستنساخ من الجين إلى التعبير والتنقية",
           "width": 477,
@@ -1444,14 +1444,14 @@
       "source": "الفصل الخامس + أسئلة PCR — المادة الأساسية ص45–50؛ ملف PCR ص1–15؛ الملف الممسوح ص12–16",
       "images": [
         {
-          "src": "assets/img/molecular-biology/pcr-cycle.jpg",
+          "src": "assets/img/molecular-biology/pcr-cycle.svg",
           "caption": "دورة PCR: فصل وارتباط وامتداد مع الحرارة",
           "alt": "دورة PCR: فصل وارتباط وامتداد مع الحرارة",
           "width": 900,
           "height": 527
         },
         {
-          "src": "assets/img/molecular-biology/pcr-amplification.jpg",
+          "src": "assets/img/molecular-biology/pcr-amplification.svg",
           "caption": "تضاعف عدد نسخ DNA مع دورات PCR",
           "alt": "تضاعف عدد نسخ DNA مع دورات PCR",
           "width": 410,
@@ -1559,14 +1559,14 @@
       "source": "قسم عملي + الفصل الخامس — PAGE ص2–6؛ المادة الأساسية ص50–53؛ أسئلة PCR ص7–9،16",
       "images": [
         {
-          "src": "assets/img/molecular-biology/agarose-gel.jpg",
+          "src": "assets/img/molecular-biology/agarose-gel.svg",
           "caption": "الفصل الكهربائي على جل الأجاروز",
           "alt": "الفصل الكهربائي على جل الأجاروز",
           "width": 881,
           "height": 632
         },
         {
-          "src": "assets/img/molecular-biology/page-setup.jpg",
+          "src": "assets/img/molecular-biology/page-setup.svg",
           "caption": "تجهيز جل PAGE وحزم البروتين بعد الصبغ",
           "alt": "تجهيز جل PAGE وحزم البروتين بعد الصبغ",
           "width": 320,
@@ -1675,14 +1675,14 @@
       "source": "الفصل الخامس — المادة الأساسية ص54–68؛ الملف الممسوح ص17–20",
       "images": [
         {
-          "src": "assets/img/molecular-biology/blotting-compass.jpg",
+          "src": "assets/img/molecular-biology/blotting-compass.svg",
           "caption": "أنواع اللطخات وما يكشفه كل نوع",
           "alt": "أنواع اللطخات وما يكشفه كل نوع",
           "width": 720,
           "height": 540
         },
         {
-          "src": "assets/img/molecular-biology/western-transfer.jpg",
+          "src": "assets/img/molecular-biology/western-transfer.svg",
           "caption": "نقل البروتينات إلى الغشاء في Western blot",
           "alt": "نقل البروتينات إلى الغشاء في Western blot",
           "width": 484,
@@ -1778,7 +1778,7 @@
       "source": "الفصل الخامس — المادة الأساسية ص69–78",
       "images": [
         {
-          "src": "assets/img/molecular-biology/sequencing-chromatogram.jpg",
+          "src": "assets/img/molecular-biology/sequencing-chromatogram.svg",
           "caption": "منحنى قراءة تسلسل DNA",
           "alt": "منحنى قراءة تسلسل DNA",
           "width": 690,
@@ -1873,14 +1873,14 @@
       "source": "الفصل الخامس + عملي — المادة الأساسية ص79–85؛ الملف الموسع ص138–156",
       "images": [
         {
-          "src": "assets/img/molecular-biology/five-prime-overhang.jpg",
+          "src": "assets/img/molecular-biology/five-prime-overhang.svg",
           "caption": "نهايات لزجة بارزة من الطرف 5′",
           "alt": "نهايات لزجة بارزة من الطرف 5′",
           "width": 900,
           "height": 668
         },
         {
-          "src": "assets/img/molecular-biology/three-prime-overhang.jpg",
+          "src": "assets/img/molecular-biology/three-prime-overhang.svg",
           "caption": "نهايات لزجة بارزة من الطرف 3′",
           "alt": "نهايات لزجة بارزة من الطرف 3′",
           "width": 772,

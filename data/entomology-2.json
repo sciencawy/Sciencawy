@@ -120,14 +120,14 @@
       "source": "مادة علم الحشرات 2، ص2–5",
       "images": [
         {
-          "src": "assets/img/entomology-2/insect-body.jpg",
+          "src": "assets/img/entomology-2/insect-body.svg",
           "caption": "مناطق جسم الحشرة: رأس وصدر وبطن",
           "alt": "مناطق جسم الحشرة: رأس وصدر وبطن",
           "width": 600,
           "height": 438
         },
         {
-          "src": "assets/img/entomology-2/arthropod-classification.jpg",
+          "src": "assets/img/entomology-2/arthropod-classification.svg",
           "caption": "موقع الحشرات داخل شعبة مفصليات الأرجل",
           "alt": "موقع الحشرات داخل شعبة مفصليات الأرجل",
           "width": 570,
@@ -241,14 +241,14 @@
       "source": "مادة علم الحشرات 2، ص5–8",
       "images": [
         {
-          "src": "assets/img/entomology-2/integument.jpg",
+          "src": "assets/img/entomology-2/integument.svg",
           "caption": "طبقات الجلد والكيوتيكل في الحشرة",
           "alt": "طبقات الجلد والكيوتيكل في الحشرة",
           "width": 476,
           "height": 384
         },
         {
-          "src": "assets/img/entomology-2/cuticular-extensions.jpg",
+          "src": "assets/img/entomology-2/cuticular-extensions.svg",
           "caption": "زوائد كيوتيكلية: أشواك وشعيرات حسية",
           "alt": "زوائد كيوتيكلية: أشواك وشعيرات حسية",
           "width": 320,
@@ -362,14 +362,14 @@
       "source": "مادة علم الحشرات 2، ص9–12",
       "images": [
         {
-          "src": "assets/img/entomology-2/body-lateral.jpg",
+          "src": "assets/img/entomology-2/body-lateral.svg",
           "caption": "منظر جانبي لجسم الحشرة وأجزائه",
           "alt": "منظر جانبي لجسم الحشرة وأجزائه",
           "width": 549,
           "height": 449
         },
         {
-          "src": "assets/img/entomology-2/head-front.jpg",
+          "src": "assets/img/entomology-2/head-front.svg",
           "caption": "رأس الحشرة من الأمام وأجزاؤه",
           "alt": "رأس الحشرة من الأمام وأجزاؤه",
           "width": 331,
@@ -483,14 +483,14 @@
       "source": "مادة علم الحشرات 2، ص13–18",
       "images": [
         {
-          "src": "assets/img/entomology-2/antenna-structure.jpg",
+          "src": "assets/img/entomology-2/antenna-structure.svg",
           "caption": "تركيب قرن الاستشعار: أصل وعنق وسوط",
           "alt": "تركيب قرن الاستشعار: أصل وعنق وسوط",
           "width": 616,
           "height": 257
         },
         {
-          "src": "assets/img/entomology-2/plumose-antenna.jpg",
+          "src": "assets/img/entomology-2/plumose-antenna.svg",
           "caption": "قرن استشعار ريشي",
           "alt": "قرن استشعار ريشي",
           "width": 304,
@@ -604,7 +604,7 @@
       "source": "مادة علم الحشرات 2، ص18–22",
       "images": [
         {
-          "src": "assets/img/entomology-2/chewing-mouthparts.jpg",
+          "src": "assets/img/entomology-2/chewing-mouthparts.svg",
           "caption": "أجزاء الفم القارضة ومكوناتها",
           "alt": "أجزاء الفم القارضة ومكوناتها",
           "width": 645,
@@ -718,14 +718,14 @@
       "source": "مادة علم الحشرات 2، ص22–25",
       "images": [
         {
-          "src": "assets/img/entomology-2/piercing-mouthparts.jpg",
+          "src": "assets/img/entomology-2/piercing-mouthparts.svg",
           "caption": "أجزاء الفم الثاقبة الماصة",
           "alt": "أجزاء الفم الثاقبة الماصة",
           "width": 399,
           "height": 335
         },
         {
-          "src": "assets/img/entomology-2/honeybee-head.jpg",
+          "src": "assets/img/entomology-2/honeybee-head.svg",
           "caption": "رأس نحلة العسل وأجزاء فمها",
           "alt": "رأس نحلة العسل وأجزاء فمها",
           "width": 450,
@@ -839,7 +839,7 @@
       "source": "مادة علم الحشرات 2، ص26–27",
       "images": [
         {
-          "src": "assets/img/entomology-2/compound-eye.jpg",
+          "src": "assets/img/entomology-2/compound-eye.svg",
           "caption": "العين المركبة والوحدات البصرية (الأوماتيديا)",
           "alt": "العين المركبة والوحدات البصرية (الأوماتيديا)",
           "width": 381,
@@ -953,14 +953,14 @@
       "source": "مادة علم الحشرات 2، ص28–31",
       "images": [
         {
-          "src": "assets/img/entomology-2/elytra.jpg",
+          "src": "assets/img/entomology-2/elytra.svg",
           "caption": "الأجنحة الغمدية عند الخنافس",
           "alt": "الأجنحة الغمدية عند الخنافس",
           "width": 456,
           "height": 344
         },
         {
-          "src": "assets/img/entomology-2/hemelytra.jpg",
+          "src": "assets/img/entomology-2/hemelytra.svg",
           "caption": "الجناح نصف الغمدي وأجزاؤه",
           "alt": "الجناح نصف الغمدي وأجزاؤه",
           "width": 638,
@@ -1078,14 +1078,14 @@
       "source": "مادة علم الحشرات 2، ص32–35",
       "images": [
         {
-          "src": "assets/img/entomology-2/leg-parts.jpg",
+          "src": "assets/img/entomology-2/leg-parts.svg",
           "caption": "أجزاء رجل الحشرة",
           "alt": "أجزاء رجل الحشرة",
           "width": 530,
           "height": 272
         },
         {
-          "src": "assets/img/entomology-2/leg-types.jpg",
+          "src": "assets/img/entomology-2/leg-types.svg",
           "caption": "أنواع أرجل الحشرات وتعديلاتها",
           "alt": "أنواع أرجل الحشرات وتعديلاتها",
           "width": 600,
@@ -1199,14 +1199,14 @@
       "source": "مادة علم الحشرات 2، ص36–38",
       "images": [
         {
-          "src": "assets/img/entomology-2/abdomen.jpg",
+          "src": "assets/img/entomology-2/abdomen.svg",
           "caption": "بطن الحشرة وحلقاته",
           "alt": "بطن الحشرة وحلقاته",
           "width": 447,
           "height": 221
         },
         {
-          "src": "assets/img/entomology-2/abdominal-appendages.jpg",
+          "src": "assets/img/entomology-2/abdominal-appendages.svg",
           "caption": "زوائد البطن: القرون الشرجية والخيط الذنبي",
           "alt": "زوائد البطن: القرون الشرجية والخيط الذنبي",
           "width": 331,
@@ -1320,14 +1320,14 @@
       "source": "مادة علم الحشرات 2، ص39–42",
       "images": [
         {
-          "src": "assets/img/entomology-2/metamorphosis-types.jpg",
+          "src": "assets/img/entomology-2/metamorphosis-types.svg",
           "caption": "أنواع التحول: عديم وناقص وكامل",
           "alt": "أنواع التحول: عديم وناقص وكامل",
           "width": 753,
           "height": 285
         },
         {
-          "src": "assets/img/entomology-2/complete-metamorphosis.jpg",
+          "src": "assets/img/entomology-2/complete-metamorphosis.svg",
           "caption": "دورة التحول الكامل",
           "alt": "دورة التحول الكامل",
           "width": 400,
@@ -1441,14 +1441,14 @@
       "source": "مادة علم الحشرات 2، ص43–44",
       "images": [
         {
-          "src": "assets/img/entomology-2/larval-types.jpg",
+          "src": "assets/img/entomology-2/larval-types.svg",
           "caption": "أنواع اليرقات",
           "alt": "أنواع اليرقات",
           "width": 330,
           "height": 310
         },
         {
-          "src": "assets/img/entomology-2/pupae.jpg",
+          "src": "assets/img/entomology-2/pupae.svg",
           "caption": "عذارى حشرات",
           "alt": "عذارى حشرات",
           "width": 247,
@@ -1562,7 +1562,7 @@
       "source": "مادة علم الحشرات 2، ص45–47",
       "images": [
         {
-          "src": "assets/img/entomology-2/digestive-system.jpg",
+          "src": "assets/img/entomology-2/digestive-system.svg",
           "caption": "الجهاز الهضمي في الحشرة",
           "alt": "الجهاز الهضمي في الحشرة",
           "width": 539,
@@ -1680,7 +1680,7 @@
       "source": "مادة علم الحشرات 2، ص48–50",
       "images": [
         {
-          "src": "assets/img/entomology-2/circulatory-system.jpg",
+          "src": "assets/img/entomology-2/circulatory-system.svg",
           "caption": "الجهاز الدوري في الحشرة",
           "alt": "الجهاز الدوري في الحشرة",
           "width": 500,
@@ -1794,7 +1794,7 @@
       "source": "مادة علم الحشرات 2، ص51–52",
       "images": [
         {
-          "src": "assets/img/entomology-2/tracheal-section.jpg",
+          "src": "assets/img/entomology-2/tracheal-section.svg",
           "caption": "قطاع في الجسم يوضح الجهاز القصبي",
           "alt": "قطاع في الجسم يوضح الجهاز القصبي",
           "width": 260,
@@ -1908,14 +1908,14 @@
       "source": "مادة علم الحشرات 2، ص53–56",
       "images": [
         {
-          "src": "assets/img/entomology-2/female-reproductive.jpg",
+          "src": "assets/img/entomology-2/female-reproductive.svg",
           "caption": "الجهاز التناسلي الأنثوي",
           "alt": "الجهاز التناسلي الأنثوي",
           "width": 500,
           "height": 523
         },
         {
-          "src": "assets/img/entomology-2/male-reproductive.jpg",
+          "src": "assets/img/entomology-2/male-reproductive.svg",
           "caption": "الجهاز التناسلي الذكري",
           "alt": "الجهاز التناسلي الذكري",
           "width": 346,
@@ -2029,14 +2029,14 @@
       "source": "مادة علم الحشرات 2، ص57–59",
       "images": [
         {
-          "src": "assets/img/entomology-2/neuron-types.jpg",
+          "src": "assets/img/entomology-2/neuron-types.svg",
           "caption": "أنواع الخلايا العصبية",
           "alt": "أنواع الخلايا العصبية",
           "width": 298,
           "height": 268
         },
         {
-          "src": "assets/img/entomology-2/nerve-cord.jpg",
+          "src": "assets/img/entomology-2/nerve-cord.svg",
           "caption": "الحبل العصبي البطني والعقد العصبية",
           "alt": "الحبل العصبي البطني والعقد العصبية",
           "width": 359,

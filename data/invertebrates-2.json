@@ -117,14 +117,14 @@
    "source": "مادة اللافقاريات 2، ص6–30",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/symmetry-types.jpg",
+     "src": "assets/img/invertebrates-2/symmetry-types.svg",
      "caption": "التماثل الشعاعي والجانبي في الحيوان",
      "alt": "رسم يوضح التماثل الشعاعي في الهيدرا والتماثل الجانبي في الاستاكوزا",
      "width": 900,
      "height": 1201
     },
     {
-     "src": "assets/img/invertebrates-2/coelom-types.jpg",
+     "src": "assets/img/invertebrates-2/coelom-types.svg",
      "caption": "أنواع التجويف الجسمي: عديم التجويف وكاذب التجويف وحقيقي التجويف",
      "alt": "مقارنة مقطعية بين عديم التجويف وكاذب التجويف وحقيقي التجويف",
      "width": 400,
@@ -239,7 +239,7 @@
    "source": "مادة اللافقاريات 2، ص31–55",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/annelid-metamerism.jpg",
+     "src": "assets/img/invertebrates-2/annelid-metamerism.svg",
      "caption": "التعقيل في الحلقيات: الحواجز بين العقل والبروستوميوم والبيريستوميوم والبيجيديوم",
      "alt": "دودة حلقية موضح عليها الحواجز بين العقل وأجزاء الطرفين الأمامي والخلفي",
      "width": 863,
@@ -354,7 +354,7 @@
    "source": "مادة اللافقاريات 2، ص56–63",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/polychaete-head-parapodia.jpg",
+     "src": "assets/img/invertebrates-2/polychaete-head-parapodia.svg",
      "caption": "رأس الدودة عديدة الأشواك والأقدام الجانبية (البارابوديا)",
      "alt": "رأس دودة عديدة الأشواك موضح عليه اللوامس والعيون والبلعوم المنقلب والأقدام الجانبية",
      "width": 442,
@@ -469,14 +469,14 @@
    "source": "مادة اللافقاريات 2، ص64–75",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/earthworm-external.jpg",
+     "src": "assets/img/invertebrates-2/earthworm-external.svg",
      "caption": "الشكل الخارجي لدودة الأرض: السرج والأشواك والفتحات التناسلية",
      "alt": "دودة أرض من الخارج موضح عليها البروستوميوم والسرج والأشواك والشرج",
      "width": 900,
      "height": 245
     },
     {
-     "src": "assets/img/invertebrates-2/earthworm-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/earthworm-anatomy.svg",
      "caption": "التشريح الداخلي لدودة الأرض: القناة الهضمية والأوعية والجهاز العصبي",
      "alt": "قطاع طولي في الطرف الأمامي لدودة الأرض موضح عليه البلعوم والحوصلة والقانصة والأمعاء والأوعية",
      "width": 900,
@@ -591,7 +591,7 @@
    "source": "مادة اللافقاريات 2، ص76–92",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/leech-digestive-system.jpg",
+     "src": "assets/img/invertebrates-2/leech-digestive-system.svg",
      "caption": "الجهاز الهضمي في العلقة وأجزاء الفم والفكوك",
      "alt": "علقة موضح عليها الحوصلة والأمعاء والمستقيم والممص الخلفي، وبجوارها تكبير لأجزاء الفم والفكوك",
      "width": 522,
@@ -706,7 +706,7 @@
    "source": "مادة اللافقاريات 2، ص93–108",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/arthropod-exoskeleton-layers.jpg",
+     "src": "assets/img/invertebrates-2/arthropod-exoskeleton-layers.svg",
      "caption": "طبقات الهيكل الخارجي في المفصليات: الإبيكيوتيكل والكيوتيكل والبشرة",
      "alt": "قطاع في الهيكل الخارجي موضح عليه طبقات الكيوتيكل والغدة الجلدية والشعرة الحسية",
      "width": 803,
@@ -928,7 +928,7 @@
    "source": "مادة اللافقاريات 2، ص121–130",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/scolopendra-centipede.jpg",
+     "src": "assets/img/invertebrates-2/scolopendra-centipede.svg",
      "caption": "الشكل الخارجي لأم أربع وأربعين (سكولوبندرا) من السطحين الظهري والبطني",
      "alt": "أم أربع وأربعين من السطحين الظهري والبطني موضح عليها الرأس والأرجل والعقل",
      "width": 528,
@@ -1043,7 +1043,7 @@
    "source": "مادة اللافقاريات 2، ص131–153",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/spider-body-parts.jpg",
+     "src": "assets/img/invertebrates-2/spider-body-parts.svg",
      "caption": "أجزاء جسم العنكبوت: الرأس-صدر والبطن والأرجل والمغازل",
      "alt": "عنكبوت موضح عليه الرأس-صدر والبطن والعيون والأنياب والأقدام اللمسية والمغازل",
      "width": 876,
@@ -1158,7 +1158,7 @@
    "source": "مادة اللافقاريات 2، ص154–165",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/scorpion-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/scorpion-anatomy.svg",
      "caption": "أجزاء جسم العقرب: البروسوما والميزوسوما والميتاسوما والتلسون",
      "alt": "عقرب موضح عليه مناطق الجسم الثلاث والكلابات وأربعة أزواج من أرجل المشي وإبرة الذيل",
      "width": 746,
@@ -1273,14 +1273,14 @@
    "source": "مادة اللافقاريات 2، ص166–178",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/crustacean-body-plan.jpg",
+     "src": "assets/img/invertebrates-2/crustacean-body-plan.svg",
      "caption": "مخطط جسم القشريات: الرأس-صدر والبطن والزوائد",
      "alt": "جمبري موضح عليه الرأس-صدر والبطن والدرع وقرون الاستشعار وأرجل المشي والسباحة",
      "width": 900,
      "height": 641
     },
     {
-     "src": "assets/img/invertebrates-2/crustacean-biramous-limb.jpg",
+     "src": "assets/img/invertebrates-2/crustacean-biramous-limb.svg",
      "caption": "الطرف ثنائي التفرع في القشريات: البروتوبود والإكسوبود والإندوبود",
      "alt": "رسم لطرف قشري موضح عليه القاعدة والفرعان الخارجي والداخلي والإبيبود",
      "width": 560,
@@ -1609,7 +1609,7 @@
    "source": "مادة اللافقاريات 2، ص223–242",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/chiton-dorsal-valves.jpg",
+     "src": "assets/img/invertebrates-2/chiton-dorsal-valves.svg",
      "caption": "السطح الظهري للكيتون والصمامات الثمانية والحزام",
      "alt": "كيتون من السطح الظهري موضح عليه الصمامان الأمامي والخلفي والحزام والأشواك الكلسية",
      "width": 670,
@@ -1724,14 +1724,14 @@
    "source": "مادة اللافقاريات 2، ص243–277",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/gastropod-torsion.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-torsion.svg",
      "caption": "الالتواء في بطنيات القدم: انتقال تجويف البرنس والشرج إلى الأمام",
      "alt": "مراحل الالتواء في بطنيات القدم قبل الالتواء وأثناءه وبعد اكتماله",
      "width": 731,
      "height": 491
     },
     {
-     "src": "assets/img/invertebrates-2/gastropod-shell-parts.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-shell-parts.svg",
      "caption": "أجزاء قوقعة بطنيات القدم: القمة والبرج واللفة الجسمية والفتحة والغطاء",
      "alt": "قوقعة بطنية القدم موضح عليها القمة والبرج واللفة الجسمية وفتحة القوقعة والغطاء",
      "width": 689,
@@ -1846,7 +1846,7 @@
    "source": "مادة اللافقاريات 2، ص278–283",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/gastropod-snail-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-snail-anatomy.svg",
      "caption": "تركيب القوقع (بطني القدم): القدم والكتلة الحشوية وتجويف البرنس",
      "alt": "قوقع موضح عليه الفم والشرج وتجويف البرنس والمعدة والأمعاء داخل القوقعة",
      "width": 796,
@@ -1961,7 +1961,7 @@
    "source": "مادة اللافقاريات 2، ص284–317",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/bivalve-internal-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/bivalve-internal-anatomy.svg",
      "caption": "التشريح الداخلي لذوات المصراعين: الخياشيم والقدم والعضلة المقربة",
      "alt": "محار مفتوح موضح عليه الخياشيم والقدم والقلب والعضلة المقربة وفتحتا دخول وخروج الماء",
      "width": 632,
@@ -2076,7 +2076,7 @@
    "source": "مادة اللافقاريات 2، ص318–331",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sepia-cuttlefish.jpg",
+     "src": "assets/img/invertebrates-2/sepia-cuttlefish.svg",
      "caption": "الحبار (سيبيا) من السطحين الظهري والبطني",
      "alt": "حبار من السطحين الظهري والبطني موضح عليه الأذرع واللوامس والعين والزعنفة الجانبية",
      "width": 900,
@@ -2298,14 +2298,14 @@
    "source": "مادة اللافقاريات 2، ص338–352",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sea-star-external.jpg",
+     "src": "assets/img/invertebrates-2/sea-star-external.svg",
      "caption": "نجم البحر من السطحين العلوي والسفلي: القرص المركزي والأذرع والأقدام الأنبوبية",
      "alt": "نجم بحر من الأعلى والأسفل موضح عليه المادريبوريت والفم والأخاديد الحركية والأقدام الأنبوبية",
      "width": 787,
      "height": 356
     },
     {
-     "src": "assets/img/invertebrates-2/sea-star-water-vascular-system.jpg",
+     "src": "assets/img/invertebrates-2/sea-star-water-vascular-system.svg",
      "caption": "الجهاز الوعائي المائي في نجم البحر: القناة الحلقية والقنوات الشعاعية والأمبولات",
      "alt": "نجم بحر موضح عليه المادريبوريت والقناة الحجرية والقناة الحلقية والقنوات الشعاعية والأقدام الأنبوبية",
      "width": 900,
@@ -2420,14 +2420,14 @@
    "source": "مادة اللافقاريات 2، ص353–371",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/brittle-star-oral-view.jpg",
+     "src": "assets/img/invertebrates-2/brittle-star-oral-view.svg",
      "caption": "نجم البحر الهش من السطح الفمي: الفم والفكوك والأذرع الشوكية",
      "alt": "نجم بحر هش من السطح الفمي موضح عليه الفم والمادريبوريت والأشواك وشقوق البورصة",
      "width": 706,
      "height": 553
     },
     {
-     "src": "assets/img/invertebrates-2/sea-urchin-internal-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/sea-urchin-internal-anatomy.svg",
      "caption": "التشريح الداخلي لقنفذ البحر وفانوس أرسطو",
      "alt": "قطاع في قنفذ البحر موضح عليه القناة الهضمية والمناسل والجهاز الوعائي المائي وفانوس أرسطو",
      "width": 900,
@@ -2542,7 +2542,7 @@
    "source": "مادة اللافقاريات 2، ص372–384",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sea-cucumber-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/sea-cucumber-anatomy.svg",
      "caption": "تشريح خيار البحر: اللوامس والشجرة التنفسية والقناة الهضمية",
      "alt": "خيار بحر موضح عليه اللوامس والمعدة والأمعاء والشجرة التنفسية والمذرق",
      "width": 798,

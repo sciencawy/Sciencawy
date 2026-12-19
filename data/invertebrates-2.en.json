@@ -117,14 +117,14 @@
    "source": "Invertebrates 2 material, pp. 6–30",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/symmetry-types.jpg",
+     "src": "assets/img/invertebrates-2/symmetry-types.svg",
      "caption": "Radial and bilateral symmetry in animals",
      "alt": "Diagram of radial symmetry in a hydra and bilateral symmetry in a lobster",
      "width": 900,
      "height": 1201
     },
     {
-     "src": "assets/img/invertebrates-2/coelom-types.jpg",
+     "src": "assets/img/invertebrates-2/coelom-types.svg",
      "caption": "Body cavity types: acoelomate, pseudocoelomate and coelomate",
      "alt": "Cross-section comparison of acoelomate, pseudocoelomate and coelomate body plans",
      "width": 400,
@@ -239,7 +239,7 @@
    "source": "Invertebrates 2 material, pp. 31–55",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/annelid-metamerism.jpg",
+     "src": "assets/img/invertebrates-2/annelid-metamerism.svg",
      "caption": "Metamerism in annelids: septa, prostomium, peristomium and pygidium",
      "alt": "Segmented worm labelled with septa, prostomium, peristomium and pygidium",
      "width": 863,
@@ -354,7 +354,7 @@
    "source": "Invertebrates 2 material, pp. 56–63",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/polychaete-head-parapodia.jpg",
+     "src": "assets/img/invertebrates-2/polychaete-head-parapodia.svg",
      "caption": "Polychaete head and parapodia",
      "alt": "Polychaete head labelled with tentacles, eyes, everted pharynx and parapodia",
      "width": 442,
@@ -469,14 +469,14 @@
    "source": "Invertebrates 2 material, pp. 64–75",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/earthworm-external.jpg",
+     "src": "assets/img/invertebrates-2/earthworm-external.svg",
      "caption": "External features of the earthworm: clitellum, setae and genital openings",
      "alt": "Earthworm exterior labelled with prostomium, clitellum, setae and anus",
      "width": 900,
      "height": 245
     },
     {
-     "src": "assets/img/invertebrates-2/earthworm-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/earthworm-anatomy.svg",
      "caption": "Internal anatomy of the earthworm: gut, blood vessels and nerve cord",
      "alt": "Longitudinal section of the earthworm anterior showing pharynx, crop, gizzard, intestine and vessels",
      "width": 900,
@@ -591,7 +591,7 @@
    "source": "Invertebrates 2 material, pp. 76–92",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/leech-digestive-system.jpg",
+     "src": "assets/img/invertebrates-2/leech-digestive-system.svg",
      "caption": "Digestive system and mouth parts of the leech",
      "alt": "Leech labelled with crop, intestine, rectum and posterior sucker, with enlarged mouth parts and jaws",
      "width": 522,
@@ -706,7 +706,7 @@
    "source": "Invertebrates 2 material, pp. 93–108",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/arthropod-exoskeleton-layers.jpg",
+     "src": "assets/img/invertebrates-2/arthropod-exoskeleton-layers.svg",
      "caption": "Layers of the arthropod exoskeleton: epicuticle, cuticle and epidermis",
      "alt": "Section through the exoskeleton showing cuticle layers, dermal gland and seta",
      "width": 803,
@@ -928,7 +928,7 @@
    "source": "Invertebrates 2 material, pp. 121–130",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/scolopendra-centipede.jpg",
+     "src": "assets/img/invertebrates-2/scolopendra-centipede.svg",
      "caption": "External features of Scolopendra (centipede), dorsal and ventral views",
      "alt": "Centipede in dorsal and ventral views labelled with head, legs and segments",
      "width": 528,
@@ -1043,7 +1043,7 @@
    "source": "Invertebrates 2 material, pp. 131–153",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/spider-body-parts.jpg",
+     "src": "assets/img/invertebrates-2/spider-body-parts.svg",
      "caption": "Spider body parts: cephalothorax, abdomen, legs and spinnerets",
      "alt": "Spider labelled with cephalothorax, abdomen, eyes, fangs, pedipalps and spinnerets",
      "width": 876,
@@ -1158,7 +1158,7 @@
    "source": "Invertebrates 2 material, pp. 154–165",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/scorpion-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/scorpion-anatomy.svg",
      "caption": "Scorpion body regions: prosoma, mesosoma, metasoma and telson",
      "alt": "Scorpion labelled with its three body regions, pincers, four pairs of walking legs and sting",
      "width": 746,
@@ -1273,14 +1273,14 @@
    "source": "Invertebrates 2 material, pp. 166–178",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/crustacean-body-plan.jpg",
+     "src": "assets/img/invertebrates-2/crustacean-body-plan.svg",
      "caption": "Crustacean body plan: cephalothorax, abdomen and appendages",
      "alt": "Shrimp labelled with cephalothorax, abdomen, carapace, antennae, walking legs and pleopods",
      "width": 900,
      "height": 641
     },
     {
-     "src": "assets/img/invertebrates-2/crustacean-biramous-limb.jpg",
+     "src": "assets/img/invertebrates-2/crustacean-biramous-limb.svg",
      "caption": "Biramous crustacean limb: protopod, exopod and endopod",
      "alt": "Crustacean limb diagram labelled with protopod, exopod, endopod and epipod",
      "width": 560,
@@ -1609,7 +1609,7 @@
    "source": "Invertebrates 2 material, pp. 223–242",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/chiton-dorsal-valves.jpg",
+     "src": "assets/img/invertebrates-2/chiton-dorsal-valves.svg",
      "caption": "Dorsal surface of a chiton: eight valves and girdle",
      "alt": "Chiton dorsal view labelled with anterior and posterior valves, girdle and calcareous spicules",
      "width": 670,
@@ -1724,14 +1724,14 @@
    "source": "Invertebrates 2 material, pp. 243–277",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/gastropod-torsion.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-torsion.svg",
      "caption": "Torsion in gastropods: mantle cavity and anus move to the front",
      "alt": "Stages of gastropod torsion before, during and after completion",
      "width": 731,
      "height": 491
     },
     {
-     "src": "assets/img/invertebrates-2/gastropod-shell-parts.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-shell-parts.svg",
      "caption": "Parts of the gastropod shell: apex, spire, body whorl, aperture and operculum",
      "alt": "Gastropod shell labelled with apex, spire, body whorl, aperture and operculum",
      "width": 689,
@@ -1846,7 +1846,7 @@
    "source": "Invertebrates 2 material, pp. 278–283",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/gastropod-snail-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/gastropod-snail-anatomy.svg",
      "caption": "Anatomy of a gastropod snail: foot, visceral mass and mantle cavity",
      "alt": "Snail labelled with mouth, anus, mantle cavity, stomach and intestine inside the shell",
      "width": 796,
@@ -1961,7 +1961,7 @@
    "source": "Invertebrates 2 material, pp. 284–317",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/bivalve-internal-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/bivalve-internal-anatomy.svg",
      "caption": "Internal anatomy of a bivalve: gills, foot and adductor muscle",
      "alt": "Opened bivalve labelled with gills, foot, heart, adductor muscle and inhalant and exhalant apertures",
      "width": 632,
@@ -2076,7 +2076,7 @@
    "source": "Invertebrates 2 material, pp. 318–331",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sepia-cuttlefish.jpg",
+     "src": "assets/img/invertebrates-2/sepia-cuttlefish.svg",
      "caption": "Sepia (cuttlefish) in dorsal and ventral views",
      "alt": "Cuttlefish in dorsal and ventral views labelled with arms, tentacles, eye and lateral fin",
      "width": 900,
@@ -2298,14 +2298,14 @@
    "source": "Invertebrates 2 material, pp. 338–352",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sea-star-external.jpg",
+     "src": "assets/img/invertebrates-2/sea-star-external.svg",
      "caption": "Sea star aboral and oral surfaces: central disc, arms and tube feet",
      "alt": "Sea star from above and below labelled with madreporite, mouth, ambulacral grooves and tube feet",
      "width": 787,
      "height": 356
     },
     {
-     "src": "assets/img/invertebrates-2/sea-star-water-vascular-system.jpg",
+     "src": "assets/img/invertebrates-2/sea-star-water-vascular-system.svg",
      "caption": "Water-vascular system of the sea star: ring canal, radial canals and ampullae",
      "alt": "Sea star labelled with madreporite, stone canal, ring canal, radial canals and tube feet",
      "width": 900,
@@ -2420,14 +2420,14 @@
    "source": "Invertebrates 2 material, pp. 353–371",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/brittle-star-oral-view.jpg",
+     "src": "assets/img/invertebrates-2/brittle-star-oral-view.svg",
      "caption": "Brittle star oral view: mouth, jaws and spiny arms",
      "alt": "Brittle star oral view labelled with mouth, madreporite, spines and bursal slits",
      "width": 706,
      "height": 553
     },
     {
-     "src": "assets/img/invertebrates-2/sea-urchin-internal-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/sea-urchin-internal-anatomy.svg",
      "caption": "Internal anatomy of the sea urchin and Aristotle's lantern",
      "alt": "Section of a sea urchin showing gut, gonads, water-vascular system and Aristotle's lantern",
      "width": 900,
@@ -2542,7 +2542,7 @@
    "source": "Invertebrates 2 material, pp. 372–384",
    "images": [
     {
-     "src": "assets/img/invertebrates-2/sea-cucumber-anatomy.jpg",
+     "src": "assets/img/invertebrates-2/sea-cucumber-anatomy.svg",
      "caption": "Anatomy of the sea cucumber: tentacles, respiratory tree and gut",
      "alt": "Sea cucumber labelled with tentacles, stomach, intestine, respiratory tree and cloaca",
      "width": 798,
