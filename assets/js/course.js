@@ -29,6 +29,182 @@
       lesson.sections.map(function (s) { return s[0] + ". " + s[1]; }).join(" ") +
       " " + S.t("الخلاصة: ", "Summary: ") + lesson.summary;
   }
+  function lessonView() {
+    try { return localStorage.getItem("sciencawy_lesson_view") === "written" ? "written" : "visual"; }
+    catch (e) { return "visual"; }
+  }
+  function gist(text) {
+    var clean = String(text || "").replace(/^[\s•\-–]+/, "").trim();
+    var first = clean.split(/(?<=[.!؟])\s/)[0] || clean;
+    if (first.length > 170) {
+      var cut = first.slice(0, 170);
+      first = cut.slice(0, Math.max(cut.lastIndexOf(" "), 80)).trim() + "…";
+    }
+    return first;
+  }
+  var VISUAL_FORM = {
+    "molecular-biology": {intro:"mindmap", "genetic-material":"timeline", "nucleic-acids":"comparison",
+      "double-helix":"diagram", replication:"flow", "repair-chromatin":"mindmap",
+      "gene-to-protein":"flow", transcription:"flow", "rna-processing":"flow", translation:"sites",
+      "protein-targeting":"comparison", mutations:"comparison", "cloning-extraction":"plasmid",
+      pcr:"cycle", "electrophoresis-page":"comparison", blotting:"gallery",
+      "microarray-sequencing":"comparison", restriction:"diagram"},
+    "entomology-2": {intro:"mindmap", integument:"layers", "body-regions":"diagram", antennae:"gallery",
+      "mouthparts-1":"columns", "mouthparts-2":"columns", eyes:"columns", "thorax-wings":"gallery",
+      legs:"gallery", abdomen:"diagram", metamorphosis:"flow", "larvae-pupae":"gallery",
+      digestive:"flow", circulatory:"cycle", respiratory:"flow", reproductive:"columns", nervous:"diagram"},
+    "invertebrates-2": {classification:"hierarchy", "annelida-general":"mindmap", polychaeta:"diagram",
+      oligochaeta:"mindmap", hirudinea:"mindmap", "arthropoda-general":"flow",
+      "trilobita-onychophora":"columns", myriapoda:"columns", "arachnida-spider":"diagram",
+      scorpion:"diagram", "crustacea-general":"mindmap", "crustacea-classes":"gallery",
+      "mollusca-general":"diagram", "chitons-monoplacophora":"columns", "gastropoda-torsion":"flow",
+      "gastropod-example":"mindmap", bivalvia:"flow", cephalopoda:"columns",
+      "echinodermata-general":"mindmap", asteroidea:"flow", "ophiuroidea-echinoidea":"columns",
+      "holothuroidea-crinoidea":"columns"}
+  };
+  function esc(x) { return S.escapeHtml(x); }
+  function formMindmap(lesson) {
+    return '<div class="mm-center">' + esc(lesson.title) + "</div>" +
+      '<div class="mm-branches">' + lesson.sections.map(function (s, i) {
+        return '<div class="mm-branch"><span class="mm-no">' + (i + 1) + "</span><div><strong>" +
+          esc(s[0]) + "</strong><p>" + esc(gist(s[1])) + "</p></div></div>";
+      }).join("") + "</div>";
+  }
+  function formTimeline(lesson) {
+    return '<div class="vs-timeline">' + lesson.sections.map(function (s) {
+      var year = (s[0].match(/\b(1[89]\d\d|20\d\d)\b/) || [])[0] || "";
+      return '<div class="vs-tl-item"><span class="vs-tl-dot"></span>' +
+        (year ? '<span class="vs-tl-year">' + year + "</span>" : "") +
+        "<strong>" + esc(s[0]) + "</strong><p>" + esc(gist(s[1])) + "</p></div>";
+    }).join("") + "</div>";
+  }
+  function formFlow(lesson) {
+    return '<div class="vs-steps">' + lesson.sections.map(function (s, i) {
+      return (i ? '<div class="vs-step-arrow" aria-hidden="true">↓</div>' : "") +
+        '<div class="vs-step"><span class="vs-step-no">' + (i + 1) + "</span><div><strong>" +
+        esc(s[0]) + "</strong><p>" + esc(gist(s[1])) + "</p></div></div>";
+    }).join("") + "</div>";
+  }
+  function formCycle(lesson) {
+    var items = (lesson.table && lesson.table.rows.length >= 3 && lesson.table.rows.length <= 4)
+      ? lesson.table.rows.map(function (r) { return [r[0], r.slice(1).join(" — ")]; })
+      : lesson.sections.map(function (s) { return [s[0], gist(s[1])]; });
+    return '<div class="vs-cycle"><div class="vs-cycle-center" aria-hidden="true">↻</div>' +
+      items.map(function (it, i) {
+        return '<div class="vs-cycle-item"><span class="vs-card-no">' + (i + 1) + "</span><strong>" +
+          esc(it[0]) + "</strong><p>" + esc(it[1]) + "</p></div>";
+      }).join("") + "</div>";
+  }
+  function formComparison(lesson) {
+    var t = lesson.table;
+    if (t && t.headers.length >= 3) {
+      return '<div class="vs-compare"><div class="vs-compare-head"><span></span><strong>' +
+        esc(t.headers[1]) + "</strong><strong>" + esc(t.headers[2]) + "</strong></div>" +
+        t.rows.map(function (r) {
+          return '<div class="vs-compare-row"><span class="vs-compare-label">' + esc(r[0]) +
+            "</span><span>" + esc(r[1]) + "</span><span>" + esc(r[2]) + "</span></div>";
+        }).join("") + "</div>";
+    }
+    return '<div class="vs-pairs">' + (t ? t.rows : []).map(function (r) {
+      return '<div class="vs-pair"><strong>' + esc(r[0]) + '</strong><span class="vs-arrow" aria-hidden="true">' +
+        S.t("←", "→") + "</span><span>" + esc(r[1]) + "</span></div>";
+    }).join("") + "</div>";
+  }
+  function formColumns(lesson) {
+    return '<div class="vs-columns">' + lesson.sections.map(function (s) {
+      return '<div class="vs-column"><strong>' + esc(s[0]) + "</strong><p>" +
+        esc(gist(s[1])) + "</p></div>";
+    }).join("") + "</div>";
+  }
+  function formGallery(lesson) {
+    return '<div class="vs-gallery">' + lesson.terms.slice(0, 8).map(function (t) {
+      return '<div class="vs-gcard"><span class="vs-gicon" aria-hidden="true">' +
+        esc(String(t[0]).replace(/[^A-Za-z\u0600-\u06FF]/g, "").charAt(0) || "•") +
+        "</span><strong>" + esc(t[0]) + "</strong><p>" + esc(t[1]) + "</p></div>";
+    }).join("") + "</div>";
+  }
+  function formLayers(lesson) {
+    return '<div class="vs-layers">' + lesson.terms.slice(0, 5).map(function (t, i) {
+      return '<div class="vs-layer" style="margin-inline:' + (i * 14) + 'px"><strong>' +
+        esc(t[0]) + "</strong><span>" + esc(t[1]) + "</span></div>";
+    }).join("") + "</div>";
+  }
+  function formDiagram(lesson) {
+    var labels = (lesson.table && lesson.table.rows.length >= 2)
+      ? lesson.table.rows.map(function (r) { return [r[0], r.slice(1).join(" — ")]; })
+      : lesson.terms.slice(0, 5);
+    return '<div class="vs-diagram"><div class="vs-diagram-core">' + esc(lesson.title) + "</div>" +
+      '<div class="vs-callouts">' + labels.map(function (t) {
+        return '<div class="vs-callout"><span class="vs-callout-dot" aria-hidden="true"></span><div><strong>' +
+          esc(t[0]) + "</strong><p>" + esc(t[1]) + "</p></div></div>";
+      }).join("") + "</div></div>";
+  }
+  function formSites(lesson) {
+    return '<div class="vs-sites">' + lesson.table.rows.map(function (r, i) {
+      return (i ? '<span class="vs-arrow" aria-hidden="true">' + S.t("←", "→") + "</span>" : "") +
+        '<div class="vs-site"><span class="vs-site-letter">' + esc(r[0]) + "</span><p>" +
+        esc(r[1]) + "</p></div>";
+    }).join("") + "</div>" + formFlow(lesson);
+  }
+  function formPlasmid(lesson) {
+    var labels = lesson.table.rows.map(function (r) {
+      return '<div class="vs-callout"><span class="vs-callout-dot" aria-hidden="true"></span><div><strong>' +
+        esc(r[0]) + "</strong><p>" + esc(r[1]) + "</p></div></div>";
+    }).join("");
+    return '<div class="vs-plasmid"><svg viewBox="0 0 120 120" role="img" aria-label="' +
+      esc(lesson.title) + '"><circle cx="60" cy="60" r="44" fill="none" stroke="var(--course)" stroke-width="7"/>' +
+      '<circle cx="60" cy="16" r="7" fill="var(--teal)"/><circle cx="104" cy="60" r="7" fill="var(--accent)"/>' +
+      '<circle cx="60" cy="104" r="7" fill="var(--plum)"/><circle cx="16" cy="60" r="7" fill="var(--blue)"/>' +
+      '<text x="60" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">DNA</text></svg>' +
+      '<div class="vs-callouts">' + labels + "</div></div>";
+  }
+  function formHierarchy(lesson) {
+    return '<div class="vs-tree"><div class="mm-center">' + esc(lesson.title) + "</div>" +
+      lesson.sections.map(function (s) {
+        return '<div class="vs-tree-branch"><strong>' + esc(s[0]) + "</strong><p>" +
+          esc(gist(s[1])) + "</p></div>";
+      }).join("") +
+      '<div class="vs-tree-leaves">' + lesson.terms.slice(0, 6).map(function (t) {
+        return '<span class="vs-chip" title="' + esc(t[1]) + '">' + esc(t[0]) + "</span>";
+      }).join("") + "</div></div>";
+  }
+  function statCards(lesson) {
+    var seen = {}, stats = [];
+    (lesson.key.join(" ") + " " + lesson.sections.map(function (s) { return s[1]; }).join(" "))
+      .replace(/(\d+(?:[.,]\d+)?(?:\s*[–-]\s*\d+)?\s*(?:%|°م|°C|bp|kb|nm|µm|mm|cm|ساعة|دقيقة|ثانية|hour|minute|second)?)/g,
+        function (m) {
+          var v = m.trim();
+          var num = parseFloat(v.replace(/[^0-9.]/g, ""));
+          if (v.length > 1 && !seen[v] && stats.length < 4 &&
+              (/%|bp|kb|nm|µm|mm|cm|ساعة|دقيقة|ثانية|hour|minute|second/.test(v) || num >= 100)) {
+            seen[v] = 1; stats.push(v);
+          }
+          return m;
+        });
+    if (stats.length < 3) return "";
+    return '<div class="vs-stats">' + stats.map(function (v) {
+      return '<div class="vs-stat"><strong>' + esc(v) + "</strong></div>";
+    }).join("") + "</div>";
+  }
+  function visualSummary(lesson) {
+    var form = (VISUAL_FORM[slug] || {})[lesson.id] || "mindmap";
+    var body = {mindmap: formMindmap, timeline: formTimeline, flow: formFlow, cycle: formCycle,
+      comparison: formComparison, columns: formColumns, gallery: formGallery, layers: formLayers,
+      diagram: formDiagram, sites: formSites, plasmid: formPlasmid, hierarchy: formHierarchy}[form](lesson);
+    var cards = lesson.key.map(function (k, i) {
+      return '<div class="vs-card"><span class="vs-card-no">' + (i + 1) + "</span><p>" +
+        esc(k) + "</p></div>";
+    }).join("");
+    var alert = lesson.mistakes && lesson.mistakes.length
+      ? '<div class="vs-alert"><span aria-hidden="true">⚠</span><p><strong>' +
+        S.t("خد بالك:", "Watch out:") + "</strong> " + esc(lesson.mistakes[0]) + "</p></div>"
+      : "";
+    return '<section class="visual-summary vs-form-' + form + '" aria-label="' +
+      S.t("ملخص مرئي للدرس", "Visual lesson summary") + '">' +
+      '<p class="vs-eyebrow">' + S.t("الدرس في دقيقة", "The lesson in one minute") + "</p>" +
+      body + statCards(lesson) +
+      '<div class="vs-cards">' + cards + "</div>" + alert + "</section>";
+  }
   function render(lessons) {
     if (!lessons.length) {
       lessonsEl.innerHTML = '<div class="empty-state"><h2>' +
@@ -55,6 +231,16 @@
         '<span class="tag">' + S.escapeHtml(lesson.chapter) + "</span>" +
         (S.favorites ? S.favorites.starHtml("lesson", slug, lesson.id, lesson.title,
           "course.html?slug=" + slug + "#lesson-" + lesson.id) : "") + "</div>" +
+        '<div class="view-toggle" role="tablist" aria-label="' +
+        S.t("طريقة عرض الدرس", "Lesson view") + '">' +
+        '<button type="button" role="tab" data-view-btn="visual" aria-selected="' +
+        (lessonView() === "visual") + '">' + S.t("👁 مرئي", "👁 Visual") + "</button>" +
+        '<button type="button" role="tab" data-view-btn="written" aria-selected="' +
+        (lessonView() === "written") + '">' + S.t("✎ مكتوب", "✎ Written") + "</button></div>" +
+        '<div class="lesson-pane" data-pane="visual"' +
+        (lessonView() === "visual" ? "" : " hidden") + ">" + visualSummary(lesson) + "</div>" +
+        '<div class="lesson-pane" data-pane="written"' +
+        (lessonView() === "written" ? "" : " hidden") + ">" +
         '<div class="lesson-body"><p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
         S.escapeHtml(lesson.objective) + "</p>" +
         sections + (lesson.images && lesson.images.length ? '<div class="lesson-figures">' + lesson.images.map(function (im) {
@@ -74,12 +260,12 @@
         '<p class="source-note"><strong>' + S.t("مصدر الدرس:", "Lesson source:") + "</strong> " +
         S.escapeHtml(lesson.source) + "<br>" +
         S.t("ملخص أصلي للمراجعة مبني على مادة المقرر.",
-            "An original review summary based on the course material.") + "</p>" +
+            "An original review summary based on the course material.") + "</p></div></div>" +
         '<div class="hero-actions">' +
         '<label class="checkline"><input type="checkbox" data-done="' + S.escapeHtml(lesson.id) + '"' +
         (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> " +
         S.t("أنهيت الدرس", "I finished this lesson") + "</label></div>" +
-        "</div></details>";
+        "</details>";
     }).join("");
   }
   function applySearch() {
@@ -99,6 +285,18 @@
     renderProgress();
   });
   if (searchEl) searchEl.addEventListener("input", applySearch);
+  lessonsEl.addEventListener("click", function (event) {
+    var btn = event.target.closest("[data-view-btn]");
+    if (!btn) return;
+    var view = btn.dataset.viewBtn === "written" ? "written" : "visual";
+    try { localStorage.setItem("sciencawy_lesson_view", view); } catch (e) {}
+    lessonsEl.querySelectorAll("[data-view-btn]").forEach(function (b) {
+      b.setAttribute("aria-selected", String(b.dataset.viewBtn === view));
+    });
+    lessonsEl.querySelectorAll("[data-pane]").forEach(function (pane) {
+      pane.hidden = pane.dataset.pane !== view;
+    });
+  });
 
   function load() {
     if (true) {
