@@ -261,7 +261,7 @@
     tools.className = "header-tools";
     tools.innerHTML =
       '<button type="button" class="tool-btn search-btn" aria-label="' + esc(t("بحث في الموقع", "Search the site")) +
-        '" title="' + esc(t("بحث", "Search")) + '">⌕</button>' +
+        '" title="' + esc(t("بحث", "Search")) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>' +
       '<button type="button" class="tool-btn theme-toggle" aria-label="' + esc(t("الوضع الليلي", "Dark mode")) + '">☾</button>';
     var langBtn = headerInner.querySelector(".lang-toggle");
     var navToggle = headerInner.querySelector(".nav-toggle");
@@ -283,7 +283,7 @@
     tools.className = "footer-tools";
     tools.setAttribute("aria-label", t("أدوات سريعة", "Quick tools"));
     tools.innerHTML =
-      '<button type="button" class="footer-tool footer-search">⌕ <span>' + esc(t("بحث", "Search")) + "</span></button>" +
+      '<button type="button" class="footer-tool footer-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg> <span>' + esc(t("بحث", "Search")) + "</span></button>" +
       '<button type="button" class="footer-tool theme-toggle">☾ <span data-theme-label>' + esc(t("ليلي", "Dark")) + "</span></button>" +
       '<button type="button" class="footer-tool footer-lang">' + esc(S.lang() === "en" ? "العربية" : "English") + "</button>" +
       '<button type="button" class="footer-tool footer-install">⤓ <span>' + esc(t("تثبيت التطبيق", "Install app")) + "</span></button>";
@@ -336,7 +336,7 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261221g", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261221h", { updateViaCache: "none" }).catch(function () {});
     });
   }
 

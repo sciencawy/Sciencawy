@@ -386,9 +386,9 @@ window.SCIENCAWY_I18N = {
   "المقررات المتاحة": "Available courses",
   "علم الحشرات 2": "Entomology 2",
   "اللافقاريات 2": "Invertebrates 2",
-  "22 درسًا · 865 سؤالًا · 132 بطاقة": "22 lessons · 865 questions · 132 flashcards",
-  "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 flashcards",
-  "17 درسًا · 529 أسئلة · 102 بطاقة": "17 lessons · 529 questions · 102 flashcards",
+  "22 درسًا · 865 سؤالًا · 132 بطاقة": "22 lessons · 865 questions · 132 cards",
+  "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 cards",
+  "17 درسًا · 529 سؤالًا · 102 بطاقة": "17 lessons · 529 questions · 102 cards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
   "درسًا": "lessons",
@@ -402,27 +402,28 @@ window.SCIENCAWY_I18N = {
     "Questions with instant correction and explanations, including past exams and extra practice questions.",
   "بطاقات قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
     "Short cards for key terms and points, for a quick pre-exam review.",
-  "02 — طريقة المذاكرة": "02 — How to study",
-  "03 — أسئلة شائعة": "03 — FAQ",
+  "02 — التدريب الذكي": "02 — Smart training",
+  "03 — طريقة المذاكرة": "03 — How to study",
+  "04 — أسئلة شائعة": "04 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
   "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 متاحة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
     "Molecular Biology, Entomology 2 and Invertebrates 2 are available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
-  "04 — اطلب مقررك": "04 — Request your course",
+  "05 — اطلب مقررك": "05 — Request your course",
   "مقررات ساينساوي: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
     "Sciencawy courses: Molecular Biology, Entomology 2 and Invertebrates 2 — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
-  "17 درسًا و529 أسئلة و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
+  "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
     "17 lessons, 529 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
-  "72 بطاقة": "72 flashcards",
+  "72 بطاقة": "72 cards",
   "17 درسًا": "17 lessons",
-  "529 أسئلة": "529 questions",
-  "102 بطاقة": "102 flashcards",
+  "529 سؤالًا": "529 questions",
+  "102 بطاقة": "102 cards",
   "22 درسًا و865 سؤالًا و132 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
     "22 lessons, 865 questions and 132 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
   "22 درسًا": "22 lessons",
   "865 سؤالًا": "865 questions",
-  "132 بطاقة": "132 flashcards",
+  "132 بطاقة": "132 cards",
   "مقرر تاني؟": "Another course?",
   "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
     "Molecular Biology, Entomology 2 and Invertebrates 2 are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
@@ -470,7 +471,7 @@ window.SCIENCAWY_I18N = {
   "تقدمك في ساينساوي: دروس منجزة ومحاولات امتحان وأخطاء ترجع تحلها وتصلحها.": "Your Sciencawy progress: finished lessons, exam attempts and mistakes to revisit and fix.",
   "التدريب الذكي": "Smart training",
   "مش ملخصات وبس: تدريب على الامتحان نفسه": "Not just summaries: training for the exam itself",
-  "454 سؤالًا فعليًا محفوظًا بمصدره في المقررات الثلاثة، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "454 sourced past-exam questions across the three courses, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
+  "454 سؤالًا من امتحانات فعلية في المقررات الثلاثة، كل سؤال مذكور مصدره، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "454 questions from actual past exams across the three courses, each with its source cited, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
   "أسئلة امتحانات فعلية بمصدرها": "Sourced past-exam questions",
   "اتدرب على اللي جه فعلًا، مع نقاط الامتحان محسوبة من توزيعها على الدروس.": "Train on what actually came, with exam points computed from their spread across lessons.",
   "اتدرب على الفعلي ←": "Train on past exams →",
@@ -484,4 +485,6 @@ window.SCIENCAWY_I18N = {
   "محاكاة بوقت حقيقي ودرجة ومراجعة، من الفعلي أو كل البنك أو أخطائك.": "A real-time simulation with a score and review, from past questions, the whole bank, or your mistakes.",
   "امتحن نفسك ←": "Test yourself →",
   "امتحان مؤقت من كل البنك أو من أسئلة الامتحانات الفعلية المحفوظة أو من أخطائك، بنتيجة ومراجعة فورية بعد التسليم.": "A timed exam from the whole bank, the saved past-exam questions, or your mistakes, with instant results and review after submitting.",
+  "أ": "A", "ب": "B", "ج": "C", "د": "D", "٤": "4",
+  "مقررك منظم… ذاكره ببساطة.": "Your course, organized… study it simply.",
 };
