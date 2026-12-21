@@ -923,3 +923,17 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
   .vd-mistake{gap:9px;padding:10px}
   .vd-mistake-check{display:none}
 }
+
+/* المحاضرة المدمجة: مرئي ومكتوب معًا قسمًا قسمًا */
+.integrated-lesson{display:grid;gap:6px;min-width:0}
+.integrated-section{display:grid;gap:10px;min-width:0;margin-top:10px}
+.integrated-section>h4{margin-bottom:0}
+.integrated-section>p{margin:0}
+.visual-slot{min-width:0}
+.visual-slot[hidden]{display:none}
+.integrated-visual{display:grid;gap:8px;min-width:0;background:linear-gradient(180deg,var(--course-soft),transparent 140%);
+  border:1px solid var(--course-border);border-radius:var(--radius-lg);padding:12px 10px}
+.vd-guide{margin:0;text-align:center;color:var(--course-dark);font-weight:750;font-size:.88rem;line-height:1.55}
+.integrated-lesson .lesson-figure{margin:2px 0}
+.integrated-lesson .table-wrap{margin-top:2px}
+@media(max-width:640px){.integrated-visual{padding:10px 6px}.integrated-section{gap:8px}}

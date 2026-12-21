@@ -29,10 +29,6 @@
       lesson.sections.map(function (s) { return s[0] + ". " + s[1]; }).join(" ") +
       " " + S.t("الخلاصة: ", "Summary: ") + lesson.summary;
   }
-  function lessonView() {
-    try { return localStorage.getItem("sciencawy_lesson_view") === "written" ? "written" : "visual"; }
-    catch (e) { return "visual"; }
-  }
   function gist(text) {
     var clean = String(text || "").replace(/^[\s•\-–]+/, "").trim();
     var first = clean.split(/(?<=[.!؟])\s/)[0] || clean;
@@ -186,26 +182,38 @@
       return '<div class="vs-stat"><strong>' + esc(v) + "</strong></div>";
     }).join("") + "</div>";
   }
-  function visualSummary(lesson) {
-    var drawn = window.SciencawyVisuals ? window.SciencawyVisuals.render(slug, lesson) : null;
-    var body = drawn || ('<div class="vd-wrap">' +
-      (lesson.images && lesson.images.length
-        ? '<figure class="vd-fig"><img src="' + esc(lesson.images[0].src) + '" alt="' +
-          esc(lesson.images[0].alt || "") + '" loading="lazy"><figcaption>' +
-          esc(lesson.images[0].caption || "") + "</figcaption></figure>" : "") + "</div>");
-    return '<section class="visual-summary" aria-label="' +
-      S.t("المحاضرة كاملة بالصور", "The whole lecture, visually") + '">' +
-      '<p class="vs-eyebrow">' + S.t("المحاضرة كاملة بالصور: امشِ مع المشاهد قسمًا قسمًا", "The whole lecture in pictures: walk the scenes section by section") + "</p>" +
-      body + "</section>";
-  }
-  function ensureVisual(card) {
+  /* المحاضرة مدمجة: كل قسم مرئي ومكتوب معًا في صفحة واحدة */
+  function ensureIntegrated(card) {
     if (!card) return;
-    var pane = card.querySelector('[data-pane="visual"]');
-    if (!pane || pane.dataset.rendered) return;
-    var lesson = allLessons.find(function (item) { return item.id === pane.dataset.visualLesson; });
-    if (!lesson) return;
-    pane.innerHTML = visualSummary(lesson);
-    pane.dataset.rendered = "1";
+    var body = card.querySelector("[data-integrated-lesson]");
+    if (!body || body.dataset.rendered) return;
+    var lesson = allLessons.find(function (item) { return item.id === body.dataset.integratedLesson; });
+    if (!lesson || !window.SciencawyVisuals || !window.SciencawyVisuals.renderParts) return;
+    var parts = window.SciencawyVisuals.renderParts(slug, lesson);
+    if (!parts) return;
+    function fill(slot, html) {
+      var el = body.querySelector('[data-visual-slot="' + slot + '"]');
+      if (el && html) { el.innerHTML = html; el.hidden = false; }
+    }
+    fill("hero", parts.hero);
+    fill("roadmap", parts.roadmap);
+    parts.sections.forEach(function (part, i) {
+      fill("section-" + i,
+        '<div class="integrated-visual" data-visual-block>' +
+        (part.guide ? '<p class="vd-guide">' + S.escapeHtml(part.guide) + "</p>" : "") +
+        part.scene + "</div>");
+    });
+    fill("table", parts.table);
+    fill("terms", parts.terms);
+    fill("key", parts.key);
+    fill("mistakes", parts.mistakes);
+    fill("summary", parts.summary);
+    /* صورة المادة الأولى موجودة أصلًا داخل المشهد الرئيسي أحيانًا: لا نكررها */
+    if (parts.heroHasFigure) {
+      var dup = body.querySelector('[data-lesson-figure="0"]');
+      if (dup) dup.hidden = true;
+    }
+    body.dataset.rendered = "1";
   }
   function render(lessons) {
     if (!lessons.length) {
@@ -216,8 +224,25 @@
     }
     var done = doneIds();
     lessonsEl.innerHTML = lessons.map(function (lesson) {
-      var sections = lesson.sections.map(function (s) {
-        return "<h4>" + S.escapeHtml(s[0]) + "</h4><p>" + S.escapeHtml(s[1]) + "</p>";
+      function figure(im, i) {
+        return '<figure class="lesson-figure" data-lesson-figure="' + i + '"><img src="' +
+          S.escapeHtml(im.src) + '" alt="' + S.escapeHtml(im.alt || im.caption || "") +
+          '" loading="lazy" decoding="async"' + (im.width ? ' width="' + im.width + '"' : "") +
+          (im.height ? ' height="' + im.height + '"' : "") + '><figcaption>' +
+          S.escapeHtml(im.caption || "") + "</figcaption></figure>";
+      }
+      function slot(name) {
+        return '<div class="visual-slot" data-visual-slot="' + name + '" hidden></div>';
+      }
+      /* كل قسم: عنوانه ثم مشهده المرئي ثم شرحه المكتوب ثم صورة مادته */
+      var sections = lesson.sections.map(function (sec, i) {
+        var im = (lesson.images || [])[i];
+        return '<section class="integrated-section"><h4>' + S.escapeHtml(sec[0]) + "</h4>" +
+          slot("section-" + i) + "<p>" + S.escapeHtml(sec[1]) + "</p>" +
+          (im ? figure(im, i) : "") + "</section>";
+      }).join("");
+      var extraFigures = (lesson.images || []).slice(lesson.sections.length).map(function (im, i) {
+        return figure(im, lesson.sections.length + i);
       }).join("");
       var table = "";
       if (lesson.table) {
@@ -233,37 +258,33 @@
         '<span class="tag">' + S.escapeHtml(lesson.chapter) + "</span>" +
         (S.favorites ? S.favorites.starHtml("lesson", slug, lesson.id, lesson.title,
           "course.html?slug=" + slug + "#lesson-" + lesson.id) : "") + "</div>" +
-        '<div class="view-toggle" role="tablist" aria-label="' +
-        S.t("طريقة عرض الدرس", "Lesson view") + '">' +
-        '<button type="button" role="tab" data-view-btn="visual" aria-selected="' +
-        (lessonView() === "visual") + '">' + S.t("👁 مرئي", "👁 Visual") + "</button>" +
-        '<button type="button" role="tab" data-view-btn="written" aria-selected="' +
-        (lessonView() === "written") + '">' + S.t("✎ مكتوب", "✎ Written") + "</button></div>" +
-        '<div class="lesson-pane" data-pane="visual" data-visual-lesson="' + S.escapeHtml(lesson.id) + '"' +
-        (lessonView() === "visual" ? "" : " hidden") +
-        '><div class="vd-loading">' + S.t("بنجهز مشاهد المحاضرة…", "Preparing the lecture scenes…") + "</div></div>" +
-        '<div class="lesson-pane" data-pane="written"' +
-        (lessonView() === "written" ? "" : " hidden") + ">" +
-        '<div class="lesson-body"><p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
+        '<div class="lesson-body integrated-lesson" data-integrated-lesson="' +
+        S.escapeHtml(lesson.id) + '">' +
+        '<p class="vs-eyebrow">' +
+        S.t("المحاضرة مرئي ومكتوب معًا: شوف المشهد واقرأ شرحه في نفس القسم",
+            "Visual and written together: see the scene and read its explanation in the same section") + "</p>" +
+        '<p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
         S.escapeHtml(lesson.objective) + "</p>" +
-        sections + (lesson.images && lesson.images.length ? '<div class="lesson-figures">' + lesson.images.map(function (im) {
-          return '<figure class="lesson-figure"><img src="' + S.escapeHtml(im.src) + '" alt="' + S.escapeHtml(im.alt || im.caption || "") + '" loading="lazy" decoding="async"' + (im.width ? ' width="' + im.width + '"' : "") + (im.height ? ' height="' + im.height + '"' : "") + '><figcaption>' + S.escapeHtml(im.caption || "") + "</figcaption></figure>";
-        }).join("") + "</div>" : "") + table +
-        "<h4>" + S.t("نقاط مفتاحية", "Key points") + "</h4><ul>" +
-        lesson.key.map(function (k) { return "<li>" + S.escapeHtml(k) + "</li>"; }).join("") + "</ul>" +
-        "<h4>" + S.t("مصطلحات", "Terms") + '</h4><div class="term-grid">' + lesson.terms.map(function (t) {
+        slot("hero") + slot("roadmap") +
+        sections + extraFigures +
+        (table ? '<section class="integrated-section">' + slot("table") + table + "</section>" : "") +
+        '<section class="integrated-section">' + slot("terms") +
+        '<div class="term-grid">' + lesson.terms.map(function (t) {
           return "<div><strong>" + S.escapeHtml(t[0]) + "</strong><br>" + S.escapeHtml(t[1]) + "</div>";
-        }).join("") + "</div>" +
-        "<h4>" + S.t("أخطاء شائعة", "Common mistakes") + "</h4><ul>" +
-        lesson.mistakes.map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul>" +
-        "<h4>" + S.t("الخلاصة", "Summary") + "</h4><p>" + S.escapeHtml(lesson.summary) + "</p>" +
+        }).join("") + "</div></section>" +
+        '<section class="integrated-section">' + slot("key") + "<ul>" +
+        lesson.key.map(function (k) { return "<li>" + S.escapeHtml(k) + "</li>"; }).join("") + "</ul></section>" +
+        '<section class="integrated-section">' + slot("mistakes") + "<ul>" +
+        lesson.mistakes.map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul></section>" +
+        '<section class="integrated-section">' + slot("summary") +
+        "<p>" + S.escapeHtml(lesson.summary) + "</p></section>" +
         "<h4>" + S.t("أسئلة سريعة", "Quick questions") + "</h4>" + lesson.quick.map(function (q) {
           return "<p><strong>" + S.escapeHtml(q[0]) + "</strong><br>" + S.escapeHtml(q[1]) + "</p>";
         }).join("") +
         '<p class="source-note"><strong>' + S.t("مصدر الدرس:", "Lesson source:") + "</strong> " +
         S.escapeHtml(lesson.source) + "<br>" +
         S.t("ملخص أصلي للمراجعة مبني على مادة المقرر.",
-            "An original review summary based on the course material.") + "</p></div></div>" +
+            "An original review summary based on the course material.") + "</p></div>" +
         '<div class="hero-actions">' +
         '<label class="checkline"><input type="checkbox" data-done="' + S.escapeHtml(lesson.id) + '"' +
         (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> " +
@@ -288,22 +309,8 @@
     renderProgress();
   });
   if (searchEl) searchEl.addEventListener("input", applySearch);
-  lessonsEl.addEventListener("click", function (event) {
-    var btn = event.target.closest("[data-view-btn]");
-    if (!btn) return;
-    var view = btn.dataset.viewBtn === "written" ? "written" : "visual";
-    try { localStorage.setItem("sciencawy_lesson_view", view); } catch (e) {}
-    lessonsEl.querySelectorAll("[data-view-btn]").forEach(function (b) {
-      b.setAttribute("aria-selected", String(b.dataset.viewBtn === view));
-    });
-    lessonsEl.querySelectorAll("[data-pane]").forEach(function (pane) {
-      pane.hidden = pane.dataset.pane !== view;
-    });
-    if (view === "visual") ensureVisual(btn.closest("details"));
-  });
-
   lessonsEl.addEventListener("toggle", function (event) {
-    if (event.target.open && lessonView() === "visual") ensureVisual(event.target);
+    if (event.target.open) ensureIntegrated(event.target);
   }, true);
   function load() {
     if (true) {
@@ -323,12 +330,12 @@
         renderProgress();
         openIds.forEach(function (id) {
           var el = document.getElementById(id);
-          if (el) { el.open = true; if (lessonView() === "visual") ensureVisual(el); }
+          if (el) { el.open = true; ensureIntegrated(el); }
         });
         var hash = location.hash.replace("#lesson-", "");
         if (hash && !openIds.length) {
           var target = document.getElementById("lesson-" + hash);
-          if (target) { target.open = true; if (lessonView() === "visual") ensureVisual(target); target.scrollIntoView(); }
+          if (target) { target.open = true; ensureIntegrated(target); target.scrollIntoView(); }
         }
       }).catch(function () {
         emptyEl.hidden = false;

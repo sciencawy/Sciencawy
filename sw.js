@@ -1,15 +1,15 @@
 // ساينساوي — Service Worker أساسي لتثبيت التطبيق وتسريع التحميل.
 // بيخزّن هيكل الموقع والملفات الثابتة، والبيانات بتتحدث من الشبكة أولًا.
-var CACHE = "sciencawy-v4-20261221c";
+var CACHE = "sciencawy-v4-20261221d";
 var SHELL = [
   "./", "index.html", "courses.html", "course.html", "assistant.html",
   "questions.html", "flashcards.html", "exam.html", "plan.html",
   "progress.html", "status.html", "about.html", "login.html",
   "privacy.html", "terms.html", "404.html",
-  "assets/css/style.css?v=20261221c", "assets/favicon.svg",
+  "assets/css/style.css?v=20261221d", "assets/favicon.svg",
   "assets/icon.svg", "assets/icon.svg",
-  "assets/js/config.js?v=20261221c", "assets/js/i18n.js?v=20261221c", "assets/js/app.js?v=20261221c",
-  "assets/js/features.js?v=20261221c", "manifest.webmanifest"
+  "assets/js/config.js?v=20261221d", "assets/js/i18n.js?v=20261221d", "assets/js/app.js?v=20261221d",
+  "assets/js/features.js?v=20261221d", "manifest.webmanifest"
 ];
 self.addEventListener("install", function (event) {
   self.skipWaiting();

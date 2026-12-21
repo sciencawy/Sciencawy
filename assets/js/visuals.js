@@ -444,7 +444,7 @@
       t("الهدف ثم محطات النظري بالترتيب", "The objective, then the theory stops in order"),
       sceneFlow(items, course, lesson.title), "roadmap");
   }
-  function sectionBlock(section, index, lesson, course, no) {
+  function sectionScene(section, index, lesson, course) {
     var items = itemsFrom(clauses(section[1]), course);
     var form = chooseForm(section, index, lesson);
     var scene = form === "flow" ? sceneFlow(items, course, section[0]) :
@@ -454,7 +454,11 @@
       form === "timeline" ? sceneTimeline(items, course, section[0]) :
       form === "anatomy" ? sceneAnatomy(items, course, section[0]) :
       sceneGrid(items, course, section[0], form);
-    return block(no, section[0], formGuide(form), scene, form);
+    return { form: form, guide: formGuide(form), scene: scene };
+  }
+  function sectionBlock(section, index, lesson, course, no) {
+    var part = sectionScene(section, index, lesson, course);
+    return block(no, section[0], part.guide, part.scene, part.form);
   }
   function tableBlock(lesson, course, no) {
     if (!lesson.table || !lesson.table.rows.length) return "";
@@ -567,6 +571,32 @@
      summaryBlock(lesson, course, next())].forEach(function (b) { if (b) blocks.push(b); });
     return '<div class="vd-walkthrough" data-visual-blocks="' + blocks.length + '">' + blocks.join("") + "</div>";
   }
+  /* أجزاء مرئية منفصلة للدمج مع النص قسمًا قسمًا في صفحة واحدة */
+  function renderParts(course, lesson) {
+    var fn = (registry[course] || {})[lesson.id];
+    var hero = null;
+    if (fn) { try { hero = fn(H, lesson); } catch (e) { hero = null; } }
+    var no = 1;
+    function next() { return String(no++).padStart(2, "0"); }
+    var parts = {
+      hero: hero ? block(next(), t("الصورة الكاملة", "The big picture"),
+        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero") : "",
+      heroHasFigure: !!(hero && hero.indexOf("vd-fig") !== -1),
+      roadmap: roadmapBlock(lesson, course, next()),
+      sections: lesson.sections.map(function (section, i) {
+        return sectionScene(section, i, lesson, course);
+      }),
+      table: "", terms: "", key: "", mistakes: "", summary: ""
+    };
+    /* أرقام الكتل الإضافية تكمل بعد أقسام المحاضرة */
+    no += lesson.sections.length;
+    parts.table = tableBlock(lesson, course, next());
+    parts.terms = termsBlock(lesson, course, next());
+    parts.key = keyBlock(lesson, course, next());
+    parts.mistakes = mistakesBlock(lesson, course, next());
+    parts.summary = summaryBlock(lesson, course, next());
+    return parts;
+  }
   window.SciencawyVisuals = {
     H: H,
     register: function (course, map) { registry[course] = map; },
@@ -575,6 +605,9 @@
       var hero = null;
       if (fn) { try { hero = fn(H, lesson); } catch (e) { hero = null; } }
       try { return walkthrough(course, lesson, hero); } catch (e) { return hero; }
+    },
+    renderParts: function (course, lesson) {
+      try { return renderParts(course, lesson); } catch (e) { return null; }
     }
   };
 })();
