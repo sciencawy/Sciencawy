@@ -340,24 +340,97 @@
     resizeTimer = setTimeout(translateStatic, 150);
   });
 
-  // نموذج رأي/اهتمام الطلاب: محلي بالكامل، بينسخ ملخص بس
+  // نموذج رأي/اهتمام الطلاب: إرسال حقيقي للإدارة.
+  // الطريق الأساسي: خدمة الـWorker (POST /feedback) بتحقق وحد معدل.
+  // لو الخدمة مش منشورة بالتحديث ده لسه أو وقعت، البديل إدخال مباشر
+  // في جدول feedback بمفتاح النشر العام (إدخال بس، القراءة للإدارة
+  // بس عبر الـWorker) بنفس صيغة JSON علشان الرأي ما يضيعش.
   var form = document.querySelector("#interest-form");
   if (form) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();
+      var status = document.querySelector("#form-status");
+      var button = form.querySelector("button[type=submit]");
       var data = new FormData(form);
-      var missing = t("مش محدد", "Not specified");
-      var lines = [
-        t("رأيي في موقع ساينساوي", "My feedback on Sciencawy"),
-        t("المقرر اللي محتاجه: ", "Course I need: ") + (String(data.get("course") || "").trim() || missing),
-        t("الفرقة / القسم: ", "Year / Department: ") + (String(data.get("cohort") || "").trim() || missing),
-        t("الاستعداد للدفع لمقررات بعد تجربة المحتوى: ", "Willing to pay for courses after trying the content: ") +
-          (String(data.get("payment") || "").trim() || missing),
-        t("أهم ميزة محتاجها: ", "Feature I need most: ") + (String(data.get("feature") || "").trim() || missing)
-      ];
-      var notes = String(data.get("notes") || "").trim();
-      if (notes) lines.push(t("ملاحظات: ", "Notes: ") + notes);
-      copyText(lines.join("\n"), document.querySelector("#form-status"));
+      if (String(data.get("website") || "").trim()) return; // مصيدة سبام
+      var payload = {
+        course: String(data.get("course") || "").trim().slice(0, 120),
+        cohort: String(data.get("cohort") || "").trim().slice(0, 120),
+        payment: String(data.get("payment") || "").trim().slice(0, 80),
+        feature: String(data.get("feature") || "").trim().slice(0, 80),
+        notes: String(data.get("notes") || "").trim().slice(0, 1000),
+        website: "",
+        lang: currentLang()
+      };
+      if (!payload.course && !payload.notes) {
+        if (status) status.textContent = t(
+          "اكتب اسم المقرر اللي محتاجه الأول.",
+          "Type the course you need first.");
+        return;
+      }
+      try {
+        var last = Number(localStorage.getItem("sciencawy_feedback_last") || 0);
+        if (Date.now() - last < 60000) {
+          if (status) status.textContent = t(
+            "رأيك اتبعت من شوية. استنى دقيقة لو عايز تبعت رأي تاني.",
+            "Your feedback was just sent. Wait a minute to send another.");
+          return;
+        }
+      } catch (e) {}
+      if (button) button.disabled = true;
+      if (status) status.textContent = t("بنبعت رأيك…", "Sending your feedback…");
+
+      function sent() {
+        try { localStorage.setItem("sciencawy_feedback_last", String(Date.now())); } catch (e) {}
+        form.reset();
+        if (status) status.textContent = t(
+          "وصلنا رأيك، شكرًا ليك. هنرتّب المقررات الجاية حسب طلب الطلاب.",
+          "We received your feedback, thank you. Upcoming courses will be prioritized by student demand.");
+        if (button) button.disabled = false;
+      }
+      function failed(message) {
+        if (status) status.textContent = message || t(
+          "مش قادرين نبعت رأيك دلوقتي. حاول تاني بعد شوية.",
+          "We could not send your feedback right now. Try again in a bit.");
+        if (button) button.disabled = false;
+      }
+      function directInsert() {
+        if (!cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) { failed(); return; }
+        fetch(cfg.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/feedback", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            apikey: cfg.SUPABASE_ANON_KEY,
+            Prefer: "return=minimal"
+          },
+          body: JSON.stringify({
+            user_id: null,
+            message: JSON.stringify({
+              v: 1, type: "opinion",
+              course: payload.course, cohort: payload.cohort,
+              payment: payload.payment, feature: payload.feature,
+              notes: payload.notes, lang: payload.lang,
+              ip: null, read: false, via: "direct"
+            })
+          })
+        }).then(function (r) { if (r.ok) sent(); else failed(); })
+          .catch(function () { failed(); });
+      }
+      if (cfg.API_BASE_URL) {
+        fetch(cfg.API_BASE_URL.replace(/\/$/, "") + "/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (r) {
+          if (r.ok) { sent(); return; }
+          if (r.status === 404 || r.status >= 500) { directInsert(); return; }
+          r.json().catch(function () { return {}; }).then(function (d) {
+            failed(d.detail || null);
+          });
+        }).catch(directInsert);
+      } else {
+        directInsert();
+      }
     });
   }
 

@@ -336,7 +336,7 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261221i", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261221j", { updateViaCache: "none" }).catch(function () {});
     });
   }
 

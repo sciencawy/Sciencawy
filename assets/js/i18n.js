@@ -97,8 +97,8 @@ window.SCIENCAWY_I18N = {
   "بطاقات سريعة وتقدم محفوظ يساعدوك تركز على اللي لسه ناقصك.":
     "Quick flashcards and saved progress help you focus on what you still miss.",
   "رأيك هيحدد المقرر الجاي": "Your feedback decides the next course",
-  "قولنا أنهي مقرر محتاجه، وإنت في فرقة وقسم إيه، وهل مستعد تدفع مقابل مقررات بعد تجربة المحتوى. النموذج ده محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك. مفيش حاجة بتتبعت لخادم من الصفحة دي.":
-    "Tell us which course you need, your year and department, and whether you would pay for courses after trying the content. This form is local: it prepares a summary of your feedback and copies it, and you send it yourself. Nothing is sent to a server from this page.",
+  "قولنا أنهي مقرر محتاجه وفرقتك وقسمك، ودوس إرسال ورأيك هيوصل للإدارة مباشرة.":
+    "Tell us which course you need, your year and department, press send and your feedback will reach the team directly.",
   "المقرر اللي محتاجه": "The course you need",
   "اكتب اسم المقرر": "Type the course name",
   "الفرقة / القسم": "Year / Department",
@@ -115,9 +115,10 @@ window.SCIENCAWY_I18N = {
   "شرح مبسط": "Simple explanations",
   "ملاحظات تانية": "Other notes",
   "اكتب أي حاجة تحب توصلنا": "Write anything you would like us to know",
-  "انسخ ملخص رأيي": "Copy my feedback summary",
-  "بعد النسخ، الصق الملخص في رسالتك لنا. النموذج لا يرسل بياناتك تلقائيًا.":
-    "After copying, paste the summary into your message to us. The form does not send your data automatically.",
+  "إرسال رأيي": "Send my feedback",
+  "سيب الحقل ده فاضي": "Leave this field empty",
+  "رأيك بيتبعت للإدارة وبيتحفظ عندنا، ومش بيظهر لأي طالب تاني.":
+    "Your feedback is sent to the team and stored with us; it is never shown to other students.",
 
   // الرئيسية — التصميم المحدث
   "شرح مبسط وأسئلة وبطاقات ومساعد يجاوب من مقررك نفسه بالمصدر — كل ده في مكان واحد، من غير ما تتوه بين ملفات متناثرة.":
@@ -172,8 +173,7 @@ window.SCIENCAWY_I18N = {
   "فيه وعود بدرجات أو أسئلة امتحان؟": "Any promises of grades or exam questions?",
   "لأ. بنوعد بمحتوى منظم وواضح بس؛ نتيجتك بتعتمد على مذاكرتك، ومش بنساعد في الغش.":
     "No. We promise only organized, clear content; your result depends on your studying, and we do not help with cheating.",
-  "قولنا أنهي مقرر محتاجه وفرقتك وقسمك. النموذج محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك — مفيش حاجة بتتبعت لخادم.":
-    "Tell us which course you need, your year and department. The form is local: it prepares a summary of your feedback and copies it, and you send it yourself — nothing is sent to a server.",
+
 
   // المقررات
   "المقررات | ساينساوي": "Courses | Sciencawy",
@@ -318,8 +318,8 @@ window.SCIENCAWY_I18N = {
   "تواصل": "Contact",
   "قنوات التواصل الرسمية هتتعلن هنا أول ما تتجهز. لحد وقتها، تقدر توصلنا رأيك والمقرر اللي محتاجه من نموذج الرأي في":
     "Official contact channels will be announced here as soon as they are ready. Until then, you can send us your feedback and the course you need through the feedback form on the",
-  "وتبعته بالطريقة اللي وصلتك بيها دعوة التجربة.":
-    "and send it the same way the trial invitation reached you.",
+  "ودوس إرسال وهيوصلنا مباشرة.":
+    "press send and it will reach us directly.",
 
   // الخصوصية
   "الخصوصية | ساينساوي": "Privacy | Sciencawy",
@@ -328,8 +328,8 @@ window.SCIENCAWY_I18N = {
   "الصفحة دي بتشرح البيانات اللي الموقع ممكن يجمعها لما الخدمات تتفعّل، وإزاي بتتستخدم.":
     "This page explains the data the site may collect once the services are enabled, and how it is used.",
   "نموذج الرأي في الصفحة الرئيسية": "The feedback form on the home page",
-  "النموذج محلي بالكامل: بيجهز ملخص رأيك وينسخه في جهازك، ومش بيبعت أي بيانات لخادم. إنت اللي بتقرر تبعته لمين وإزاي.":
-    "The form is entirely local: it prepares a summary of your feedback and copies it on your device, and sends no data to a server. You decide who to send it to and how.",
+  "لما تدوس إرسال، رأيك بيتبعت للإدارة وبيتحفظ في قاعدة بياناتنا علشان نرتب المقررات الجاية حسب طلب الطلاب. الآراء مش بتظهر لأي طالب تاني، والإدارة بس هي اللي تقدر تقراها.":
+    "When you press send, your feedback goes to the team and is stored in our database so we can prioritize upcoming courses by student demand. Feedback is never shown to other students; only the team can read it.",
   "لما تسجيل الدخول يتفعّل، هنحفظ بيانات الحساب الأساسية وتقدمك والمقررات المشترك فيها وسجل استخدام مساعد المذاكرة بالقدر اللازم لتشغيل الخدمة وحساب الحد اليومي. مش هنبيع بياناتك.":
     "When login is enabled, we will store your basic account data, your progress, your enrolled courses and your study-assistant usage log, only as needed to run the service and count the daily limit. We will not sell your data.",
   "أسئلة المساعد": "Assistant questions",

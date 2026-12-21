@@ -614,6 +614,150 @@ async function handleSetupSeed(request, env) {
   }
 }
 
+// ---------- آراء الطلاب (استمارة «اطلب مقررك») ----------
+// التخزين في جدول feedback الحالي من غير أي تغيير مخطط: الحقول منظمة
+// JSON جوه message. القراءة والإدارة بمفتاح الإدارة بس عبر الخادم
+// (service role)؛ الواجهة العامة ما عندهاش أي صلاحية قراءة (RLS).
+const FEEDBACK_LIMITS = { course: 120, cohort: 120, payment: 80, feature: 80, notes: 1000 };
+
+function cleanField(value, max) {
+  return String(value || "").replace(/\s+/g, " ").trim().slice(0, max);
+}
+async function ipHash(request, env) {
+  const ip = request.headers.get("CF-Connecting-IP") || "";
+  if (!ip) return null;
+  const data = new TextEncoder().encode(`sciencawy-feedback:${env.ADMIN_API_KEY || ""}:${ip}`);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+function parseFeedbackRow(row) {
+  let parsed = null;
+  try { parsed = JSON.parse(row.message || ""); } catch { parsed = null; }
+  if (parsed && parsed.v === 1 && parsed.type === "opinion") {
+    return {
+      id: row.id, created_at: row.created_at,
+      course: parsed.course || "", cohort: parsed.cohort || "",
+      payment: parsed.payment || "", feature: parsed.feature || "",
+      notes: parsed.notes || "", lang: parsed.lang || "ar",
+      read: Boolean(parsed.read),
+    };
+  }
+  // رسائل قديمة/حرة: تتعرض كنص في الملاحظات من غير ما تضيع.
+  return {
+    id: row.id, created_at: row.created_at, course: "", cohort: "",
+    payment: "", feature: "", notes: String(row.message || ""),
+    lang: "ar", read: false,
+  };
+}
+
+async function handleFeedbackSubmit(request, env) {
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
+    return fail(request, env, 503, "خدمة الآراء لسه مش مفعّلة.");
+  }
+  const body = await request.json().catch(() => ({}));
+  // مصيدة سبام: حقل مخفي البشر ما بيملوهوش.
+  if (String(body.website || "").trim()) {
+    return json(request, env, 200, { ok: true });
+  }
+  const fields = {
+    course: cleanField(body.course, FEEDBACK_LIMITS.course),
+    cohort: cleanField(body.cohort, FEEDBACK_LIMITS.cohort),
+    payment: cleanField(body.payment, FEEDBACK_LIMITS.payment),
+    feature: cleanField(body.feature, FEEDBACK_LIMITS.feature),
+    notes: String(body.notes || "").trim().slice(0, FEEDBACK_LIMITS.notes),
+  };
+  if (!fields.course && !fields.notes) {
+    return fail(request, env, 400, "اكتب اسم المقرر اللي محتاجه أو ملاحظاتك الأول.");
+  }
+  const hash = await ipHash(request, env);
+  try {
+    // حد معدل: 5 إرسالات من نفس العنوان في 10 دقائق، و200 في الساعة إجمالًا.
+    const since10 = new Date(Date.now() - 10 * 60 * 1000).toISOString();
+    if (hash) {
+      const mine = await rest(env,
+        `feedback?select=id&created_at=gte.${encodeURIComponent(since10)}` +
+        `&message=ilike.${encodeURIComponent(`%"ip":"${hash}"%`)}&limit=6`);
+      if (Array.isArray(mine) && mine.length >= 5) {
+        return fail(request, env, 429, "بعت آراء كتير في وقت قصير. استنى شوية وحاول تاني.");
+      }
+    }
+    const sinceHour = new Date(Date.now() - 60 * 60 * 1000).toISOString();
+    const recent = await rest(env,
+      `feedback?select=id&created_at=gte.${encodeURIComponent(sinceHour)}&limit=201`);
+    if (Array.isArray(recent) && recent.length >= 200) {
+      return fail(request, env, 429, "الخدمة مشغولة دلوقتي. حاول بعد شوية.");
+    }
+    const user = await getUser(request, env).catch(() => null);
+    await rest(env, "feedback", {
+      method: "POST",
+      headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({
+        user_id: user ? user.id : null,
+        message: JSON.stringify({
+          v: 1, type: "opinion", ...fields,
+          lang: body.lang === "en" ? "en" : "ar",
+          ip: hash, read: false, via: "worker",
+        }),
+      }),
+    });
+  } catch {
+    return fail(request, env, 502, "مش قادرين نحفظ رأيك دلوقتي. حاول تاني بعد شوية.");
+  }
+  return json(request, env, 200, { ok: true });
+}
+
+async function handleAdminFeedbackList(request, env) {
+  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
+    return fail(request, env, 503, "خدمة الآراء لسه مش مفعّلة.");
+  }
+  const rows = await rest(env,
+    "feedback?select=id,message,created_at&order=created_at.desc&limit=200")
+    .catch(() => null);
+  if (!Array.isArray(rows)) return fail(request, env, 502, "تعذّرت قراءة الآراء دلوقتي.");
+  const items = rows.map(parseFeedbackRow);
+  return json(request, env, 200, {
+    ok: true,
+    count: items.length,
+    unread: items.filter((i) => !i.read).length,
+    items,
+  });
+}
+
+async function handleAdminFeedbackUpdate(request, env) {
+  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
+    return fail(request, env, 503, "خدمة الآراء لسه مش مفعّلة.");
+  }
+  const body = await request.json().catch(() => ({}));
+  const id = String(body.id || "");
+  const action = String(body.action || "");
+  if (!/^[0-9a-f-]{36}$/i.test(id) || !["read", "unread", "delete"].includes(action)) {
+    return fail(request, env, 400, "طلب غير مفهوم.");
+  }
+  try {
+    if (action === "delete") {
+      await rest(env, `feedback?id=eq.${id}`, { method: "DELETE", headers: { Prefer: "return=minimal" } });
+      return json(request, env, 200, { ok: true, deleted: id });
+    }
+    const rows = await rest(env, `feedback?select=id,message&id=eq.${id}&limit=1`);
+    if (!Array.isArray(rows) || !rows.length) return fail(request, env, 404, "الرأي ده مش موجود.");
+    let parsed = null;
+    try { parsed = JSON.parse(rows[0].message || ""); } catch { parsed = null; }
+    const next = parsed && parsed.v === 1 && parsed.type === "opinion"
+      ? { ...parsed, read: action === "read" }
+      : { v: 1, type: "opinion", course: "", cohort: "", payment: "", feature: "",
+          notes: String(rows[0].message || ""), lang: "ar", ip: null, read: action === "read" };
+    await rest(env, `feedback?id=eq.${id}`, {
+      method: "PATCH", headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({ message: JSON.stringify(next) }),
+    });
+    return json(request, env, 200, { ok: true, id, read: next.read });
+  } catch {
+    return fail(request, env, 502, "تعذّر تحديث الرأي دلوقتي.");
+  }
+}
+
 async function handleErrorReports(request, env) {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "خدمة البلاغات لسه مش مفعّلة.");
@@ -662,6 +806,7 @@ export default {
           daily_limits: {
             ask: intCfg(env, "DAILY_ASK_LIMIT"),
           },
+          feedback: true,
         });
       }
       if (path === "/ask" && request.method === "POST") return await handleAsk(request, env);
@@ -669,6 +814,9 @@ export default {
       if (path === "/ingest/embeddings" && request.method === "POST") return await handleEmbedMissing(request, env);
       if (path === "/setup-seed" && request.method === "POST") return await handleSetupSeed(request, env);
       if (path === "/error-reports" && request.method === "POST") return await handleErrorReports(request, env);
+      if (path === "/feedback" && request.method === "POST") return await handleFeedbackSubmit(request, env);
+      if (path === "/admin/feedback" && request.method === "GET") return await handleAdminFeedbackList(request, env);
+      if (path === "/admin/feedback/update" && request.method === "POST") return await handleAdminFeedbackUpdate(request, env);
       return fail(request, env, 404, "المسار ده مش موجود.");
     } catch (err) {
       return fail(request, env, 500, "حصلت مشكلة غير متوقعة في الخدمة. حاول بعد شوية.");

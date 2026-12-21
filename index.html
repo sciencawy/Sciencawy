@@ -6,7 +6,7 @@
 <title>الرئيسية | ساينساوي</title>
 <meta name="description" content="ساينساوي: مقررك منظم… ذاكره ببساطة. شرح مبسط وأسئلة وبطاقات مراجعة ومساعد مذاكرة لطلاب كلية العلوم.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=20261221i">
+<link rel="stylesheet" href="assets/css/style.css?v=20261221j">
 <link rel="canonical" href="https://sciencawy.github.io/Sciencawy/">
 <meta name="theme-color" content="#17604a">
 <meta name="mobile-web-app-capable" content="yes">
@@ -118,11 +118,13 @@
 <div class="feedback-copy">
 <p class="section-no">05 — اطلب مقررك</p>
 <h2>رأيك هيحدد المقرر الجاي</h2>
-<p>قولنا أنهي مقرر محتاجه وفرقتك وقسمك. النموذج محلي: بيجهز ملخص رأيك وينسخه، وإنت تبعته بنفسك — مفيش حاجة بتتبعت لخادم.</p>
+<p>قولنا أنهي مقرر محتاجه وفرقتك وقسمك، ودوس إرسال ورأيك هيوصل للإدارة مباشرة.</p>
 </div>
 <form class="feedback-form" id="interest-form">
 <div class="field"><label for="course">المقرر اللي محتاجه</label>
-<input id="course" name="course" type="text" placeholder="اكتب اسم المقرر" autocomplete="off"></div>
+<input id="course" name="course" type="text" placeholder="اكتب اسم المقرر" autocomplete="off" required maxlength="120"></div>
+<div class="field" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label for="website">سيب الحقل ده فاضي</label>
+<input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
 <div class="field"><label for="cohort">الفرقة / القسم</label>
 <input id="cohort" name="cohort" type="text" placeholder="مثال: الفرقة التالتة - حيوان وكيمياء" autocomplete="off"></div>
 <div class="field"><label for="payment">لو المحتوى عجبك، تدفع مقابل مقررات تانية؟</label>
@@ -137,9 +139,9 @@
 </select></div>
 <div class="field"><label for="notes">ملاحظات تانية</label>
 <textarea id="notes" name="notes" placeholder="اكتب أي حاجة تحب توصلنا"></textarea></div>
-<button class="btn btn-primary" type="submit">انسخ ملخص رأيي</button>
+<button class="btn btn-primary" type="submit">إرسال رأيي</button>
 <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-<p class="form-note">بعد النسخ، الصق الملخص في رسالتك لنا. النموذج لا يرسل بياناتك تلقائيًا.</p>
+<p class="form-note">رأيك بيتبعت للإدارة وبيتحفظ عندنا، ومش بيظهر لأي طالب تاني.</p>
 </form>
 </div></section>
 </main>
@@ -149,9 +151,9 @@
 <nav class="footer-links-inline" aria-label="روابط التذييل"><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="status.html">حالة الخدمة</a></nav>
 <span class="footer-copy">© <span data-year></span> ساينساوي</span>
 </div></footer>
-<script defer src="assets/js/config.js?v=20261221i"></script>
-<script defer src="assets/js/i18n.js?v=20261221i"></script>
-<script defer src="assets/js/app.js?v=20261221i"></script>
-<script defer src="assets/js/features.js?v=20261221i"></script>
+<script defer src="assets/js/config.js?v=20261221j"></script>
+<script defer src="assets/js/i18n.js?v=20261221j"></script>
+<script defer src="assets/js/app.js?v=20261221j"></script>
+<script defer src="assets/js/features.js?v=20261221j"></script>
 
 </body></html>

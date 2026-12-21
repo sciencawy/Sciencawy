@@ -16,7 +16,7 @@
   // بصراحة من غير أي أرقام مخترعة. مفتاح الإدارة مش بيتحفظ في أي تخزين؛
   // بيتبعت مرة واحدة للتحقق ويفضل في حقل كلمة المرور طول ما الصفحة مفتوحة بس.
   var dash = document.querySelector("[data-admin-dash]");
-  var dashState = { busy: false, status: null, data: null, loadedAt: null };
+  var dashState = { busy: false, status: null, data: null, loadedAt: null, feedback: null };
 
   function esc(value) { return S.escapeHtml(value); }
   function num(n) {
@@ -146,25 +146,6 @@
       }).join("") + "</ul>";
     }
 
-    // الآراء: القراءة للمسجّلين وعلى صفوفهم بس حسب المخطط.
-    html += "<h3>" + esc(S.t("آخر الآراء", "Latest feedback")) + "</h3>";
-    if (!data.feedback.ok) {
-      html += readFailureHtml("الآراء", "Feedback", data.feedback.error);
-    } else if (!data.feedback.rows.length) {
-      html += '<p class="form-note">' + esc(S.t(
-        "القراءة نجحت ومفيش آراء راجعة بصلاحيات الواجهة الحالية (الآراء بتتقرأ لصاحبها بس). كل الآراء تتشاف من لوحة Supabase.",
-        "The read succeeded and no feedback came back under current front-end permissions (feedback is readable by its owner only). All feedback is visible from the Supabase dashboard.")) + "</p>";
-    } else {
-      html += '<p class="form-note">' + esc(S.t(
-        "اللي تحت ده اللي رجع بصلاحيات جلستك بس، مش كل آراء الطلاب.",
-        "What follows is only what your session's permissions returned, not all students' feedback.")) + "</p><ul>" +
-        data.feedback.rows.map(function (r) {
-          return "<li>" + esc(fmtDate(r.created_at)) +
-            (r.rating ? " — " + esc(num(r.rating)) + "/5" : "") + "<br>" +
-            esc(String(r.message || "").slice(0, 500)) + "</li>";
-        }).join("") + "</ul>";
-    }
-
     // عدد الطلاب: البروفايلات بتتقرأ لصاحبها بس، فالعدد الكلي مش متاح من الواجهة.
     html += "<h3>" + esc(S.t("عدد الطلاب", "Number of students")) + "</h3>";
     if (!data.profiles.ok) {
@@ -177,6 +158,74 @@
           num(data.profiles.rows.length) + " row(s) returned now), so that is not the student count. The real count is in the Supabase dashboard (Authentication / profiles).");
     }
     return html;
+  }
+
+  function inboxHtml() {
+    var fb = dashState.feedback;
+    var html = "<h3>" + esc(S.t("آراء الطلاب", "Student feedback")) + "</h3>";
+    if (!fb) {
+      return html + '<p class="form-note">' + esc(S.t(
+        "اكتب مفتاح الإدارة ودوس «اعرض اللوحة» علشان تشوف آراء الطلاب اللي بعتوها من استمارة الرئيسية.",
+        "Enter the admin key and press \u201cShow dashboard\u201d to see the feedback students sent from the home page form.")) + "</p>";
+    }
+    if (fb.state === "loading") {
+      return html + '<p class="form-note">' + esc(S.t("بنقرأ الآراء…", "Loading feedback…")) + "</p>";
+    }
+    if (fb.state === "not-deployed") {
+      return html + unreadableHtml(
+        "الآراء بتتحفظ فعلًا في قاعدة البيانات، لكن صندوق العرض هنا لسه محتاج نشر تحديث خدمة الـWorker (نقطة /admin/feedback). لحد ما يتنشر، الآراء تتشاف من لوحة Supabase في جدول feedback.",
+        "Feedback is being stored in the database, but this inbox still needs the Worker update deployed (/admin/feedback endpoint). Until then, feedback is visible in the Supabase dashboard, feedback table.");
+    }
+    if (fb.state === "error") {
+      return html + unreadableHtml(
+        "تعذّرت قراءة الآراء دلوقتي" + (fb.code ? " (" + fb.code + ")" : "") + ". جرّب تاني بعد شوية.",
+        "Feedback could not be read right now" + (fb.code ? " (" + fb.code + ")" : "") + ". Try again in a bit.");
+    }
+    html += '<p class="form-note">' + esc(S.t(
+      "إجمالي الآراء المعروضة: " + num(fb.count) + "، منها غير مقروء: " + num(fb.unread) + ". الأحدث الأول.",
+      "Feedback shown: " + num(fb.count) + ", unread: " + num(fb.unread) + ". Newest first.")) + "</p>";
+    if (!fb.items.length) {
+      return html + '<p class="form-note">' + esc(S.t(
+        "لسه مفيش آراء وصلت.", "No feedback has arrived yet.")) + "</p>";
+    }
+    html += '<p class="hero-actions" style="margin-top:10px">' +
+      '<button class="btn btn-secondary" type="button" data-fb-copy>' +
+      esc(S.t("انسخ كل الآراء", "Copy all feedback")) + "</button></p>";
+    html += "<ul>" + fb.items.map(function (r) {
+      var lines = [];
+      if (r.course) lines.push(S.t("المقرر: ", "Course: ") + r.course);
+      if (r.cohort) lines.push(S.t("الفرقة / القسم: ", "Year / Department: ") + r.cohort);
+      if (r.payment) lines.push(S.t("الاستعداد للدفع: ", "Willing to pay: ") + r.payment);
+      if (r.feature) lines.push(S.t("أهم ميزة: ", "Top feature: ") + r.feature);
+      if (r.notes) lines.push(S.t("ملاحظات: ", "Notes: ") + r.notes);
+      return "<li>" + (r.read ? "" : "<strong>" + esc(S.t("جديد — ", "New — ")) + "</strong>") +
+        esc(fmtDate(r.created_at)) + "<br>" +
+        lines.map(function (l) { return esc(l); }).join("<br>") +
+        '<br><button class="btn btn-secondary" type="button" data-fb-action="' +
+        (r.read ? "unread" : "read") + '" data-fb-id="' + esc(r.id) + '">' +
+        esc(r.read ? S.t("علّم كغير مقروء", "Mark unread") : S.t("علّم كمقروء", "Mark read")) +
+        '</button> <button class="btn btn-secondary" type="button" data-fb-action="delete" data-fb-id="' +
+        esc(r.id) + '">' + esc(S.t("احذف", "Delete")) + "</button></li>";
+    }).join("") + "</ul>";
+    return html;
+  }
+
+  function loadFeedback(adminKey) {
+    if (!S.apiReady) { dashState.feedback = { state: "not-deployed" }; return Promise.resolve(); }
+    dashState.feedback = { state: "loading" };
+    return fetch(S.config.API_BASE_URL.replace(/\/$/, "") + "/admin/feedback", {
+      headers: { "X-Admin-Key": adminKey }
+    }).then(function (r) {
+      if (r.status === 404) { dashState.feedback = { state: "not-deployed" }; return null; }
+      if (!r.ok) { dashState.feedback = { state: "error", code: r.status }; return null; }
+      return r.json();
+    }).then(function (data) {
+      if (data && data.ok) {
+        dashState.feedback = { state: "ok", count: data.count, unread: data.unread, items: data.items || [] };
+      }
+    }).catch(function () {
+      dashState.feedback = { state: "error", code: null };
+    });
   }
 
   function renderDash(preserveKey) {
@@ -201,6 +250,7 @@
       '<p class="form-status" id="dash-status" role="status" aria-live="polite">' +
         (dashState.status ? esc(S.t(dashState.status.ar, dashState.status.en)) : "") + "</p>" +
       (dashState.data ? resultsHtml(dashState.data) : "") +
+      inboxHtml() +
       quickLinksHtml() +
       "</div>";
     if (keyValue) dash.querySelector("#dash-admin-key").value = keyValue;
@@ -247,12 +297,10 @@
       attempt(selectAll("flashcards", "select=id,course_id&status=eq.published")),
       attempt(S.supabaseSelect("error_reports",
         "select=id,course_slug,question,answer,status,created_at&order=created_at.desc&limit=10")),
-      attempt(S.supabaseSelect("feedback",
-        "select=id,rating,message,created_at&order=created_at.desc&limit=5")),
       attempt(S.supabaseSelect("profiles", "select=id,created_at&order=created_at.desc&limit=5"))
     ]).then(function (r) {
       return { courses: r[0], lessons: r[1], questions: r[2], flashcards: r[3],
-               errorReports: r[4], feedback: r[5], profiles: r[6] };
+               errorReports: r[4], profiles: r[5] };
     });
   }
 
@@ -298,7 +346,8 @@
       setDashStatus("المفتاح صح. بنقرأ البيانات من Supabase…",
                     "Key verified. Reading data from Supabase…");
       renderDash(true);
-      return loadDashboardData().then(function (data) {
+      return Promise.all([loadDashboardData(), loadFeedback(adminKey)]).then(function (pair) {
+        var data = pair[0];
         dashState.data = data;
         dashState.loadedAt = new Date().toISOString();
         setDashStatus("اتعرضت اللوحة. اللي صلاحيات الواجهة تمنع قراءته مكتوب تحت بصراحة.",
@@ -319,6 +368,38 @@
   }
 
   renderDash(false);
+
+  dash.addEventListener("click", function (event) {
+    var copyBtn = event.target.closest("[data-fb-copy]");
+    if (copyBtn && dashState.feedback && dashState.feedback.items) {
+      var text = dashState.feedback.items.map(function (r) {
+        return [fmtDate(r.created_at), r.course, r.cohort, r.payment, r.feature, r.notes]
+          .filter(Boolean).join(" | ");
+      }).join("\n");
+      if (S.copyText) S.copyText(text, dash.querySelector("#dash-status"));
+      return;
+    }
+    var btn = event.target.closest("[data-fb-action]");
+    if (!btn) return;
+    var keyInput = dash.querySelector("#dash-admin-key");
+    var adminKey = keyInput ? keyInput.value : "";
+    if (!adminKey || !S.apiReady) return;
+    if (btn.getAttribute("data-fb-action") === "delete" &&
+        !window.confirm(S.t("تحذف الرأي ده نهائيًا؟", "Delete this feedback permanently?"))) return;
+    btn.disabled = true;
+    fetch(S.config.API_BASE_URL.replace(/\/$/, "") + "/admin/feedback/update", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Admin-Key": adminKey },
+      body: JSON.stringify({ id: btn.getAttribute("data-fb-id"), action: btn.getAttribute("data-fb-action") })
+    }).then(function (r) {
+      if (!r.ok) throw new Error("update failed");
+      return loadFeedback(adminKey);
+    }).then(function () { renderDash(true); })
+      .catch(function () {
+        setDashStatus("تعذّر تحديث الرأي دلوقتي.", "Could not update the feedback right now.");
+        renderDash(true);
+      });
+  });
 
   document.addEventListener("sciencawy:langchange", function () {
     renderDash(true);
