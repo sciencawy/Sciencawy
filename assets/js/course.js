@@ -194,9 +194,18 @@
           esc(lesson.images[0].alt || "") + '" loading="lazy"><figcaption>' +
           esc(lesson.images[0].caption || "") + "</figcaption></figure>" : "") + "</div>");
     return '<section class="visual-summary" aria-label="' +
-      S.t("ملخص مرئي للدرس", "Visual lesson summary") + '">' +
-      '<p class="vs-eyebrow">' + S.t("الدرس في صورة", "The lesson in a picture") + "</p>" +
+      S.t("المحاضرة كاملة بالصور", "The whole lecture, visually") + '">' +
+      '<p class="vs-eyebrow">' + S.t("المحاضرة كاملة بالصور: امشِ مع المشاهد قسمًا قسمًا", "The whole lecture in pictures: walk the scenes section by section") + "</p>" +
       body + "</section>";
+  }
+  function ensureVisual(card) {
+    if (!card) return;
+    var pane = card.querySelector('[data-pane="visual"]');
+    if (!pane || pane.dataset.rendered) return;
+    var lesson = allLessons.find(function (item) { return item.id === pane.dataset.visualLesson; });
+    if (!lesson) return;
+    pane.innerHTML = visualSummary(lesson);
+    pane.dataset.rendered = "1";
   }
   function render(lessons) {
     if (!lessons.length) {
@@ -230,8 +239,9 @@
         (lessonView() === "visual") + '">' + S.t("👁 مرئي", "👁 Visual") + "</button>" +
         '<button type="button" role="tab" data-view-btn="written" aria-selected="' +
         (lessonView() === "written") + '">' + S.t("✎ مكتوب", "✎ Written") + "</button></div>" +
-        '<div class="lesson-pane" data-pane="visual"' +
-        (lessonView() === "visual" ? "" : " hidden") + ">" + visualSummary(lesson) + "</div>" +
+        '<div class="lesson-pane" data-pane="visual" data-visual-lesson="' + S.escapeHtml(lesson.id) + '"' +
+        (lessonView() === "visual" ? "" : " hidden") +
+        '><div class="vd-loading">' + S.t("بنجهز مشاهد المحاضرة…", "Preparing the lecture scenes…") + "</div></div>" +
         '<div class="lesson-pane" data-pane="written"' +
         (lessonView() === "written" ? "" : " hidden") + ">" +
         '<div class="lesson-body"><p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
@@ -289,8 +299,12 @@
     lessonsEl.querySelectorAll("[data-pane]").forEach(function (pane) {
       pane.hidden = pane.dataset.pane !== view;
     });
+    if (view === "visual") ensureVisual(btn.closest("details"));
   });
 
+  lessonsEl.addEventListener("toggle", function (event) {
+    if (event.target.open && lessonView() === "visual") ensureVisual(event.target);
+  }, true);
   function load() {
     if (true) {
       var openIds = Array.prototype.map.call(
@@ -309,12 +323,12 @@
         renderProgress();
         openIds.forEach(function (id) {
           var el = document.getElementById(id);
-          if (el) el.open = true;
+          if (el) { el.open = true; if (lessonView() === "visual") ensureVisual(el); }
         });
         var hash = location.hash.replace("#lesson-", "");
         if (hash && !openIds.length) {
           var target = document.getElementById("lesson-" + hash);
-          if (target) { target.open = true; target.scrollIntoView(); }
+          if (target) { target.open = true; if (lessonView() === "visual") ensureVisual(target); target.scrollIntoView(); }
         }
       }).catch(function () {
         emptyEl.hidden = false;

@@ -882,3 +882,44 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 .vd-warn p{margin:0;font-weight:700;line-height:1.7}
 .vd-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:640px){.vd-duo{grid-template-columns:1fr}.visual-summary{padding:14px 10px 12px}}
+
+/* الجولة المرئية الكاملة: المحاضرة كلها مشاهد متتابعة */
+.vd-walkthrough{display:grid;gap:22px}
+.vd-block{display:grid;gap:12px;min-width:0}
+.vd-block-head{display:flex;align-items:center;gap:12px;padding:2px 4px}
+.vd-block-no{flex:0 0 auto;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;
+  background:var(--course);color:#fff;font-family:var(--serif);font-weight:800;font-size:1rem;
+  box-shadow:var(--shadow-sm)}
+.vd-block:nth-child(3n+2) .vd-block-no{background:var(--teal)}
+.vd-block:nth-child(3n) .vd-block-no{background:var(--plum)}
+.vd-block-head h4{margin:0;color:var(--ink);font-size:1.12rem;line-height:1.45}
+.vd-block-head p{margin:2px 0 0;color:var(--muted);font-size:.88rem;font-weight:650;line-height:1.55}
+.vd-block .vd-svg{padding:4px}
+.vd-svg text{unicode-bidi:plaintext}
+.vd-terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.vd-term{background:var(--vd-soft);border:1.8px solid var(--vd-color);border-radius:18px;
+  padding:14px 12px;text-align:center;box-shadow:var(--shadow-sm)}
+.vd-term-icon{display:block;width:52px;height:52px;margin:0 auto 8px}
+.vd-term-icon .vd-svg,.vd-mistake-x .vd-svg,.vd-mistake-check .vd-svg{border:0;box-shadow:none;
+  background:transparent;padding:0;border-radius:0}
+.vd-term strong{display:block;color:var(--ink);line-height:1.55}
+.vd-term p{margin:5px 0 0;color:var(--ink-2);font-size:.9rem;line-height:1.65}
+.vd-mistakes{display:grid;gap:12px}
+.vd-mistake{display:flex;align-items:center;gap:12px;background:var(--rose-soft);
+  border:1.8px solid var(--rose);border-radius:18px;padding:12px 14px;box-shadow:var(--shadow-sm)}
+.vd-mistake-x{flex:0 0 auto;width:46px;height:46px;display:grid;place-items:center;
+  background:var(--surface);border-radius:50%}
+.vd-mistake p{flex:1;margin:0;color:var(--ink);font-weight:650;line-height:1.75}
+.vd-mistake-check{flex:0 0 auto;width:38px;height:38px;opacity:.9}
+.vd-loading{display:grid;place-items:center;min-height:180px;color:var(--muted);font-weight:750;
+  background:var(--surface);border:1px dashed var(--border-dark);border-radius:20px}
+@media(max-width:420px){
+  .vd-walkthrough{gap:18px}
+  .vd-block-head{gap:10px}
+  .vd-block-no{width:38px;height:38px}
+  .vd-block-head h4{font-size:1.04rem}
+  .vd-terms{grid-template-columns:1fr 1fr;gap:10px}
+  .vd-term{padding:12px 8px}
+  .vd-mistake{gap:9px;padding:10px}
+  .vd-mistake-check{display:none}
+}

@@ -107,13 +107,474 @@
       return '<div class="vd-warn"><span aria-hidden="true">⚠</span><p>' + esc(t(ar, en)) + "</p></div>";
     }
   };
+  /* ===== جولة مرئية كاملة: النظري نفسه مرسومًا قسمًا قسمًا ===== */
+  var PALETTE = [C.a, C.b, C.c, C.d, C.e, C.f];
+  var SOFTS = [C.soft, C.softB, C.softC, C.softD, C.softE, C.softF];
+  function isArabicText(x) { return /[\u0600-\u06FF]/.test(String(x || "")); }
+  function cleanText(x) {
+    return String(x || "").replace(/\s+/g, " ").replace(/^[\s•\-–—]+/, "").trim();
+  }
+  function wrapLines(text, maxChars) {
+    var words = cleanText(text).split(" "), lines = [], line = "";
+    words.forEach(function (word) {
+      if (!line) { line = word; return; }
+      if ((line + " " + word).length <= maxChars) line += " " + word;
+      else { lines.push(line); line = word; }
+    });
+    if (line) lines.push(line);
+    return lines.length ? lines : [""];
+  }
+  function textBlock(x, y, text, width, o) {
+    o = o || {};
+    var size = o.size || 12.5;
+    var maxChars = Math.max(12, Math.floor(width / (isArabicText(text) ? size * 0.68 : size * 0.58)));
+    var lines = wrapLines(text, maxChars);
+    var lh = o.lineHeight || size * 1.45;
+    var out = '<text x="' + x + '" y="' + y + '" text-anchor="' + (o.anchor || "middle") +
+      '" font-size="' + size + '" font-weight="' + (o.weight || 650) + '" fill="' +
+      (o.fill || C.ink) + '" font-family="inherit">';
+    lines.forEach(function (line, i) {
+      out += '<tspan x="' + x + '" dy="' + (i ? lh : 0) + '">' + esc(line) + "</tspan>";
+    });
+    return { svg: out + "</text>", lines: lines.length, height: lines.length * lh };
+  }
+  function bubbleHeight(text, width, size) {
+    size = size || 12.5;
+    var maxChars = Math.max(12, Math.floor((width - 46) / (isArabicText(text) ? size * 0.68 : size * 0.58)));
+    return Math.max(62, wrapLines(text, maxChars).length * size * 1.58 + 50);
+  }
+  function icon(kind, x, y, color, s) {
+    s = s || 1; color = color || C.a;
+    var p = {
+      dna: "M-8-13C8-5-8 5 8 13M8-13C-8-5 8 5-8 13M-6-7h12M-6 7h12",
+      flask: "M-4-14h8M-2-14v8L-11 9a4 4 0 0 0 4 6h14a4 4 0 0 0 4-6L2-6v-8M-7 6h14",
+      scissors: "M-8 8L9-12M8 8L-9-12M-10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8",
+      temp: "M0-14v18M-5 10a7 7 0 1 0 10 0M0-8v14",
+      eye: "M-15 0Q0-13 15 0Q0 13-15 0M0-6a6 6 0 1 0 0 12 6 6 0 0 0 0-12",
+      wing: "M-14 12C-4-10 8-14 15-13C13 2 2 12-14 12M-14 12C-4 4 5-3 14-11",
+      leg: "M-8-13l7 10-8 4 10 12M-1-3l12-4M-9 1l-6 8",
+      antenna: "M0 14V-2M0-2C-8-12-14-10-15-14M0-2C8-12 14-10 15-14M-15-14h.1M15-14h.1",
+      shell: "M-13 10a14 14 0 1 1 24-8 10 10 0 1 1-17 6 6 6 0 1 0 8-5",
+      star: "M0-15l4 10 11 1-8 7 3 11L0 8l-10 6 3-11-8-7 11-1z",
+      worm: "M-15 7q6-14 13-5t13-4M-9 3v7M-2-1v8M6-3v8",
+      spider: "M0-8a7 8 0 1 0 0 16 7 8 0 0 0 0-16M-6-3L-15-10M-7 2H-16M-6 7l-9 7M6-3l9-7M7 2h9M6 7l9 7",
+      insect: "M0-12a6 7 0 1 0 0 14 6 7 0 0 0 0-14M0 2v13M-5 4L-15-2M-5 9H-16M-4 13l-9 6M5 4l10-6M5 9h11M4 13l9 6M-3-11l-7-6M3-11l7-6",
+      egg: "M0-15C8-7 11 2 11 7a11 9 0 1 1-22 0c0-5 3-14 11-22z",
+      cycle: "M-11-4a12 12 0 0 1 20-5M11 4a12 12 0 0 1-20 5M10-13v7H3M-10 13v-7h7",
+      chart: "M-14 13h28M-9 13V2M-2 13V-6M5 13V-11M12 13V-2",
+      shield: "M0-15l12 4v8c0 9-5 14-12 18C-7 11-12 6-12-3v-8zM-5 0l4 4 7-8",
+      bolt: "M3-16L-9 3h8l-3 13L9-4H1z",
+      drop: "M0-15C7-6 12 1 12 7a12 10 0 1 1-24 0c0-6 5-13 12-22z",
+      leaf: "M-13 13C-12-5 0-14 14-14c0 15-8 27-27 27M-13 13C-5 4 3-4 13-13",
+      scope: "M-4-14l7 3-8 16-7-3zM-9 8h15M-13 15h25M2-8l9-5",
+      target: "M0-14a14 14 0 1 0 0 28 14 14 0 0 0 0-28M0-8a8 8 0 1 0 0 16 8 8 0 0 0 0-16M0-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4",
+      layers: "M0-14l15 7-15 7-15-7zM-15 1l15 7 15-7M-15 9l15 7 15-7",
+      tree: "M0 15V2M0 2L-11-7M0 2l11-9M0-4V-15M-11-7h.1M11-7h.1M0-15h.1",
+      check: "M-13 1l8 9L14-12",
+      x: "M-10-10L10 10M10-10L-10 10",
+      gear: "M0-6a6 6 0 1 0 0 12 6 6 0 0 0 0-12M0-15v6M0 9v6M-15 0h6M9 0h6M-11-11l4 4M7 7l4 4M11-11l-4 4M-7 7l-4 4",
+      link: "M-4 4a7 7 0 0 1 0-10l4-4a7 7 0 0 1 10 10l-2 2M4-4a7 7 0 0 1 0 10l-4 4a7 7 0 0 1-10-10l2-2",
+      book: "M-12-13h9a5 5 0 0 1 5 5v21a5 5 0 0 0-5-5h-9zM12-13H3a5 5 0 0 0-5 5v21a5 5 0 0 1 5-5h9z"
+    }[kind] || "M0-13a13 13 0 1 0 0 26 13 13 0 0 0 0-26M0-4v8M0 8h.1";
+    return '<g transform="translate(' + x + " " + y + ") scale(" + s + ')" fill="none" stroke="' +
+      color + '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="' + p + '"/></g>';
+  }
+  function iconFor(text, course) {
+    var s = String(text || "").toLowerCase();
+    var rules = [
+      [/primer|بادئ/, "link"], [/taq|بوليميراز ثابت|thermostable/, "temp"],
+      [/master mix|المزيج الرئيسي/, "flask"], [/\btm\b|درجة انصهار|melting temperature/, "temp"],
+      [/rt-pcr|نسخ عكسي|reverse transcription/, "cycle"], [/qpcr|real-time|قياس لحظي|quantitative/, "chart"],
+      [/polymerase|بوليميراز/, "gear"], [/عين|eye|بصر|vision/, "eye"], [/جناح|wing|طيران|flight/, "wing"],
+      [/رجل|أرجل|leg|قدم|feet|foot/, "leg"], [/قرن|antenna|استشعار/, "antenna"],
+      [/صدف|shell|قوقع|snail|رخوي|mollusc/, "shell"], [/نجم|star|شوكيات|echinoderm/, "star"],
+      [/دود|worm|حلقي|annelid|علقة|leech/, "worm"], [/عنكبوت|spider|عقرب|scorpion/, "spider"],
+      [/بيض|egg|يرقة|larva|عذراء|pupa/, "egg"], [/حرارة|temperature|°|تسخين|heat/, "temp"],
+      [/قطع|restriction|scissors|إنزيم.*قص|cleav/, "scissors"],
+      [/dna|rna|جين|gene|كروموسوم|chromosome|نيوكليوتيد|nucleotide/, "dna"],
+      [/ماء|water|هيموليمف|hemolymph|دم|blood|دوري|circulat/, "drop"],
+      [/طاقة|energy|atp|فلورة|fluorescen/, "bolt"], [/حماية|protect|مناعة|immune|دفاع|defen/, "shield"],
+      [/عدد|حساب|قياس|measure|count|نسبة|percent/, "chart"],
+      [/دورة|cycle|تكرار|repeat|انسلاخ|molt/, "cycle"], [/طبق|layer|جدار|wall|كيوتيكل|cuticle/, "layers"],
+      [/تصنيف|classif|شعبة|phylum|طائفة|class/, "tree"], [/رابط|ارتباط|bind|bond|زوج|pair/, "link"],
+      [/مختبر|lab|تجربة|experiment|أنبوب|tube/, "flask"], [/مجهر|microscope|فحص|examin/, "scope"],
+      [/هدف|target|وظيفة|function/, "target"], [/حشرة|insect|مفصلي|arthropod/, "insect"],
+      [/نبات|plant|ورقة|leaf/, "leaf"], [/آلية|mechanism|عملية|process|جهاز|system/, "gear"]
+    ];
+    for (var i = 0; i < rules.length; i++) if (rules[i][0].test(s)) return rules[i][1];
+    return course === "entomology-2" ? "insect" : course === "invertebrates-2" ? "shell" : "dna";
+  }
+  function clauses(body) {
+    var sentences = cleanText(body).split(/(?<=[.!؟])\s+/).filter(Boolean);
+    var out = [];
+    sentences.forEach(function (sentence) {
+      var parts = sentence.split(/\s*[؛;]\s*/).filter(Boolean);
+      parts.forEach(function (part) {
+        if (part.length > 95) {
+          var sub = part.split(/\s*،\s*|\s*,\s+(?=[A-Z])|\s+ثم\s+|\s+و(?=[\u0600-\u06FF]{3,})/).filter(function (x) { return x.length > 12; });
+          if (sub.length > 1) { out.push.apply(out, sub); return; }
+        }
+        out.push(part.replace(/[.!؟]$/, ""));
+      });
+    });
+    out = out.map(cleanText).filter(function (x) { return x.length > 5; });
+    if (out.length > 8) {
+      var head = out.slice(0, 7);
+      head.push(out.slice(7).join("؛ "));
+      out = head;
+    }
+    return out.length ? out : [cleanText(body)];
+  }
+  function nodeBubble(x, y, w, item, index, size) {
+    var color = PALETTE[index % PALETTE.length], soft = SOFTS[index % SOFTS.length];
+    var h = bubbleHeight(item.text, w, size || 12.5);
+    var tb = textBlock(x + w / 2 + 10, y + 29, item.text, w - 56, { size: size || 12.5, weight: 650 });
+    var svg = H.rect(x, y, w, h, { rx: 18, fill: soft, stroke: color, w: 1.8 }) +
+      H.circ(x + 24, y + 24, 17, { fill: C.surf, stroke: color, w: 1.8 }) +
+      icon(item.icon, x + 24, y + 24, color, 0.72) + tb.svg;
+    return { svg: svg, h: h };
+  }
+  function sceneSvg(height, inner, label) {
+    return H.svg(360, Math.ceil(height), inner, label);
+  }
+  function itemsFrom(texts, course) {
+    var fallback = course === "entomology-2" ? "insect" : course === "invertebrates-2" ? "shell" : "dna";
+    var rotate = ["target", "gear", "layers", "chart", "link", "book", "shield", "bolt"];
+    return texts.map(function (text, i) {
+      var kind = iconFor(text, course);
+      if (kind === fallback && !/dna|rna|جين|gene|حشرة|insect|صدف|shell|قوقع|snail/.test(String(text).toLowerCase())) {
+        kind = rotate[i % rotate.length];
+      }
+      return { text: cleanText(text), icon: kind };
+    });
+  }
+  function sceneFlow(items, course, label) {
+    var y = 18, s = "", pos = [];
+    items.forEach(function (item, i) {
+      var left = i % 2 === 0;
+      var bx = left ? 58 : 34, bw = 268;
+      var node = nodeBubble(bx, y, bw, item, i);
+      var cx = left ? 30 : 330, cy = y + Math.min(42, node.h / 2);
+      pos.push([cx, cy]);
+      s += node.svg + H.circ(cx, cy, 19, { fill: PALETTE[i % 6], stroke: C.surf, w: 2 }) +
+        H.raw(cx, cy + 5, String(i + 1), { size: 14, weight: 800, fill: "#fff" });
+      y += node.h + 30;
+    });
+    var path = "";
+    for (var i = 1; i < pos.length; i++) {
+      path += H.path("M" + pos[i - 1][0] + " " + (pos[i - 1][1] + 20) +
+        " C " + pos[i - 1][0] + " " + (pos[i][1] - 34) + ", " + pos[i][0] + " " +
+        (pos[i][1] - 34) + ", " + pos[i][0] + " " + (pos[i][1] - 21),
+        { stroke: PALETTE[i % 6], w: 3, dash: "2 7" });
+    }
+    return sceneSvg(y - 8, path + s, label);
+  }
+  function sceneGrid(items, course, label, form) {
+    var cols = items.length === 1 ? 1 : 2, colW = cols === 1 ? 312 : 164;
+    var rows = Math.ceil(items.length / cols), y = form === "tree" ? 92 : 18, s = "";
+    if (form === "tree") {
+      s += H.circ(180, 42, 31, { fill: C.soft, stroke: C.a, w: 2.4 }) + icon(iconFor(label, course), 180, 42, C.a, 1.15);
+    } else if (form === "radial") {
+      s += H.circ(180, 42, 31, { fill: C.softC, stroke: C.c, w: 2.4 }) + icon(iconFor(label, course), 180, 42, C.c, 1.15);
+      y = 92;
+    }
+    for (var r = 0; r < rows; r++) {
+      var rowItems = items.slice(r * cols, r * cols + cols);
+      var heights = rowItems.map(function (it) { return bubbleHeight(it.text, colW, 11.8); });
+      var rowH = Math.max.apply(null, heights);
+      rowItems.forEach(function (item, c) {
+        var idx = r * cols + c;
+        var x = cols === 1 ? 24 : 14 + c * 176;
+        if (form === "tree" || form === "radial") {
+          s += H.path("M180 " + (form === "tree" ? 73 : 73) + " C180 " + (y - 12) + ", " +
+            (x + colW / 2) + " " + (y - 16) + ", " + (x + colW / 2) + " " + y,
+            { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" });
+        }
+        s += nodeBubble(x, y, colW, item, idx, 11.8).svg;
+      });
+      y += rowH + 18;
+    }
+    return sceneSvg(y, s, label);
+  }
+  function sceneColumns(items, course, label) {
+    var mid = Math.ceil(items.length / 2);
+    var groups = [items.slice(0, mid), items.slice(mid)];
+    var colHeights = groups.map(function (g) {
+      return 58 + g.reduce(function (a, it) { return a + bubbleHeight(it.text, 164, 11.8) + 12; }, 0);
+    });
+    var height = Math.max.apply(null, colHeights) + 18, s = "";
+    groups.forEach(function (group, gi) {
+      var x = 14 + gi * 176, y = 66, color = PALETTE[gi * 2 % 6];
+      s += H.rect(x, 14, 164, 42, { rx: 21, fill: SOFTS[gi * 2 % 6], stroke: color, w: 2 }) +
+        icon(group[0] ? group[0].icon : "target", x + 82, 35, color, 0.95);
+      group.forEach(function (item, i) {
+        var node = nodeBubble(x, y, 164, item, gi * 3 + i, 11.8);
+        s += node.svg; y += node.h + 12;
+      });
+    });
+    s += H.line(180, 24, 180, height - 22, { stroke: C.line, w: 2, dash: "4 7" }) +
+      H.circ(180, 35, 17, { fill: C.surf, stroke: C.mut, w: 1.8 }) +
+      H.raw(180, 40, "VS", { size: 11, weight: 800, fill: C.mut });
+    return sceneSvg(height, s, label);
+  }
+  function sceneLayers(items, course, label) {
+    var y = 16, s = "";
+    items.forEach(function (item, i) {
+      var inset = (i % 3) * 14, w = 332 - inset * 2;
+      var node = nodeBubble(14 + inset, y, w, item, i);
+      s += node.svg;
+      if (i < items.length - 1) s += H.arrow(180, y + node.h + 2, 180, y + node.h + 18, { stroke: PALETTE[(i + 1) % 6], w: 2.6 });
+      y += node.h + 22;
+    });
+    return sceneSvg(y, s, label);
+  }
+  function sceneCycle(items, course, label) {
+    if (items.length < 3 || items.length > 6 || items.some(function (it) { return it.text.length > 45; })) return sceneFlow(items, course, label);
+    var cx = 180, cy = 190, rx = 112, ry = 128, s = "";
+    s += H.ell(cx, cy, rx, ry, { fill: "none", stroke: C.line, w: 3, dash: "3 9" }) +
+      H.circ(cx, cy, 42, { fill: C.soft, stroke: C.a, w: 2.4 }) + icon("cycle", cx, cy - 8, C.a, 1.25) +
+      H.txt(cx, cy + 30, "تتكرر", "Repeats", { size: 12, fill: C.a });
+    var maxBottom = 0;
+    items.forEach(function (item, i) {
+      var ang = -Math.PI / 2 + i * Math.PI * 2 / items.length;
+      var nx = cx + Math.cos(ang) * rx, ny = cy + Math.sin(ang) * ry;
+      var w = 154, h = bubbleHeight(item.text, w, 11.4);
+      var x = Math.max(8, Math.min(360 - w - 8, nx - w / 2));
+      var y = Math.max(8, ny - h / 2);
+      maxBottom = Math.max(maxBottom, y + h);
+      s += nodeBubble(x, y, w, item, i, 11.4).svg +
+        H.circ(nx, ny, 15, { fill: PALETTE[i % 6], stroke: C.surf, w: 2 }) +
+        H.raw(nx, ny + 5, String(i + 1), { size: 12, weight: 800, fill: "#fff" });
+    });
+    return sceneSvg(maxBottom + 18, s, label);
+  }
+  function sceneTimeline(items, course, label) {
+    var y = 18, s = "", centers = [];
+    items.forEach(function (item, i) {
+      var year = (item.text.match(/\b(1[89]\d\d|20\d\d)\b/) || [])[0] || String(i + 1);
+      var node = nodeBubble(76, y, 268, item, i);
+      centers.push(y + 28);
+      s += node.svg + H.circ(38, y + 28, 25, { fill: SOFTS[i % 6], stroke: PALETTE[i % 6], w: 2.2 }) +
+        H.raw(38, y + 33, year, { size: year.length > 2 ? 11 : 15, weight: 800, fill: PALETTE[i % 6] });
+      y += node.h + 24;
+    });
+    if (centers.length > 1) s = H.line(38, centers[0] + 27, 38, centers[centers.length - 1] - 27,
+      { stroke: C.line, w: 3, dash: "3 8" }) + s;
+    return sceneSvg(y, s, label);
+  }
+  function motif(course, x, y, color) {
+    if (course === "entomology-2") {
+      return H.ell(x, y + 18, 34, 58, { fill: C.soft, stroke: color, w: 2.6 }) +
+        H.circ(x, y - 48, 24, { fill: C.softB, stroke: C.b, w: 2.4 }) +
+        H.ell(x - 58, y - 8, 48, 20, { fill: C.softF, stroke: C.f, w: 2, rot: -28, opacity: 0.8 }) +
+        H.ell(x + 58, y - 8, 48, 20, { fill: C.softF, stroke: C.f, w: 2, rot: 28, opacity: 0.8 }) +
+        H.path("M" + (x - 28) + " " + (y + 5) + "l-42-24M" + (x - 32) + " " + (y + 30) + "h-48M" +
+          (x - 26) + " " + (y + 55) + "l-38 30M" + (x + 28) + " " + (y + 5) + "l42-24M" +
+          (x + 32) + " " + (y + 30) + "h48M" + (x + 26) + " " + (y + 55) + "l38 30",
+          { stroke: color, w: 3 }) +
+        H.path("M" + (x - 10) + " " + (y - 68) + "q-24-24-38-20M" + (x + 10) + " " + (y - 68) +
+          "q24-24 38-20", { stroke: C.b, w: 3 });
+    }
+    if (course === "invertebrates-2") {
+      var s = H.circ(x, y, 34, { fill: C.soft, stroke: color, w: 2.6 });
+      for (var i = 0; i < 5; i++) {
+        var a = -Math.PI / 2 + i * Math.PI * 2 / 5;
+        s += H.path("M" + x + " " + y + " L" + (x + Math.cos(a) * 92) + " " + (y + Math.sin(a) * 82),
+          { stroke: color, w: 25 }) +
+          H.circ(x + Math.cos(a) * 92, y + Math.sin(a) * 82, 13, { fill: SOFTS[i % 6], stroke: PALETTE[i % 6], w: 2 });
+      }
+      return s + H.circ(x, y, 17, { fill: C.surf, stroke: color, w: 2.4 }) + icon("target", x, y, color, 0.8);
+    }
+    var d1 = "", d2 = "", rungs = "";
+    for (var j = 0; j <= 36; j++) {
+      var yy = y - 78 + j * 4.4, tt = j / 36 * Math.PI * 3;
+      var x1 = x + Math.sin(tt) * 42, x2 = x - Math.sin(tt) * 42;
+      d1 += (j ? "L" : "M") + x1.toFixed(1) + " " + yy.toFixed(1);
+      d2 += (j ? "L" : "M") + x2.toFixed(1) + " " + yy.toFixed(1);
+      if (j % 4 === 0) rungs += H.line(x1, yy, x2, yy, { stroke: PALETTE[(j / 4) % 6], w: 6 });
+    }
+    return rungs + H.path(d1, { stroke: C.a, w: 4 }) + H.path(d2, { stroke: C.d, w: 4 });
+  }
+  function sceneAnatomy(items, course, label) {
+    var s = H.rect(54, 14, 252, 196, { rx: 28, fill: C.surf, stroke: C.line, w: 1.8 }) +
+      motif(course, 180, 112, C.a);
+    var y = 228;
+    for (var r = 0; r < Math.ceil(items.length / 2); r++) {
+      var row = items.slice(r * 2, r * 2 + 2);
+      var hs = row.map(function (it) { return bubbleHeight(it.text, 164, 11.8); });
+      row.forEach(function (item, c) {
+        var idx = r * 2 + c, x = 14 + c * 176;
+        s += H.path("M180 210 C180 " + (y - 12) + ", " + (x + 82) + " " + (y - 14) + ", " + (x + 82) + " " + y,
+          { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" }) + nodeBubble(x, y, 164, item, idx, 11.8).svg;
+      });
+      y += Math.max.apply(null, hs) + 18;
+    }
+    return sceneSvg(y, s, label);
+  }
+  function chooseForm(section, index, lesson) {
+    var text = (section[0] + " " + section[1]).toLowerCase();
+    if (/\b(1[89]\d\d|20\d\d)\b/.test(text)) return "timeline";
+    if (/دورة|cycle|تتكرر|repeats|circular/.test(text)) return "cycle";
+    if (/مقابل|بينما|الفرق|مقارنة|versus|whereas|difference|compared/.test(text)) return "columns";
+    if (/أنواع|تصنيف|طوائف|شعب|types|classification|classes|phyla/.test(text)) return "tree";
+    if (/طبقات|layers|تركيب|أجزاء|structure|parts|سطح|surface/.test(text)) return index % 2 ? "layers" : "anatomy";
+    if (/ثم|يدخل|ينتقل|يتحول|خطوات|مراحل|then|steps|stages|process|آلية|mechanism/.test(text)) return "flow";
+    return ["radial", "flow", "anatomy", "layers", "tree", "columns"][(index + (lesson.order || 0)) % 6];
+  }
+  function formGuide(form) {
+    return {
+      flow: t("تابع الأسهم خطوة خطوة", "Follow the arrows step by step"),
+      cycle: t("امشِ مع الدورة وارجع للبداية", "Walk the cycle back to the start"),
+      columns: t("قارن الجانبين بصريًا", "Compare the two sides visually"),
+      tree: t("تفرّع من الفكرة الأم", "Branch out from the parent idea"),
+      layers: t("انزل طبقة طبقة", "Move down layer by layer"),
+      anatomy: t("اربط كل تسمية بالرسم", "Connect each label to the drawing"),
+      timeline: t("امشِ مع الزمن", "Walk through time"),
+      radial: t("كل فرع حوالين الفكرة المركزية", "Every branch around the central idea")
+    }[form] || "";
+  }
+  function block(no, title, guide, body, kind) {
+    return '<section class="vd-block vd-block--' + kind + '" data-visual-block>' +
+      '<header class="vd-block-head"><span class="vd-block-no">' + no + "</span><div><h4>" +
+      esc(title) + "</h4>" + (guide ? "<p>" + esc(guide) + "</p>" : "") + "</div></header>" + body + "</section>";
+  }
+  function roadmapBlock(lesson, course, no) {
+    var items = itemsFrom([lesson.objective].concat(lesson.sections.map(function (s) { return s[0]; })), course);
+    return block(no, t("خريطة المحاضرة", "Lecture map"),
+      t("الهدف ثم محطات النظري بالترتيب", "The objective, then the theory stops in order"),
+      sceneFlow(items, course, lesson.title), "roadmap");
+  }
+  function sectionBlock(section, index, lesson, course, no) {
+    var items = itemsFrom(clauses(section[1]), course);
+    var form = chooseForm(section, index, lesson);
+    var scene = form === "flow" ? sceneFlow(items, course, section[0]) :
+      form === "cycle" ? sceneCycle(items, course, section[0]) :
+      form === "columns" ? sceneColumns(items, course, section[0]) :
+      form === "layers" ? sceneLayers(items, course, section[0]) :
+      form === "timeline" ? sceneTimeline(items, course, section[0]) :
+      form === "anatomy" ? sceneAnatomy(items, course, section[0]) :
+      sceneGrid(items, course, section[0], form);
+    return block(no, section[0], formGuide(form), scene, form);
+  }
+  function tableBlock(lesson, course, no) {
+    if (!lesson.table || !lesson.table.rows.length) return "";
+    var headers = lesson.table.headers, rows = lesson.table.rows;
+    var y = 16, s = "";
+    rows.forEach(function (row, ri) {
+      var label = row[0], cells = row.slice(1);
+      var cellW = cells.length > 1 ? 154 : 312;
+      var heights = cells.map(function (cell) { return bubbleHeight(cell, cellW, 11.8); });
+      var cellsH = Math.max.apply(null, heights);
+      var labelLines = wrapLines(label, 24).length;
+      var headerH = Math.max(72, 38 + labelLines * 20);
+      var h = headerH + cellsH + 18;
+      var color = PALETTE[ri % 6];
+      s += H.rect(12, y, 336, h, { rx: 20, fill: C.surf, stroke: color, w: 1.8 }) +
+        H.circ(42, y + 30, 20, { fill: SOFTS[ri % 6], stroke: color, w: 2 }) +
+        icon(iconFor(label, course), 42, y + 30, color, 0.85);
+      s += textBlock(196, y + 36, label, 250, { size: 13.5, weight: 800, fill: color }).svg;
+      cells.forEach(function (cell, ci) {
+        var x = cells.length > 1 ? 18 + ci * 166 : 24;
+        if (headers[ci + 1]) {
+          s += H.txt(x + cellW / 2, y + headerH - 8, headers[ci + 1], headers[ci + 1],
+            { size: 11, weight: 800, fill: PALETTE[(ri + ci + 1) % 6] });
+        }
+        s += nodeBubble(x, y + headerH + 2, cellW, { text: cell, icon: iconFor(cell, course) }, ri + ci + 1, 11.8).svg;
+      });
+      y += h + 16;
+    });
+    return block(no, t("الجدول مرئيًا", "The table, visually"),
+      t("كل صف مشهد وكل خلية بطاقة مرسومة", "Each row a scene, each cell a drawn card"),
+      sceneSvg(y, s, t("جدول الدرس", "Lesson table")), "table");
+  }
+  function termsBlock(lesson, course, no) {
+    if (!lesson.terms || !lesson.terms.length) return "";
+    var tiles = lesson.terms.map(function (term, i) {
+      var color = PALETTE[i % 6];
+      return '<div class="vd-term" style="--vd-color:' + color + ';--vd-soft:' + SOFTS[i % 6] + '">' +
+        '<span class="vd-term-icon">' + H.svg(44, 44, icon(itemsFrom([term.join(" ")], course)[0].icon === (course === "entomology-2" ? "insect" : course === "invertebrates-2" ? "shell" : "dna") ? ["target","gear","layers","chart","link","book","shield","bolt"][i % 8] : itemsFrom([term.join(" ")], course)[0].icon, 22, 22, color, 1), term[0]) +
+        "</span><strong>" + esc(term[0]) + "</strong><p>" + esc(term[1]) + "</p></div>";
+    }).join("");
+    return block(no, t("المصطلحات بالصور", "Terms in pictures"),
+      t("رمز لكل مصطلح وتعريفه في سطر", "A symbol for each term and its one-line meaning"),
+      '<div class="vd-terms">' + tiles + "</div>", "terms");
+  }
+  function keyBlock(lesson, course, no) {
+    if (!lesson.key || !lesson.key.length) return "";
+    return block(no, t("نقاط التثبيت", "Anchor points"),
+      t("المحطات اللي لازم تفضل في دماغك", "The stops that must stay in your head"),
+      sceneFlow(itemsFrom(lesson.key, course), course, t("نقاط مفتاحية", "Key points")), "key");
+  }
+  function mistakesBlock(lesson, course, no) {
+    if (!lesson.mistakes || !lesson.mistakes.length) return "";
+    var panels = lesson.mistakes.map(function (m, i) {
+      return '<div class="vd-mistake"><span class="vd-mistake-x">' +
+        H.svg(44, 44, icon("x", 22, 22, C.e, 1.05), t("خطأ", "Mistake")) +
+        "</span><p>" + esc(m) + '</p><span class="vd-mistake-check">' +
+        H.svg(36, 36, icon("check", 18, 18, C.b, 0.85), t("انتبه", "Watch out")) + "</span></div>";
+    }).join("");
+    return block(no, t("خد بالك", "Watch out"),
+      t("أخطاء شائعة مرسومة بعلامة الخطر", "Common mistakes marked with a danger sign"),
+      '<div class="vd-mistakes">' + panels + "</div>", "mistakes");
+  }
+  function summaryBlock(lesson, course, no) {
+    var s = H.circ(180, 66, 46, { fill: C.softC, stroke: C.c, w: 2.6 }) +
+      icon("target", 180, 66, C.c, 1.45);
+    var tb = textBlock(180, 142, lesson.summary, 300, { size: 14, weight: 750 });
+    s += tb.svg;
+    var chipsY = 142 + tb.height + 24;
+    var chipY = chipsY;
+    for (var r = 0; r < Math.ceil(lesson.sections.length / 2); r++) {
+      var row = lesson.sections.slice(r * 2, r * 2 + 2);
+      var rowH = Math.max.apply(null, row.map(function (section) { return bubbleHeight(section[0], 148, 11.5); }));
+      row.forEach(function (section, c) {
+        var i = r * 2 + c, x = 24 + c * 164;
+        s += H.path("M180 112 C180 " + (chipY - 14) + ", " + (x + 74) + " " + (chipY - 16) + ", " + (x + 74) + " " + chipY,
+          { stroke: PALETTE[i % 6], w: 2.2, dash: "3 6" }) +
+          nodeBubble(x, chipY, 148, { text: section[0], icon: iconFor(section[0], course) }, i, 11.5).svg;
+      });
+      chipY += rowH + 16;
+    }
+    var height = chipY + 8;
+    return block(no, t("الخلاصة في مشهد", "The summary as a scene"),
+      t("كل أقسام المحاضرة بتتجمع هنا", "Every lecture section gathers here"),
+      sceneSvg(height, s, t("خلاصة الدرس", "Lesson summary")), "summary");
+  }
+  function walkthrough(course, lesson, hero) {
+    var blocks = [], no = 1;
+    function next() { return String(no++).padStart(2, "0"); }
+    if (hero) {
+      blocks.push(block(next(), t("الصورة الكاملة", "The big picture"),
+        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero"));
+    }
+    blocks.push(roadmapBlock(lesson, course, next()));
+    var heroHasFigure = hero && hero.indexOf("vd-fig") !== -1;
+    lesson.sections.forEach(function (section, i) {
+      blocks.push(sectionBlock(section, i, lesson, course, next()));
+      var image = (lesson.images || [])[i];
+      if (image && !(i === 0 && heroHasFigure)) {
+        blocks.push(block(next(), t("صورة من مادة المقرر", "Figure from the course material"),
+          t("اربط الصورة بالقسم اللي قبلها", "Connect the figure to the section before it"),
+          H.fig(lesson, i), "figure"));
+      }
+    });
+    (lesson.images || []).slice(lesson.sections.length).forEach(function (image, i) {
+      blocks.push(block(next(), t("صورة من مادة المقرر", "Figure from the course material"), "",
+        H.fig(lesson, lesson.sections.length + i), "figure"));
+    });
+    [tableBlock(lesson, course, next()), termsBlock(lesson, course, next()),
+     keyBlock(lesson, course, next()), mistakesBlock(lesson, course, next()),
+     summaryBlock(lesson, course, next())].forEach(function (b) { if (b) blocks.push(b); });
+    return '<div class="vd-walkthrough" data-visual-blocks="' + blocks.length + '">' + blocks.join("") + "</div>";
+  }
   window.SciencawyVisuals = {
     H: H,
     register: function (course, map) { registry[course] = map; },
     render: function (course, lesson) {
       var fn = (registry[course] || {})[lesson.id];
-      if (!fn) return null;
-      try { return fn(H, lesson); } catch (e) { return null; }
+      var hero = null;
+      if (fn) { try { hero = fn(H, lesson); } catch (e) { hero = null; } }
+      try { return walkthrough(course, lesson, hero); } catch (e) { return hero; }
     }
   };
 })();
