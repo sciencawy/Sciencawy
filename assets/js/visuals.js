@@ -451,7 +451,8 @@
       var hs = row.map(function (it) { return bubbleHeight(it.text, 164, 11.8); });
       row.forEach(function (item, c) {
         var idx = r * 2 + c, x = 14 + c * 176;
-        s += H.path("M180 210 C180 " + (y - 12) + ", " + (x + 82) + " " + (y - 14) + ", " + (x + 82) + " " + y,
+        var anchor = [[112, 78], [248, 78], [112, 150], [248, 150]][idx % 4];
+        s += H.path("M" + anchor[0] + " " + anchor[1] + " C" + anchor[0] + " " + (y - 18) + ", " + (x + 82) + " " + (y - 16) + ", " + (x + 82) + " " + y,
           { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" }) + nodeBubble(x, y, 164, item, idx, 11.8).svg +
           H.circ(x + 164, y, 13, { fill: PALETTE[idx % 6], stroke: C.surf, w: 2 }) +
           H.raw(x + 164, y + 5, String(idx + 1), { size: 11.5, weight: 800, fill: "#fff" });
@@ -526,7 +527,7 @@
         "This scene puts “" + section[0] + "” in the centre with its branches around it; connect each branch to the central title.")
     }[form] || t("المشهد بيشرح «" + section[0] + "» بصريًا.",
       "This scene explains “" + section[0] + "” visually.");
-    return { form: form, guide: formGuide(form), scene: scene,
+    return { form: form, guide: formGuide(form), scene: scene, steps: items.map(function (it) { return it.text; }),
       caption: captionHtml(intro + t(" أهم نقطة: ", " Key point: ") + noticeClause(section[1])) };
   }
   function sectionBlock(section, index, lesson, course, no) {
@@ -637,6 +638,116 @@
         "The final scene gathers the sections of “" + lesson.title + "” around the summary; remember: ") +
       shortText(lesson.summary, 150));
   }
+
+  function mindmapBlock(lesson, course, no) {
+    var items = itemsFrom(lesson.sections.map(function (sec) { return sec[0]; }), course);
+    return block(no, t("خريطة ذهنية للدرس", "Lesson mind map"),
+      t("الدرس كله في صورة واحدة قبل التفاصيل", "The whole lesson in one picture before the details"),
+      sceneGrid(items, course, lesson.title, "radial"), "mindmap",
+      t("العنوان في النص وأقسام «" + lesson.title + "» فروع حواليه؛ الهدف: ",
+        "The title sits in the centre and the sections of “" + lesson.title + "” branch around it; the objective: ") +
+      shortText(lesson.objective, 140));
+  }
+  function extractStats(lesson) {
+    var text = [lesson.objective, lesson.summary].concat(lesson.key || [],
+      lesson.sections.map(function (sec) { return sec[0] + " " + sec[1]; })).join(" ");
+    var seen = {}, out = [];
+    var re = /(\d+(?:[.,]\d+)?(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?\s*(?:%|٪|°م|°C|bp|kb|Mb|nm|µm|μm|mm|cm|ساعة|دقيقة|ثانية|يوم|أيام|زوج|أزواج|hour|minute|second|day|pairs?)?)/g;
+    var m;
+    while ((m = re.exec(text)) && out.length < 4) {
+      var v = m[1].trim();
+      if (!v || seen[v]) continue;
+      var num = parseFloat(v.replace(/[^0-9.]/g, ""));
+      var hasUnit = /%|٪|°|bp|kb|Mb|nm|µm|μm|mm|cm|ساعة|دقيقة|ثانية|يوم|أيام|زوج|أزواج|hour|minute|second|day|pair/.test(v);
+      if (!hasUnit && !(num >= 20 && num <= 100000)) continue;
+      if (/^(19|20)\d\d$/.test(v)) continue;
+      seen[v] = 1;
+      var ctx = text.slice(Math.max(0, m.index - 42), m.index + v.length + 42);
+      out.push([v, shortText(ctx.replace(v, " "), 44), shortText(ctx.replace(v, " "), 44)]);
+    }
+    if (out.length < 2) {
+      out.push([String(lesson.sections.length), t("أقسام في الدرس", "sections in the lesson"), t("أقسام في الدرس", "sections in the lesson")]);
+      out.push([String((lesson.terms || []).length), t("مصطلحات أساسية", "key terms"), t("مصطلحات أساسية", "key terms")]);
+    }
+    return out.slice(0, 4);
+  }
+  function statsBlock(lesson, course, no) {
+    var stats = extractStats(lesson);
+    return block(no, t("أرقام الدرس الكبيرة", "The lesson's big numbers"),
+      t("الأرقام اللي بتتسأل في الامتحان", "The figures exams ask about"),
+      H.stats(stats), "stats",
+      t("ثبّت الأرقام دي مع وحداتها؛ أولها " + stats[0][0] + " وآخرها " + stats[stats.length - 1][0] + ".",
+        "Anchor these figures with their units; from " + stats[0][0] + " to " + stats[stats.length - 1][0] + "."));
+  }
+  function timelineBlock(lesson, course, no) {
+    var dated = [];
+    lesson.sections.forEach(function (sec) {
+      clauses(sec[1]).forEach(function (c) {
+        if (/\b(1[89]\d\d|20\d\d)\b/.test(c)) dated.push(sec[0] + ": " + c);
+      });
+    });
+    var stageLike = /تحول|metamorphosis|يرقة|larva|عذراء|pupa|انسلاخ|molt|مراحل|stages/i.test(
+      lesson.title + " " + lesson.sections.map(function (sec) { return sec[0]; }).join(" "));
+    if (!dated.length && !stageLike) return "";
+    var items = dated.length ? dated.slice(0, 6)
+      : lesson.sections.map(function (sec) { return sec[0] + ": " + noticeClause(sec[1]); });
+    return block(no, t("الخط الزمني", "Timeline"),
+      t("الأحداث والمراحل بترتيبها", "Events and stages in order"),
+      sceneTimeline(itemsFrom(items, course), course, lesson.title), "timeline",
+      t("امشِ من أول محطة لآخر محطة واربط كل مرحلة باللي بعدها.",
+        "Walk from the first stop to the last and link each stage to the next."));
+  }
+  function comparisonBlock(lesson, course, no) {
+    var tbl = lesson.table;
+    if (!tbl || !tbl.rows.length) return "";
+    if (tbl.headers.length < 3) {
+      var pairs = [];
+      for (var pi = 0; pi + 1 < tbl.rows.length && pairs.length < 3; pi += 2) {
+        pairs.push([tbl.rows[pi], tbl.rows[pi + 1]]);
+      }
+      if (!pairs.length) return "";
+      var pairRows = pairs.map(function (pair) {
+        return '<div class="vd-vs-row"><div class="vd-vs-cell vd-vs-left"><strong>' + esc(pair[0][0]) +
+          "</strong><p>" + esc(pair[0][1]) + '</p></div><div class="vd-vs-mid"><span>' +
+          esc(t("قارن بينهما", "Compare them")) + '</span><b aria-hidden="true">VS</b></div>' +
+          '<div class="vd-vs-cell vd-vs-right"><strong>' + esc(pair[1][0]) + "</strong><p>" +
+          esc(pair[1][1]) + "</p></div></div>";
+      }).join("");
+      return block(no, t("مفاهيم متقاربة جنب بعض", "Paired concepts side by side"),
+        t("ميّز بين كل مفهومين متجاورين", "Tell each neighbouring pair apart"),
+        '<div class="vd-vs">' + pairRows + "</div>", "comparison",
+        t("اقرأ كل زوج أفقيًا وحدد الفرق الجوهري بين المفهومين قبل ما تكمل.",
+          "Read each pair across and name the essential difference before moving on."));
+    }
+    var left = tbl.headers[1], right = tbl.headers[2];
+    var rows = tbl.rows.slice(0, 5).map(function (row, i) {
+      return '<div class="vd-vs-row"><div class="vd-vs-cell vd-vs-left"><strong>' + esc(left) +
+        "</strong><p>" + esc(row[1]) + '</p></div><div class="vd-vs-mid"><span>' + esc(row[0]) +
+        '</span><b aria-hidden="true">VS</b></div><div class="vd-vs-cell vd-vs-right"><strong>' +
+        esc(right) + "</strong><p>" + esc(row[2]) + "</p></div></div>";
+    }).join("");
+    return block(no, t("مقارنة جنب بعض: " + left + " و" + right, "Side by side: " + left + " vs " + right),
+      t("نفس وجه المقارنة في الصف الواحد", "The same comparison point in each row"),
+      '<div class="vd-vs">' + rows + "</div>", "comparison",
+      t("اقرأ كل صف أفقيًا: " + left + " قصاد " + right + " في نفس النقطة، وده أكتر شكل بييجي في الأسئلة.",
+        "Read each row across: " + left + " against " + right + " on the same point — the shape questions love."));
+  }
+  function topFiveBlock(lesson, course, no) {
+    var points = (lesson.key || []).slice(0, 5);
+    lesson.sections.forEach(function (sec) {
+      if (points.length < 5) points.push(sec[0] + ": " + noticeClause(sec[1]));
+    });
+    var cards = points.slice(0, 5).map(function (point, i) {
+      return '<div class="vd-top5-card"><span class="vd-top5-no">' + (i + 1) + "</span><p>" +
+        esc(point) + "</p></div>";
+    }).join("");
+    return block(no, t("ملخص ليلة الامتحان: أهم خمس نقاط", "Exam-night summary: the top five"),
+      t("شاشة واحدة للمراجعة الأخيرة", "One screen for the final review"),
+      '<div class="vd-top5">' + cards + "</div>", "top5",
+      t("لو الوقت ضيق راجع الخمسة دول واربطهم بخلاصة الدرس: ",
+        "If time is tight, review these five and tie them to the lesson summary: ") +
+      shortText(lesson.summary, 130));
+  }
   function walkthrough(course, lesson, hero) {
     var blocks = [], no = 1;
     function next() { return String(no++).padStart(2, "0"); }
@@ -689,7 +800,10 @@
         t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero", heroCaption(lesson)) : "",
       heroHasFigure: !!(hero && hero.indexOf("vd-fig") !== -1),
       heroFigureIndex: hero ? Number((hero.match(/data-figure-index="(\d+)"/) || [])[1] || 0) : -1,
-      roadmap: roadmapBlock(lesson, course, next()),
+      roadmap: mindmapBlock(lesson, course, next()),
+      stats: statsBlock(lesson, course, next()),
+      timeline: timelineBlock(lesson, course, next()),
+      comparison: comparisonBlock(lesson, course, next()),
       sections: lesson.sections.map(function (section, i) {
         return sectionScene(section, i, lesson, course);
       }),
@@ -701,7 +815,7 @@
     parts.terms = termsBlock(lesson, course, next());
     parts.key = keyBlock(lesson, course, next());
     parts.mistakes = mistakesBlock(lesson, course, next());
-    parts.summary = summaryBlock(lesson, course, next());
+    parts.summary = topFiveBlock(lesson, course, next());
     return parts;
   }
   window.SciencawyVisuals = {

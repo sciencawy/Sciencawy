@@ -12,6 +12,7 @@
   var searchEl = document.querySelector("#lesson-search");
   var progressEl = document.querySelector("[data-lesson-progress]");
   var allLessons = [];
+  var allQuestions = [];
   document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : slug === "invertebrates-2" ? "course-theme-invertebrates" : "course-theme-molecular");
 
   function doneIds() {
@@ -197,11 +198,21 @@
     }
     fill("hero", parts.hero);
     fill("roadmap", parts.roadmap);
+    fill("stats", parts.stats);
+    fill("timeline", parts.timeline);
+    fill("comparison", parts.comparison);
     parts.sections.forEach(function (part, i) {
+      var isProcess = ["flow", "cycle", "timeline"].indexOf(part.form) !== -1 &&
+        part.steps && part.steps.length >= 2;
+      var stepper = isProcess ? stepperHtml(lesson, i, part.steps) : "";
+      var sceneHtml = isProcess
+        ? '<details class="vd-full-diagram"><summary>' +
+          S.t("المخطط كامل مرة واحدة", "The full diagram at once") + "</summary>" + part.scene + "</details>"
+        : part.scene;
       fill("section-" + i,
         '<div class="integrated-visual" data-visual-block>' +
         (part.guide ? '<p class="vd-guide">' + S.escapeHtml(part.guide) + "</p>" : "") +
-        part.scene + (part.caption || "") + "</div>");
+        stepper + sceneHtml + (part.caption || "") + "</div>");
     });
     fill("table", parts.table);
     fill("terms", parts.terms);
@@ -213,7 +224,60 @@
       var dup = body.querySelector('[data-lesson-figure="' + parts.heroFigureIndex + '"]');
       if (dup) dup.hidden = true;
     }
+    body.querySelectorAll("[data-stepper]").forEach(paintStepper);
     body.dataset.rendered = "1";
+  }
+
+  function stepperHtml(lesson, sectionIndex, steps) {
+    var id = lesson.id + "-" + sectionIndex;
+    return '<div class="vd-stepper" data-stepper="' + S.escapeHtml(id) + '" data-step-index="0">' +
+      '<div class="vd-stepper-head"><strong>' + S.t("امشِ في العملية خطوة خطوة", "Walk the process step by step") +
+      '</strong><span data-step-count></span></div>' +
+      '<div class="vd-stepper-track" aria-hidden="true">' + steps.map(function (_, i) {
+        return '<span data-step-dot="' + i + '">' + (i + 1) + "</span>";
+      }).join('<i></i>') + "</div>" +
+      '<p class="vd-stepper-text" data-step-text aria-live="polite"></p>' +
+      '<div class="vd-stepper-actions"><button type="button" class="btn btn-secondary" data-step-prev>' +
+      S.t("السابق", "Previous") + '</button><button type="button" class="btn btn-primary" data-step-next>' +
+      S.t("التالي", "Next") + "</button></div>" +
+      '<script type="application/json" data-step-data>' +
+      JSON.stringify(steps).replace(/</g, "\\u003c") + "</" + "script></div>";
+  }
+  function paintStepper(box) {
+    var steps;
+    try { steps = JSON.parse(box.querySelector("[data-step-data]").textContent); } catch (e) { return; }
+    var idx = Math.max(0, Math.min(steps.length - 1, Number(box.dataset.stepIndex || 0)));
+    box.dataset.stepIndex = idx;
+    box.querySelector("[data-step-text]").textContent = steps[idx];
+    box.querySelector("[data-step-count]").textContent =
+      S.t("خطوة " + (idx + 1) + " من " + steps.length, "Step " + (idx + 1) + " of " + steps.length);
+    box.querySelectorAll("[data-step-dot]").forEach(function (dot, i) {
+      dot.classList.toggle("active", i === idx);
+      dot.classList.toggle("done", i < idx);
+    });
+    box.querySelector("[data-step-prev]").disabled = idx === 0;
+    box.querySelector("[data-step-next]").disabled = idx === steps.length - 1;
+  }
+  function quickCheckHtml(lesson, sectionIndex) {
+    var pool = allQuestions.filter(function (q) {
+      return q.lessonId === lesson.id && q.choices && q.choices.length >= 2 &&
+        typeof q.correctIndex === "number";
+    });
+    if (!pool.length) return "";
+    var q = pool[(sectionIndex * 7 + (lesson.order || 0)) % pool.length];
+    return '<div class="vd-quickcheck" data-quickcheck="' + S.escapeHtml(q.id) + '">' +
+      "<strong>✓ " + S.t("ثبّت القسم بسؤال سريع", "Lock the section with a quick check") + "</strong>" +
+      "<p>" + S.escapeHtml(q.question) + '</p><div class="choice-list">' +
+      q.choices.map(function (choice, ci) {
+        return '<button type="button" class="choice" data-quick-choice="' + ci + '">' +
+          S.escapeHtml(choice) + "</button>";
+      }).join("") + '</div><p class="vd-quick-feedback" data-quick-feedback aria-live="polite"></p></div>';
+  }
+  function trapHtml(lesson, sectionIndex) {
+    var mistakes = lesson.mistakes || [];
+    if (sectionIndex >= mistakes.length) return "";
+    return '<div class="vd-trap" role="note"><span aria-hidden="true">⚠</span><p><strong>' +
+      S.t("فخ امتحان:", "Exam trap:") + "</strong> " + S.escapeHtml(mistakes[sectionIndex]) + "</p></div>";
   }
   function render(lessons) {
     if (!lessons.length) {
@@ -231,7 +295,8 @@
           S.escapeHtml(im.src) + '" alt="' + S.escapeHtml(im.alt || im.caption || "") +
           '" loading="lazy" decoding="async"' + (im.width ? ' width="' + im.width + '"' : "") +
           (im.height ? ' height="' + im.height + '"' : "") + '><figcaption>' +
-          S.escapeHtml(caption) + "</figcaption></figure>";
+          S.escapeHtml(caption) + ' <span class="vd-zoom-hint">' +
+          S.t("(اضغط الصورة لتكبيرها)", "(Tap the image to enlarge)") + "</span></figcaption></figure>";
       }
       function slot(name) {
         return '<div class="visual-slot" data-visual-slot="' + name + '" hidden></div>';
@@ -241,7 +306,7 @@
         var im = (lesson.images || [])[i];
         return '<section class="integrated-section"><h4>' + S.escapeHtml(sec[0]) + "</h4>" +
           slot("section-" + i) + "<p>" + S.escapeHtml(sec[1]) + "</p>" +
-          (im ? figure(im, i, sec) : "") + "</section>";
+          (im ? figure(im, i, sec) : "") + trapHtml(lesson, i) + quickCheckHtml(lesson, i) + "</section>";
       }).join("");
       var extraFigures = (lesson.images || []).slice(lesson.sections.length).map(function (im, i) {
         return figure(im, lesson.sections.length + i);
@@ -267,9 +332,9 @@
             "Visual and written together: see the scene and read its explanation in the same section") + "</p>" +
         '<p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
         S.escapeHtml(lesson.objective) + "</p>" +
-        slot("hero") + slot("roadmap") +
+        slot("hero") + slot("roadmap") + slot("stats") + slot("timeline") +
         sections + extraFigures +
-        (table ? '<section class="integrated-section">' + slot("table") + table + "</section>" : "") +
+        (table ? '<section class="integrated-section">' + slot("comparison") + slot("table") + table + "</section>" : "") +
         '<section class="integrated-section">' + slot("terms") +
         '<div class="term-grid">' + lesson.terms.map(function (t) {
           return "<div><strong>" + S.escapeHtml(t[0]) + "</strong><br>" + S.escapeHtml(t[1]) + "</div>";
@@ -301,6 +366,35 @@
       return (lesson.title + " " + lesson.keywords + " " + lessonText(lesson)).toLowerCase().indexOf(q) !== -1;
     }));
   }
+
+  lessonsEl.addEventListener("click", function (event) {
+    var next = event.target.closest("[data-step-next]");
+    var prev = event.target.closest("[data-step-prev]");
+    if (next || prev) {
+      var box = (next || prev).closest("[data-stepper]");
+      box.dataset.stepIndex = Number(box.dataset.stepIndex || 0) + (next ? 1 : -1);
+      paintStepper(box);
+      return;
+    }
+    var choiceBtn = event.target.closest("[data-quick-choice]");
+    if (choiceBtn) {
+      var wrap = choiceBtn.closest("[data-quickcheck]");
+      var q = allQuestions.filter(function (item) { return item.id === wrap.dataset.quickcheck; })[0];
+      if (!q) return;
+      var picked = Number(choiceBtn.dataset.quickChoice);
+      var ok = picked === q.correctIndex;
+      wrap.querySelectorAll("[data-quick-choice]").forEach(function (btn, i) {
+        btn.classList.toggle("correct", i === q.correctIndex);
+        btn.classList.toggle("wrong", i === picked && !ok);
+        btn.disabled = true;
+      });
+      wrap.querySelector("[data-quick-feedback]").textContent = ok
+        ? S.t("صح ✓ ", "Correct ✓ ") + (q.explanation || "")
+        : S.t("مش دي. الصح: ", "Not this one. Correct: ") + q.choices[q.correctIndex] +
+          (q.explanation ? " — " + q.explanation : "");
+      if (S.mistakes) S.mistakes.record(slug, q, ok);
+    }
+  });
   lessonsEl.addEventListener("change", function (event) {
     var box = event.target.closest("[data-done]");
     if (!box) return;
@@ -327,6 +421,7 @@
           data.lessons.length + " درسًا • " + data.questions.length + " سؤالًا • " + data.flashcards.length + " بطاقة",
           data.lessons.length + " lessons • " + data.questions.length + " questions • " + data.flashcards.length + " flashcards");
         allLessons = data.lessons;
+        allQuestions = data.questions || [];
         emptyEl.hidden = true;
         applySearch();
         renderProgress();
