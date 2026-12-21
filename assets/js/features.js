@@ -192,7 +192,7 @@
     });
   };
   document.addEventListener("sciencawy:langchange", function () {
-    searchIndex = null; searchLoading = null; buildHeaderTools(); buildFooterTools(); renderContinueCard();
+    searchIndex = null; searchLoading = null; buildHeaderTools(); buildFooterTools();
   });
 
   function openSearch() {
@@ -336,7 +336,7 @@
   }
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261221f", { updateViaCache: "none" }).catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261221g", { updateViaCache: "none" }).catch(function () {});
     });
   }
 

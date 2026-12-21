@@ -199,27 +199,47 @@
         try { localStorage.setItem("sciencawy_mistakes", JSON.stringify(all)); } catch (e) {}
       },
       record: function (slug, q, correct) {
-        if (!slug || !q || !q.id) return;
+        if (!slug || !q || !q.id) return null;
         var all = this.all();
         all[slug] = all[slug] || {};
-        if (correct) { delete all[slug][q.id]; }
-        else {
-          var prev = all[slug][q.id] || {};
-          all[slug][q.id] = {
-            id: q.id, lessonId: q.lessonId || prev.lessonId || "",
-            question: q.question || prev.question || "",
-            choices: q.choices || prev.choices || [],
-            correctIndex: typeof q.correctIndex === "number" ? q.correctIndex : prev.correctIndex,
-            explanation: q.explanation || prev.explanation || "",
-            type: q.type || prev.type || "mcq",
-            count: (prev.count || 0) + 1, last: Date.now()
-          };
+        var prev = all[slug][q.id];
+        if (correct) {
+          if (!prev) return { mastered: true, streak: 0 };
+          var streak = (prev.streak || 0) + 1;
+          if (streak >= 3) {
+            delete all[slug][q.id];
+            this.save(all);
+            return { mastered: true, streak: streak };
+          }
+          var intervals = [4 * 3600e3, 24 * 3600e3, 3 * 24 * 3600e3];
+          prev.streak = streak;
+          prev.due = Date.now() + intervals[Math.min(streak - 1, intervals.length - 1)];
+          prev.last = Date.now();
+          this.save(all);
+          return { mastered: false, streak: streak, due: prev.due };
         }
+        prev = prev || {};
+        all[slug][q.id] = {
+          id: q.id, lessonId: q.lessonId || prev.lessonId || "",
+          question: q.question || prev.question || "",
+          choices: q.choices || prev.choices || [],
+          correctIndex: typeof q.correctIndex === "number" ? q.correctIndex : prev.correctIndex,
+          explanation: q.explanation || prev.explanation || "",
+          type: q.type || prev.type || "mcq",
+          count: (prev.count || 0) + 1, last: Date.now(), streak: 0, due: Date.now()
+        };
         this.save(all);
+        return { mastered: false, streak: 0, due: all[slug][q.id].due };
+      },
+      dueCount: function (slug) {
+        var now = Date.now();
+        return this.list(slug).filter(function (m) { return !m.due || m.due <= now; }).length;
       },
       list: function (slug) {
         var all = this.all();
-        if (slug) return Object.values(all[slug] || {});
+        if (slug) return Object.values(all[slug] || {}).sort(function (a, b) {
+          return (a.due || 0) - (b.due || 0);
+        });
         return all;
       },
       count: function (slug) { return this.list(slug).length; },

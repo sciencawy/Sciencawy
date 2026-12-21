@@ -353,6 +353,11 @@
         S.t("ملخص أصلي للمراجعة مبني على مادة المقرر.",
             "An original review summary based on the course material.") + "</p></div>" +
         '<div class="hero-actions">' +
+        '<a class="btn btn-secondary" href="assistant.html?slug=' + slug + "&q=" +
+        encodeURIComponent(S.t("اشرح لي درس: " + lesson.title, "Explain this lesson: " + lesson.title)) +
+        '">' + S.t("اسأل المساعد عن الدرس ده", "Ask the assistant about this lesson") + "</a>" +
+        '<a class="btn btn-secondary" href="questions.html?slug=' + slug + '">' +
+        S.t("اتدرب على أسئلة المقرر", "Train on course questions") + "</a>" +
         '<label class="checkline"><input type="checkbox" data-done="' + S.escapeHtml(lesson.id) + '"' +
         (done.indexOf(lesson.id) !== -1 ? " checked" : "") + "> " +
         S.t("أنهيت الدرس", "I finished this lesson") + "</label></div>" +
@@ -421,6 +426,20 @@
           data.lessons.length + " درسًا • " + data.questions.length + " سؤالًا • " + data.flashcards.length + " بطاقة",
           data.lessons.length + " lessons • " + data.questions.length + " questions • " + data.flashcards.length + " flashcards");
         allLessons = data.lessons;
+        document.querySelectorAll("[data-exam-guidance]").forEach(function (el) {
+          el.dataset.examGuidance = slug;
+          if (window.Sciencawy.training) window.Sciencawy.training.mountGuidance(el, slug);
+        });
+        document.querySelectorAll("[data-level-test]").forEach(function (el) {
+          el.dataset.levelTest = slug;
+          if (window.Sciencawy.training) window.Sciencawy.training.mountLevelTest(el, slug);
+        });
+        var aLink = document.querySelector("[data-course-assistant-link]");
+        if (aLink) aLink.href = "assistant.html?slug=" + slug;
+        var qLink = document.querySelector("[data-course-questions-link]");
+        if (qLink) qLink.href = "questions.html?slug=" + slug;
+        var cLink = document.querySelector("[data-course-cards-link]");
+        if (cLink) cLink.href = "flashcards.html?slug=" + slug;
         allQuestions = data.questions || [];
         emptyEl.hidden = true;
         applySearch();

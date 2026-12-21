@@ -843,7 +843,13 @@
       return '<option value="' + S.escapeHtml(c.slug) + '">' +
         S.escapeHtml(lang === "en" && c.title_en ? c.title_en : c.title) + "</option>";
     }).join("");
-    var wanted = new URLSearchParams(location.search).get("slug");
+    var params = new URLSearchParams(location.search);
+    var wanted = params.get("slug");
+    var prefill = params.get("q");
+    if (prefill && questionInput && !questionInput.value) {
+      questionInput.value = prefill;
+      questionInput.focus();
+    }
     if (wanted && courses.some(function (c) { return c.slug === wanted; })) courseSelect.value = wanted;
     applyCourseTheme(courseSelect.value);
     courseSelect.addEventListener("change", function () { applyCourseTheme(courseSelect.value); });
@@ -918,7 +924,7 @@
     answerText.innerHTML = data.blocks ? renderBlocks(data.blocks) : renderPlainAnswer(lastAnswer);
     var sources = Array.isArray(data.sources) ? data.sources : [];
     answerSources.innerHTML = sources.length ? sources.map(function (s) {
-      var label = [s.lesson_title, s.heading, s.page_number ? "صفحة " + s.page_number : "", s.document_title]
+      var label = [s.lesson_title, s.heading, s.page_number ? (lang === "en" ? "page " : "صفحة ") + s.page_number : "", s.document_title]
         .filter(Boolean).join(" — ");
       return "<li>" + S.escapeHtml(label || T.noSource) + "</li>";
     }).join("") : "<li>" + S.escapeHtml(T.noSource) + "</li>";

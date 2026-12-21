@@ -221,14 +221,18 @@
     var title = lessonTitle(slug, q.lessonId);
     var tags = (title ? '<span class="tag">' + S.escapeHtml(title) + "</span> " : "") +
       '<span class="tag">' + S.t("غلطت فيه " + (q.count || 1) + " مرة",
-        "Missed " + (q.count || 1) + " time(s)") + "</span>";
+        "Missed " + (q.count || 1) + " time(s)") + "</span> " +
+      '<span class="tag">' + S.t("إتقان: " + (stored.streak || 0) + "/٣ صح متباعدة",
+        "Mastery: " + (stored.streak || 0) + "/3 spaced correct") + "</span> " +
+      '<span class="tag">' + (!stored.due || stored.due <= Date.now()
+        ? S.t("مستحق دلوقتي", "Due now") : S.t("يرجع لاحقًا", "Returns later")) + "</span>";
     var body = "";
     if (hasChoices) {
       body += '<div class="choice-list">' + choices.map(function (choice, ci) {
         var cls = "choice";
-        if (attempt.solved && ci === q.correctIndex) cls += " correct";
+        if ((attempt.solved || attempt.answeredCorrect) && ci === q.correctIndex) cls += " correct";
         if ((attempt.wrong || []).indexOf(ci) !== -1) cls += " wrong";
-        var disabled = attempt.solved || (attempt.wrong || []).indexOf(ci) !== -1;
+        var disabled = attempt.solved || attempt.answeredCorrect || (attempt.wrong || []).indexOf(ci) !== -1;
         return '<button type="button" class="' + cls + '" data-mistake-choice="' + ci +
           '" data-slug="' + S.escapeHtml(slug) + '" data-qid="' + S.escapeHtml(q.id) + '"' +
           (disabled ? " disabled" : "") + ">" + S.escapeHtml(choice) + "</button>";
@@ -250,8 +254,13 @@
       }
     }
     if (attempt.solved) {
-      body += '<p class="form-status">' + S.t("صح! اتصلح الخطأ واتشال من قائمتك. ",
-        "Correct! This mistake is fixed and removed from your list. ") +
+      body += '<p class="form-status">' + S.t("صح! أتقنته واتشال من قائمتك. ",
+        "Correct! Mastered and removed from your list. ") +
+        S.escapeHtml(q.explanation || "") + "</p>";
+    } else if (attempt.answeredCorrect) {
+      body += '<p class="form-status">' + S.t(
+        "صح! دي مرة " + (attempt.streak || 1) + " من ٣ مرات صح متباعدة، والسؤال هيرجع لك في موعده الجاي لحد ما تتقنه. ",
+        "Correct! That is " + (attempt.streak || 1) + " of 3 spaced correct answers; it will return when due until mastered. ") +
         S.escapeHtml(q.explanation || "") + "</p>";
     } else if ((attempt.wrong || []).length || attempt.notYet) {
       body += '<p class="form-status">' + S.t("لسه مش صح، والخطأ باقي في قائمتك. جرّب تاني أو راجع الدرس.",
@@ -270,8 +279,8 @@
 
   function mistakesHtml() {
     var html = "<h2>" + S.t("أخطائي", "My mistakes") + "</h2><p>" + S.t(
-      "كل سؤال غلطت فيه محفوظ هنا. حلّه صح وهيتشال، ولو غلطت تاني هيفضل لحد ما تصلّحه.",
-      "Every question you missed is saved here. Answer it correctly and it is removed; miss again and it stays until you fix it.") + "</p>";
+      "كل سؤال غلطت فيه محفوظ هنا ويرجع لك على فترات متباعدة. يتشال بس لما تحلّه صح ٣ مرات متباعدة، ولو غلطت تاني العداد يرجع صفر.",
+      "Every missed question is saved here and returns at spaced intervals. It is removed only after three spaced correct answers; another miss resets the counter.") + "</p>";
     COURSES.forEach(function (slug) {
       var list = S.mistakes.list(slug).slice();
       // اللي اتصلح في الجلسة دي يفضل ظاهر بنتيجة صح بدل ما يختفي فجأة.
@@ -379,8 +388,11 @@
       var attempt = attempts[key] = attempts[key] || { slug: slug, q: q, wrong: [] };
       attempt.q = q;
       if (Number(choiceBtn.dataset.mistakeChoice) === q.correctIndex) {
-        attempt.solved = true;
-        S.mistakes.record(slug, q, true); // صح: الخطأ يتمسح
+        var res = S.mistakes.record(slug, q, true);
+        attempt.solved = Boolean(res && res.mastered);
+        attempt.answeredCorrect = true;
+        attempt.streak = res ? res.streak : 0;
+        attempt.due = res ? res.due : null;
       } else {
         attempt.wrong.push(Number(choiceBtn.dataset.mistakeChoice));
         S.mistakes.record(slug, q, false); // غلط: الخطأ يبقى ويتعدّ تاني
@@ -401,8 +413,11 @@
         attempts[kSlug + ":" + kQid] || { slug: kSlug, q: kQ, wrong: [], revealed: true };
       kAttempt.q = kQ;
       if (known) {
-        kAttempt.solved = true;
-        S.mistakes.record(kSlug, kQ, true);
+        var kRes = S.mistakes.record(kSlug, kQ, true);
+        kAttempt.solved = Boolean(kRes && kRes.mastered);
+        kAttempt.answeredCorrect = true;
+        kAttempt.streak = kRes ? kRes.streak : 0;
+        kAttempt.due = kRes ? kRes.due : null;
       } else if (!kAttempt.notYet) {
         kAttempt.notYet = true;
         S.mistakes.record(kSlug, kQ, false);

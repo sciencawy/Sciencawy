@@ -69,9 +69,20 @@
           Math.floor(idx * contentDays / Math.max(1, lessons.length)));
       });
     } else {
+      var level = null;
+      try { level = JSON.parse(localStorage.getItem("sciencawy_level_test") || "null"); } catch (e) {}
+      var focusIds = level && level.slug === slug ? (level.focus || []) : [];
+      var lightIds = level && level.slug === slug ? (level.light || []) : [];
+      var pastByLesson = {};
+      questions.forEach(function (q) {
+        if (q.source) pastByLesson[q.lessonId] = (pastByLesson[q.lessonId] || 0) + 1;
+      });
       var weights = lessons.map(function (lesson) {
-        return MIN_PER_LESSON + (qByLesson[lesson.id] || 0) * MIN_PER_QUESTION +
-          (cByLesson[lesson.id] || 0) * MIN_PER_CARD;
+        var w = MIN_PER_LESSON + (qByLesson[lesson.id] || 0) * MIN_PER_QUESTION +
+          (cByLesson[lesson.id] || 0) * MIN_PER_CARD + (pastByLesson[lesson.id] || 0) * 2;
+        if (focusIds.indexOf(lesson.id) !== -1) w *= 1.6;
+        if (lightIds.indexOf(lesson.id) !== -1) w *= 0.55;
+        return w;
       });
       var prefix = [0];
       weights.forEach(function (w) { prefix.push(prefix[prefix.length - 1] + w); });

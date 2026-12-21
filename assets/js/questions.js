@@ -12,6 +12,7 @@
   var courseSelect = document.querySelector("#course-select");
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
   var focusQid = new URLSearchParams(location.search).get("q") || "";
+  var wantedSource = new URLSearchParams(location.search).get("source") || "";
   function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",courseSlug==="invertebrates-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2"&&courseSlug!=="invertebrates-2");}
   applyCourseTheme();
   var allRows = [];
@@ -65,8 +66,8 @@
     return labels[source] || source;
   }
   function sourceCategory(q) {
-    if (q.tag === "exam-style" || q.doctorPattern) return "doctor-style";
-    if (q.source || q.tag === "exam") return "real-exam";
+    if (q.source) return "real-exam";
+    if (q.tag === "exam-style" || q.tag === "exam" || q.doctorPattern) return "doctor-style";
     return "course";
   }
   function difficultyLabel(d) {
@@ -77,7 +78,8 @@
     return labels[d] || d;
   }
   function tagLabel(q) {
-    if (q.tag === "exam") return S.t("امتحان فعلي", "Real exam");
+    if (q.source) return S.t("امتحان فعلي", "Real exam");
+    if (q.tag === "exam") return S.t("أسئلة تدريبية إضافية", "Extra practice");
     if (q.tag === "exam-style") return S.t("أسئلة تدريبية إضافية", "Extra practice");
     if (q.tag === "pcr") return "PCR";
     return q.topic || S.t("المقرر", "Course");
@@ -319,6 +321,12 @@
       lessonTitles = {};
       (data.lessons || []).forEach(function (l) { lessonTitles[l.id] = l.title; });
       buildFilters();
+      if (wantedSource && sourceFilter) sourceFilter.value = wantedSource;
+      var guidance = document.querySelector("[data-exam-guidance]");
+      if (guidance && S.training) {
+        guidance.dataset.examGuidance = courseSlug;
+        S.training.mountGuidance(guidance, courseSlug);
+      }
       render();
     }).catch(function () {
       if (!S.supabaseReady) {

@@ -988,3 +988,20 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 .vd-lightbox p{margin:0;max-width:760px;color:#f4efe2;font-weight:650;line-height:1.7;text-align:center;max-height:18dvh;overflow:auto}
 .vd-lightbox-close{position:absolute;top:14px;inset-inline-end:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#223;font-size:1.15rem;font-weight:900;cursor:pointer;z-index:1}
 @media(max-width:640px){.vd-vs-row{grid-template-columns:1fr;gap:6px}.vd-vs-mid{max-width:none;display:flex;justify-content:center}.vd-stepper{padding:12px}.vd-quickcheck{padding:12px}}
+
+/* التدريب الذكي 2026-12-21 */
+.train-guidance,.train-level{display:grid;gap:12px}
+.train-guidance h3,.train-level h3{margin:0}
+.train-big{margin:0;font-size:1.05rem;color:var(--ink-2)}
+.train-big strong{font-family:var(--serif);font-size:2rem;color:var(--brand-dark);line-height:1}
+.train-bar-row{display:grid;grid-template-columns:minmax(0,1.2fr) 1fr auto;gap:10px;align-items:center}
+.train-bar-row a{color:var(--ink);font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+.train-bar{height:14px;border-radius:99px;background:var(--surface-soft);border:1px solid var(--border);overflow:hidden}
+.train-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent))}
+.train-bar-row strong{white-space:nowrap;color:var(--brand-dark)}
+.train-level-q{border-top:1px solid var(--border);padding-top:12px}
+.train-level-q p{margin:0 0 8px;color:var(--ink);line-height:1.7}
+.train-level-result{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.train-level-result h4{margin:0 0 8px;color:var(--ink)}
+.train-level-result ul{margin:0;padding-inline-start:20px;line-height:1.9}
+@media(max-width:640px){.train-bar-row{grid-template-columns:1fr auto}.train-bar{grid-column:1/-1;order:3}.train-level-result{grid-template-columns:1fr}}

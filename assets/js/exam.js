@@ -17,6 +17,8 @@
   var phase = "setup"; // setup | running | done
   var selectedSlug = ALLOWED.indexOf(slugParam) !== -1 ? slugParam : "molecular-biology";
   var selectedCount = 20;
+  var modeParam = new URLSearchParams(location.search).get("mode");
+  var selectedMode = ["past", "mistakes"].indexOf(modeParam) !== -1 ? modeParam : "all";
   var bankCount = null; // عدد الأسئلة المؤهلة في المقرر المختار
   var loading = true;
   var loadError = false;
@@ -58,6 +60,16 @@
     Object.keys(q).forEach(function (k) { copy[k] = q[k]; });
     copy.choices = choicesOf(q).slice();
     return copy;
+  }
+  function poolOf(data) {
+    var pool = eligibleOf(data);
+    if (selectedMode === "past") return pool.filter(function (q) { return Boolean(q.source); });
+    if (selectedMode === "mistakes" && S.mistakes) {
+      var ids = {};
+      S.mistakes.list(selectedSlug).forEach(function (m) { ids[m.id] = true; });
+      return pool.filter(function (q) { return ids[q.id]; });
+    }
+    return pool;
   }
   function eligibleOf(data) {
     return ((data && data.questions) || []).filter(isEligible).map(normalize);
@@ -140,7 +152,18 @@
       '<select id="exam-count">' + [20, 40].map(function (n) {
         return '<option value="' + n + '"' + (n === selectedCount ? " selected" : "") + ">" +
           n + " " + S.t("سؤالًا", "questions") + "</option>";
-      }).join("") + "</select></div></div>";
+      }).join("") + "</select></div>" +
+      '<div class="field"><label for="exam-mode">' + S.t("مصدر الأسئلة", "Question source") + '</label>' +
+      '<select id="exam-mode">' +
+      [["all", S.t("كل بنك الأسئلة", "Whole question bank")],
+       ["past", S.t("امتحانات فعلية محفوظة بس", "Saved past-exam questions only")],
+       ["mistakes", S.t("أخطائي المحفوظة بس", "My saved mistakes only")]].map(function (pair) {
+        return '<option value="' + pair[0] + '"' + (pair[0] === selectedMode ? " selected" : "") +
+          ">" + esc(pair[1]) + "</option>";
+      }).join("") + "</select></div></div>" +
+      (selectedMode === "past" ? '<p class="form-status">' + S.t(
+        "الامتحان ده من الأسئلة الفعلية القابلة للتصحيح التلقائي بس، وعددها بيختلف حسب المقرر؛ لو أقل من العدد المختار هيتاخد المتاح كله.",
+        "This exam uses only auto-gradable past-exam questions, whose count varies by course; if fewer than chosen, all available are used.") + "</p>" : "");
 
     if (loadError) {
       html += '<p class="notice">' + S.t("مش قادرين نحمّل أسئلة المقرر دلوقتي. حدّث الصفحة وجرّب تاني.",
@@ -165,7 +188,7 @@
     if (phase === "setup") renderSetup();
     return S.loadLocalCourse(selectedSlug).then(function (data) {
       if (token !== loadToken) return;
-      bankCount = eligibleOf(data).length;
+      bankCount = poolOf(data).length;
       loading = false;
       if (phase === "setup") renderSetup();
     }).catch(function () {
@@ -287,7 +310,7 @@
     loading = true; loadError = false;
     renderSetup();
     S.loadLocalCourse(selectedSlug).then(function (data) {
-      var pool = eligibleOf(data);
+      var pool = poolOf(data);
       loading = false;
       if (!pool.length) { loadError = true; renderSetup(); return; }
       var questions = shuffle(pool).slice(0, Math.min(selectedCount, pool.length));
@@ -345,7 +368,7 @@
     var durationSec = Math.min(total * 60, Math.max(0, Math.round((Date.now() - exam.startedAt) / 1000)));
 
     saveAttempt({
-      slug: exam.slug,
+      slug: exam.slug, mode: selectedMode,
       date: new Date().toISOString(),
       total: total,
       correct: correct,
@@ -381,8 +404,8 @@
           " • المدة المستخدمة: " + formatClock(r.durationSec),
           "Correct: " + r.correct + " • Wrong: " + r.wrong + " • Skipped: " + r.skipped +
           " • Time used: " + formatClock(r.durationSec)) + "</p>" +
-      "<p>" + S.t("الأسئلة اللي غلطت فيها أو سبتها اتسجلت في أخطائك للمراجعة، واللي جاوبتها صح اتشالت منها.",
-        "Questions you got wrong or skipped were saved to your mistakes for review, and ones you answered correctly were removed from it.") + "</p>" +
+      "<p>" + S.t("الأسئلة اللي غلطت فيها أو سبتها اتسجلت في أخطائك وترجع لك على فترات لحد ما تتقنها ٣ مرات صح متباعدة.",
+        "Questions you missed or skipped were saved to your mistakes and return at intervals until you answer them correctly three spaced times.") + "</p>" +
       '<div class="hero-actions" style="margin-top:8px">' +
       '<button type="button" class="btn btn-primary" data-exam-retry>' +
       S.t("امتحان جديد بنفس الإعدادات", "New exam with the same settings") + "</button>" +
@@ -439,6 +462,9 @@
     } else if (event.target.id === "exam-count") {
       selectedCount = Number(event.target.value) === 40 ? 40 : 20;
       renderSetup();
+    } else if (event.target.id === "exam-mode") {
+      selectedMode = event.target.value;
+      loadBankCount();
     }
   });
 
