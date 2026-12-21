@@ -187,23 +187,16 @@
     }).join("") + "</div>";
   }
   function visualSummary(lesson) {
-    var form = (VISUAL_FORM[slug] || {})[lesson.id] || "mindmap";
-    var body = {mindmap: formMindmap, timeline: formTimeline, flow: formFlow, cycle: formCycle,
-      comparison: formComparison, columns: formColumns, gallery: formGallery, layers: formLayers,
-      diagram: formDiagram, sites: formSites, plasmid: formPlasmid, hierarchy: formHierarchy}[form](lesson);
-    var cards = lesson.key.map(function (k, i) {
-      return '<div class="vs-card"><span class="vs-card-no">' + (i + 1) + "</span><p>" +
-        esc(k) + "</p></div>";
-    }).join("");
-    var alert = lesson.mistakes && lesson.mistakes.length
-      ? '<div class="vs-alert"><span aria-hidden="true">⚠</span><p><strong>' +
-        S.t("خد بالك:", "Watch out:") + "</strong> " + esc(lesson.mistakes[0]) + "</p></div>"
-      : "";
-    return '<section class="visual-summary vs-form-' + form + '" aria-label="' +
+    var drawn = window.SciencawyVisuals ? window.SciencawyVisuals.render(slug, lesson) : null;
+    var body = drawn || ('<div class="vd-wrap">' +
+      (lesson.images && lesson.images.length
+        ? '<figure class="vd-fig"><img src="' + esc(lesson.images[0].src) + '" alt="' +
+          esc(lesson.images[0].alt || "") + '" loading="lazy"><figcaption>' +
+          esc(lesson.images[0].caption || "") + "</figcaption></figure>" : "") + "</div>");
+    return '<section class="visual-summary" aria-label="' +
       S.t("ملخص مرئي للدرس", "Visual lesson summary") + '">' +
-      '<p class="vs-eyebrow">' + S.t("الدرس في دقيقة", "The lesson in one minute") + "</p>" +
-      body + statCards(lesson) +
-      '<div class="vs-cards">' + cards + "</div>" + alert + "</section>";
+      '<p class="vs-eyebrow">' + S.t("الدرس في صورة", "The lesson in a picture") + "</p>" +
+      body + "</section>";
   }
   function render(lessons) {
     if (!lessons.length) {

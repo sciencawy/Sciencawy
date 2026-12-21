@@ -866,3 +866,19 @@ html[data-theme="dark"] .lesson-figure figcaption{color:#3f5148}
   .vs-cycle{grid-template-columns:1fr 1fr}
   .vs-sites{gap:6px}
 }
+
+/* النسخة المرئية: رسومات SVG حقيقية */
+.vd-wrap{display:grid;gap:16px}
+.vd-svg{width:100%;height:auto;display:block;background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow-sm);padding:6px}
+.vd-fig{margin:0;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:10px;box-shadow:var(--shadow-sm);text-align:center}
+.vd-fig img{max-width:100%;max-height:340px;object-fit:contain;border-radius:12px}
+.vd-fig figcaption{margin-top:8px;color:var(--muted);font-size:.88rem;font-weight:650}
+html[data-theme="dark"] .vd-fig{background:#f7f3ea}
+.vd-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:12px}
+.vd-stat{background:var(--surface);border:2px solid var(--course-border);border-radius:18px;padding:14px 8px;text-align:center;box-shadow:var(--shadow-sm)}
+.vd-stat strong{display:block;font-family:var(--serif);font-size:1.7rem;line-height:1.2;color:var(--course-dark)}
+.vd-stat span{color:var(--muted);font-size:.86rem;font-weight:700}
+.vd-warn{display:flex;gap:10px;align-items:center;background:var(--amber-soft);border:1px solid var(--border-dark);border-radius:16px;padding:10px 16px;color:var(--amber-dark)}
+.vd-warn p{margin:0;font-weight:700;line-height:1.7}
+.vd-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.vd-duo{grid-template-columns:1fr}.visual-summary{padding:14px 10px 12px}}
