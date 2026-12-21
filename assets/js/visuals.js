@@ -528,7 +528,7 @@
     }[form] || t("المشهد بيشرح «" + section[0] + "» بصريًا.",
       "This scene explains “" + section[0] + "” visually.");
     return { form: form, guide: formGuide(form), scene: scene, steps: items.map(function (it) { return it.text; }),
-      caption: captionHtml(intro + t(" أهم نقطة: ", " Key point: ") + noticeClause(section[1])) };
+      caption: captionHtml(noticeClause(section[1])) };
   }
   function sectionBlock(section, index, lesson, course, no) {
     var part = sectionScene(section, index, lesson, course);

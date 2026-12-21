@@ -183,7 +183,17 @@
       return '<div class="vs-stat"><strong>' + esc(v) + "</strong></div>";
     }).join("") + "</div>";
   }
-  /* المحاضرة مدمجة: كل قسم مرئي ومكتوب معًا في صفحة واحدة */
+  /* درس هادئ: مقدمة قصيرة، رسم أساسي واحد، ثم الأقسام بالترتيب.
+     لا نرسم مشهدًا لكل قسم؛ المشهد الإضافي واحد فقط حيث يفيد فعلًا. */
+  function visualScore(section) {
+    var text = (section[0] + " " + section[1]).toLowerCase(), score = 0;
+    if (/\b(1[89]\d\d|20\d\d)\b/.test(text)) score += 5;
+    if (/دورة|cycle|تتكرر|repeats|مراحل|خطوات|stages|steps|آلية|mechanism|يتحول|ينتقل|then/.test(text)) score += 4;
+    if (/مقابل|بينما|الفرق|مقارنة|versus|whereas|difference|compared/.test(text)) score += 4;
+    if (/أنواع|تصنيف|طوائف|شعب|types|classification|classes|phyla/.test(text)) score += 3;
+    if (/طبقات|layers|تركيب|أجزاء|structure|parts/.test(text)) score += 3;
+    return score;
+  }
   function ensureIntegrated(card) {
     if (!card) return;
     var body = card.querySelector("[data-integrated-lesson]");
@@ -196,35 +206,25 @@
       var el = body.querySelector('[data-visual-slot="' + slot + '"]');
       if (el && html) { el.innerHTML = html; el.hidden = false; }
     }
-    fill("hero", parts.hero);
-    fill("roadmap", parts.roadmap);
-    fill("stats", parts.stats);
-    fill("timeline", parts.timeline);
-    fill("comparison", parts.comparison);
-    parts.sections.forEach(function (part, i) {
-      var isProcess = ["flow", "cycle", "timeline"].indexOf(part.form) !== -1 &&
-        part.steps && part.steps.length >= 2;
-      var stepper = isProcess ? stepperHtml(lesson, i, part.steps) : "";
-      var sceneHtml = isProcess
-        ? '<details class="vd-full-diagram"><summary>' +
-          S.t("المخطط كامل مرة واحدة", "The full diagram at once") + "</summary>" + part.scene + "</details>"
-        : part.scene;
-      fill("section-" + i,
-        '<div class="integrated-visual" data-visual-block>' +
-        (part.guide ? '<p class="vd-guide">' + S.escapeHtml(part.guide) + "</p>" : "") +
-        stepper + sceneHtml + (part.caption || "") + "</div>");
-    });
-    fill("table", parts.table);
-    fill("terms", parts.terms);
-    fill("key", parts.key);
-    fill("mistakes", parts.mistakes);
-    fill("summary", parts.summary);
-    /* صورة المادة الموجودة داخل المشهد الرئيسي لا نكررها في قسمها */
-    if (parts.heroHasFigure) {
-      var dup = body.querySelector('[data-lesson-figure="' + parts.heroFigureIndex + '"]');
-      if (dup) dup.hidden = true;
+    /* الرسم الأساسي فقط: من غير شريط أرقام أو تنبيه أو صورة مكررة حوله */
+    var heroSvg = (parts.hero || "").match(/<svg[\s\S]*?<\/svg>/);
+    if (heroSvg) {
+      fill("hero", '<figure class="lesson-main-visual" data-visual-block>' + heroSvg[0] +
+        '<figcaption><strong>' + S.t("لاحظ:", "Notice:") + "</strong> " +
+        S.escapeHtml(gist((lesson.key || [])[0] || lesson.summary)) + "</figcaption></figure>");
     }
-    body.querySelectorAll("[data-stepper]").forEach(paintStepper);
+    /* مشهد إضافي واحد كحد أقصى، في القسم الأقوى بصريًا وبلا صورة مادة */
+    var best = -1, bestScore = 3;
+    lesson.sections.forEach(function (section, i) {
+      if ((lesson.images || [])[i]) return;
+      var score = visualScore(section);
+      if (score > bestScore) { bestScore = score; best = i; }
+    });
+    if (best >= 0 && parts.sections[best]) {
+      var part = parts.sections[best];
+      fill("section-" + best, '<div class="integrated-visual" data-visual-block>' +
+        part.scene + (part.caption || "") + "</div>");
+    }
     body.dataset.rendered = "1";
   }
 
@@ -265,19 +265,26 @@
     });
     if (!pool.length) return "";
     var q = pool[(sectionIndex * 7 + (lesson.order || 0)) % pool.length];
-    return '<div class="vd-quickcheck" data-quickcheck="' + S.escapeHtml(q.id) + '">' +
-      "<strong>✓ " + S.t("ثبّت القسم بسؤال سريع", "Lock the section with a quick check") + "</strong>" +
+    return '<details class="vd-quickcheck" data-quickcheck="' + S.escapeHtml(q.id) + '">' +
+      "<summary>✓ " + S.t("سؤال سريع للتثبيت", "Quick check") + "</summary>" +
       "<p>" + S.escapeHtml(q.question) + '</p><div class="choice-list">' +
       q.choices.map(function (choice, ci) {
         return '<button type="button" class="choice" data-quick-choice="' + ci + '">' +
           S.escapeHtml(choice) + "</button>";
-      }).join("") + '</div><p class="vd-quick-feedback" data-quick-feedback aria-live="polite"></p></div>';
+      }).join("") + '</div><p class="vd-quick-feedback" data-quick-feedback aria-live="polite"></p></details>';
   }
-  function trapHtml(lesson, sectionIndex) {
+  function trapIndex(lesson) {
     var mistakes = lesson.mistakes || [];
-    if (sectionIndex >= mistakes.length) return "";
+    for (var i = 0; i < mistakes.length; i++) {
+      if (/≠|لا |ليس|ليست|فقط|not |no |only|never/i.test(mistakes[i])) return i;
+    }
+    return -1;
+  }
+  function trapHtml(lesson) {
+    var i = trapIndex(lesson);
+    if (i < 0) return "";
     return '<div class="vd-trap" role="note"><span aria-hidden="true">⚠</span><p><strong>' +
-      S.t("فخ امتحان:", "Exam trap:") + "</strong> " + S.escapeHtml(mistakes[sectionIndex]) + "</p></div>";
+      S.t("خد بالك:", "Watch out:") + "</strong> " + S.escapeHtml(lesson.mistakes[i]) + "</p></div>";
   }
   function render(lessons) {
     if (!lessons.length) {
@@ -301,12 +308,16 @@
       function slot(name) {
         return '<div class="visual-slot" data-visual-slot="' + name + '" hidden></div>';
       }
-      /* كل قسم: عنوانه ثم مشهده المرئي ثم شرحه المكتوب ثم صورة مادته */
+      var trapAt = trapIndex(lesson);
       var sections = lesson.sections.map(function (sec, i) {
         var im = (lesson.images || [])[i];
-        return '<section class="integrated-section"><h4>' + S.escapeHtml(sec[0]) + "</h4>" +
-          slot("section-" + i) + "<p>" + S.escapeHtml(sec[1]) + "</p>" +
-          (im ? figure(im, i, sec) : "") + trapHtml(lesson, i) + quickCheckHtml(lesson, i) + "</section>";
+        return '<section class="integrated-section" id="' + S.escapeHtml(lesson.id) + "-sec-" + (i + 1) + '">' +
+          '<p class="section-progress">' + S.t("القسم " + (i + 1) + " من " + lesson.sections.length,
+            "Section " + (i + 1) + " of " + lesson.sections.length) + "</p>" +
+          "<h4>" + S.escapeHtml(sec[0]) + "</h4>" + slot("section-" + i) +
+          (im ? figure(im, i, sec) : "") + "<p>" + S.escapeHtml(sec[1]) + "</p>" +
+          (i === Math.min(1, lesson.sections.length - 1) ? trapHtml(lesson) : "") +
+          (i === lesson.sections.length - 1 ? quickCheckHtml(lesson, i) : "") + "</section>";
       }).join("");
       var extraFigures = (lesson.images || []).slice(lesson.sections.length).map(function (im, i) {
         return figure(im, lesson.sections.length + i);
@@ -319,6 +330,33 @@
             return "<tr>" + row.map(function (c) { return "<td>" + S.escapeHtml(c) + "</td>"; }).join("") + "</tr>";
           }).join("") + "</tbody></table></div>";
       }
+      var intro = '<section class="lesson-intro">' +
+        "<h4>" + S.t("الدرس ده عن إيه؟", "What is this lesson about?") + "</h4>" +
+        "<p>" + S.escapeHtml(lesson.objective) + "</p>" +
+        "<h5>" + S.t("هيمشي إزاي؟", "How will it flow?") + "</h5>" +
+        '<ol class="lesson-flow">' + lesson.sections.map(function (sec, i) {
+          return '<li><a href="#' + S.escapeHtml(lesson.id) + "-sec-" + (i + 1) + '">' +
+            S.escapeHtml(sec[0]) + "</a></li>";
+        }).join("") + "</ol>" +
+        "<h5>" + S.t("لو أول مرة تذاكره", "If this is your first time") + "</h5>" +
+        "<p>" + S.t("اقرأ الأقسام بالترتيب، وبص على الرسم أو الصورة قبل شرح كل قسم، وبعد آخر قسم جاوب السؤال السريع. في الآخر راجع الخلاصة والمصطلحات والأخطاء الشائعة، وبعدين اتدرب على أسئلة المقرر.",
+          "Read the sections in order, look at the diagram or figure before each explanation, then answer the quick check after the last section. Finish with the summary, terms and common mistakes, then train on course questions.") + "</p>" +
+        "<p class=\"lesson-revise\">" + S.t("لو بتراجع: ابدأ من «الخلاصة وأهم النقاط» و«أخطاء شائعة»، وارجع لأي قسم ناقصك بس.",
+          "If you are revising: start with the summary and common mistakes, and return only to any section you still need.") + "</p></section>";
+      var review = '<section class="lesson-review"><h4>' + S.t("مراجعة الدرس", "Lesson review") + "</h4>" +
+        (table ? "<h5>" + S.t("جدول الدرس", "Lesson table") + "</h5>" + table : "") +
+        "<h5>" + S.t("مصطلحات مهمة", "Key terms") + '</h5><dl class="term-list">' +
+        lesson.terms.map(function (t) {
+          return "<div><dt>" + S.escapeHtml(t[0]) + "</dt><dd>" + S.escapeHtml(t[1]) + "</dd></div>";
+        }).join("") + "</dl>" +
+        "<h5>" + S.t("أخطاء شائعة", "Common mistakes") + "</h5><ul>" +
+        lesson.mistakes.filter(function (_, i) { return i !== trapAt; })
+          .map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul>" +
+        "<h5>" + S.t("الخلاصة وأهم النقاط", "Summary and key points") + "</h5>" +
+        "<p>" + S.escapeHtml(lesson.summary) + "</p><ol>" +
+        (lesson.key || []).slice(0, 5).map(function (k) {
+          return "<li>" + S.escapeHtml(k) + "</li>";
+        }).join("") + "</ol></section>";
       return '<details class="lesson-card" id="lesson-' + S.escapeHtml(lesson.id) + '">' +
         "<summary>" + lesson.order + ". " + S.escapeHtml(lesson.title) + "</summary>" +
         '<div class="lesson-meta"><span class="tag">' + S.escapeHtml(lesson.priority) + "</span>" +
@@ -327,24 +365,7 @@
           "course.html?slug=" + slug + "#lesson-" + lesson.id) : "") + "</div>" +
         '<div class="lesson-body integrated-lesson" data-integrated-lesson="' +
         S.escapeHtml(lesson.id) + '">' +
-        '<p class="vs-eyebrow">' +
-        S.t("المحاضرة مرئي ومكتوب معًا: شوف المشهد واقرأ شرحه في نفس القسم",
-            "Visual and written together: see the scene and read its explanation in the same section") + "</p>" +
-        '<p><strong>' + S.t("هدف الدرس:", "Lesson objective:") + "</strong> " +
-        S.escapeHtml(lesson.objective) + "</p>" +
-        slot("hero") + slot("roadmap") + slot("stats") + slot("timeline") +
-        sections + extraFigures +
-        (table ? '<section class="integrated-section">' + slot("comparison") + slot("table") + table + "</section>" : "") +
-        '<section class="integrated-section">' + slot("terms") +
-        '<div class="term-grid">' + lesson.terms.map(function (t) {
-          return "<div><strong>" + S.escapeHtml(t[0]) + "</strong><br>" + S.escapeHtml(t[1]) + "</div>";
-        }).join("") + "</div></section>" +
-        '<section class="integrated-section">' + slot("key") + "<ul>" +
-        lesson.key.map(function (k) { return "<li>" + S.escapeHtml(k) + "</li>"; }).join("") + "</ul></section>" +
-        '<section class="integrated-section">' + slot("mistakes") + "<ul>" +
-        lesson.mistakes.map(function (m) { return "<li>" + S.escapeHtml(m) + "</li>"; }).join("") + "</ul></section>" +
-        '<section class="integrated-section">' + slot("summary") +
-        "<p>" + S.escapeHtml(lesson.summary) + "</p></section>" +
+        intro + slot("hero") + sections + extraFigures + review +
         "<h4>" + S.t("أسئلة سريعة", "Quick questions") + "</h4>" + lesson.quick.map(function (q) {
           return "<p><strong>" + S.escapeHtml(q[0]) + "</strong><br>" + S.escapeHtml(q[1]) + "</p>";
         }).join("") +

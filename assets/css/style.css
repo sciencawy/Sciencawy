@@ -1033,3 +1033,39 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 .train-guidance-more::after{content:" ▾"}
 .train-guidance[open ] .train-guidance-more::after{content:" ▴"}
 .train-guidance-body{display:grid;gap:12px;padding:0 18px 18px}
+
+/* درس هادئ 2026-12-21: مقدمة قصيرة ومسار واحد من غير زحمة */
+.integrated-lesson{gap:18px;line-height:1.85}
+.lesson-intro{background:var(--course-soft);border:1px solid var(--course-border);border-radius:var(--radius-lg);padding:18px}
+.lesson-intro h4,.lesson-review h4{margin:0 0 8px;font-size:1.12rem}
+.lesson-intro h5,.lesson-review h5{margin:18px 0 6px;color:var(--course-dark);font-size:1rem}
+.lesson-intro p{margin:0}
+.lesson-flow{margin:0;padding-inline-start:24px;display:grid;gap:4px}
+.lesson-flow a{color:var(--ink);font-weight:700;text-decoration:none}
+.lesson-flow a:hover{text-decoration:underline}
+.lesson-revise{margin-top:12px!important;color:var(--ink-2);font-size:.94rem}
+.lesson-main-visual{margin:0;display:grid;gap:8px}
+.lesson-main-visual figcaption{background:var(--surface);border:1px solid var(--course-border);border-inline-start:5px solid var(--course);border-radius:14px;padding:10px 14px;color:var(--ink-2);line-height:1.75}
+.integrated-section{gap:12px;margin-top:0;padding-top:22px;border-top:1px solid var(--border)}
+.section-progress{margin:0!important;color:var(--course-dark);font-size:.84rem;font-weight:800}
+.integrated-section>h4{margin:0;font-size:1.16rem}
+.integrated-visual{background:none;border:0;padding:0}
+.lesson-review{display:grid;gap:8px;padding-top:22px;border-top:1px solid var(--border)}
+.lesson-review p,.lesson-review ul,.lesson-review ol{margin:0}
+.lesson-review ul,.lesson-review ol{padding-inline-start:24px;display:grid;gap:6px}
+.term-list{display:grid;gap:0;margin:0}
+.term-list div{display:grid;grid-template-columns:minmax(110px,.8fr) 1.6fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--border)}
+.term-list dt{font-weight:800;color:var(--ink)}
+.term-list dd{margin:0;color:var(--ink-2)}
+.vd-quickcheck{border-width:1.4px;padding:12px 14px}
+.vd-quickcheck summary{cursor:pointer;color:var(--course-dark);font-weight:800}
+.vd-quickcheck>p{margin-top:10px}
+@media(max-width:640px){
+  .lesson-intro{padding:16px 14px}
+  .integrated-section{padding-top:18px}
+  .term-list div{grid-template-columns:1fr;gap:2px}
+}
+[data-theme="dark"] .lesson-intro{background:var(--surface-soft)}
+[data-theme="dark"] .lesson-intro h4,[data-theme="dark"] .lesson-intro h5,
+[data-theme="dark"] .lesson-review h4,[data-theme="dark"] .lesson-review h5,
+[data-theme="dark"] .section-progress{color:var(--ink)}
