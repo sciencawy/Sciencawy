@@ -1023,3 +1023,13 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
   .index-main small{font-size:.78rem;letter-spacing:-.01em}
   .hero{padding:32px 0 38px}
 }
+.train-guidance{padding:0;overflow:hidden}
+.train-guidance summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:14px 18px}
+.train-guidance summary::-webkit-details-marker{display:none}
+.train-guidance-title{font-weight:800;color:var(--ink)}
+.train-guidance-sum{color:var(--ink-2);font-size:.94rem}
+.train-guidance-sum strong{font-family:var(--serif);font-size:1.35rem;color:var(--brand-dark)}
+.train-guidance-more{margin-inline-start:auto;color:var(--teal-dark);font-weight:800;font-size:.9rem;white-space:nowrap}
+.train-guidance-more::after{content:" ▾"}
+.train-guidance[open ] .train-guidance-more::after{content:" ▴"}
+.train-guidance-body{display:grid;gap:12px;padding:0 18px 18px}

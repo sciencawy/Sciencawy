@@ -4,6 +4,12 @@
   var S = window.Sciencawy;
   if (!S) return;
   function esc(x) { return S.escapeHtml(x); }
+  var KNOWN = ["molecular-biology", "entomology-2", "invertebrates-2"];
+  function slugFromUrl() {
+    var slug = new URLSearchParams(location.search).get("slug");
+    return KNOWN.indexOf(slug) !== -1 ? slug : null;
+  }
+  function resolveSlug(attr) { return slugFromUrl() || attr || "molecular-biology"; }
   function isPastExam(q) { return Boolean(q && q.source); }
   function stats(data) {
     var lessons = data.lessons || [], questions = data.questions || [];
@@ -31,25 +37,36 @@
     }).join("");
     var rare = st.rare.length ? '<p><strong>' + S.t("أقل ظهورًا في المحفوظ:", "Rare in the saved bank:") +
       "</strong> " + st.rare.map(function (r) { return esc(r.title) + " (" + r.count + ")"; }).join("، ") + "</p>" : "";
-    return '<section class="card train-guidance" data-exam-guidance-card><h3>' +
-      S.t("نقاط الامتحان من الأسئلة الفعلية المحفوظة", "Exam points from the saved past-exam questions") + "</h3>" +
-      '<p class="train-big"><strong>' + st.past + "</strong> " +
-      S.t("سؤالًا فعليًا محفوظًا من أصل " + st.total + " سؤالًا في البنك",
-          "saved past-exam questions out of " + st.total + " in the bank") + "</p>" +
+    var top = st.rows.length && st.rows[0].count ? st.rows[0] : null;
+    return '<details class="card train-guidance" data-exam-guidance-card>' +
+      '<summary><span class="train-guidance-title">' +
+      S.t("نقاط الامتحان من الأسئلة الفعلية", "Exam points from past-exam questions") + "</span>" +
+      '<span class="train-guidance-sum"><strong>' + st.past + "</strong> " +
+      S.t("سؤالًا فعليًا من أصل " + st.total, "past-exam questions of " + st.total) +
+      (top ? " · " + S.t("الأكتر: ", "Top: ") + esc(top.title) + " (" + top.count + ")" : "") +
+      '</span><span class="train-guidance-more">' + S.t("التفاصيل", "Details") + "</span></summary>" +
+      '<div class="train-guidance-body">' +
       '<p class="form-status">' + S.t(
-        "الأرقام دي محسوبة من أسئلة الامتحانات الفعلية الموجودة في بنكنا بمصدرها، وبتوريك توزيعها على الدروس. دي إرشاد للمذاكرة مش وعد بأسئلة الامتحان الجاي.",
-        "These figures are computed from the sourced past-exam questions in our bank and show their spread across lessons. Guidance for studying, not a promise about the next exam.") + "</p>" +
+        "الأرقام دي محسوبة من أسئلة الامتحانات الفعلية الموجودة في بنك المقرر ده بمصدرها، وبتوريك توزيعها على دروسه. دي إرشاد للمذاكرة مش وعد بأسئلة الامتحان الجاي.",
+        "These figures are computed from the sourced past-exam questions in this course's bank and show their spread across its lessons. Guidance for studying, not a promise about the next exam.") + "</p>" +
       bars + rare +
       '<div class="hero-actions" style="margin-top:12px">' +
       '<a class="btn btn-primary" href="questions.html?slug=' + esc(slug) + '&source=real-exam">' +
       S.t("اتدرب على الأسئلة الفعلية", "Train on past-exam questions") + "</a>" +
       '<a class="btn btn-secondary" href="exam.html?slug=' + esc(slug) + '&mode=past">' +
-      S.t("امتحان مؤقت من الفعلي", "Timed exam from past questions") + "</a></div></section>";
+      S.t("امتحان مؤقت من الفعلي", "Timed exam from past questions") + "</a></div></div></details>";
   }
   function mountGuidance(el, slug) {
     if (!el) return;
-    S.loadLocalCourse(slug).then(function (data) { el.innerHTML = guidanceHtml(data, slug); })
-      .catch(function () { el.innerHTML = ""; });
+    slug = slug || resolveSlug(null);
+    el.dataset.examGuidance = slug;
+    var token = (el._guidanceToken = (el._guidanceToken || 0) + 1);
+    S.loadLocalCourse(slug).then(function (data) {
+      if (el._guidanceToken !== token || el.dataset.examGuidance !== slug) return;
+      el.innerHTML = guidanceHtml(data, slug);
+    }).catch(function () {
+      if (el._guidanceToken === token) el.innerHTML = "";
+    });
   }
 
   /* اختبار مستوى سريع: سؤال لكل درس، والنتيجة تقول ركّز فين وخفف فين */
@@ -66,7 +83,7 @@
   }
   function mountLevelTest(el, defaultSlug) {
     if (!el) return;
-    var slug = defaultSlug || "molecular-biology";
+    var slug = resolveSlug(defaultSlug);
     var state = { slug: slug, items: [], answers: {}, done: false };
     function render() {
       var head = '<section class="card train-level"><h3>' +
@@ -175,18 +192,18 @@
     mountGuidance: mountGuidance, mountLevelTest: mountLevelTest };
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll("[data-exam-guidance]").forEach(function (el) {
-      mountGuidance(el, el.dataset.examGuidance || "molecular-biology");
+      mountGuidance(el, resolveSlug(el.dataset.examGuidance));
     });
     document.querySelectorAll("[data-level-test]").forEach(function (el) {
-      mountLevelTest(el, el.dataset.levelTest || "molecular-biology");
+      mountLevelTest(el, el.dataset.levelTest);
     });
   });
   document.addEventListener("sciencawy:langchange", function () {
     document.querySelectorAll("[data-exam-guidance]").forEach(function (el) {
-      mountGuidance(el, el.dataset.examGuidance || "molecular-biology");
+      mountGuidance(el, resolveSlug(el.dataset.examGuidance));
     });
     document.querySelectorAll("[data-level-test]").forEach(function (el) {
-      mountLevelTest(el, el.dataset.levelTest || "molecular-biology");
+      mountLevelTest(el, el.dataset.levelTest);
     });
   });
 })();
