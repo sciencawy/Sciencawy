@@ -717,7 +717,7 @@ body.course-theme-invertebrates .page-hero{background:radial-gradient(circle at 
 .lesson-figures{display:grid;gap:16px;margin:18px 0}
 .lesson-figure{margin:0;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow-sm)}
 .lesson-figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:10px;background:#fff}
-.lesson-figure figcaption{margin-top:10px;color:var(--ink-2);font-size:.92rem;line-height:1.7;text-align:center}
+.lesson-figure figcaption{margin-top:10px;color:var(--ink-2);font-size:.92rem;line-height:1.75;text-align:start}
 html[data-theme="dark"] .lesson-figure{background:#f7f3ea;border-color:#4a4033}
 html[data-theme="dark"] .lesson-figure figcaption{color:#3f5148}
 @media (max-width:640px){.lesson-figure{padding:8px}.lesson-figure img{max-height:420px}.lesson-figure figcaption{font-size:.86rem}}
@@ -872,7 +872,7 @@ html[data-theme="dark"] .lesson-figure figcaption{color:#3f5148}
 .vd-svg{width:100%;height:auto;display:block;background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow-sm);padding:6px}
 .vd-fig{margin:0;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:10px;box-shadow:var(--shadow-sm);text-align:center}
 .vd-fig img{max-width:100%;max-height:340px;object-fit:contain;border-radius:12px}
-.vd-fig figcaption{margin-top:8px;color:var(--muted);font-size:.88rem;font-weight:650}
+.vd-fig figcaption{margin-top:8px;color:var(--ink-2);font-size:.9rem;font-weight:650;line-height:1.75;text-align:start}
 html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 .vd-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:12px}
 .vd-stat{background:var(--surface);border:2px solid var(--course-border);border-radius:18px;padding:14px 8px;text-align:center;box-shadow:var(--shadow-sm)}
@@ -937,3 +937,11 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 .integrated-lesson .lesson-figure{margin:2px 0}
 .integrated-lesson .table-wrap{margin-top:2px}
 @media(max-width:640px){.integrated-visual{padding:10px 6px}.integrated-section{gap:8px}}
+
+/* تعليق تفسيري تحت كل مشهد مرئي */
+.vd-caption{margin:0;background:var(--surface);border:1px solid var(--course-border);
+  border-inline-start:5px solid var(--course);border-radius:14px;padding:10px 14px;
+  color:var(--ink-2);font-size:.92rem;line-height:1.8;text-align:start}
+.vd-caption strong{color:var(--course-dark)}
+.integrated-visual .vd-caption{box-shadow:var(--shadow-sm)}
+@media(max-width:640px){.vd-caption{font-size:.9rem;padding:9px 12px}}

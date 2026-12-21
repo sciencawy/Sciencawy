@@ -90,9 +90,10 @@
     fig: function (lesson, i, captionAr, captionEn) {
       var im = (lesson.images || [])[i || 0];
       if (!im) return "";
-      return '<figure class="vd-fig"><img src="' + esc(im.src) + '" alt="' +
+      var base = captionAr ? t(captionAr, captionEn) : (im.caption || "");
+      return '<figure class="vd-fig" data-figure-index="' + (i || 0) + '"><img src="' + esc(im.src) + '" alt="' +
         esc(im.alt || im.caption || "") + '" loading="lazy" decoding="async">' +
-        "<figcaption>" + esc(captionAr ? t(captionAr, captionEn) : (im.caption || "")) +
+        '<figcaption class="vd-fig-caption">' + esc(figureCaption(lesson, i || 0, base)) +
         "</figcaption></figure>";
     },
     /* شريط أرقام كبيرة */
@@ -225,6 +226,41 @@
     }
     return out.length ? out : [cleanText(body)];
   }
+  function shortText(text, max) {
+    var clean = cleanText(text);
+    if (clean.length <= max) return clean;
+    var cut = clean.slice(0, max);
+    var stop = Math.max(cut.lastIndexOf("؛"), cut.lastIndexOf(";"), cut.lastIndexOf("،"),
+      cut.lastIndexOf(","), cut.lastIndexOf(" "));
+    return cut.slice(0, stop > max * 0.55 ? stop : max).trim() + "…";
+  }
+  function noticeClause(text) {
+    var parts = clauses(text), best = parts[0] || cleanText(text), bestScore = -1;
+    parts.forEach(function (part) {
+      var score = 0;
+      if (/\d|%|°/.test(part)) score += 3;
+      if (/بينما|مقابل|لكن|الفرق|whereas|but|difference|compared/i.test(part)) score += 3;
+      if (/وظيفة|مسؤول|يؤدي|ينتج|يمنع|يسمح|function|responsible|produces|prevents|allows/i.test(part)) score += 2;
+      if (/لأن|بسبب|لذلك|because|therefore|so that/i.test(part)) score += 2;
+      if (part.length >= 30 && part.length <= 150) score += 1;
+      if (score > bestScore) { bestScore = score; best = part; }
+    });
+    return shortText(best, 150);
+  }
+  function captionHtml(text) {
+    return text ? '<p class="vd-caption"><strong>' + esc(t("لاحظ:", "Notice:")) +
+      "</strong> " + esc(text) + "</p>" : "";
+  }
+  function figureCaption(lesson, i, base) {
+    var sections = lesson.sections || [];
+    var section = sections[Math.min(i, Math.max(sections.length - 1, 0))];
+    var notice = section ? noticeClause(section[1]) : shortText(lesson.summary, 150);
+    return base + t(" — لاحظ: ", " — Notice: ") + notice;
+  }
+  function shortLabel(text) {
+    var clean = cleanText(text).split(/[:：؛;]/)[0];
+    return shortText(clean, 30);
+  }
   function nodeBubble(x, y, w, item, index, size) {
     var color = PALETTE[index % PALETTE.length], soft = SOFTS[index % SOFTS.length];
     var h = bubbleHeight(item.text, w, size || 12.5);
@@ -271,12 +307,13 @@
   }
   function sceneGrid(items, course, label, form) {
     var cols = items.length === 1 ? 1 : 2, colW = cols === 1 ? 312 : 164;
-    var rows = Math.ceil(items.length / cols), y = form === "tree" ? 92 : 18, s = "";
-    if (form === "tree") {
-      s += H.circ(180, 42, 31, { fill: C.soft, stroke: C.a, w: 2.4 }) + icon(iconFor(label, course), 180, 42, C.a, 1.15);
-    } else if (form === "radial") {
-      s += H.circ(180, 42, 31, { fill: C.softC, stroke: C.c, w: 2.4 }) + icon(iconFor(label, course), 180, 42, C.c, 1.15);
-      y = 92;
+    var rows = Math.ceil(items.length / cols), y = form === "tree" ? 118 : 18, s = "";
+    if (form === "tree" || form === "radial") {
+      var centerColor = form === "tree" ? C.a : C.c;
+      s += H.circ(180, 38, 29, { fill: form === "tree" ? C.soft : C.softC, stroke: centerColor, w: 2.4 }) +
+        icon(iconFor(label, course), 180, 38, centerColor, 1.1) +
+        textBlock(180, 84, shortLabel(label), 300, { size: 13.5, weight: 800, fill: centerColor }).svg;
+      y = 118;
     }
     for (var r = 0; r < rows; r++) {
       var rowItems = items.slice(r * cols, r * cols + cols);
@@ -286,7 +323,7 @@
         var idx = r * cols + c;
         var x = cols === 1 ? 24 : 14 + c * 176;
         if (form === "tree" || form === "radial") {
-          s += H.path("M180 " + (form === "tree" ? 73 : 73) + " C180 " + (y - 12) + ", " +
+          s += H.path("M180 98 C180 " + (y - 12) + ", " +
             (x + colW / 2) + " " + (y - 16) + ", " + (x + colW / 2) + " " + y,
             { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" });
         }
@@ -306,7 +343,9 @@
     groups.forEach(function (group, gi) {
       var x = 14 + gi * 176, y = 66, color = PALETTE[gi * 2 % 6];
       s += H.rect(x, 14, 164, 42, { rx: 21, fill: SOFTS[gi * 2 % 6], stroke: color, w: 2 }) +
-        icon(group[0] ? group[0].icon : "target", x + 82, 35, color, 0.95);
+        icon(group[0] ? group[0].icon : "target", x + 24, 35, color, 0.8) +
+        textBlock(x + 94, 40, group[0] ? shortLabel(group[0].text) : "", 118,
+          { size: 11.5, weight: 800, fill: color }).svg;
       group.forEach(function (item, i) {
         var node = nodeBubble(x, y, 164, item, gi * 3 + i, 11.8);
         s += node.svg; y += node.h + 12;
@@ -397,7 +436,15 @@
   }
   function sceneAnatomy(items, course, label) {
     var s = H.rect(54, 14, 252, 196, { rx: 28, fill: C.surf, stroke: C.line, w: 1.8 }) +
-      motif(course, 180, 112, C.a);
+      motif(course, 180, 112, C.a) +
+      H.circ(82, 42, 21, { fill: C.softC, stroke: C.c, w: 2 }) +
+      icon(iconFor(label, course), 82, 42, C.c, 0.9) +
+      textBlock(196, 47, shortLabel(label), 190, { size: 13, weight: 800, fill: C.a }).svg;
+    [[112, 78], [248, 78], [112, 150], [248, 150]].slice(0, Math.min(items.length, 4))
+      .forEach(function (pos, i) {
+        s += H.circ(pos[0], pos[1], 14, { fill: PALETTE[i % 6], stroke: C.surf, w: 2 }) +
+          H.raw(pos[0], pos[1] + 5, String(i + 1), { size: 12, weight: 800, fill: "#fff" });
+      });
     var y = 228;
     for (var r = 0; r < Math.ceil(items.length / 2); r++) {
       var row = items.slice(r * 2, r * 2 + 2);
@@ -405,7 +452,9 @@
       row.forEach(function (item, c) {
         var idx = r * 2 + c, x = 14 + c * 176;
         s += H.path("M180 210 C180 " + (y - 12) + ", " + (x + 82) + " " + (y - 14) + ", " + (x + 82) + " " + y,
-          { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" }) + nodeBubble(x, y, 164, item, idx, 11.8).svg;
+          { stroke: PALETTE[idx % 6], w: 2.2, dash: "3 6" }) + nodeBubble(x, y, 164, item, idx, 11.8).svg +
+          H.circ(x + 164, y, 13, { fill: PALETTE[idx % 6], stroke: C.surf, w: 2 }) +
+          H.raw(x + 164, y + 5, String(idx + 1), { size: 11.5, weight: 800, fill: "#fff" });
       });
       y += Math.max.apply(null, hs) + 18;
     }
@@ -433,16 +482,20 @@
       radial: t("كل فرع حوالين الفكرة المركزية", "Every branch around the central idea")
     }[form] || "";
   }
-  function block(no, title, guide, body, kind) {
+  function block(no, title, guide, body, kind, caption) {
     return '<section class="vd-block vd-block--' + kind + '" data-visual-block>' +
       '<header class="vd-block-head"><span class="vd-block-no">' + no + "</span><div><h4>" +
-      esc(title) + "</h4>" + (guide ? "<p>" + esc(guide) + "</p>" : "") + "</div></header>" + body + "</section>";
+      esc(title) + "</h4>" + (guide ? "<p>" + esc(guide) + "</p>" : "") + "</div></header>" +
+      body + captionHtml(caption) + "</section>";
   }
   function roadmapBlock(lesson, course, no) {
     var items = itemsFrom([lesson.objective].concat(lesson.sections.map(function (s) { return s[0]; })), course);
     return block(no, t("خريطة المحاضرة", "Lecture map"),
       t("الهدف ثم محطات النظري بالترتيب", "The objective, then the theory stops in order"),
-      sceneFlow(items, course, lesson.title), "roadmap");
+      sceneFlow(items, course, lesson.title), "roadmap",
+      t("دي خريطة «" + lesson.title + "» من الهدف لآخر قسم؛ ابدأ بالهدف: ",
+        "This maps “" + lesson.title + "” from the objective to the last section; start with the objective: ") +
+      shortText(lesson.objective, 140));
   }
   function sectionScene(section, index, lesson, course) {
     var items = itemsFrom(clauses(section[1]), course);
@@ -454,11 +507,31 @@
       form === "timeline" ? sceneTimeline(items, course, section[0]) :
       form === "anatomy" ? sceneAnatomy(items, course, section[0]) :
       sceneGrid(items, course, section[0], form);
-    return { form: form, guide: formGuide(form), scene: scene };
+    var intro = {
+      flow: t("المشهد بيحوّل «" + section[0] + "» لخطوات مرتبة؛ امشِ مع الأرقام من أول خطوة لآخرها.",
+        "This scene turns “" + section[0] + "” into ordered steps; follow the numbers from first to last."),
+      cycle: t("المشهد بيوريك «" + section[0] + "» كدورة بترجع لبدايتها؛ تتبّع الأرقام حوالين المركز.",
+        "This scene shows “" + section[0] + "” as a loop returning to its start; trace the numbers around the centre."),
+      columns: t("المشهد بيقسم «" + section[0] + "» لجانبين عشان تقارن بينهم عينك بسرعة.",
+        "This scene splits “" + section[0] + "” into two sides so your eye can compare them quickly."),
+      tree: t("المشهد بيفرّع «" + section[0] + "» من الفكرة الأم اللي فوق لفروعها اللي تحت.",
+        "This scene branches “" + section[0] + "” from the parent idea at the top to its branches below."),
+      layers: t("المشهد بيرتب «" + section[0] + "» طبقات فوق بعض؛ انزل من الطبقة الأولى للأخيرة.",
+        "This scene stacks “" + section[0] + "” in layers; move from the first layer to the last."),
+      anatomy: t("النموذج اللي في النص بيمثل «" + section[0] + "»، والأرقام عليه مربوطة ببطاقات التسمية اللي تحته.",
+        "The central model represents “" + section[0] + "”, and its numbers match the label cards below."),
+      timeline: t("المشهد بيرتب «" + section[0] + "» على خط زمني؛ امشِ من الأقدم للأحدث.",
+        "This scene puts “" + section[0] + "” on a timeline; move from oldest to newest."),
+      radial: t("المشهد بيحط «" + section[0] + "» في النص وفروعها حواليها؛ اربط كل فرع بالعنوان المركزي.",
+        "This scene puts “" + section[0] + "” in the centre with its branches around it; connect each branch to the central title.")
+    }[form] || t("المشهد بيشرح «" + section[0] + "» بصريًا.",
+      "This scene explains “" + section[0] + "” visually.");
+    return { form: form, guide: formGuide(form), scene: scene,
+      caption: captionHtml(intro + t(" أهم نقطة: ", " Key point: ") + noticeClause(section[1])) };
   }
   function sectionBlock(section, index, lesson, course, no) {
     var part = sectionScene(section, index, lesson, course);
-    return block(no, section[0], part.guide, part.scene, part.form);
+    return block(no, section[0], part.guide, part.scene + part.caption, part.form);
   }
   function tableBlock(lesson, course, no) {
     if (!lesson.table || !lesson.table.rows.length) return "";
@@ -489,7 +562,12 @@
     });
     return block(no, t("الجدول مرئيًا", "The table, visually"),
       t("كل صف مشهد وكل خلية بطاقة مرسومة", "Each row a scene, each cell a drawn card"),
-      sceneSvg(y, s, t("جدول الدرس", "Lesson table")), "table");
+      sceneSvg(y, s, t("جدول الدرس", "Lesson table")), "table",
+      t("كل صف في المشهد بيقارن " + headers.slice(1).join(" و") +
+        "؛ ابدأ بصف «" + rows[0][0] + "» ولاحظ: ",
+        "Each row in the scene compares " + headers.slice(1).join(" and ") +
+        "; start with the “" + rows[0][0] + "” row and notice: ") +
+      noticeClause(rows[0].slice(1).join("؛ ")));
   }
   function termsBlock(lesson, course, no) {
     if (!lesson.terms || !lesson.terms.length) return "";
@@ -501,13 +579,22 @@
     }).join("");
     return block(no, t("المصطلحات بالصور", "Terms in pictures"),
       t("رمز لكل مصطلح وتعريفه في سطر", "A symbol for each term and its one-line meaning"),
-      '<div class="vd-terms">' + tiles + "</div>", "terms");
+      '<div class="vd-terms">' + tiles + "</div>", "terms",
+      t("كل بلاطة فيها رمز ومصطلح وتعريفه؛ ركّز خصوصًا على " +
+        lesson.terms.slice(0, 3).map(function (term) { return "«" + term[0] + "»"; }).join(" و") +
+        " واربط كل مصطلح برمزه.",
+        "Each tile has a symbol, a term and its meaning; focus especially on " +
+        lesson.terms.slice(0, 3).map(function (term) { return "“" + term[0] + "”"; }).join(", ") +
+        " and connect each term to its symbol."));
   }
   function keyBlock(lesson, course, no) {
     if (!lesson.key || !lesson.key.length) return "";
     return block(no, t("نقاط التثبيت", "Anchor points"),
       t("المحطات اللي لازم تفضل في دماغك", "The stops that must stay in your head"),
-      sceneFlow(itemsFrom(lesson.key, course), course, t("نقاط مفتاحية", "Key points")), "key");
+      sceneFlow(itemsFrom(lesson.key, course), course, t("نقاط مفتاحية", "Key points")), "key",
+      t("دي أهم محطات الدرس مرسومة كطريق مرقم؛ أول محطة تثبتها: ",
+        "These are the lesson's main stops drawn as a numbered path; anchor the first one: ") +
+      shortText(lesson.key[0], 150));
   }
   function mistakesBlock(lesson, course, no) {
     if (!lesson.mistakes || !lesson.mistakes.length) return "";
@@ -519,7 +606,10 @@
     }).join("");
     return block(no, t("خد بالك", "Watch out"),
       t("أخطاء شائعة مرسومة بعلامة الخطر", "Common mistakes marked with a danger sign"),
-      '<div class="vd-mistakes">' + panels + "</div>", "mistakes");
+      '<div class="vd-mistakes">' + panels + "</div>", "mistakes",
+      t("علامة × الحمرا معناها غلطة تتجنبها؛ أهم واحدة هنا: ",
+        "The red × marks a mistake to avoid; the most important one here: ") +
+      shortText(lesson.mistakes[0], 150));
   }
   function summaryBlock(lesson, course, no) {
     var s = H.circ(180, 66, 46, { fill: C.softC, stroke: C.c, w: 2.6 }) +
@@ -542,14 +632,17 @@
     var height = chipY + 8;
     return block(no, t("الخلاصة في مشهد", "The summary as a scene"),
       t("كل أقسام المحاضرة بتتجمع هنا", "Every lecture section gathers here"),
-      sceneSvg(height, s, t("خلاصة الدرس", "Lesson summary")), "summary");
+      sceneSvg(height, s, t("خلاصة الدرس", "Lesson summary")), "summary",
+      t("المشهد الأخير بيجمع أقسام «" + lesson.title + "» حوالين الخلاصة؛ افتكر منها: ",
+        "The final scene gathers the sections of “" + lesson.title + "” around the summary; remember: ") +
+      shortText(lesson.summary, 150));
   }
   function walkthrough(course, lesson, hero) {
     var blocks = [], no = 1;
     function next() { return String(no++).padStart(2, "0"); }
     if (hero) {
       blocks.push(block(next(), t("الصورة الكاملة", "The big picture"),
-        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero"));
+        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero", heroCaption(lesson)));
     }
     blocks.push(roadmapBlock(lesson, course, next()));
     var heroHasFigure = hero && hero.indexOf("vd-fig") !== -1;
@@ -559,17 +652,30 @@
       if (image && !(i === 0 && heroHasFigure)) {
         blocks.push(block(next(), t("صورة من مادة المقرر", "Figure from the course material"),
           t("اربط الصورة بالقسم اللي قبلها", "Connect the figure to the section before it"),
-          H.fig(lesson, i), "figure"));
+          H.fig(lesson, i), "figure",
+          t("الصورة دي بتدعم قسم «" + section[0] + "»؛ قارن أجزاءها بالتسميات اللي في الشرح اللي قبلها.",
+            "This figure supports the “" + section[0] + "” section; compare its parts with the labels in the explanation before it.")));
       }
     });
     (lesson.images || []).slice(lesson.sections.length).forEach(function (image, i) {
-      blocks.push(block(next(), t("صورة من مادة المقرر", "Figure from the course material"), "",
-        H.fig(lesson, lesson.sections.length + i), "figure"));
+      blocks.push(block(next(), t("صورة من مادة المقرر", "Figure from the course material"),
+        t("اربط الصورة بخلاصة الدرس", "Connect the figure to the lesson summary"),
+        H.fig(lesson, lesson.sections.length + i), "figure",
+        t("الصورة دي بتلخص جانب من «" + lesson.title + "»؛ اربطها بالخلاصة: ",
+          "This figure summarises one side of “" + lesson.title + "”; connect it to the summary: ") +
+        shortText(lesson.summary, 130)));
     });
     [tableBlock(lesson, course, next()), termsBlock(lesson, course, next()),
      keyBlock(lesson, course, next()), mistakesBlock(lesson, course, next()),
      summaryBlock(lesson, course, next())].forEach(function (b) { if (b) blocks.push(b); });
     return '<div class="vd-walkthrough" data-visual-blocks="' + blocks.length + '">' + blocks.join("") + "</div>";
+  }
+  function heroCaption(lesson) {
+    return t("ده المشهد الرئيسي لدرس «" + lesson.title +
+      "»؛ شوف التسميات والأسهم الأول، وأهم نقطة تطلع بيها: ",
+      "This is the main scene for “" + lesson.title +
+      "”; read the labels and arrows first, and take away this key point: ") +
+      shortText((lesson.key || [])[0] || lesson.summary, 150);
   }
   /* أجزاء مرئية منفصلة للدمج مع النص قسمًا قسمًا في صفحة واحدة */
   function renderParts(course, lesson) {
@@ -580,8 +686,9 @@
     function next() { return String(no++).padStart(2, "0"); }
     var parts = {
       hero: hero ? block(next(), t("الصورة الكاملة", "The big picture"),
-        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero") : "",
+        t("المشهد الرئيسي للمحاضرة", "The lecture's main scene"), hero, "hero", heroCaption(lesson)) : "",
       heroHasFigure: !!(hero && hero.indexOf("vd-fig") !== -1),
+      heroFigureIndex: hero ? Number((hero.match(/data-figure-index="(\d+)"/) || [])[1] || 0) : -1,
       roadmap: roadmapBlock(lesson, course, next()),
       sections: lesson.sections.map(function (section, i) {
         return sectionScene(section, i, lesson, course);

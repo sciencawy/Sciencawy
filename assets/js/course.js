@@ -201,16 +201,16 @@
       fill("section-" + i,
         '<div class="integrated-visual" data-visual-block>' +
         (part.guide ? '<p class="vd-guide">' + S.escapeHtml(part.guide) + "</p>" : "") +
-        part.scene + "</div>");
+        part.scene + (part.caption || "") + "</div>");
     });
     fill("table", parts.table);
     fill("terms", parts.terms);
     fill("key", parts.key);
     fill("mistakes", parts.mistakes);
     fill("summary", parts.summary);
-    /* صورة المادة الأولى موجودة أصلًا داخل المشهد الرئيسي أحيانًا: لا نكررها */
+    /* صورة المادة الموجودة داخل المشهد الرئيسي لا نكررها في قسمها */
     if (parts.heroHasFigure) {
-      var dup = body.querySelector('[data-lesson-figure="0"]');
+      var dup = body.querySelector('[data-lesson-figure="' + parts.heroFigureIndex + '"]');
       if (dup) dup.hidden = true;
     }
     body.dataset.rendered = "1";
@@ -224,12 +224,14 @@
     }
     var done = doneIds();
     lessonsEl.innerHTML = lessons.map(function (lesson) {
-      function figure(im, i) {
+      function figure(im, i, section) {
+        var notice = section ? gist(section[1]) : gist(lesson.summary);
+        var caption = (im.caption || "") + S.t(" — لاحظ: ", " — Notice: ") + notice;
         return '<figure class="lesson-figure" data-lesson-figure="' + i + '"><img src="' +
           S.escapeHtml(im.src) + '" alt="' + S.escapeHtml(im.alt || im.caption || "") +
           '" loading="lazy" decoding="async"' + (im.width ? ' width="' + im.width + '"' : "") +
           (im.height ? ' height="' + im.height + '"' : "") + '><figcaption>' +
-          S.escapeHtml(im.caption || "") + "</figcaption></figure>";
+          S.escapeHtml(caption) + "</figcaption></figure>";
       }
       function slot(name) {
         return '<div class="visual-slot" data-visual-slot="' + name + '" hidden></div>';
@@ -239,7 +241,7 @@
         var im = (lesson.images || [])[i];
         return '<section class="integrated-section"><h4>' + S.escapeHtml(sec[0]) + "</h4>" +
           slot("section-" + i) + "<p>" + S.escapeHtml(sec[1]) + "</p>" +
-          (im ? figure(im, i) : "") + "</section>";
+          (im ? figure(im, i, sec) : "") + "</section>";
       }).join("");
       var extraFigures = (lesson.images || []).slice(lesson.sections.length).map(function (im, i) {
         return figure(im, lesson.sections.length + i);
