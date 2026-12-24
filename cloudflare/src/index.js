@@ -426,6 +426,10 @@ const SEED_DATA_URLS = {
   "molecular-biology": "https://sciencawy.github.io/Sciencawy/data/molecular-biology.json",
   "entomology-2": "https://sciencawy.github.io/Sciencawy/data/entomology-2.json",
   "invertebrates-2": "https://sciencawy.github.io/Sciencawy/data/invertebrates-2.json",
+  "plant-physiology-2": "https://sciencawy.github.io/Sciencawy/data/plant-physiology-2.json",
+  "tissue-culture-2": "https://sciencawy.github.io/Sciencawy/data/tissue-culture-2.json",
+  "genetics-2": "https://sciencawy.github.io/Sciencawy/data/genetics-2.json",
+  "vertebrates-2": "https://sciencawy.github.io/Sciencawy/data/vertebrates-2.json",
 };
 
 // نفس منطق lesson_body في scripts/make_seed.py

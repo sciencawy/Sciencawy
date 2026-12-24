@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var COURSES = ["molecular-biology", "entomology-2", "invertebrates-2"];
+  var COURSES = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2"];
   var DEFAULT_EXAM_DATE = "2027-01-02";
   var DEFAULT_HOURS = 3;
   // تقديرات وقت تقريبية بالدقائق لحساب حمل اليوم وتنبيه التكثيف.
@@ -219,7 +219,7 @@
   function courseTitle(slug) {
     var c = registry.filter(function (r) { return r.slug === slug; })[0];
     if (c) return S.lang() === "en" && c.title_en ? c.title_en : c.title;
-    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2") : slug === "invertebrates-2" ? S.t("اللافقاريات 2", "Invertebrates 2")
+    return slug === "entomology-2" ? S.t("علم الحشرات 2", "Entomology 2") : slug === "invertebrates-2" ? S.t("اللافقاريات 2", "Invertebrates 2") : slug === "plant-physiology-2" ? S.t("فسيولوجي النبات 2", "Plant Physiology 2") : slug === "tissue-culture-2" ? S.t("زراعة الأنسجة 2", "Tissue Culture 2") : slug === "genetics-2" ? S.t("الوراثة 2", "Genetics 2") : slug === "vertebrates-2" ? S.t("الفقاريات 2", "Vertebrates 2")
       : S.t("البيولوجيا الجزيئية", "Molecular Biology");
   }
   function fmtDate(key) {
@@ -296,8 +296,8 @@
   function render() {
     renderHero();
     document.body.classList.toggle("course-theme-entomology", state.slug === "entomology-2");
-    document.body.classList.toggle("course-theme-invertebrates", state.slug === "invertebrates-2");
-    document.body.classList.toggle("course-theme-molecular", state.slug !== "entomology-2" && state.slug !== "invertebrates-2");
+    document.body.classList.toggle("course-theme-invertebrates", state.slug === "invertebrates-2"); document.body.classList.toggle("course-theme-plant", state.slug === "plant-physiology-2"); document.body.classList.toggle("course-theme-tissue", state.slug === "tissue-culture-2"); document.body.classList.toggle("course-theme-genetics", state.slug === "genetics-2"); document.body.classList.toggle("course-theme-vertebrates", state.slug === "vertebrates-2"); ;
+    document.body.classList.toggle("course-theme-molecular", state.slug !== "entomology-2" && state.slug !== "invertebrates-2" && state.slug !== "plant-physiology-2" && state.slug !== "tissue-culture-2" && state.slug !== "genetics-2" && state.slug !== "vertebrates-2");
     if (!courseData) {
       wrap.innerHTML = '<div class="empty-state"><h2>' + S.t("بنجهّز خطتك…", "Preparing your plan…") +
         "</h2><p>" + S.t("لو الخطة ما ظهرتش، حدّث الصفحة.", "If the plan does not appear, refresh the page.") + "</p></div>";

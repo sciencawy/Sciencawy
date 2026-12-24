@@ -13,7 +13,7 @@
   var progressEl = document.querySelector("[data-lesson-progress]");
   var allLessons = [];
   var allQuestions = [];
-  document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : slug === "invertebrates-2" ? "course-theme-invertebrates" : "course-theme-molecular");
+  document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : slug === "invertebrates-2" ? "course-theme-invertebrates" : slug === "plant-physiology-2" ? "course-theme-plant" : slug === "tissue-culture-2" ? "course-theme-tissue" : slug === "genetics-2" ? "course-theme-genetics" : slug === "vertebrates-2" ? "course-theme-vertebrates" : "course-theme-molecular");
 
   function doneIds() {
     try { return JSON.parse(localStorage.getItem("sciencawy_done_lessons") || "[]"); } catch (e) { return []; }

@@ -13,7 +13,7 @@
   var courseSlug = new URLSearchParams(location.search).get("slug") || "molecular-biology";
   var focusQid = new URLSearchParams(location.search).get("q") || "";
   var wantedSource = new URLSearchParams(location.search).get("source") || "";
-  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",courseSlug==="invertebrates-2");document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2"&&courseSlug!=="invertebrates-2");}
+  function applyCourseTheme(){document.body.classList.toggle("course-theme-entomology",courseSlug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",courseSlug==="invertebrates-2");document.body.classList.toggle("course-theme-plant",courseSlug==="plant-physiology-2");document.body.classList.toggle("course-theme-tissue",courseSlug==="tissue-culture-2");document.body.classList.toggle("course-theme-genetics",courseSlug==="genetics-2");document.body.classList.toggle("course-theme-vertebrates",courseSlug==="vertebrates-2");;document.body.classList.toggle("course-theme-molecular",courseSlug!=="entomology-2"&&courseSlug!=="invertebrates-2"&&courseSlug!=="plant-physiology-2"&&courseSlug!=="tissue-culture-2"&&courseSlug!=="genetics-2"&&courseSlug!=="vertebrates-2");}
   applyCourseTheme();
   var allRows = [];
   var lessonTitles = {};

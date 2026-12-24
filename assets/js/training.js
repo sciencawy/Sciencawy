@@ -4,7 +4,7 @@
   var S = window.Sciencawy;
   if (!S) return;
   function esc(x) { return S.escapeHtml(x); }
-  var KNOWN = ["molecular-biology", "entomology-2", "invertebrates-2"];
+  var KNOWN = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2"];
   function slugFromUrl() {
     var slug = new URLSearchParams(location.search).get("slug");
     return KNOWN.indexOf(slug) !== -1 ? slug : null;
@@ -94,7 +94,11 @@
         '</label><select id="level-course">' +
         [["molecular-biology", S.t("البيولوجيا الجزيئية", "Molecular Biology")],
          ["entomology-2", S.t("علم الحشرات 2", "Entomology 2")],
-         ["invertebrates-2", S.t("اللافقاريات 2", "Invertebrates 2")]].map(function (pair) {
+         ["invertebrates-2", S.t("اللافقاريات 2", "Invertebrates 2")],
+         ["plant-physiology-2", S.t("فسيولوجي النبات 2", "Plant Physiology 2")],
+         ["tissue-culture-2", S.t("زراعة الأنسجة 2", "Tissue Culture 2")],
+         ["genetics-2", S.t("الوراثة 2", "Genetics 2")],
+         ["vertebrates-2", S.t("الفقاريات 2", "Vertebrates 2")]].map(function (pair) {
           return '<option value="' + pair[0] + '"' + (pair[0] === state.slug ? " selected" : "") +
             ">" + esc(pair[1]) + "</option>";
         }).join("") + "</select></div>";

@@ -774,7 +774,7 @@
   var form = document.querySelector("#ask-form");
   if (!form) return;
   var courseSelect = document.querySelector("#ask-course");
-  function applyCourseTheme(slug){document.body.classList.toggle("course-theme-entomology",slug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",slug==="invertebrates-2");document.body.classList.toggle("course-theme-molecular",slug!=="entomology-2"&&slug!=="invertebrates-2");}
+  function applyCourseTheme(slug){document.body.classList.toggle("course-theme-entomology",slug==="entomology-2");document.body.classList.toggle("course-theme-invertebrates",slug==="invertebrates-2");document.body.classList.toggle("course-theme-plant",slug==="plant-physiology-2");document.body.classList.toggle("course-theme-tissue",slug==="tissue-culture-2");document.body.classList.toggle("course-theme-genetics",slug==="genetics-2");document.body.classList.toggle("course-theme-vertebrates",slug==="vertebrates-2");;document.body.classList.toggle("course-theme-molecular",slug!=="entomology-2"&&slug!=="invertebrates-2"&&slug!=="plant-physiology-2"&&slug!=="tissue-culture-2"&&slug!=="genetics-2"&&slug!=="vertebrates-2");}
   var hint = document.querySelector("[data-course-hint]");
   var status = document.querySelector("#ask-status");
   var answerBox = document.querySelector("#answer-box");

@@ -1069,3 +1069,8 @@ html[data-theme="dark"] .vd-fig{background:#f7f3ea}
 [data-theme="dark"] .lesson-intro h4,[data-theme="dark"] .lesson-intro h5,
 [data-theme="dark"] .lesson-review h4,[data-theme="dark"] .lesson-review h5,
 [data-theme="dark"] .section-progress{color:var(--ink)}
+
+.course-accent-plant,.course-theme-plant{--course:#2e7d4f;--course-dark:#1e5a38;--course-soft:#e2f0e6;--course-border:#b5d8bf}
+.course-accent-tissue,.course-theme-tissue{--course:#0e7c86;--course-dark:#0a5a62;--course-soft:#dff2f3;--course-border:#a9d8dc}
+.course-accent-genetics,.course-theme-genetics{--course:#8a4b8f;--course-dark:#65356a;--course-soft:#f0e4f1;--course-border:#d3b8d8}
+.course-accent-vertebrates,.course-theme-vertebrates{--course:#b3543e;--course-dark:#8a3d2b;--course-soft:#f7e6e0;--course-border:#e3b8a9}
