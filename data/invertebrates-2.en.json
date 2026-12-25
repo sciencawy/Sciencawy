@@ -3496,13 +3496,13 @@
    "topic": "Class Polychaeta",
    "question": "What is meant by Clitellum?",
    "choices": [
-    "Glandular cocoon-forming region, absent here",
+    "Glandular cocoon-forming region, absent in polychaetes",
     "Eating sediment and extracting food",
     "Turned outward to catch prey",
     "Separate male and female"
    ],
    "correctIndex": 0,
-   "explanation": "Clitellum: Glandular cocoon-forming region, absent here.",
+   "explanation": "Clitellum: Glandular cocoon-forming region, absent in polychaetes.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -3511,7 +3511,7 @@
    "id": "inv-q60",
    "lessonId": "polychaeta",
    "topic": "Class Polychaeta",
-   "question": "Which term means: Glandular cocoon-forming region, absent here?",
+   "question": "Which term means: Glandular cocoon-forming region, absent in polychaetes?",
    "choices": [
     "Dioecious",
     "Clitellum",
@@ -3519,7 +3519,7 @@
     "Parapodia"
    ],
    "correctIndex": 1,
-   "explanation": "Clitellum: Glandular cocoon-forming region, absent here.",
+   "explanation": "Clitellum: Glandular cocoon-forming region, absent in polychaetes.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -13830,7 +13830,7 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "The gizzard in the phylum annelid is used for",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "The muscular gizzard grinds and breaks up food.",
    "choices": [
     "Food storage",
     "Break up of food",
@@ -13866,7 +13866,7 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "Pagurus tinctor is belonging to Infraorder",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "Pagurus (hermit crab) belongs to the infraorder Anomura.",
    "choices": [
     "Anomura",
     "Macrura",
@@ -13902,7 +13902,7 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "In sea stars, Madreporite is the opening for:",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "The madreporite is the perforated opening of the water-vascular system.",
    "choices": [
     "Digestive system",
     "Excretory system",
@@ -13920,7 +13920,7 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "Seed shrimp is belonging to class",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "Seed shrimps belong to the Ostracoda.",
    "choices": [
     "Anostraca",
     "Diplostraca",
@@ -13938,7 +13938,7 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "Biramous appendages are typically found in",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "Crustaceans typically have biramous (two-branched) appendages.",
    "choices": [
     "Insecta",
     "Crustacea",
@@ -13956,7 +13956,7 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 (برنامج متعدد) ص2",
    "question": "The larvae that occurs in the development of sea cucumber is",
-   "explanation": "Sepia has 8 arms plus 2 tentacles.",
+   "explanation": "Auricularia is the larva of sea cucumbers (Holothuroidea).",
    "choices": [
     "auricularia",
     "echinopluteus",
@@ -13974,7 +13974,7 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 (برنامج متعدد) ص2",
    "question": "Octopuses are",
-   "explanation": "Sepia has 8 arms plus 2 tentacles.",
+   "explanation": "Octopuses are carnivorous predators.",
    "choices": [
     "herbivorous",
     "carnivorous",
@@ -14331,7 +14331,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "The saliva of leeches contains",
-   "explanation": "Hirudin anticoagulant; Nereis is the clam/rag worm.",
+   "explanation": "Leech saliva contains hirudin, an anticoagulant.",
    "choices": [
     "a protein",
     "a chitin",
@@ -14349,7 +14349,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "Arthropods exhibit every type of feeding mode",
-   "explanation": "Hirudin anticoagulant; Nereis is the clam/rag worm.",
+   "explanation": "Arthropods include carnivores, herbivores and detritus feeders.",
    "choices": [
     "carnivores",
     "herbivore",
@@ -14385,7 +14385,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "Excretion in annelids is achieved by",
-   "explanation": "Hirudin anticoagulant; Nereis is the clam/rag worm.",
+   "explanation": "Annelids excrete by segmental nephridia.",
    "choices": [
     "malpighian tube",
     "nephridia",
@@ -14403,7 +14403,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "Nereis is commonly called",
-   "explanation": "Hirudin anticoagulant; Nereis is the clam/rag worm.",
+   "explanation": "Nereis is commonly called the clam worm (rag worm).",
    "choices": [
     "clam worm",
     "earth worm",
@@ -15224,7 +15224,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 ص6",
    "question": "What term refers to the specialized segmented body parts of arthropods?",
-   "explanation": "Soft new cuticle after moulting is vulnerable.",
+   "explanation": "Tagmata are the fused, specialized body regions of arthropods.",
    "choices": [
     "Parapodia",
     "Tagmata",
@@ -15260,7 +15260,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 ص6",
    "question": "What type of body plan do cnidarians exhibit?",
-   "explanation": "Soft new cuticle after moulting is vulnerable.",
+   "explanation": "Cnidarians have a radially symmetrical body plan.",
    "choices": [
     "Bilateral",
     "Radial",
@@ -15338,7 +15338,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 ص7",
    "question": ".......... they are used in locomotion, sensation, respiration and food capture in Echinoderms.",
-   "explanation": "Larvae are bilaterally symmetrical.",
+   "explanation": "Tube feet are used in locomotion, sensation, respiration and food capture.",
    "choices": [
     "Oral Surface",
     "Spines",
@@ -15374,7 +15374,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 ص7",
    "question": "The shell of many monoplacophorans is ............ in shape",
-   "explanation": "Larvae are bilaterally symmetrical.",
+   "explanation": "Monoplacophorans have a single limpet-like (cap-like) shell.",
    "choices": [
     "rasp-like",
     "limpet-like",
@@ -16684,7 +16684,7 @@
   {
    "id": "inv-c18",
    "front": "Clitellum",
-   "back": "Glandular cocoon-forming region, absent here",
+   "back": "Glandular cocoon-forming region, absent in polychaetes",
    "lessonId": "polychaeta"
   },
   {
