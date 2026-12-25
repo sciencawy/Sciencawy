@@ -664,11 +664,11 @@
       "sections": [
         [
           "The central dogma and its limits",
-          "The basic picture is: DNA is transcribed into RNA, and then mRNA is translated into a polypeptide. It is not a law without exceptions; retroviruses use reverse transcription, RNA←DNA, and some RNA has regulatory or catalytic functions, but there is no known direct translation from DNA to protein in living organisms."
+          "The basic picture is: DNA is transcribed into RNA, and then mRNA is translated into a polypeptide. It is not a law without exceptions; retroviruses use reverse transcription, RNA→DNA, and some RNA has regulatory or catalytic functions, but there is no known direct translation from DNA to protein in living organisms."
         ],
         [
           "The codon",
-          "A codon is three consecutive bases on mRNA, read 5'←3' without overlap. From 4 bases, 64 codons are formed: 61 specify amino acids and 3 are stop codons, UAA, UAG, and UGA. AUG is a start codon and usually specifies methionine."
+          "A codon is three consecutive bases on mRNA, read 5'→3' without overlap. From 4 bases, 64 codons are formed: 61 specify amino acids and 3 are stop codons, UAA, UAG, and UGA. AUG is a start codon and usually specifies methionine."
         ],
         [
           "Properties of the code",
@@ -775,7 +775,7 @@
         ],
         [
           "The template and coding strands",
-          "The template strand is read 3'←5', and RNA is built complementary to it 5'←3'. The coding/non-template strand has a sequence like that of the resulting RNA, with T replaced by U. Example: DNA template 3'-TAC-5' gives mRNA 5'-AUG-3'."
+          "The template strand is read 3'→5', and RNA is built complementary to it 5'→3'. The coding/non-template strand has a sequence like that of the resulting RNA, with T replaced by U. Example: DNA template 3'-TAC-5' gives mRNA 5'-AUG-3'."
         ],
         [
           "The three stages",
@@ -788,7 +788,7 @@
       ],
       "key": [
         "The promoter determines the start and the template strand.",
-        "RNA is built 5'←3', complementary to the template.",
+        "RNA is built 5'→3', complementary to the template.",
         "RNA polymerase does not need a primer."
       ],
       "table": {
@@ -798,11 +798,11 @@
         ],
         "rows": [
           [
-            "Template 3'←5'",
+            "Template 3'→5'",
             "Complementary to RNA"
           ],
           [
-            "Coding 5'←3'",
+            "Coding 5'→3'",
             "Like RNA, with T instead of U"
           ]
         ]
@@ -831,7 +831,7 @@
       ],
       "mistakes": [
         "Considering the coding strand to be the template.",
-        "Saying that RNA is built 3'←5'."
+        "Saying that RNA is built 3'→5'."
       ],
       "summary": "The promoter selects the start point and the template, and the polymerase builds complementary RNA in three stages: initiation, elongation, and termination.",
       "quick": [
@@ -2138,11 +2138,11 @@
       "choices": [
         "from both ends together",
         "with no direction",
-        "3'←5'",
-        "5'←3'"
+        "3'→5'",
+        "5'→3'"
       ],
       "correctIndex": 3,
-      "explanation": "The polymerase adds to a 3'-OH, so it builds 5'←3'.",
+      "explanation": "The polymerase adds to a 3'-OH, so it builds 5'→3'.",
       "tag": "pcr",
       "type": "mcq"
     },
@@ -2334,7 +2334,7 @@
         "5'-AUG-3'"
       ],
       "correctIndex": 3,
-      "explanation": "RNA is complementary to the template and is built 5'←3'.",
+      "explanation": "RNA is complementary to the template and is built 5'→3'.",
       "tag": "course",
       "type": "mcq"
     },
@@ -2362,7 +2362,7 @@
       "choices": [
         "always needs a primer",
         "can start a chain without a primer",
-        "builds 3'←5'",
+        "builds 3'→5'",
         "uses a DNA template only in translation"
       ],
       "correctIndex": 1,
@@ -3166,7 +3166,7 @@
         "RNA"
       ],
       "correctIndex": 3,
-      "explanation": "DNA ← RNA ← Protein.",
+      "explanation": "DNA → RNA → Protein.",
       "tag": "exam",
       "type": "mcq"
     },
@@ -13013,7 +13013,7 @@
     {
       "id": "c30",
       "front": "Template strand",
-      "back": "Read 3'←5' to build RNA",
+      "back": "Read 3'→5' to build RNA",
       "lessonId": "transcription"
     },
     {
