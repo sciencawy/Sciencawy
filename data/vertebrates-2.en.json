@@ -8453,12 +8453,12 @@
    "difficulty": "medium",
    "source": "Exam 2022-2023 p.1",
    "question": "Cyclostomes have 10–14 pairs of gills found in lateral sacs.",
-   "explanation": "As in the course; lamprey has seven pouch pairs, hagfish up to 16 opening pairs.",
+   "explanation": "False: the lamprey has seven pairs of lateral gill pouches and hagfish have 1–16 pairs of openings, so 10–14 pairs is not correct.",
    "choices": [
     "True",
     "False"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
    "id": "ver-exam16",
@@ -8595,7 +8595,7 @@
    "difficulty": "medium",
    "source": "Exam 2022-2023 p.2",
    "question": "The heart of dog fish consists of …",
-   "explanation": "Four parts: sinus venosus, auricle, ventricle, conus; true chambers are auricle and ventricle.",
+   "explanation": "Four parts: sinus venosus, atrium, ventricle and conus arteriosus. Exam-counting note: here the sinus venosus and outflow part are counted in the 'four chambers', but the two true chambers are the atrium and ventricle only; so the same fish heart may be called two-chambered when only the true chambers are counted.",
    "choices": [
     "Two chambers",
     "Three chambers",
@@ -9633,12 +9633,12 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.2",
    "question": "The Cyclostomes have … pairs of gills found in lateral sacs.",
-   "explanation": "6–14 pairs as in the course.",
+   "explanation": "The lamprey has seven pairs of lateral gill pouches, within the 7–9 range; hagfish vary from 1 to 16 pairs of openings.",
    "choices": [
-    "6–10",
-    "6–12",
-    "6–14",
-    "6–15"
+    "1–3",
+    "4–6",
+    "7–9",
+    "10–14"
    ],
    "correctIndex": 2
   },
@@ -9759,10 +9759,10 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.2",
    "question": "Tongue of lamprey is supported by a well-developed lingual …",
-   "explanation": "Well-developed lingual cartilage supports the tongue.",
+   "explanation": "Well-developed lingual cartilage supports the tongue; the lamprey has no bone.",
    "choices": [
     "Muscle",
-    "Cartilage and muscle",
+    "Bone",
     "Fibers",
     "Cartilage"
    ],
@@ -9920,14 +9920,14 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.3",
    "question": "In birds, the crop leads to the …",
-   "explanation": "Via oesophagus and proventriculus to gizzard; proventriculus not among options.",
+   "explanation": "The crop empties back into the oesophagus, then the proventriculus, then the gizzard; the direct next step from the crop is the oesophagus.",
    "choices": [
     "Intestine",
     "Heart",
     "Oesophagus",
     "Gizzard"
    ],
-   "correctIndex": 3
+   "correctIndex": 2
   },
   {
    "id": "ver-exam107",
@@ -10258,10 +10258,10 @@
    "difficulty": "hard",
    "source": "Exam 2023-2024 p.3; Exam 2025-2026 p.2",
    "question": "Write on: Adaptation for flight.",
-   "explanation": "Streamlining, pectoral muscles, keel, pneumatic bones, lightness, rigidity, efficient respiration/circulation.",
+   "explanation": "Forelimbs modified into wings with flight/contour feathers, streamlining, pectoral muscles, keel, pneumatic bones, lightness, rigidity, efficient respiration/circulation.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Streamlined boat-shaped body, massive pectoral flight muscles on a keeled sternum, pneumatic light bones, loss of teeth and urinary bladder, reduced tail, one ovary, fused rigid skeleton, efficient unidirectional respiration and four-chambered heart."
+   "answer": "Forelimbs modified into wings bearing feathers — contour feathers streamlining the body and quill (flight) feathers on the wings and tail forming the aerofoil — streamlined boat-shaped body, massive pectoral flight muscles on a keeled sternum, pneumatic light bones, loss of teeth and urinary bladder, reduced tail, one ovary, fused rigid skeleton, efficient unidirectional respiration and four-chambered heart."
   },
   {
    "id": "ver-exam127",
@@ -10690,12 +10690,12 @@
    "difficulty": "medium",
    "source": "Exam 2024-2025 p.2",
    "question": "Petromyzon skull is attached posteriorly with a pair of …",
-   "explanation": "Auditory capsules posteriorly.",
+   "explanation": "The auditory capsules attach to the skull posteriorly; the lamprey has no pectoral girdle.",
    "choices": [
     "Auditory capsules",
     "Olfactory capsule",
     "Mandibular arch",
-    "Sense capsules"
+    "Pectoral girdle"
    ],
    "correctIndex": 0
   },
@@ -10743,10 +10743,10 @@
    "difficulty": "hard",
    "source": "Exam 2024-2025 p.2",
    "question": "Draw a labelled figure: Craniostylic (type of jaw suspension).",
-   "explanation": "Dentary–squamosal; quadrate incus, articular malleus.",
+   "explanation": "Draw and label: cranium, squamosal, dentary (single lower-jaw bone), dentary–squamosal joint, and middle ear with quadrate–incus, articular–malleus, hyomandibular–stapes.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Dentary articulating with squamosal; quadrate become incus, articular malleus, hyomandibular stapes in middle ear."
+   "answer": "Draw and label: cranium (braincase), squamosal bone of the skull, dentary (the single lower-jaw bone), dentary–squamosal jaw joint, middle-ear cavity with quadrate become incus, articular become malleus, and hyomandibular become stapes."
   },
   {
    "id": "ver-exam157",
@@ -11005,12 +11005,12 @@
    "difficulty": "medium",
    "source": "Exam 2025-2026 p.1",
    "question": "Which structure is not homologous to the notochord?",
-   "explanation": "Stomochord is a mouth outpocketing, not homologous.",
+   "explanation": "The stomochord is an outpocketing of the mouth roof in hemichordates and is not homologous to the notochord; the lamprey and Amphioxus notochords and the nucleus pulposus are the notochord or its homologous remnant.",
    "choices": [
-    "Pygochord",
+    "Notochord of lamprey",
     "Stomochord",
-    "Branchial skeleton",
-    "Proboscis skeleton"
+    "Nucleus pulposus",
+    "Notochord of Amphioxus"
    ],
    "correctIndex": 1
   },
@@ -11167,7 +11167,7 @@
    "difficulty": "medium",
    "source": "Exam 2025-2026 p.2",
    "question": "The Bolti heart has:",
-   "explanation": "Two true chambers, auricle and ventricle, with accessory sinus and bulbus.",
+   "explanation": "Two true chambers, atrium and ventricle, with accessory sinus venosus and bulbus arteriosus. Exam-counting note: here only the two true chambers are counted; counting the sinus venosus and outflow part as well gives four parts in total, the counting used in the dogfish-heart question.",
    "choices": [
     "Two chambers",
     "Three chambers",
