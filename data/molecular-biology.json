@@ -9544,19 +9544,19 @@
       "type": "mcq",
       "question": "What is the complementary DNA sequence to the template strand with the sequence 5'-AGTCCG-3'?",
       "choices": [
-        "5'-TCAGGC-3'",
+        "5'-CGGACT-3'",
         "5'-TCAGCG-3'",
         "5'-AGTCCG-3'",
         "5'-AGTGGC-3'"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "القواعد المكمّلة لـAGTCCG هي TCAGGC بالترتيب المقابل. تنبيه الاتجاه: علميًا يُكتب المكمّل 3'-TCAGGC-5' أي 5'-CGGACT-3'، فترميز الاتجاه في الاختيار المقصود غير دقيق.",
+      "explanation": "الشريط المكمّل مضاد الاتجاه: مقابل 5'-AGTCCG-3' يكون 3'-TCAGGC-5'، وبكتابة المكمّل من 5' إلى 3' نحصل على 5'-CGGACT-3'.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص5 (امتحان الفصل الدراسي الأول 2023-2024، 20 يناير 2024، Molecular Biology (Z416)، Part III، Q4 سؤال 7 (الأول))",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. ترقيم السؤال مكرر في الأصل (يوجد سؤالان برقم 7). كما أن اتجاه 5'/3' في الاختيارات غير متسق علميًا مع التكامل المتعاكس الاتجاه."
+      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. ترقيم السؤال مكرر في الأصل (يوجد سؤالان برقم 7). كما أن اتجاه 5'/3' في الاختيارات غير متسق علميًا مع التكامل المتعاكس الاتجاه. صُحّح الاختيار (a) في البنك إلى 5'-CGGACT-3' حتى تكون إجابة واحدة صحيحة علميًا."
     },
     {
       "id": "e8",
@@ -9566,18 +9566,18 @@
       "question": "What is the significance of the origin of replication in DNA replication? It is ...",
       "choices": [
         "Responsible for joining Okazaki fragments",
-        "The region where DNA strands separate",
+        "The region where DNA replication terminates",
         "Involved in proofreading DNA",
         "Where DNA synthesis begins"
       ],
       "correctIndex": 3,
       "answer": null,
-      "explanation": "أصل التضاعف هو الموضع الذي يبدأ عنده فتح DNA وبدء التضاعف.",
+      "explanation": "أصل التضاعف هو الموضع الذي يبدأ عنده فتح DNA وبدء تصنيع شريط جديد؛ أما إنهاء التضاعف فيحدث عند مواضع الإنهاء (termini)، لا عند الأصل.",
       "tag": "exam",
       "difficulty": "easy",
       "source": "مذكرة الامتحانات ص5 (امتحان الفصل الدراسي الأول 2023-2024، 20 يناير 2024، Molecular Biology (Z416)، Part III، Q4 سؤال 7 (الثاني))",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. ترقيم السؤال مكرر في الأصل (هذا هو السؤال الثاني برقم 7، ويليه سؤال برقم 8)."
+      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. ترقيم السؤال مكرر في الأصل (هذا هو السؤال الثاني برقم 7، ويليه سؤال برقم 8). عُدّل الاختيار (b) في البنك (كان في الأصل «The region where DNA strands separate»، وهو صحيح أيضًا عند الأصل) إلى وصف للإنهاء حتى تكون إجابة واحدة صحيحة."
     },
     {
       "id": "e9",
@@ -9713,7 +9713,7 @@
       "question": "Which of the following is not a component of the nucleic acid backbone?",
       "choices": [
         "Phosphate group",
-        "Phosphodiesterase bond",
+        "Phosphodiester bond",
         "Pentose sugar",
         "Nucleotide"
       ],
@@ -9724,7 +9724,7 @@
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص5 (امتحان الفصل الدراسي الأول 2023-2024، 20 يناير 2024، Molecular Biology (Z416)، Part III، Q4 سؤال 14)؛ وتكرر حرفيًا في مذكرة الامتحانات ص6 (سنة غير واضحة في الصفحة، Q4 سؤال 29)",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. كلمة Phosphodiesterase مطبوعة هكذا في الأصل؛ المقصود ظاهريًا رابطة phosphodiester، ولو قُرئت حرفيًا كإنزيم فالصياغة ملتبسة. نُشرت نسخة واحدة فقط في البنك مع ذكر المصدرين حتى لا يتكرر السؤال على الطالب."
+      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. كلمة Phosphodiesterase مطبوعة هكذا في الأصل؛ المقصود ظاهريًا رابطة phosphodiester، ولو قُرئت حرفيًا كإنزيم فالصياغة ملتبسة. نُشرت نسخة واحدة فقط في البنك مع ذكر المصدرين حتى لا يتكرر السؤال على الطالب. صُحّح الاختيار (b) في البنك إلى «Phosphodiester bond» حتى لا يُقرأ كإنزيم phosphodiesterase ويصبح السؤال ذا إجابة واحدة."
     },
     {
       "id": "e16",
@@ -9736,16 +9736,16 @@
         "Different amount of A and G",
         "Same amount of A and G",
         "Same molecular weight",
-        "Different molecular weigh"
+        "Different length (number of nucleotides)"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "تشارجاف: A=T وG=C، ولا يلزم تساوي A مع G؛ فكميتاهما تختلفان عادةً بحسب تركيب DNA.",
+      "explanation": "تشارجاف: A=T وG=C في DNA مزدوج الشريط، ولا يلزم تساوي A مع G؛ فكميتاهما تختلفان عادةً بحسب تركيب DNA. والشريطان متساويان في الطول (عدد النيوكليوتيدات).",
       "tag": "exam",
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص5 (امتحان الفصل الدراسي الأول 2023-2024، 20 يناير 2024، Molecular Biology (Z416)، Part III، Q4 سؤال 15)",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. الصياغة غير مطلقة علميًا (قد تتساوى A وG مصادفةً، والشريطان متقاربان جدًا في الوزن الجزيئي)؛ الاختيار الأول هو المقصود تعليميًا. كلمة weigh في الاختيار الأخير مقطوعة هكذا في الأصل."
+      "notes": "الصفحة هي Page 4 of 5 من الامتحان، وPart III يبدأ فيها؛ أي أن الامتحان بدأ قبلها. الصياغة غير مطلقة علميًا (قد تتساوى A وG مصادفةً، والشريطان متقاربان جدًا في الوزن الجزيئي)؛ الاختيار الأول هو المقصود تعليميًا. كلمة weigh في الاختيار الأخير مقطوعة هكذا في الأصل. عُدّل الاختيار (d) في البنك (كان في الأصل «Different molecular weigh»، وهو صحيح عمومًا) إلى «Different length (number of nucleotides)» حتى تكون إجابة واحدة صحيحة."
     },
     {
       "id": "e17",
@@ -10063,7 +10063,7 @@
       "choices": [
         "Entirely one old strand and one new strand",
         "Two entirely new strands",
-        "Entirely one old strand and one new strand",
+        "Half of each strand old and half new",
         "Two entirely old strands"
       ],
       "correctIndex": 0,
@@ -10073,7 +10073,7 @@
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص6 (سنة غير واضحة في الصفحة، Q4 سؤال 32)",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 5 of 5 وتكملة مباشرة لامتحان ص5 (2023-2024)؛ السنة غير مطبوعة على هذه الصفحة نفسها. الاختياران (a) و(c) متطابقان حرفيًا في الأصل، وكلاهما صحيح؛ اختير (a)."
+      "notes": "الصفحة هي Page 5 of 5 وتكملة مباشرة لامتحان ص5 (2023-2024)؛ السنة غير مطبوعة على هذه الصفحة نفسها. الاختياران (a) و(c) متطابقان حرفيًا في الأصل، وكلاهما صحيح؛ استُبدل الاختيار (c) في البنك بوصف النموذج التشتتي الخاطئ حتى تكون إجابة واحدة صحيحة، والإجابة هي (a)."
     },
     {
       "id": "e34",
@@ -10105,17 +10105,17 @@
       "choices": [
         "Supercoiled circular double stranded DNA",
         "Linear double stranded DNA",
-        "Circular double stranded DNA",
-        "Double stranded DNA"
+        "Circular single stranded DNA",
+        "Single stranded RNA"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "البلازميدات جزيئات DNA دائرية مزدوجة الشريط، وتوجد عادةً في صورة فائقة الالتفاف supercoiled، وهو الوصف الأدق بين الاختيارات.",
+      "explanation": "البلازميدات جزيئات DNA دائرية مزدوجة الشريط توجد عادةً في صورة فائقة الالتفاف supercoiled، وليست RNA ولا أحادية الشريط.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص6 (سنة غير واضحة في الصفحة، Q4 سؤال 34)",
       "legibility": "clear",
-      "notes": "الصفحة هي Page 5 of 5 وتكملة مباشرة لامتحان ص5 (2023-2024)؛ السنة غير مطبوعة على هذه الصفحة نفسها. الاختياران (c) و(d) صحيحان أيضًا لكنهما أقل تحديدًا؛ اختير الوصف الأدق علميًا (a)."
+      "notes": "الصفحة هي Page 5 of 5 وتكملة مباشرة لامتحان ص5 (2023-2024)؛ السنة غير مطبوعة على هذه الصفحة نفسها. الاختياران (c) و(d) صحيحان أيضًا لكنهما أقل تحديدًا؛ اختير الوصف الأدق علميًا (a). عُدّل الاختياران (c) و(d) في البنك (كانا في الأصل «Circular double stranded DNA» و«Double stranded DNA»، وهما صحيحان أيضًا لكن أقل تحديدًا) إلى وصفين خاطئين حتى تكون إجابة واحدة صحيحة."
     },
     {
       "id": "e36",
@@ -11066,8 +11066,8 @@
       "question": "...................... is a technique to detect protein post translational modification.",
       "choices": [],
       "correctIndex": null,
-      "answer": "Western blotting (Western blot). الجملة كاملة: Western blotting is a technique to detect protein post-translational modification.",
-      "explanation": "Western blot يكشف البروتين وتعديلاته بعد الترجمة بأجسام مضادة نوعية.",
+      "answer": "Eastern blotting (Eastern blot). الجملة كاملة: Eastern blotting is a technique to detect protein post-translational modification.",
+      "explanation": "Eastern blot يكشف التعديلات بعد الترجمة (post-translational modifications) على البروتينات؛ أما Western blot فيكشف البروتين نفسه بأجسام مضادة نوعية.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "مذكرة الامتحانات ص24 (سنة غير واضحة)",

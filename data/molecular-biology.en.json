@@ -9544,19 +9544,19 @@
       "type": "mcq",
       "question": "What is the complementary DNA sequence to the template strand with the sequence 5'-AGTCCG-3'?",
       "choices": [
-        "5'-TCAGGC-3'",
+        "5'-CGGACT-3'",
         "5'-TCAGCG-3'",
         "5'-AGTCCG-3'",
         "5'-AGTGGC-3'"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "The bases complementary to AGTCCG are TCAGGC in the corresponding order. Direction note: scientifically the complement is written 3'-TCAGGC-5', i.e. 5'-CGGACT-3', so the direction notation in the intended choice is inaccurate.",
+      "explanation": "The complementary strand is antiparallel: opposite 5'-AGTCCG-3' it is 3'-TCAGGC-5', and written 5' to 3' the complement is 5'-CGGACT-3'.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "Exam booklet p. 5 (first-semester exam 2023–2024, 20 January 2024, Molecular Biology (Z416), Part III, Q4, question 7 (the first))",
       "legibility": "clear",
-      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The question numbering is duplicated in the original (there are two questions numbered 7). Also, the 5'/3' direction in the choices is not scientifically consistent with antiparallel complementarity."
+      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The question numbering is duplicated in the original (there are two questions numbered 7). Also, the 5'/3' direction in the choices is not scientifically consistent with antiparallel complementarity. Choice (a) was corrected in the bank to 5'-CGGACT-3' so that exactly one choice is scientifically correct."
     },
     {
       "id": "e8",
@@ -9566,18 +9566,18 @@
       "question": "What is the significance of the origin of replication in DNA replication? It is ...",
       "choices": [
         "Responsible for joining Okazaki fragments",
-        "The region where DNA strands separate",
+        "The region where DNA replication terminates",
         "Involved in proofreading DNA",
         "Where DNA synthesis begins"
       ],
       "correctIndex": 3,
       "answer": null,
-      "explanation": "The origin of replication is the site where DNA opening and the start of replication begin.",
+      "explanation": "The origin of replication is the site where DNA opening and new-strand synthesis begin; termination of replication occurs at termination sites (termini), not at the origin.",
       "tag": "exam",
       "difficulty": "easy",
       "source": "Exam booklet p. 5 (first-semester exam 2023–2024, 20 January 2024, Molecular Biology (Z416), Part III, Q4, question 7 (the second))",
       "legibility": "clear",
-      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The question numbering is duplicated in the original (this is the second question numbered 7, followed by a question numbered 8)."
+      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The question numbering is duplicated in the original (this is the second question numbered 7, followed by a question numbered 8). Choice (b) was edited in the bank (originally \"The region where DNA strands separate\", which is also true at the origin) to describe termination, so that exactly one choice is correct."
     },
     {
       "id": "e9",
@@ -9713,7 +9713,7 @@
       "question": "Which of the following is not a component of the nucleic acid backbone?",
       "choices": [
         "Phosphate group",
-        "Phosphodiesterase bond",
+        "Phosphodiester bond",
         "Pentose sugar",
         "Nucleotide"
       ],
@@ -9724,7 +9724,7 @@
       "difficulty": "medium",
       "source": "Exam booklet p. 5 (first-semester exam 2023–2024, 20 January 2024, Molecular Biology (Z416), Part III, Q4, question 14); and repeated verbatim in the exam booklet p. 6 (year not clear on the page, Q4, question 29)",
       "legibility": "clear",
-      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The word Phosphodiesterase is printed this way in the original; what is apparently meant is the phosphodiester bond, and if read literally as an enzyme the wording is ambiguous. Only one copy was published in the bank, citing both sources, so that the question is not repeated for the student."
+      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The word Phosphodiesterase is printed this way in the original; what is apparently meant is the phosphodiester bond, and if read literally as an enzyme the wording is ambiguous. Only one copy was published in the bank, citing both sources, so that the question is not repeated for the student. Choice (b) was corrected in the bank to \"Phosphodiester bond\" so it is not read as the enzyme phosphodiesterase and the question has exactly one correct answer."
     },
     {
       "id": "e16",
@@ -9736,16 +9736,16 @@
         "Different amount of A and G",
         "Same amount of A and G",
         "Same molecular weight",
-        "Different molecular weigh"
+        "Different length (number of nucleotides)"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "Chargaff: A=T and G=C, and A need not equal G; their amounts usually differ according to the composition of the DNA.",
+      "explanation": "Chargaff: A=T and G=C in double-stranded DNA, and A need not equal G; their amounts usually differ according to the composition of the DNA. The two strands are equal in length (number of nucleotides).",
       "tag": "exam",
       "difficulty": "medium",
       "source": "Exam booklet p. 5 (first-semester exam 2023–2024, 20 January 2024, Molecular Biology (Z416), Part III, Q4, question 15)",
       "legibility": "clear",
-      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The wording is not scientifically absolute (A and G could be equal by chance, and the two strands are very close in molecular weight); the first choice is the one intended educationally. The word weigh in the last choice is truncated this way in the original."
+      "notes": "The page is Page 4 of 5 of the exam, and Part III begins on it; that is, the exam began before it. The wording is not scientifically absolute (A and G could be equal by chance, and the two strands are very close in molecular weight); the first choice is the one intended educationally. The word weigh in the last choice is truncated this way in the original. Choice (d) was edited in the bank (originally \"Different molecular weigh\", which is generally true) to \"Different length (number of nucleotides)\" so that exactly one choice is correct."
     },
     {
       "id": "e17",
@@ -10063,7 +10063,7 @@
       "choices": [
         "Entirely one old strand and one new strand",
         "Two entirely new strands",
-        "Entirely one old strand and one new strand",
+        "Half of each strand old and half new",
         "Two entirely old strands"
       ],
       "correctIndex": 0,
@@ -10073,7 +10073,7 @@
       "difficulty": "medium",
       "source": "Exam booklet p. 6 (year not clear on the page, Q4, question 32)",
       "legibility": "clear",
-      "notes": "The page is Page 5 of 5 and a direct continuation of the p. 5 exam (2023–2024); the year is not printed on this page itself. Choices (a) and (c) are identical verbatim in the original, and both are correct; (a) was chosen."
+      "notes": "The page is Page 5 of 5 and a direct continuation of the p. 5 exam (2023–2024); the year is not printed on this page itself. Choices (a) and (c) are identical verbatim in the original, and both are correct; choice (c) was replaced in the bank with the incorrect dispersive-model description so that exactly one choice is correct, and the answer is (a)."
     },
     {
       "id": "e34",
@@ -10105,17 +10105,17 @@
       "choices": [
         "Supercoiled circular double stranded DNA",
         "Linear double stranded DNA",
-        "Circular double stranded DNA",
-        "Double stranded DNA"
+        "Circular single stranded DNA",
+        "Single stranded RNA"
       ],
       "correctIndex": 0,
       "answer": null,
-      "explanation": "Plasmids are circular double-stranded DNA molecules, usually found in a supercoiled form, which is the most accurate description among the choices.",
+      "explanation": "Plasmids are circular double-stranded DNA molecules, usually found in a supercoiled form; they are neither RNA nor single-stranded.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "Exam booklet p. 6 (year not clear on the page, Q4, question 34)",
       "legibility": "clear",
-      "notes": "The page is Page 5 of 5 and a direct continuation of the p. 5 exam (2023–2024); the year is not printed on this page itself. Choices (c) and (d) are also correct but less specific; the most scientifically accurate description (a) was chosen."
+      "notes": "The page is Page 5 of 5 and a direct continuation of the p. 5 exam (2023–2024); the year is not printed on this page itself. Choices (c) and (d) are also correct but less specific; the most scientifically accurate description (a) was chosen. Choices (c) and (d) were edited in the bank (originally \"Circular double stranded DNA\" and \"Double stranded DNA\", which are also correct but less specific) into incorrect descriptions so that exactly one choice is correct."
     },
     {
       "id": "e36",
@@ -11066,8 +11066,8 @@
       "question": "...................... is a technique to detect protein post translational modification.",
       "choices": [],
       "correctIndex": null,
-      "answer": "Western blotting (Western blot). The complete sentence: Western blotting is a technique to detect protein post-translational modification.",
-      "explanation": "Western blot detects the protein and its post-translational modifications with specific antibodies.",
+      "answer": "Eastern blotting (Eastern blot). The complete sentence: Eastern blotting is a technique to detect protein post-translational modification.",
+      "explanation": "Eastern blot detects post-translational modifications of proteins; Western blot, by contrast, detects the protein itself with specific antibodies.",
       "tag": "exam",
       "difficulty": "medium",
       "source": "Exam booklet p. 24 (year not clear)",
