@@ -2,6 +2,22 @@
 // المحتوى التعليمي نفسه مترجم في data/molecular-biology.en.json،
 // ونظام تبديل اللغة في assets/js/app.js.
 window.SCIENCAWY_I18N = {
+  "التحدي اليومي": "Daily Challenge",
+  "أدوات شغالة في المقررات، بنفس الطريقة.": "Tools that work across the courses, the same way.",
+  "جلسة تركيز": "Focus Session",
+  "مؤقت 25 دقيقة مع تقدم مقررك، من غير تشتيت.": "A 25-minute timer with your course progress, distraction-free.",
+  "ركّز دلوقتي ←": "Focus now →",
+  "ليلة الامتحان": "Exam Night",
+  "مراجعة مركزة في صفحة واحدة لكل مقرر: أهم النقاط والأخطاء الشائعة وأهم الأسئلة الفعلية بمصدرها.": "A focused one-page review per course: key points, common mistakes, and top real exam questions with sources.",
+  "راجع ليلة الامتحان ←": "Review exam night →",
+  "10 أسئلة كل يوم ونقاط وسلسلة أيام وشارات، عشان ترجع كل يوم.": "10 questions a day, points, a day streak and badges, so you come back daily.",
+  "العب تحدي النهارده ←": "Play today's challenge →",
+  "محاكاة امتحان كاملة": "Full Exam Simulation",
+  "40 سؤال في 60 دقيقة بتوزيع درجات تقريبي معلن، ونتيجة بمواضع ضعفك درس درس.": "40 questions in 60 minutes with a declared approximate mark split, and results by weak lesson.",
+  "جرّب المحاكاة ←": "Try the simulation →",
+  "تقويم امتحاناتك": "Your Exam Calendar",
+  "حط تاريخ امتحان كل مقرر وشوف العد التنازلي وخطة توزيع الدروس لحد يومه، مع تذكير بموافقتك.": "Set each course exam date, see the countdown and a lesson plan until that day, with opt-in reminders.",
+  "شوف تقويمك ←": "See your calendar →",
   "حالة الخدمة": "Service Status",
   "حالة الخدمة | ساينساوي": "Service Status | Sciencawy",
   "حالة مساعد ساينساوي الذكي: الخدمة شغالة ولا لأ، والنموذج الحالي، وحد أسئلة اليوم.":

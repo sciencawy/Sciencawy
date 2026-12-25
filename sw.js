@@ -4,12 +4,13 @@ var CACHE = "sciencawy-v4-20261225a";
 var SHELL = [
   "./", "index.html", "courses.html", "course.html", "assistant.html",
   "questions.html", "flashcards.html", "exam.html", "plan.html",
-  "progress.html", "status.html", "about.html", "login.html",
+  "progress.html", "status.html", "night.html", "challenge.html",
+  "simulation.html", "calendar.html", "focus.html", "about.html", "login.html",
   "privacy.html", "terms.html", "404.html",
-  "assets/css/style.css?v=20261221k", "assets/favicon.svg",
+  "assets/css/style.css?v=20261225a", "assets/favicon.svg",
   "assets/icon.svg", "assets/icon.svg",
-  "assets/js/config.js?v=20261221k", "assets/js/i18n.js?v=20261221k", "assets/js/app.js?v=20261221k",
-  "assets/js/features.js?v=20261221k", "manifest.webmanifest"
+  "assets/js/config.js?v=20261225a", "assets/js/i18n.js?v=20261225a", "assets/js/app.js?v=20261225a",
+  "assets/js/features.js?v=20261225a", "manifest.webmanifest"
 ];
 self.addEventListener("install", function (event) {
   self.skipWaiting();
