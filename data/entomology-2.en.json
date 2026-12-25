@@ -1107,7 +1107,7 @@
         ],
         [
           "Special appendages",
-          "In Collembola: collophore on A1, tenaculum on A3, and furcula on A4 or A5 as the jumping organ. Cerci on segment 11 in primitive orders serve sensory, pincer or clasper functions."
+          "In Collembola: collophore on A1, tenaculum on A3, and furcula on A4 only as the jumping organ. Cerci on segment 11 in primitive orders serve sensory, pincer or clasper functions."
         ],
         [
           "Genitalia",
@@ -1118,7 +1118,7 @@
         "Cerci: appendages on abdominal segment 11.",
         "Ovipositor: from segments 8 and 9, may sting.",
         "Collophore: appendage on A1 in Collembola.",
-        "Furcula: jumping organ on A4 or A5.",
+        "Furcula: jumping organ on A4 only.",
         "Tenaculum: appendage on A3 in Collembola."
       ],
       "table": {
@@ -1141,7 +1141,7 @@
           ],
           [
             "Furcula",
-            "jumping organ on A4 or A5"
+            "jumping organ on A4 only"
           ]
         ]
       },
@@ -1160,7 +1160,7 @@
         ],
         [
           "Furcula",
-          "jumping organ on A4 or A5"
+          "jumping organ on A4 only"
         ],
         [
           "Tenaculum",
@@ -1478,7 +1478,7 @@
         ]
       ],
       "key": [
-        "Stomodaeum: first gut region from mouth to crop.",
+        "Stomodaeum: first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus.",
         "Mesenteron: main digestion and absorption region.",
         "Proctodaeum: water absorption and feces formation region.",
         "Crop: food storage organ.",
@@ -1492,7 +1492,7 @@
         "rows": [
           [
             "Stomodaeum",
-            "first gut region from mouth to crop"
+            "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus"
           ],
           [
             "Mesenteron",
@@ -1511,7 +1511,7 @@
       "terms": [
         [
           "Stomodaeum",
-          "first gut region from mouth to crop"
+          "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus"
         ],
         [
           "Mesenteron",
@@ -1550,7 +1550,7 @@
       "quick": [
         [
           "What is Stomodaeum?",
-          "first gut region from mouth to crop."
+          "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus."
         ],
         [
           "Give a function or example linked to Mesenteron.",
@@ -5472,7 +5472,7 @@
       "topic": "Abdomen, Appendages and External Genitalia",
       "question": "What is meant by Cerci?",
       "choices": [
-        "jumping organ on A4 or A5",
+        "jumping organ on A4 only",
         "abdominal appendages in larvae and apterygotes",
         "appendage on A3 in Collembola",
         "appendages on abdominal segment 11"
@@ -5575,12 +5575,12 @@
       "question": "What is meant by Furcula?",
       "choices": [
         "appendage on A1 in Collembola",
-        "jumping organ on A4 or A5",
+        "jumping organ on A4 only",
         "appendage on A3 in Collembola",
         "site of male genitalia"
       ],
       "correctIndex": 1,
-      "explanation": "Furcula: jumping organ on A4 or A5.",
+      "explanation": "Furcula: jumping organ on A4 only.",
       "tag": "course",
       "type": "mcq",
       "difficulty": "medium"
@@ -5589,7 +5589,7 @@
       "id": "ent-q224",
       "lessonId": "abdomen",
       "topic": "Abdomen, Appendages and External Genitalia",
-      "question": "Which term means: jumping organ on A4 or A5?",
+      "question": "Which term means: jumping organ on A4 only?",
       "choices": [
         "Tenaculum",
         "Segment A9",
@@ -5713,7 +5713,7 @@
         "appendage on A3 in Collembola",
         "site of male genitalia",
         "membrane on the side of abdominal segments",
-        "jumping organ on A4 or A5"
+        "jumping organ on A4 only"
       ],
       "correctIndex": 2,
       "explanation": "Pleural membrane: membrane on the side of abdominal segments.",
@@ -5793,7 +5793,7 @@
         "False"
       ],
       "correctIndex": 1,
-      "explanation": "Correct: Furcula: jumping organ on A4 or A5.",
+      "explanation": "Correct: Furcula: jumping organ on A4 only.",
       "tag": "course",
       "type": "true-false",
       "difficulty": "medium"
@@ -6613,12 +6613,12 @@
       "question": "What is meant by Stomodaeum?",
       "choices": [
         "food storage organ",
-        "first gut region from mouth to crop",
+        "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus",
         "remove over 90% of fecal water",
         "main digestion and absorption region"
       ],
       "correctIndex": 1,
-      "explanation": "Stomodaeum: first gut region from mouth to crop.",
+      "explanation": "Stomodaeum: first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus.",
       "tag": "course",
       "type": "mcq",
       "difficulty": "easy"
@@ -6627,7 +6627,7 @@
       "id": "ent-q290",
       "lessonId": "digestive",
       "topic": "The Digestive System",
-      "question": "Which term means: first gut region from mouth to crop?",
+      "question": "Which term means: first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus?",
       "choices": [
         "Rectal pads",
         "Mesenteron",
@@ -6646,7 +6646,7 @@
       "topic": "The Digestive System",
       "question": "What is meant by Mesenteron?",
       "choices": [
-        "first gut region from mouth to crop",
+        "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus",
         "main digestion and absorption region",
         "food storage organ",
         "remove over 90% of fecal water"
@@ -6680,7 +6680,7 @@
       "topic": "The Digestive System",
       "question": "What is meant by Proctodaeum?",
       "choices": [
-        "first gut region from mouth to crop",
+        "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus",
         "water absorption and feces formation region",
         "membrane protecting midgut cells",
         "food storage organ"
@@ -6717,7 +6717,7 @@
         "remove over 90% of fecal water",
         "food storage organ",
         "projections increasing secretion/absorption surface",
-        "first gut region from mouth to crop"
+        "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus"
       ],
       "correctIndex": 1,
       "explanation": "Crop: food storage organ.",
@@ -6818,7 +6818,7 @@
       "choices": [
         "remove over 90% of fecal water",
         "muscular grinding part with denticles",
-        "first gut region from mouth to crop",
+        "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus",
         "projections increasing secretion/absorption surface"
       ],
       "correctIndex": 3,
@@ -6882,13 +6882,13 @@
       "id": "ent-q305",
       "lessonId": "digestive",
       "topic": "The Digestive System",
-      "question": "Stomodaeum: first gut region from mouth to crop.",
+      "question": "Stomodaeum: first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus.",
       "choices": [
         "True",
         "False"
       ],
       "correctIndex": 0,
-      "explanation": "Correct: Stomodaeum: first gut region from mouth to crop.",
+      "explanation": "Correct: Stomodaeum: first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus.",
       "tag": "course",
       "type": "true-false",
       "difficulty": "easy"
@@ -8571,8 +8571,8 @@
       "type": "short-answer",
       "choices": [],
       "correctIndex": null,
-      "answer": "By mouthpart direction: hypognathous downward (grasshopper), prognathous forward (many beetles, termite soldiers), and opisthognathous backward/obliquely downward (cockroach, Hemiptera).",
-      "explanation": "By mouthpart direction: hypognathous downward (grasshopper), prognathous forward (many beetles, termite soldiers), and opisthognathous backward/obliquely downward (cockroach, Hemiptera).",
+      "answer": "By mouthpart direction: hypognathous downward (grasshopper, cockroach), prognathous forward (many beetles, termite soldiers), and opisthognathous backward (Hemiptera).",
+      "explanation": "By mouthpart direction: hypognathous downward (grasshopper, cockroach), prognathous forward (many beetles, termite soldiers), and opisthognathous backward (Hemiptera).",
       "difficulty": "medium",
       "source": "Exam 2024 p.11؛ repeated 2026 p.5"
     },
@@ -9040,8 +9040,8 @@
       "type": "short-answer",
       "choices": [],
       "correctIndex": null,
-      "answer": "Dorsal tubular heart: diastole relaxes heart/alar muscles, ostia open and hemolymph enters; systole contracts, ostia close and hemolymph is pumped forward to aorta/head; diastasis between.",
-      "explanation": "Dorsal tubular heart: diastole relaxes heart/alar muscles, ostia open and hemolymph enters; systole contracts, ostia close and hemolymph is pumped forward to aorta/head; diastasis between.",
+      "answer": "Dorsal tubular heart: in diastole the alary muscles contract, pulling the dorsal diaphragm and heart wall outward so the heart expands, ostia open and hemolymph enters; in systole the circular heart muscle contracts and the alary muscles relax, ostia close and hemolymph is pumped forward to the aorta/head; diastasis between.",
+      "explanation": "Dorsal tubular heart: in diastole the alary muscles contract, pulling the dorsal diaphragm and heart wall outward so the heart expands, ostia open and hemolymph enters; in systole the circular heart muscle contracts and the alary muscles relax, ostia close and hemolymph is pumped forward to the aorta/head; diastasis between.",
       "difficulty": "hard",
       "source": "Exam 2023 p.1"
     },
@@ -10765,7 +10765,7 @@
     {
       "id": "ent-c58",
       "front": "Furcula",
-      "back": "jumping organ on A4 or A5",
+      "back": "jumping organ on A4 only",
       "lessonId": "abdomen"
     },
     {
@@ -10855,7 +10855,7 @@
     {
       "id": "ent-c73",
       "front": "Stomodaeum",
-      "back": "first gut region from mouth to crop",
+      "back": "first gut region, from the mouth to the stomodaeal valve, including the crop and proventriculus",
       "lessonId": "digestive"
     },
     {
