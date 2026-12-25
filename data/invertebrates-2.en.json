@@ -11044,14 +11044,14 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1؛ امتحان 2020-2021 ص1",
    "question": "Arthropods, annelids, and cephalopods have",
-   "explanation": "As marked in the 2020-2021 key: annelids and cephalopods are closed (arthropods are in fact open, so the question is flawed).",
+   "explanation": "All three are bilaterally symmetrical. Their circulation differs: annelids and cephalopods have a closed system, whereas arthropods have an open system.",
    "choices": [
     "Open circulatory system",
     "Closed circulatory system",
-    "Asymmetry",
+    "Bilateral symmetry",
     "Radial symmetry"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
   },
   {
    "id": "inv-exam4",
@@ -11117,9 +11117,9 @@
    "source": "امتحان 2022-2023 ص1",
    "warning": "Question text from a partially legible exam scan; read its wording with care.",
    "question": "The midgut of arthropod receives secretion from",
-   "explanation": "Digestive glands (hepatopancreas) opening into the midgut secrete enzymes; wording as printed.",
+   "explanation": "The digestive glands (hepatopancreas) open into the midgut and secrete digestive enzymes into it.",
    "choices": [
-    "Digestive tract",
+    "Digestive glands (hepatopancreas)",
     "Pituitary gland",
     "Reproductive tract",
     "Both a & b"
@@ -11225,10 +11225,10 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1؛ امتحان 2020-2021 ص1",
    "question": "In Annelida, gas exchange occurs across",
-   "explanation": "A dense capillary network under the moist skin exchanges gases.",
+   "explanation": "Gas exchange occurs across the moist body wall through the dense subepidermal capillary beds; annelids have no tracheae.",
    "choices": [
     "Heart",
-    "Capillaries",
+    "Tracheae",
     "Capillary beds",
     "Muscle"
    ],
@@ -11261,12 +11261,12 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1",
    "question": "Cyclops is belonging to class",
-   "explanation": "Cyclops is a copepod crustacean; among the options only Crustacea fits (handwritten circle on Ostracoda is wrong).",
+   "explanation": "Cyclops belongs to the Copepoda (a crustacean group); Crustacea is the wider subphylum, not its class.",
    "choices": [
     "Anostraca",
     "Diplostraca",
     "Ostracoda",
-    "Crustacea"
+    "Copepoda"
    ],
    "correctIndex": 3
   },
@@ -11437,14 +11437,14 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص2",
    "question": "The madreporite in star-fish is",
-   "explanation": "The madreporite opens on the aboral (upper) surface.",
+   "explanation": "The madreporite opens on the aboral (upper) surface of the starfish, not on the oral side.",
    "choices": [
     "Internal",
-    "external",
+    "on a tube foot",
     "oral side",
     "aboral side"
    ],
-   "correctIndex": 2
+   "correctIndex": 3
   },
   {
    "id": "inv-exam26",
@@ -11492,14 +11492,14 @@
    "source": "امتحان 2022-2023 ص2",
    "warning": "Question text from a partially legible exam scan; read its wording with care.",
    "question": "How many sucker in Octopus arm",
-   "explanation": "As circled in the paper: octopus has eight arms; each arm bears many suckers (question wording as printed).",
+   "explanation": "Each octopus arm bears many suckers — scores to hundreds. Eight is the number of arms, not the number of suckers on an arm.",
    "choices": [
-    "2",
+    "Many (scores to hundreds)",
     "4",
     "6",
     "8"
    ],
-   "correctIndex": 3
+   "correctIndex": 0
   },
   {
    "id": "inv-exam29",
@@ -11607,10 +11607,10 @@
    "source": "امتحان 2022-2023 ص2",
    "warning": "Question text from a partially legible exam scan; read its wording with care.",
    "question": "The functions of the mantle of Mollusca are ........ and reproduction by ........",
-   "explanation": "Mantle secretes shell, houses gills for respiration and forms siphons; as annotated, respiration and reproduction.",
+   "explanation": "The mantle secretes the shell and forms the mantle cavity, which houses the gills for respiration; the genital openings discharge gametes into that cavity for spawning.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Respiration (and shell secretion) and reproduction"
+   "answer": "Respiration (and shell secretion); reproduction by releasing gametes into the mantle cavity formed by the mantle (spawning)"
   },
   {
    "id": "inv-exam36",
@@ -11993,12 +11993,12 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "The body cavity of Onychophores is schizocoel",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "False: onychophorans have a haemocoel (with a reduced coelom), not a schizocoel.",
    "choices": [
     "True",
     "False"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
    "id": "inv-exam56",
@@ -13668,9 +13668,9 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص2",
    "question": "Which of the following systems is found in echinoderms?",
-   "explanation": "Diagnostic larva/feature as listed.",
+   "explanation": "Echinoderms have a calcareous endoskeleton of ossicles under the skin; they have no heart or closed circulatory system and no distinct excretory or respiratory system.",
    "choices": [
-    "Nervous system",
+    "Closed circulatory system with a heart",
     "Excretory system",
     "Respiratory system",
     "Endo-skeleton"
@@ -13848,9 +13848,9 @@
    "difficulty": "hard",
    "source": "امتحان 2020-2021 ص1",
    "question": "The midgut of arthropod receive secretion from",
-   "explanation": "As marked on the paper; pedicellariae are modified spines.",
+   "explanation": "The digestive glands (hepatopancreas) open into the midgut and secrete digestive enzymes into it.",
    "choices": [
-    "Digestive tract",
+    "Digestive glands (hepatopancreas)",
     "Pituitary gland",
     "Reproductive tract",
     "Both a & b"
@@ -14010,14 +14010,14 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 (برنامج متعدد) ص2",
    "question": "The madreporite in sea earchin is",
-   "explanation": "Sepia has 8 arms plus 2 tentacles.",
+   "explanation": "The madreporite of the sea urchin is on the aboral (upper) side, not on the oral side.",
    "choices": [
     "Internal",
-    "external",
+    "on a tube foot",
     "oral side",
     "aboral side"
    ],
-   "correctIndex": 2
+   "correctIndex": 3
   },
   {
    "id": "inv-exam174",
@@ -14367,14 +14367,14 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "Arthropods reproduce typically by ........ reproduction.",
-   "explanation": "Hirudin anticoagulant; Nereis is the clam/rag worm.",
+   "explanation": "Arthropods typically reproduce sexually; budding and parthenogenesis occur only in some groups as exceptions.",
    "choices": [
     "asexual",
     "budding",
     "sexual",
     "parthenogenesis"
    ],
-   "correctIndex": 0
+   "correctIndex": 2
   },
   {
    "id": "inv-exam197",
