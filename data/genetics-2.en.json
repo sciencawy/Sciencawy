@@ -1452,7 +1452,7 @@
     ],
     [
      "Sex-influenced traits",
-     "A sex-influenced trait has an autosomal gene whose dominance reverses between the sexes through hormone influence. Human baldness: allele B is dominant in males, so heterozygous Bb is bald, and recessive in females, so the heterozygote is not bald and only BB is bald, with bb non-bald in both sexes. Mahogany coat colour in Ayrshire cattle: heterozygote Mm is mahogany in males and red in females. Sheep horns: heterozygote Hh is horned in males and hornless in females, so horns appear in males in greater proportion. Reciprocal crosses give different results in these traits because the offspring's sex changes the expression of the same genotype."
+     "A sex-influenced trait has an autosomal gene whose dominance reverses between the sexes through hormone influence. Human baldness: allele B is dominant in males, so heterozygous Bb is bald, and recessive in females, so the heterozygote is not bald and only BB is bald, with bb non-bald in both sexes. Mahogany coat colour in Ayrshire cattle: heterozygote Mm is mahogany in males and red in females. Sheep horns: heterozygote Hh is horned in males and hornless in females, so horns appear in males in greater proportion. Reciprocal crosses give identical results in these traits because the gene is autosomal, so the same genotypes are distributed among males and females in both directions; differing reciprocal-cross results occur in sex-linked traits."
     ],
     [
      "Y-chromosome-only genes",
@@ -2351,8 +2351,8 @@
    "question": "Explain briefly: What must the genetic material do?.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The book starts from a simple question: which molecule carries information from one generation to the next? The genetic material must store information and transmit it accurately, and control growth and form by letting each gene act at the right time and place.",
-   "explanation": "The book starts from a simple question: which molecule carries information from one generation to the next? The genetic material must store information and transmit it accurately, and control growth and form by letting each gene act at the right time and place.",
+   "answer": "The genetic material must store information and transmit it accurately, and control growth and form by letting each gene act at the right time and place. Chromosomes consist of proteins and nucleic acids, so the dispute was whether the carrier is protein or nucleic acid. Indirect evidence favoured DNA: it lies in the chromosomes of the nucleus, somatic cells contain twice the amount found in gametes, and its chemical composition is nearly constant in the cells of one species while proteins and RNA differ between tissues.",
+   "explanation": "The genetic material must store information and transmit it accurately, and control growth and form by letting each gene act at the right time and place. Chromosomes consist of proteins and nucleic acids, so the dispute was whether the carrier is protein or nucleic acid. Indirect evidence favoured DNA: it lies in the chromosomes of the nucleus, somatic cells contain twice the amount found in gametes, and its chemical composition is nearly constant in the cells of one species while proteins and RNA differ between tissues.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -2364,8 +2364,8 @@
    "question": "Explain briefly: Griffith and Avery: bacterial transformation.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In 1928 Griffith worked on the pneumonia bacterium Diplococcus pneumoniae.",
-   "explanation": "In 1928 Griffith worked on the pneumonia bacterium Diplococcus pneumoniae.",
+   "answer": "In 1928 Griffith worked on the pneumonia bacterium Diplococcus pneumoniae. The smooth S strain has a sugar capsule, causes disease and forms large smooth colonies; the rough R strain lacks a capsule, does not cause disease and forms small rough colonies. Injecting mice with live S killed them, live R did not, and heat-killed S did not, but mixing live R with heat-killed S killed the mice and live S bacteria were recovered. Griffith concluded that some material passed from dead S to live R and genetically transformed it into S, calling this transformation. In 1944 Avery, MacLeod and McCarty separated the S components into proteins, lipids, carbohydrates and nucleic acids, and only the DNA-containing fraction caused transformation. Treating that DNA with DNase, which breaks it down, abolished transformation, proving DNA was the responsible material.",
+   "explanation": "In 1928 Griffith worked on the pneumonia bacterium Diplococcus pneumoniae. The smooth S strain has a sugar capsule, causes disease and forms large smooth colonies; the rough R strain lacks a capsule, does not cause disease and forms small rough colonies. Injecting mice with live S killed them, live R did not, and heat-killed S did not, but mixing live R with heat-killed S killed the mice and live S bacteria were recovered. Griffith concluded that some material passed from dead S to live R and genetically transformed it into S, calling this transformation. In 1944 Avery, MacLeod and McCarty separated the S components into proteins, lipids, carbohydrates and nucleic acids, and only the DNA-containing fraction caused transformation. Treating that DNA with DNase, which breaks it down, abolished transformation, proving DNA was the responsible material.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -2377,8 +2377,8 @@
    "question": "Explain briefly: Hershey–Chase and tobacco mosaic virus.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In 1952 Hershey and Chase used bacteriophage T2, which consists of DNA inside a protein coat.",
-   "explanation": "In 1952 Hershey and Chase used bacteriophage T2, which consists of DNA inside a protein coat.",
+   "answer": "In 1952 Hershey and Chase used bacteriophage T2, which consists of DNA inside a protein coat. They labelled DNA with radioactive phosphorus P32, since DNA contains phosphorus and protein normally does not, and labelled protein with radioactive sulphur S35, since protein contains sulphur and DNA does not. After infecting E. coli and separating the coats by blending and centrifugation, P32 was found inside the cells and in the new viruses, while S35 stayed outside the cells in the liquid. DNA alone had entered the cell carrying the instructions for building new viruses. The rare exception is some simple plant viruses such as tobacco mosaic virus TMV, whose genetic material is RNA; when a hybrid virus was rebuilt from the RNA of one strain and the protein of another, the progeny resembled the RNA donor strain.",
+   "explanation": "In 1952 Hershey and Chase used bacteriophage T2, which consists of DNA inside a protein coat. They labelled DNA with radioactive phosphorus P32, since DNA contains phosphorus and protein normally does not, and labelled protein with radioactive sulphur S35, since protein contains sulphur and DNA does not. After infecting E. coli and separating the coats by blending and centrifugation, P32 was found inside the cells and in the new viruses, while S35 stayed outside the cells in the liquid. DNA alone had entered the cell carrying the instructions for building new viruses. The rare exception is some simple plant viruses such as tobacco mosaic virus TMV, whose genetic material is RNA; when a hybrid virus was rebuilt from the RNA of one strain and the protein of another, the progeny resembled the RNA donor strain.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -2892,8 +2892,8 @@
    "question": "Explain briefly: The double helix and semiconservative replication.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Watson and Crick proposed the double helix model: two nucleotide strands wind around each other, with sugar and phosphate outside and bases inside paired by hydrogen bonds, A with T and G with C, the strands running in opposite directions.",
-   "explanation": "Watson and Crick proposed the double helix model: two nucleotide strands wind around each other, with sugar and phosphate outside and bases inside paired by hydrogen bonds, A with T and G with C, the strands running in opposite directions.",
+   "answer": "Watson and Crick proposed the double helix model: two nucleotide strands wind around each other, with sugar and phosphate outside and bases inside paired by hydrogen bonds, A with T and G with C, the strands running in opposite directions. During replication the base pairs separate and each strand acts as a template for a new complementary strand, giving two molecules each with one old and one new strand; this is the semiconservative method. Meselson and Stahl proved it by growing E. coli in heavy nitrogen N15, transferring it to light nitrogen N14 and separating DNA by density-gradient centrifugation: after one generation a single intermediate-density band appeared, and after a second generation intermediate and light bands appeared, which neither the conservative nor the dispersive method explains.",
+   "explanation": "Watson and Crick proposed the double helix model: two nucleotide strands wind around each other, with sugar and phosphate outside and bases inside paired by hydrogen bonds, A with T and G with C, the strands running in opposite directions. During replication the base pairs separate and each strand acts as a template for a new complementary strand, giving two molecules each with one old and one new strand; this is the semiconservative method. Meselson and Stahl proved it by growing E. coli in heavy nitrogen N15, transferring it to light nitrogen N14 and separating DNA by density-gradient centrifugation: after one generation a single intermediate-density band appeared, and after a second generation intermediate and light bands appeared, which neither the conservative nor the dispersive method explains.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -2905,8 +2905,8 @@
    "question": "Explain briefly: RNA types and the function of DNA.",
    "choices": [],
    "correctIndex": null,
-   "answer": "RNA is usually a single strand and has three types: ribosomal RNA rRNA, part of the ribosomes that make protein; transfer RNA tRNA, which carries amino acids to the ribosome; and messenger RNA mRNA, which carries the message or code from DNA in the nucleus to the ribosome in the cytoplasm.",
-   "explanation": "RNA is usually a single strand and has three types: ribosomal RNA rRNA, part of the ribosomes that make protein; transfer RNA tRNA, which carries amino acids to the ribosome; and messenger RNA mRNA, which carries the message or code from DNA in the nucleus to the ribosome in the cytoplasm.",
+   "answer": "RNA is usually a single strand and has three types: ribosomal RNA rRNA, part of the ribosomes that make protein; transfer RNA tRNA, which carries amino acids to the ribosome; and messenger RNA mRNA, which carries the message or code from DNA in the nucleus to the ribosome in the cytoplasm. DNA functions as the genetic material: it directs the building of the RNA types and orders the making of proteins and enzymes, each enzyme arising from a particular gene. DNA occurs in the nuclear chromosomes and in small amounts in mitochondria and plastids, winding around histone proteins to form nucleosomes, then chromatin, then the chromosome.",
+   "explanation": "RNA is usually a single strand and has three types: ribosomal RNA rRNA, part of the ribosomes that make protein; transfer RNA tRNA, which carries amino acids to the ribosome; and messenger RNA mRNA, which carries the message or code from DNA in the nucleus to the ribosome in the cytoplasm. DNA functions as the genetic material: it directs the building of the RNA types and orders the making of proteins and enzymes, each enzyme arising from a particular gene. DNA occurs in the nuclear chromosomes and in small amounts in mitochondria and plastids, winding around histone proteins to form nucleosomes, then chromatin, then the chromosome.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -3407,8 +3407,8 @@
    "question": "Explain briefly: Why Mendel succeeded, and the basic terms.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The monk Gregor Mendel was the first to recognise the hereditary factors and analyse their behaviour by crossing experiments in the pea plant Pisum sativum between 1856 and 1863, choosing it for its many varieties differing clearly in numerous traits and the ease of self- and cross-pollination.",
-   "explanation": "The monk Gregor Mendel was the first to recognise the hereditary factors and analyse their behaviour by crossing experiments in the pea plant Pisum sativum between 1856 and 1863, choosing it for its many varieties differing clearly in numerous traits and the ease of self- and cross-pollination.",
+   "answer": "The monk Gregor Mendel was the first to recognise the hereditary factors and analyse their behaviour by crossing experiments in the pea plant Pisum sativum between 1856 and 1863, choosing it for its many varieties differing clearly in numerous traits and the ease of self- and cross-pollination. A gene is a definite locus on a chromosome responsible for a trait, and alleles are different forms of the same gene occupying the same locus on the homologous chromosomes. The genotype is the individual's set of alleles such as AA, Aa or aa, and the phenotype is the visible trait resulting from genotype and environment. A homozygote has two identical alleles and a heterozygote two different ones. Dominance is the expression of one allele in the heterozygote masking the other, and recessiveness is the failure of an allele to show in the heterozygote, appearing only when paired with itself.",
+   "explanation": "The monk Gregor Mendel was the first to recognise the hereditary factors and analyse their behaviour by crossing experiments in the pea plant Pisum sativum between 1856 and 1863, choosing it for its many varieties differing clearly in numerous traits and the ease of self- and cross-pollination. A gene is a definite locus on a chromosome responsible for a trait, and alleles are different forms of the same gene occupying the same locus on the homologous chromosomes. The genotype is the individual's set of alleles such as AA, Aa or aa, and the phenotype is the visible trait resulting from genotype and environment. A homozygote has two identical alleles and a heterozygote two different ones. Dominance is the expression of one allele in the heterozygote masking the other, and recessiveness is the failure of an allele to show in the heterozygote, appearing only when paired with itself.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -3433,8 +3433,8 @@
    "question": "Explain briefly: The test cross.",
    "choices": [],
    "correctIndex": null,
-   "answer": "To learn whether a dominant-looking individual is pure or hybrid, a test cross is made with a double recessive rr.",
-   "explanation": "To learn whether a dominant-looking individual is pure or hybrid, a test cross is made with a double recessive rr.",
+   "answer": "To learn whether a dominant-looking individual is pure or hybrid, a test cross is made with a double recessive rr. If it is pure RR all offspring show the dominant trait Rr; if hybrid Rr the offspring segregate dominant and recessive 1:1. The test cross thus reveals the genotype and the purity of a trait, and confirms allele segregation in hybrids as in pure lines. A cross differing in one trait is a monohybrid cross, and in two traits a dihybrid cross.",
+   "explanation": "To learn whether a dominant-looking individual is pure or hybrid, a test cross is made with a double recessive rr. If it is pure RR all offspring show the dominant trait Rr; if hybrid Rr the offspring segregate dominant and recessive 1:1. The test cross thus reveals the genotype and the purity of a trait, and confirms allele segregation in hybrids as in pure lines. A cross differing in one trait is a monohybrid cross, and in two traits a dihybrid cross.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -3935,8 +3935,8 @@
    "question": "Explain briefly: The second law: independent assortment.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Mendel crossed round yellow seeds RRYY with wrinkled green rryy and the F1 was all round yellow RrYy.",
-   "explanation": "Mendel crossed round yellow seeds RRYY with wrinkled green rryy and the F1 was all round yellow RrYy.",
+   "answer": "Mendel crossed round yellow seeds RRYY with wrinkled green rryy and the F1 was all round yellow RrYy. Selfing it gave four phenotypic groups in F2: 9 round yellow, 3 round green, 3 wrinkled yellow and 1 wrinkled green, that is 9:3:3:1. The explanation is that the alleles of each trait segregate independently of the alleles of the other trait during gamete formation, so the double heterozygote produces four gamete types RY, Ry, rY and ry in equal proportions, uniting at random in 16 combinations. In the test cross RrYy with rryy the offspring show the four groups in a 1:1:1:1 ratio. The law does not apply to genes linked on one chromosome, dealt with in the crossing over and linkage chapter.",
+   "explanation": "Mendel crossed round yellow seeds RRYY with wrinkled green rryy and the F1 was all round yellow RrYy. Selfing it gave four phenotypic groups in F2: 9 round yellow, 3 round green, 3 wrinkled yellow and 1 wrinkled green, that is 9:3:3:1. The explanation is that the alleles of each trait segregate independently of the alleles of the other trait during gamete formation, so the double heterozygote produces four gamete types RY, Ry, rY and ry in equal proportions, uniting at random in 16 combinations. In the test cross RrYy with rryy the offspring show the four groups in a 1:1:1:1 ratio. The law does not apply to genes linked on one chromosome, dealt with in the crossing over and linkage chapter.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -3961,8 +3961,8 @@
    "question": "Explain briefly: Counting gametes from a given genotype.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The number of gamete types depends only on the number of heterozygous pairs, not on homozygous pairs.",
-   "explanation": "The number of gamete types depends only on the number of heterozygous pairs, not on homozygous pairs.",
+   "answer": "The number of gamete types depends only on the number of heterozygous pairs, not on homozygous pairs. AaBbEE is heterozygous at two pairs and produces 4 gamete types, and an individual heterozygous at two pairs and homozygous at four others also produces 4 types. The number of genotypes from parents such as AABbCcDd is found by multiplying the possibilities at each locus: AA gives one type and each heterozygous locus gives three, so 1×3×3×3 = 27 genotypes, and phenotypes 1×2×2×2 = 8. These calculations are among the most repeated in examinations. The rule is that the number of gamete types equals 2^n, where n is the number of heterozygous pairs, so in AaBbEE it is 2^2 = 4 types.",
+   "explanation": "The number of gamete types depends only on the number of heterozygous pairs, not on homozygous pairs. AaBbEE is heterozygous at two pairs and produces 4 gamete types, and an individual heterozygous at two pairs and homozygous at four others also produces 4 types. The number of genotypes from parents such as AABbCcDd is found by multiplying the possibilities at each locus: AA gives one type and each heterozygous locus gives three, so 1×3×3×3 = 27 genotypes, and phenotypes 1×2×2×2 = 8. These calculations are among the most repeated in examinations. The rule is that the number of gamete types equals 2^n, where n is the number of heterozygous pairs, so in AaBbEE it is 2^2 = 4 types.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -4463,8 +4463,8 @@
    "question": "Explain briefly: Incomplete dominance and codominance.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Not all traits show complete dominance.",
-   "explanation": "Not all traits show complete dominance.",
+   "answer": "Not all traits show complete dominance. In incomplete dominance neither allele dominates, so the heterozygote shows a new intermediate trait: red flowers RR with white rr give pink F1 Rr, and F2 red, pink and white in a 1:2:1 ratio both phenotypically and genotypically. In codominance both alleles express independently together in the heterozygote: red with white hair in cattle gives a heterozygote bearing red and white hairs together, blue Andalusian chicken feathers are heterozygous between black and white, and blood group AB shows both A and B antigens. The difference is that the intermediate is one blended colour, while codominance shows two separate effects seen together.",
+   "explanation": "Not all traits show complete dominance. In incomplete dominance neither allele dominates, so the heterozygote shows a new intermediate trait: red flowers RR with white rr give pink F1 Rr, and F2 red, pink and white in a 1:2:1 ratio both phenotypically and genotypically. In codominance both alleles express independently together in the heterozygote: red with white hair in cattle gives a heterozygote bearing red and white hairs together, blue Andalusian chicken feathers are heterozygous between black and white, and blood group AB shows both A and B antigens. The difference is that the intermediate is one blended colour, while codominance shows two separate effects seen together.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -4476,8 +4476,8 @@
    "question": "Explain briefly: Lethal genes.",
    "choices": [],
    "correctIndex": null,
-   "answer": "A lethal gene causes the death of its carrier at some stage.",
-   "explanation": "A lethal gene causes the death of its carrier at some stage.",
+   "answer": "A lethal gene causes the death of its carrier at some stage. The first type is recessive in lethal effect but dominant in appearance: yellow mice are all heterozygous Yy because homozygous YY dies as an embryo, so yellow crossed with yellow gives yellow and black in a 2:1 ratio instead of 3:1, and creeper chickens are all heterozygous Cc because CC dies before hatching, giving 2 creepers to 1 normal. The second type is recessive in both appearance and effect: white maize seedlings gg without chlorophyll die once seed food runs out, so crossing two heterozygotes gives 3 green to 1 white that dies, leaving all survivors green. Lethal genes may be dominant or recessive, and dominant ones kill the heterozygote too, persisting only if they act late.",
+   "explanation": "A lethal gene causes the death of its carrier at some stage. The first type is recessive in lethal effect but dominant in appearance: yellow mice are all heterozygous Yy because homozygous YY dies as an embryo, so yellow crossed with yellow gives yellow and black in a 2:1 ratio instead of 3:1, and creeper chickens are all heterozygous Cc because CC dies before hatching, giving 2 creepers to 1 normal. The second type is recessive in both appearance and effect: white maize seedlings gg without chlorophyll die once seed food runs out, so crossing two heterozygotes gives 3 green to 1 white that dies, leaving all survivors green. Lethal genes may be dominant or recessive, and dominant ones kill the heterozygote too, persisting only if they act late.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -4489,8 +4489,8 @@
    "question": "Explain briefly: Penetrance and expressivity.",
    "choices": [],
    "correctIndex": null,
-   "answer": "A dominant gene does not always show in every carrier.",
-   "explanation": "A dominant gene does not always show in every carrier.",
+   "answer": "A dominant gene does not always show in every carrier. Penetrance is the proportion of individuals carrying the genotype who show the expected phenotype; in human short fingers a person may carry the dominant allele without showing shortness, so penetrance is below 100%. Expressivity is the degree to which the trait shows in one individual, as in polydactyly, extra fingers, which may be a complete extra finger or a small bud. Penetrance asks whether the trait appears at all in the group, expressivity how much it appears in the individual.",
+   "explanation": "A dominant gene does not always show in every carrier. Penetrance is the proportion of individuals carrying the genotype who show the expected phenotype; in human short fingers a person may carry the dominant allele without showing shortness, so penetrance is below 100%. Expressivity is the degree to which the trait shows in one individual, as in polydactyly, extra fingers, which may be a complete extra finger or a small bud. Penetrance asks whether the trait appears at all in the group, expressivity how much it appears in the individual.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -4991,8 +4991,8 @@
    "question": "Explain briefly: Chicken comb shape: interaction without ratio change.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The classic example of gene interaction is chicken comb shape, controlled by two different genes.",
-   "explanation": "The classic example of gene interaction is chicken comb shape, controlled by two different genes.",
+   "answer": "The classic example of gene interaction is chicken comb shape, controlled by two different genes. Walnut comb results from the two dominant alleles R and P together, rose from R alone, pea from P alone, and single from the absence of both, rrpp. Crossing rose RRpp with pea rrPP gives an all-walnut F1 RrPp, and F2 shows the four shapes in a 9 walnut : 3 rose : 3 pea : 1 single ratio. The numerical ratio is unchanged, yet one phenotype is the product of two interacting genes, so not every interaction changes the ratio. Chemically, genes act through enzymes in a chain of steps: one gene makes an enzyme converting one compound to another, so missing any step stops the final product.",
+   "explanation": "The classic example of gene interaction is chicken comb shape, controlled by two different genes. Walnut comb results from the two dominant alleles R and P together, rose from R alone, pea from P alone, and single from the absence of both, rrpp. Crossing rose RRpp with pea rrPP gives an all-walnut F1 RrPp, and F2 shows the four shapes in a 9 walnut : 3 rose : 3 pea : 1 single ratio. The numerical ratio is unchanged, yet one phenotype is the product of two interacting genes, so not every interaction changes the ratio. Chemically, genes act through enzymes in a chain of steps: one gene makes an enzyme converting one compound to another, so missing any step stops the final product.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -5004,8 +5004,8 @@
    "question": "Explain briefly: Complementary genes 9:7 and duplicate genes 15:1.",
    "choices": [],
    "correctIndex": null,
-   "answer": "With complementary genes the trait appears only when the dominant allele of each gene is present together: crimson flower colour in Lathyrus odoratus needs both P and R because they are successive enzymes in the pigment-forming chain, so crossing two white strains rrPP with RRpp gives crimson F1 and F2 crimson and white in a 9:7 ratio.",
-   "explanation": "With complementary genes the trait appears only when the dominant allele of each gene is present together: crimson flower colour in Lathyrus odoratus needs both P and R because they are successive enzymes in the pigment-forming chain, so crossing two white strains rrPP with RRpp gives crimson F1 and F2 crimson and white in a 9:7 ratio.",
+   "answer": "With complementary genes the trait appears only when the dominant allele of each gene is present together: crimson flower colour in Lathyrus odoratus needs both P and R because they are successive enzymes in the pigment-forming chain, so crossing two white strains rrPP with RRpp gives crimson F1 and F2 crimson and white in a 9:7 ratio. With duplicate genes the dominant allele of either gene suffices to show the trait: shepherd's purse Capsella fruit is triangular if T1 or T2 is present, giving 15 triangular to 1 oval (15:1). The essential difference is that complementary genes need both together, while duplicate genes need only one of them.",
+   "explanation": "With complementary genes the trait appears only when the dominant allele of each gene is present together: crimson flower colour in Lathyrus odoratus needs both P and R because they are successive enzymes in the pigment-forming chain, so crossing two white strains rrPP with RRpp gives crimson F1 and F2 crimson and white in a 9:7 ratio. With duplicate genes the dominant allele of either gene suffices to show the trait: shepherd's purse Capsella fruit is triangular if T1 or T2 is present, giving 15 triangular to 1 oval (15:1). The essential difference is that complementary genes need both together, while duplicate genes need only one of them.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -5532,8 +5532,8 @@
    "question": "Explain briefly: Dominant and recessive interaction 13:3.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In chicken feather colour gene C controls pigment formation and dominant gene I prevents it: the white Leghorn strain CCII carries the colour gene but the inhibitor masks it, while the white Wyandotte strain ccii lacks the colour gene altogether.",
-   "explanation": "In chicken feather colour gene C controls pigment formation and dominant gene I prevents it: the white Leghorn strain CCII carries the colour gene but the inhibitor masks it, while the white Wyandotte strain ccii lacks the colour gene altogether.",
+   "answer": "In chicken feather colour gene C controls pigment formation and dominant gene I prevents it: the white Leghorn strain CCII carries the colour gene but the inhibitor masks it, while the white Wyandotte strain ccii lacks the colour gene altogether. Crossing them gives white F1 CcIi, and F2 white and coloured in a 13:3 ratio because coloured is only C-ii, three parts, and everything else is white. This is dominant and recessive interaction because masking occurs by the dominant of one gene and the recessive of the other together. Note that two white parents produced coloured offspring, proving whiteness has two different genetic causes.",
+   "explanation": "In chicken feather colour gene C controls pigment formation and dominant gene I prevents it: the white Leghorn strain CCII carries the colour gene but the inhibitor masks it, while the white Wyandotte strain ccii lacks the colour gene altogether. Crossing them gives white F1 CcIi, and F2 white and coloured in a 13:3 ratio because coloured is only C-ii, three parts, and everything else is white. This is dominant and recessive interaction because masking occurs by the dominant of one gene and the recessive of the other together. Note that two white parents produced coloured offspring, proving whiteness has two different genetic causes.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -6047,8 +6047,8 @@
    "question": "Explain briefly: Multiple-allele series and rabbit coat colour.",
    "choices": [],
    "correctIndex": null,
-   "answer": "A single gene may have more than two alleles in the whole population, called multiple alleles, but a diploid individual carries only two of them.",
-   "explanation": "A single gene may have more than two alleles in the whole population, called multiple alleles, but a diploid individual carries only two of them.",
+   "answer": "A single gene may have more than two alleles in the whole population, called multiple alleles, but a diploid individual carries only two of them. Rabbit coat colour has four alleles in a dominance order: wild agouti C dominates chinchilla Cch, chinchilla dominates Himalayan Ch, and Himalayan dominates albino c. Chinchilla is silvery grey, Himalayan is white with black extremities, ears and nose, and albino is all white with red eyes. The number of genotypes from n alleles equals n(n+1)/2, so four alleles give 10 genotypes for only four phenotypes. Crossing Himalayan with albino gives Himalayan and albino offspring, and wild with albino gives all wild in F1 segregating 3:1 in F2.",
+   "explanation": "A single gene may have more than two alleles in the whole population, called multiple alleles, but a diploid individual carries only two of them. Rabbit coat colour has four alleles in a dominance order: wild agouti C dominates chinchilla Cch, chinchilla dominates Himalayan Ch, and Himalayan dominates albino c. Chinchilla is silvery grey, Himalayan is white with black extremities, ears and nose, and albino is all white with red eyes. The number of genotypes from n alleles equals n(n+1)/2, so four alleles give 10 genotypes for only four phenotypes. Crossing Himalayan with albino gives Himalayan and albino offspring, and wild with albino gives all wild in F1 segregating 3:1 in F2.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -6073,8 +6073,8 @@
    "question": "Explain briefly: Calculating offspring groups and social importance.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Two O parents have only O children, an AB father with an O mother have A or B children and never AB or O, and two heterozygous A parents IAi may have an O child with one-quarter probability.",
-   "explanation": "Two O parents have only O children, an AB father with an O mother have A or B children and never AB or O, and two heterozygous A parents IAi may have an O child with one-quarter probability.",
+   "answer": "Two O parents have only O children, an AB father with an O mother have A or B children and never AB or O, and two heterozygous A parents IAi may have an O child with one-quarter probability. Blood groups are thus used to exclude paternity, not prove it: an O child of a parent who is AB is impossible, and an AB child of two O parents is impossible. The repeated exam example: four siblings, two O and the third AB, so the parents must be IAi and IBi, and the probability the fourth is A is 25%. Genotypes from 3 alleles equal 6 and from 4 equal 10, by the rule n(n+1)/2.",
+   "explanation": "Two O parents have only O children, an AB father with an O mother have A or B children and never AB or O, and two heterozygous A parents IAi may have an O child with one-quarter probability. Blood groups are thus used to exclude paternity, not prove it: an O child of a parent who is AB is impossible, and an AB child of two O parents is impossible. The repeated exam example: four siblings, two O and the third AB, so the parents must be IAi and IBi, and the probability the fourth is A is 25%. Genotypes from 3 alleles equal 6 and from 4 equal 10, by the rule n(n+1)/2.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -6575,8 +6575,8 @@
    "question": "Explain briefly: The Rh factor.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In 1940 Landsteiner discovered an antigen on the red cells of the rhesus monkey Macaca rhesus also present in about 85% of humans, called Rh positive, and absent in 15%, called Rh negative.",
-   "explanation": "In 1940 Landsteiner discovered an antigen on the red cells of the rhesus monkey Macaca rhesus also present in about 85% of humans, called Rh positive, and absent in 15%, called Rh negative.",
+   "answer": "In 1940 Landsteiner discovered an antigen on the red cells of the rhesus monkey Macaca rhesus also present in about 85% of humans, called Rh positive, and absent in 15%, called Rh negative. It is controlled by a gene with dominant allele R for positive and recessive r for negative, so positive is RR or Rr and negative only rr. Danger arises when a negative rr mother marries a positive father: if the foetus is positive Rr its cells pass into the mother's blood, especially at delivery, and she forms antibodies; in a later pregnancy with a positive foetus the antibodies cross the placenta and destroy the foetal red cells, causing anaemia and jaundice that may kill it, haemolytic disease of the newborn. Positive blood likewise must not be transfused to a negative person, lest they become sensitised.",
+   "explanation": "In 1940 Landsteiner discovered an antigen on the red cells of the rhesus monkey Macaca rhesus also present in about 85% of humans, called Rh positive, and absent in 15%, called Rh negative. It is controlled by a gene with dominant allele R for positive and recessive r for negative, so positive is RR or Rr and negative only rr. Danger arises when a negative rr mother marries a positive father: if the foetus is positive Rr its cells pass into the mother's blood, especially at delivery, and she forms antibodies; in a later pregnancy with a positive foetus the antibodies cross the placenta and destroy the foetal red cells, causing anaemia and jaundice that may kill it, haemolytic disease of the newborn. Positive blood likewise must not be transfused to a negative person, lest they become sensitised.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -7103,8 +7103,8 @@
    "question": "Explain briefly: Sex chromosomes and the three systems.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In 1902 McClung noticed that males of some insects produce two kinds of sperm differing by a chromosome he called X.",
-   "explanation": "In 1902 McClung noticed that males of some insects produce two kinds of sperm differing by a chromosome he called X.",
+   "answer": "In 1902 McClung noticed that males of some insects produce two kinds of sperm differing by a chromosome he called X. In the XX-XY system the female XX is homogametic since all her eggs carry X, and the male XY is heterogametic since half his sperm carry X and half Y, giving a 1:1 sex ratio; this is the system in humans and most insects. In the XX-XO system the male is XO with no partner chromosome, producing sperm with X and without X. In the ZZ-ZW system of birds and butterflies the situation reverses: the male ZZ is homogametic and the female ZW heterogametic, so she determines offspring sex. Sex chromosomes carry not only sex-determining factors but many other genes for sex-linked traits.",
+   "explanation": "In 1902 McClung noticed that males of some insects produce two kinds of sperm differing by a chromosome he called X. In the XX-XY system the female XX is homogametic since all her eggs carry X, and the male XY is heterogametic since half his sperm carry X and half Y, giving a 1:1 sex ratio; this is the system in humans and most insects. In the XX-XO system the male is XO with no partner chromosome, producing sperm with X and without X. In the ZZ-ZW system of birds and butterflies the situation reverses: the male ZZ is homogametic and the female ZW heterogametic, so she determines offspring sex. Sex chromosomes carry not only sex-determining factors but many other genes for sex-linked traits.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -7129,8 +7129,8 @@
    "question": "Explain briefly: The X-to-A ratio and gynandromorphs.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Sex in Drosophila is determined by the ratio of X chromosome number to autosome sets A.",
-   "explanation": "Sex in Drosophila is determined by the ratio of X chromosome number to autosome sets A.",
+   "answer": "Sex in Drosophila is determined by the ratio of X chromosome number to autosome sets A. A ratio of 1.0 is a normal female XX with two autosome sets, 0.5 a normal male XY, above 1.0 a weak sterile metafemale such as XXX, between 0.5 and 1.0 an intersex such as XX with three autosome sets, and below 0.5 a sterile metamale. Gynandromorphs carry male and female parts in one body through loss of an X chromosome in an early division, making XO cells male while the rest of the body stays XX female, with marker genes on X used to distinguish the parts.",
+   "explanation": "Sex in Drosophila is determined by the ratio of X chromosome number to autosome sets A. A ratio of 1.0 is a normal female XX with two autosome sets, 0.5 a normal male XY, above 1.0 a weak sterile metafemale such as XXX, between 0.5 and 1.0 an intersex such as XX with three autosome sets, and below 0.5 a sterile metamale. Gynandromorphs carry male and female parts in one body through loss of an X chromosome in an early division, making XO cells male while the rest of the body stays XX female, with marker genes on X used to distinguish the parts.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -7657,8 +7657,8 @@
    "question": "Explain briefly: Barr bodies and X inactivation.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In the nucleus of a normal XX female cell a small body attached to the nuclear membrane is seen, the Barr body, which is one X chromosome condensed and inactive.",
-   "explanation": "In the nucleus of a normal XX female cell a small body attached to the nuclear membrane is seen, the Barr body, which is one X chromosome condensed and inactive.",
+   "answer": "In the nucleus of a normal XX female cell a small body attached to the nuclear membrane is seen, the Barr body, which is one X chromosome condensed and inactive. Murray Barr and Mary Lyon proposed that one X chromosome is randomly inactivated in each early embryonic cell and the inactivation is fixed in its descendants, making the female a mosaic of cells in some of which the paternal X works and in others the maternal X, equalising X gene activity between the sexes. The number of Barr bodies equals the number of X chromosomes minus one: XX female has one, XY male none, Klinefelter XXY one, and Turner XO none.",
+   "explanation": "In the nucleus of a normal XX female cell a small body attached to the nuclear membrane is seen, the Barr body, which is one X chromosome condensed and inactive. Murray Barr and Mary Lyon proposed that one X chromosome is randomly inactivated in each early embryonic cell and the inactivation is fixed in its descendants, making the female a mosaic of cells in some of which the paternal X works and in others the maternal X, equalising X gene activity between the sexes. The number of Barr bodies equals the number of X chromosomes minus one: XX female has one, XY male none, Klinefelter XXY one, and Turner XO none.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8159,8 +8159,8 @@
    "question": "Explain briefly: Drosophila eye and criss-cross inheritance.",
    "choices": [],
    "correctIndex": null,
-   "answer": "In 1910 Morgan found a white-eyed Drosophila male among red-eyed flies, proving the eye-colour gene lies on the X chromosome and red dominates white recessive.",
-   "explanation": "In 1910 Morgan found a white-eyed Drosophila male among red-eyed flies, proving the eye-colour gene lies on the X chromosome and red dominates white recessive.",
+   "answer": "In 1910 Morgan found a white-eyed Drosophila male among red-eyed flies, proving the eye-colour gene lies on the X chromosome and red dominates white recessive. Crossing a pure red female with a white male gives all-red offspring, and in F2 three quarters red and one quarter white, all males. The reciprocal cross, white female with red male, gives red heterozygous daughters and white sons, the mother's trait passing to sons and the father's to daughters: criss-cross inheritance. The male shows a recessive X-linked trait with a single allele because he has no counterpart on Y, being hemizygous. In birds the reverse holds because the female is ZW: barred feathers in Plymouth Rock chickens are dominant Z-linked, so a barred male with a non-barred female gives all-barred offspring, and the reciprocal gives barred males and non-barred females.",
+   "explanation": "In 1910 Morgan found a white-eyed Drosophila male among red-eyed flies, proving the eye-colour gene lies on the X chromosome and red dominates white recessive. Crossing a pure red female with a white male gives all-red offspring, and in F2 three quarters red and one quarter white, all males. The reciprocal cross, white female with red male, gives red heterozygous daughters and white sons, the mother's trait passing to sons and the father's to daughters: criss-cross inheritance. The male shows a recessive X-linked trait with a single allele because he has no counterpart on Y, being hemizygous. In birds the reverse holds because the female is ZW: barred feathers in Plymouth Rock chickens are dominant Z-linked, so a barred male with a non-barred female gives all-barred offspring, and the reciprocal gives barred males and non-barred females.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8172,8 +8172,8 @@
    "question": "Explain briefly: Colour blindness and haemophilia in humans.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The two best-known X-linked traits in humans are red-green colour blindness and haemophilia, both recessive.",
-   "explanation": "The two best-known X-linked traits in humans are red-green colour blindness and haemophilia, both recessive.",
+   "answer": "The two best-known X-linked traits in humans are red-green colour blindness and haemophilia, both recessive. A heterozygous carrier female of normal appearance passes the allele to half her sons, who are affected, and to half her daughters, who are carriers. An affected man passes his affected X to all his daughters, making them carriers, and not to his sons, who receive his Y. Both traits therefore appear far more in males than females, and a female is affected only if she receives the allele from both parents: an affected father and a carrier or affected mother. The probability that a son of a carrier mother and normal father is affected is 50% of males. Total colour blindness, by contrast, is an autosomal trait, not sex-linked.",
+   "explanation": "The two best-known X-linked traits in humans are red-green colour blindness and haemophilia, both recessive. A heterozygous carrier female of normal appearance passes the allele to half her sons, who are affected, and to half her daughters, who are carriers. An affected man passes his affected X to all his daughters, making them carriers, and not to his sons, who receive his Y. Both traits therefore appear far more in males than females, and a female is affected only if she receives the allele from both parents: an affected father and a carrier or affected mother. The probability that a son of a carrier mother and normal father is affected is 50% of males. Total colour blindness, by contrast, is an autosomal trait, not sex-linked.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8185,8 +8185,8 @@
    "question": "Explain briefly: Partial linkage and fish.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Some genes lie on the homologous part of both X and Y, inherited almost as if autosomal, called partially sex-linked.",
-   "explanation": "Some genes lie on the homologous part of both X and Y, inherited almost as if autosomal, called partially sex-linked.",
+   "answer": "Some genes lie on the homologous part of both X and Y, inherited almost as if autosomal, called partially sex-linked. In fish such as the genus Platypoecilus, black body colour is linked to genes on the sex chromosomes, so its inheritance differs with the sex of the carrier parent. The practical rule in any sex-linked problem is to write the full chromosomes XX and XY with the alleles above them, and not treat the trait as autosomal.",
+   "explanation": "Some genes lie on the homologous part of both X and Y, inherited almost as if autosomal, called partially sex-linked. In fish such as the genus Platypoecilus, black body colour is linked to genes on the sex chromosomes, so its inheritance differs with the sex of the carrier parent. The practical rule in any sex-linked problem is to write the full chromosomes XX and XY with the alleles above them, and not treat the trait as autosomal.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8432,10 +8432,10 @@
     "Sheep horns",
     "Holandric genes",
     "Mahogany coat",
-    "Sex-influenced trait"
+    "Sex-limited trait"
    ],
    "correctIndex": 0,
-   "explanation": "Sheep horns: Sex-influenced trait appearing in males in greater proportion than females.",
+   "explanation": "Sheep horns: Sex-influenced trait appearing in males in greater proportion than females, since the heterozygote Hh is horned in males and hornless in females.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -8622,8 +8622,8 @@
     "True",
     "False"
    ],
-   "correctIndex": 1,
-   "explanation": "Mahogany coat: Sex-influenced trait in Ayrshire cattle whose heterozygote differs between sexes.",
+   "correctIndex": 0,
+   "explanation": "The heterozygote Mm is mahogany in males and red in females, so the mahogany allele M is dominant in males and recessive in females; MM is mahogany in both sexes and mm is red in both.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -9241,8 +9241,8 @@
    "question": "Explain briefly: Calculating recombination frequency and genetic distance.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Recombination frequency is measured from the test-cross offspring of a double heterozygote with a double recessive: parental offspring resemble the parents and recombinant offspring carry a new combination.",
-   "explanation": "Recombination frequency is measured from the test-cross offspring of a double heterozygote with a double recessive: parental offspring resemble the parents and recombinant offspring carry a new combination.",
+   "answer": "Recombination frequency is measured from the test-cross offspring of a double heterozygote with a double recessive: parental offspring resemble the parents and recombinant offspring carry a new combination. The book's example: a heterozygous brown winged fly with a black wingless male gave 712 resembling the mother, 728 resembling the father, 85 with both dominant traits and 75 with both recessive traits, so recombination equals (85+75) divided by the total 1600, which is 10%, meaning the genes are 10 map units apart. One map unit, a centimorgan, equals 1% recombination. The smaller the percentage, the closer the genes and the stronger their linkage.",
+   "explanation": "Recombination frequency is measured from the test-cross offspring of a double heterozygote with a double recessive: parental offspring resemble the parents and recombinant offspring carry a new combination. The book's example: a heterozygous brown winged fly with a black wingless male gave 712 resembling the mother, 728 resembling the father, 85 with both dominant traits and 75 with both recessive traits, so recombination equals (85+75) divided by the total 1600, which is 10%, meaning the genes are 10 map units apart. One map unit, a centimorgan, equals 1% recombination. The smaller the percentage, the closer the genes and the stronger their linkage.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -9769,8 +9769,8 @@
    "question": "Explain briefly: Interference and the coefficient of coincidence.",
    "choices": [],
    "correctIndex": null,
-   "answer": "A crossover in one region reduces the chance of a second nearby crossover, a phenomenon called interference.",
-   "explanation": "A crossover in one region reduces the chance of a second nearby crossover, a phenomenon called interference.",
+   "answer": "A crossover in one region reduces the chance of a second nearby crossover, a phenomenon called interference. It is measured by the coefficient of coincidence: observed double crossovers divided by those expected from multiplying the two single crossover frequencies. In the book's example the expected was 2.2% and observed 0.7%, giving a coefficient near 0.3, and interference equals one minus the coefficient, about 0.7. A coefficient of one means no interference, and zero means complete interference.",
+   "explanation": "A crossover in one region reduces the chance of a second nearby crossover, a phenomenon called interference. It is measured by the coefficient of coincidence: observed double crossovers divided by those expected from multiplying the two single crossover frequencies. In the book's example the expected was 2.2% and observed 0.7%, giving a coefficient near 0.3, and interference equals one minus the coefficient, about 0.7. A coefficient of one means no interference, and zero means complete interference.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -10271,8 +10271,8 @@
    "question": "Explain briefly: Auto- and allopolyploidy.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Polyploidy is an increase in chromosome set number above two.",
-   "explanation": "Polyploidy is an increase in chromosome set number above two.",
+   "answer": "Polyploidy is an increase in chromosome set number above two. Autopolyploidy arises within one species: triploids 3n are usually sterile through disturbed chromosome pairing in meiosis, and tetraploids 4n have larger cells, leaves, flowers and fruits with lower fertility, arising naturally or by treating growing tips with colchicine, which prevents spindle formation so the number doubles. Allopolyploidy arises from crossing two different species then doubling the sterile hybrid, making it fertile because each chromosome gains a homologue to pair with, as in cultivated wheat and cotton. Polyploidy is of great importance in crop improvement and fruit size.",
+   "explanation": "Polyploidy is an increase in chromosome set number above two. Autopolyploidy arises within one species: triploids 3n are usually sterile through disturbed chromosome pairing in meiosis, and tetraploids 4n have larger cells, leaves, flowers and fruits with lower fertility, arising naturally or by treating growing tips with colchicine, which prevents spindle formation so the number doubles. Allopolyploidy arises from crossing two different species then doubling the sterile hybrid, making it fertile because each chromosome gains a homologue to pair with, as in cultivated wheat and cotton. Polyploidy is of great importance in crop improvement and fruit size.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -10284,8 +10284,8 @@
    "question": "Explain briefly: Numerical and structural aberrations.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Aneuploidy is gain or loss of a chromosome: trisomic is 2n+1 as in Down and Klinefelter syndromes, monosomic is 2n-1 as in Turner syndrome, and nullisomic is 2n-2.",
-   "explanation": "Aneuploidy is gain or loss of a chromosome: trisomic is 2n+1 as in Down and Klinefelter syndromes, monosomic is 2n-1 as in Turner syndrome, and nullisomic is 2n-2.",
+   "answer": "Aneuploidy is gain or loss of a chromosome: trisomic is 2n+1 as in Down and Klinefelter syndromes, monosomic is 2n-1 as in Turner syndrome, and nullisomic is 2n-2. Structural aberration changes chromosome structure: segment duplication repeats a part as in double Bar eye in Drosophila, deletion loses a terminal or interstitial part, inversion reverses a segment by 180 degrees, and translocation exchanges parts between non-homologous chromosomes, showing a cross-shaped figure in meiosis. Causes of chromosome breakage include ultraviolet and ionising radiation and some chemicals.",
+   "explanation": "Aneuploidy is gain or loss of a chromosome: trisomic is 2n+1 as in Down and Klinefelter syndromes, monosomic is 2n-1 as in Turner syndrome, and nullisomic is 2n-2. Structural aberration changes chromosome structure: segment duplication repeats a part as in double Bar eye in Drosophila, deletion loses a terminal or interstitial part, inversion reverses a segment by 180 degrees, and translocation exchanges parts between non-homologous chromosomes, showing a cross-shaped figure in meiosis. Causes of chromosome breakage include ultraviolet and ionising radiation and some chemicals.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -10297,8 +10297,8 @@
    "question": "Explain briefly: Gene mutations and their mutagens.",
    "choices": [],
    "correctIndex": null,
-   "answer": "A gene or point mutation is a change in one gene through alteration of a nitrogenous base in DNA, changing the base sequence and the resulting amino acid, or not changing it if silent.",
-   "explanation": "A gene or point mutation is a change in one gene through alteration of a nitrogenous base in DNA, changing the base sequence and the resulting amino acid, or not changing it if silent.",
+   "answer": "A gene or point mutation is a change in one gene through alteration of a nitrogenous base in DNA, changing the base sequence and the resulting amino acid, or not changing it if silent. Mutations occur naturally at a very small rate near one in a million, and are increased by mutagens: ultraviolet and ionising radiation such as gamma and X-rays, radioactive isotopes such as P32 and S35, and chemicals such as mustard gas, nitrous acid and 5-bromouracil. Mutations are the primary source of genetic variation on which selection acts; most are recessive and harmful, but some are beneficial in a given environment.",
+   "explanation": "A gene or point mutation is a change in one gene through alteration of a nitrogenous base in DNA, changing the base sequence and the resulting amino acid, or not changing it if silent. Mutations occur naturally at a very small rate near one in a million, and are increased by mutagens: ultraviolet and ionising radiation such as gamma and X-rays, radioactive isotopes such as P32 and S35, and chemicals such as mustard gas, nitrous acid and 5-bromouracil. Mutations are the primary source of genetic variation on which selection acts; most are recessive and harmful, but some are beneficial in a given environment.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -10629,11 +10629,11 @@
    "difficulty": "hard",
    "source": "Exam 2022-2023 (11 June 2023); Retake exam 2022-2023 (28 May 2023)",
    "question": "The trait of ...... in humans is not determined by heredity alone.",
-   "explanation": "Intelligence level is affected by both heredity and environment, not heredity alone.",
+   "explanation": "Intelligence level is affected by both heredity and environment, not heredity alone, whereas ABO blood group and Rh factor are determined by genotype alone.",
    "choices": [
-    "Height",
+    "ABO blood group",
     "Intelligence level",
-    "Skin colour"
+    "Rh factor"
    ],
    "correctIndex": 1
   },
@@ -11539,13 +11539,13 @@
    "difficulty": "hard",
    "source": "Exam 2023-2024 (19 June 2024); Retake exam 2022-2023 (28 May 2023)",
    "question": "Reciprocal crosses give ...... results for sex-influenced traits.",
-   "explanation": "Because offspring sex changes the expression of the same genotype.",
+   "explanation": "A sex-influenced gene is autosomal, so a cross and its reciprocal give the same genotypic ratios and the same phenotype distribution in males and females; reciprocal crosses differ for sex-linked traits, not sex-influenced ones.",
    "choices": [
     "Identical",
     "Different",
     "Unpredictable"
    ],
-   "correctIndex": 1
+   "correctIndex": 0
   },
   {
    "id": "gen-exam71",
@@ -11740,11 +11740,11 @@
    "type": "mcq",
    "difficulty": "hard",
    "source": "Exam 2022-2023 (11 June 2023)",
-   "warning": "Note: Klinefelter is also a sex-chromosome trisomy (XXY); the exam intends Down syndrome, trisomy 21.",
+   "warning": "Note: the exam choices included Klinefelter syndrome, which is also a sex-chromosome trisomy (XXY); it is replaced here by Marfan syndrome so the question has a single correct answer, Down syndrome.",
    "question": "An example of trisomy in humans is ...... syndrome.",
-   "explanation": "Down syndrome is trisomy 21; Klinefelter is also a sex trisomy, Turner is monosomy.",
+   "explanation": "Down syndrome is trisomy 21 (2n+1); Turner syndrome is monosomy (2n-1), and Marfan syndrome is a single-gene disorder, not a trisomy.",
    "choices": [
-    "Klinefelter",
+    "Marfan",
     "Turner",
     "Down"
    ],
@@ -11796,7 +11796,7 @@
    "explanation": "DNA consists of nucleotides: deoxyribose sugar, phosphate and a base A, T, C or G, in two strands wound as a double helix held by hydrogen bonds A-T and G-C, packed around histones into nucleosomes and chromosomes. Ionising radiation breaks DNA strands and rearranges chromosomes, ultraviolet forms thymine dimers blocking replication, and alkylating chemicals such as mustard gas modify bases causing misreading, producing point, frameshift and chromosome-break mutations.",
    "choices": [],
    "correctIndex": null,
-   "answer": "DNA consists of nucleotides: deoxyribose sugar, phosphate and a base A, T, C or G, in two strands wound as a double helix held by hydrogen bonds A-T and G-C, packed around histones into nucleosomes and chromosomes."
+   "answer": "DNA consists of nucleotides: deoxyribose sugar, phosphate and a base A, T, C or G, in two strands wound as a double helix held by hydrogen bonds A-T and G-C, packed around histones into nucleosomes and chromosomes. Ionising radiation breaks DNA strands and rearranges chromosomes, ultraviolet forms thymine dimers blocking replication, and alkylating chemicals such as mustard gas modify bases causing misreading, producing point, frameshift and chromosome-break mutations."
   },
   {
    "id": "gen-exam86",
@@ -11810,7 +11810,7 @@
    "explanation": "Conditions for simple Mendelian ratios: complete dominance between alleles, genes on different chromosomes assorting independently, no gene interaction, clear non-graded traits, and regular allele transmission. Deviations: incomplete dominance such as pink heterozygote flowers, lethal genes such as the yellow mouse, multiple alleles such as blood groups, sex-linked traits such as colour blindness, genes linked on one chromosome, and gene interaction and epistasis with their modified ratios.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Conditions for simple Mendelian ratios: complete dominance between alleles, genes on different chromosomes assorting independently, no gene interaction, clear non-graded traits, and regular allele transmission."
+   "answer": "Conditions for simple Mendelian ratios: complete dominance between alleles, genes on different chromosomes assorting independently, no gene interaction, clear non-graded traits, and regular allele transmission. Deviations: incomplete dominance such as pink heterozygote flowers, lethal genes such as the yellow mouse, multiple alleles such as blood groups, sex-linked traits such as colour blindness, genes linked on one chromosome, and gene interaction and epistasis with their modified ratios."
   },
   {
    "id": "gen-exam87",
@@ -11824,7 +11824,7 @@
    "explanation": "Morgan proved genes lie on chromosomes and that separation of homologous chromosomes in meiosis explains allele segregation, as in Drosophila red dominant and white recessive eye colour. He explained ratio deviations by linkage: genes close on one chromosome do not assort independently and are separated by crossing over in proportion to distance, so he built genetic maps. He also discovered sex-linked inheritance because the white-eye gene is on X, so reciprocal crosses give different results.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Morgan proved genes lie on chromosomes and that separation of homologous chromosomes in meiosis explains allele segregation, as in Drosophila red dominant and white recessive eye colour."
+   "answer": "Morgan proved genes lie on chromosomes and that separation of homologous chromosomes in meiosis explains allele segregation, as in Drosophila red dominant and white recessive eye colour. He explained ratio deviations by linkage: genes close on one chromosome do not assort independently and are separated by crossing over in proportion to distance, so he built genetic maps. He also discovered sex-linked inheritance because the white-eye gene is on X, so reciprocal crosses give different results."
   },
   {
    "id": "gen-exam88",
@@ -11838,7 +11838,7 @@
    "explanation": "Systems: XX-XY in humans and most insects, XX-XO in some insects, ZZ-ZW in birds and butterflies, haplodiploidy in bees where males are haploid from unfertilised eggs and females diploid from fertilised eggs, and the X/A ratio in Drosophila. Comparison: in humans presence of Y with SRY makes a male and its absence a female, while in Drosophila a ratio of 1.0 is female and 0.5 male, XXY is female and XO male, so Y does not determine sex but is needed for male fertility.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Systems: XX-XY in humans and most insects, XX-XO in some insects, ZZ-ZW in birds and butterflies, haplodiploidy in bees where males are haploid from unfertilised eggs and females diploid from fertilised eggs, and the X/A ratio in Drosophila."
+   "answer": "Systems: XX-XY in humans and most insects, XX-XO in some insects, ZZ-ZW in birds and butterflies, haplodiploidy in bees where males are haploid from unfertilised eggs and females diploid from fertilised eggs, and the X/A ratio in Drosophila. Comparison: in humans presence of Y with SRY makes a male and its absence a female, while in Drosophila a ratio of 1.0 is female and 0.5 male, XXY is female and XO male, so Y does not determine sex but is needed for male fertility."
   },
   {
    "id": "gen-exam89",
@@ -11852,7 +11852,7 @@
    "explanation": "The orange colour gene lies on the X chromosome. A male XY carries one allele, so he is all orange or all black, while a heterozygous female XX carries both alleles and one X is randomly inactivated in each cell, giving patchy orange and black calico fur. A patchy male is rare, usually XXY and sterile. Its importance is as a visible model of X inactivation, genetic mosaicism and sex linkage.",
    "choices": [],
    "correctIndex": null,
-   "answer": "The orange colour gene lies on the X chromosome."
+   "answer": "The orange colour gene lies on the X chromosome. A male XY carries one allele, so he is all orange or all black, while a heterozygous female XX carries both alleles and one X is randomly inactivated in each cell, giving patchy orange and black calico fur. A patchy male is rare, usually XXY and sterile. Its importance is as a visible model of X inactivation, genetic mosaicism and sex linkage."
   },
   {
    "id": "gen-exam90",
