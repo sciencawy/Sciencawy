@@ -28,7 +28,7 @@
     ],
     [
      "Plasma membrane and transport",
-     "The plasma membrane (plasmalemma) is the cell boundary separating cytoplasm from the environment; it takes up and retains some substances and excludes others — selective permeability. It is a phospholipid bilayer: hydrophilic phosphate heads face outward and two hydrophobic fatty-acid tails face inward, with integral proteins spanning the membrane as channels, carriers, pumps and receptors, and peripheral proteins on the surface. The membrane is dynamic and fluid; lipids and proteins move laterally, and unsaturated fatty acids increase fluidity. Lipid-soluble substances cross the bilayer directly, whereas ions and polar molecules need transport proteins. Cellulose has beta (β-1,4) glycosidic bonds between glucose units, whereas starch has alpha bonds."
+     "The plasma membrane (plasmalemma) is the cell boundary separating cytoplasm from the environment; it takes up and retains some substances and excludes others — selective permeability. It is a phospholipid bilayer: hydrophilic phosphate heads face outward and two hydrophobic fatty-acid tails face inward, with integral proteins spanning the membrane as channels, carriers, pumps and receptors, and peripheral proteins on the surface. The membrane is dynamic and fluid; lipids and proteins move laterally, and unsaturated fatty acids increase fluidity. Lipid-soluble substances cross the bilayer directly, whereas ions and polar molecules need transport proteins. Cellulose has beta (β-1,4) glycosidic bonds between glucose units, whereas starch has alpha bonds. Glycosidic bond types by the linking atom: O-glycosidic (between two sugars, as in starch and cellulose), N-glycosidic (sugar to nitrogenous base in nucleotides), S-glycosidic (thioglycosides such as glucosinolates), and C-glycosidic (pseudouridine); alpha/beta describe configuration, not the atom type."
     ]
    ],
    "key": [
@@ -940,7 +940,7 @@
     ],
     [
      "Interveinal chlorosis",
-     "Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign"
+     "Yellowing of leaf tissue with veins staying green"
     ]
    ],
    "mistakes": [
@@ -1705,7 +1705,7 @@
     ]
    ],
    "key": [
-    "Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate",
+    "Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
     "Oxaloacetate: Four-carbon first acceptor of acetyl-CoA in Krebs cycle",
     "Citrate: Six-carbon first product of Krebs cycle",
     "Oxidative decarboxylation: Pyruvate conversion to acetyl-CoA with CO2 and NADH",
@@ -1719,7 +1719,7 @@
     "rows": [
      [
       "Acetyl-CoA",
-      "Two-carbon compound entering Krebs cycle from pyruvate"
+      "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle"
      ],
      [
       "Oxaloacetate",
@@ -1738,7 +1738,7 @@
    "terms": [
     [
      "Acetyl-CoA",
-     "Two-carbon compound entering Krebs cycle from pyruvate"
+     "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle"
     ],
     [
      "Oxaloacetate",
@@ -1778,7 +1778,7 @@
    "quick": [
     [
      "What is meant by Acetyl-CoA?",
-     "Two-carbon compound entering Krebs cycle from pyruvate."
+     "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle."
     ],
     [
      "Give an example or function related to Oxaloacetate.",
@@ -1829,7 +1829,7 @@
    "key": [
     "Tissue culture: Producing plants from small pieces under sterile controlled conditions",
     "Explant: Mother-plant piece starting the culture",
-    "Totipotency: Living cell ability to grow into a whole plant from its complete genetic material",
+    "Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material",
     "Callus: Mass of undifferentiated dividing cells in culture",
     "Auxin: Hormone promoting division, elongation and rooting, such as 2,4-D and IAA"
    ],
@@ -1849,7 +1849,7 @@
      ],
      [
       "Totipotency",
-      "Living cell ability to grow into a whole plant from its complete genetic material"
+      "Living cell ability to grow into a whole plant because it contains the complete genetic material"
      ],
      [
       "Callus",
@@ -1868,7 +1868,7 @@
     ],
     [
      "Totipotency",
-     "Living cell ability to grow into a whole plant from its complete genetic material"
+     "Living cell ability to grow into a whole plant because it contains the complete genetic material"
     ],
     [
      "Callus",
@@ -5157,7 +5157,7 @@
    "choices": [
     "Element of ATP and nucleic acids, absorbed as phosphate",
     "Enzyme activator and stomatal regulator forming no stable organic compounds",
-    "Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign",
+    "Yellowing of leaf tissue with veins staying green",
     "Element of proteins and chlorophyll, absorbed as nitrate and ammonium"
    ],
    "correctIndex": 3,
@@ -5174,7 +5174,7 @@
    "choices": [
     "Element of ATP and nucleic acids, absorbed as phosphate",
     "Enzyme activator and stomatal regulator forming no stable organic compounds",
-    "Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign",
+    "Yellowing of leaf tissue with veins staying green",
     "Element whose absence prevents completing the life cycle, with an irreplaceable role"
    ],
    "correctIndex": 0,
@@ -5189,7 +5189,7 @@
    "topic": "Mineral Nutrition: Essential and Macronutrients",
    "question": "What is meant by Potassium?",
    "choices": [
-    "Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign",
+    "Yellowing of leaf tissue with veins staying green",
     "Enzyme activator and stomatal regulator forming no stable organic compounds",
     "Element whose absence prevents completing the life cycle, with an irreplaceable role",
     "Essential elements required in large amounts"
@@ -5208,11 +5208,11 @@
    "choices": [
     "Element whose absence prevents completing the life cycle, with an irreplaceable role",
     "Essential elements required in large amounts",
-    "Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign",
+    "Yellowing of leaf tissue with veins staying green",
     "Elements moving from old to young leaves, deficiency showing on old leaves first"
    ],
    "correctIndex": 2,
-   "explanation": "Interveinal chlorosis: Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign.",
+   "explanation": "Interveinal chlorosis: Yellowing of leaf tissue with veins staying green.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -5379,7 +5379,7 @@
    "id": "pp-q215",
    "lessonId": "mineral-macro",
    "topic": "Mineral Nutrition: Essential and Macronutrients",
-   "question": "True or false: Potassium: Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign.",
+   "question": "True or false: Potassium: Yellowing of leaf tissue with veins staying green.",
    "choices": [
     "True",
     "False"
@@ -5400,7 +5400,7 @@
     "False"
    ],
    "correctIndex": 1,
-   "explanation": "False: Interveinal chlorosis: Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign; the stated definition is Essential element.",
+   "explanation": "False: Interveinal chlorosis: Yellowing of leaf tissue with veins staying green; the stated definition is Essential element.",
    "tag": "exam-style",
    "type": "true-false",
    "difficulty": "hard"
@@ -5448,11 +5448,11 @@
    "id": "pp-q220",
    "lessonId": "mineral-macro",
    "topic": "Mineral Nutrition: Essential and Macronutrients",
-   "question": "Complete: The term meaning \"Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign\" is ......",
+   "question": "Complete: The term meaning \"Yellowing of leaf tissue with veins staying green\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Interveinal chlorosis",
-   "explanation": "Interveinal chlorosis: Yellowing of leaf tissue with veins staying green, a magnesium-deficiency sign.",
+   "explanation": "Interveinal chlorosis: Yellowing of leaf tissue with veins staying green.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -8141,11 +8141,11 @@
    "choices": [
     "Four-carbon first acceptor of acetyl-CoA in Krebs cycle",
     "Six-carbon first product of Krebs cycle",
-    "Two-carbon compound entering Krebs cycle from pyruvate",
+    "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
     "Pyruvate conversion to acetyl-CoA with CO2 and NADH"
    ],
    "correctIndex": 2,
-   "explanation": "Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "explanation": "Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -8226,7 +8226,7 @@
    "choices": [
     "Mobile electron carrier between complexes III and IV",
     "Ratio of CO2 released to O2 absorbed",
-    "Two-carbon compound entering Krebs cycle from pyruvate",
+    "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
     "ATP making by proton gradient from NADH and FADH2 oxidation"
    ],
    "correctIndex": 3,
@@ -8243,7 +8243,7 @@
    "choices": [
     "Mobile electron carrier between complexes III and IV",
     "Ratio of CO2 released to O2 absorbed",
-    "Two-carbon compound entering Krebs cycle from pyruvate",
+    "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
     "Four-carbon first acceptor of acetyl-CoA in Krebs cycle"
    ],
    "correctIndex": 0,
@@ -8258,7 +8258,7 @@
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
    "question": "What is meant by Respiratory quotient?",
    "choices": [
-    "Two-carbon compound entering Krebs cycle from pyruvate",
+    "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
     "Ratio of CO2 released to O2 absorbed",
     "Four-carbon first acceptor of acetyl-CoA in Krebs cycle",
     "Six-carbon first product of Krebs cycle"
@@ -8273,7 +8273,7 @@
    "id": "pp-q401",
    "lessonId": "krebs-etc",
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
-   "question": "Which term means: \"Two-carbon compound entering Krebs cycle from pyruvate\"?",
+   "question": "Which term means: \"Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle\"?",
    "choices": [
     "Oxaloacetate",
     "Citrate",
@@ -8281,7 +8281,7 @@
     "Acetyl-CoA"
    ],
    "correctIndex": 3,
-   "explanation": "Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "explanation": "Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -8341,13 +8341,13 @@
    "id": "pp-q405",
    "lessonId": "krebs-etc",
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
-   "question": "True or false: Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "question": "True or false: Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "explanation": "True: Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -8446,7 +8446,7 @@
    "id": "pp-q412",
    "lessonId": "krebs-etc",
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
-   "question": "True or false: Respiratory quotient: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "question": "True or false: Respiratory quotient: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "choices": [
     "True",
     "False"
@@ -8516,8 +8516,8 @@
    "question": "Identify the scientific term: Acetyl-CoA.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Two-carbon compound entering Krebs cycle from pyruvate",
-   "explanation": "Acetyl-CoA: Two-carbon compound entering Krebs cycle from pyruvate.",
+   "answer": "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
+   "explanation": "Acetyl-CoA: Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle.",
    "tag": "exam-style",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8576,7 +8576,7 @@
    "question": "What is meant by Tissue culture?",
    "choices": [
     "Mother-plant piece starting the culture",
-    "Living cell ability to grow into a whole plant from its complete genetic material",
+    "Living cell ability to grow into a whole plant because it contains the complete genetic material",
     "Mass of undifferentiated dividing cells in culture",
     "Producing plants from small pieces under sterile controlled conditions"
    ],
@@ -8593,7 +8593,7 @@
    "question": "What is meant by Explant?",
    "choices": [
     "Mother-plant piece starting the culture",
-    "Living cell ability to grow into a whole plant from its complete genetic material",
+    "Living cell ability to grow into a whole plant because it contains the complete genetic material",
     "Mass of undifferentiated dividing cells in culture",
     "Hormone promoting division, elongation and rooting, such as 2,4-D and IAA"
    ],
@@ -8610,12 +8610,12 @@
    "question": "What is meant by Totipotency?",
    "choices": [
     "Mass of undifferentiated dividing cells in culture",
-    "Living cell ability to grow into a whole plant from its complete genetic material",
+    "Living cell ability to grow into a whole plant because it contains the complete genetic material",
     "Hormone promoting division, elongation and rooting, such as 2,4-D and IAA",
     "Hormone promoting division and shoot formation, such as BAP"
    ],
    "correctIndex": 1,
-   "explanation": "Totipotency: Living cell ability to grow into a whole plant from its complete genetic material.",
+   "explanation": "Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -8697,7 +8697,7 @@
     "Producing plants from small pieces under sterile controlled conditions",
     "Mother-plant piece starting the culture",
     "Specialised cell returning to division and callus formation",
-    "Living cell ability to grow into a whole plant from its complete genetic material"
+    "Living cell ability to grow into a whole plant because it contains the complete genetic material"
    ],
    "correctIndex": 2,
    "explanation": "Dedifferentiation: Specialised cell returning to division and callus formation.",
@@ -8743,7 +8743,7 @@
    "id": "pp-q431",
    "lessonId": "tissue-culture-basics",
    "topic": "Plant Tissue Culture: Concept, Medium and Hormones",
-   "question": "Which term means: \"Living cell ability to grow into a whole plant from its complete genetic material\"?",
+   "question": "Which term means: \"Living cell ability to grow into a whole plant because it contains the complete genetic material\"?",
    "choices": [
     "Callus",
     "Auxin",
@@ -8751,7 +8751,7 @@
     "Cytokinin"
    ],
    "correctIndex": 2,
-   "explanation": "Totipotency: Living cell ability to grow into a whole plant from its complete genetic material.",
+   "explanation": "Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -8807,13 +8807,13 @@
    "id": "pp-q435",
    "lessonId": "tissue-culture-basics",
    "topic": "Plant Tissue Culture: Concept, Medium and Hormones",
-   "question": "True or false: Totipotency: Living cell ability to grow into a whole plant from its complete genetic material.",
+   "question": "True or false: Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: Totipotency: Living cell ability to grow into a whole plant from its complete genetic material.",
+   "explanation": "True: Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -11715,7 +11715,7 @@
   {
    "id": "pp-c85",
    "front": "Acetyl-CoA",
-   "back": "Two-carbon compound entering Krebs cycle from pyruvate",
+   "back": "Carrier of the two-carbon acetyl group from pyruvate into the Krebs cycle",
    "lessonId": "krebs-etc"
   },
   {
@@ -11763,7 +11763,7 @@
   {
    "id": "pp-c93",
    "front": "Totipotency",
-   "back": "Living cell ability to grow into a whole plant from its complete genetic material",
+   "back": "Living cell ability to grow into a whole plant because it contains the complete genetic material",
    "lessonId": "tissue-culture-basics"
   },
   {
