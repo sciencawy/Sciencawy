@@ -28,7 +28,11 @@
     ],
     [
      "Plasma membrane and transport",
-     "The plasma membrane (plasmalemma) is the cell boundary separating cytoplasm from the environment; it takes up and retains some substances and excludes others — selective permeability. It is a phospholipid bilayer: hydrophilic phosphate heads face outward and two hydrophobic fatty-acid tails face inward, with integral proteins spanning the membrane as channels, carriers, pumps and receptors, and peripheral proteins on the surface. The membrane is dynamic and fluid; lipids and proteins move laterally, and unsaturated fatty acids increase fluidity. Lipid-soluble substances cross the bilayer directly, whereas ions and polar molecules need transport proteins. Cellulose has beta (β-1,4) glycosidic bonds between glucose units, whereas starch has alpha bonds. Glycosidic bond types by the linking atom: O-glycosidic (between two sugars, as in starch and cellulose), N-glycosidic (sugar to nitrogenous base in nucleotides), S-glycosidic (thioglycosides such as glucosinolates), and C-glycosidic (pseudouridine); alpha/beta describe configuration, not the atom type."
+     "The plasma membrane (plasmalemma) is the cell boundary separating cytoplasm from the environment; it takes up and retains some substances and excludes others — selective permeability. It is a phospholipid bilayer: hydrophilic phosphate heads face outward and two hydrophobic fatty-acid tails face inward, with integral proteins spanning the membrane as channels, carriers, pumps and receptors, and peripheral proteins on the surface. The membrane is dynamic and fluid; lipids and proteins move laterally, and unsaturated fatty acids increase fluidity. Lipid-soluble substances cross the bilayer directly, whereas ions and polar molecules need transport proteins."
+    ],
+    [
+     "Types of glycosidic bonds by the linking atom",
+     "What are the types of glycosidic bonds? Glycosidic bonds are classified by the linking atom into four types: 1) O-glycosidic, between two sugars as in starch and cellulose. 2) N-glycosidic, between sugar and nitrogenous base in nucleotides. 3) S-glycosidic, in thioglycosides such as glucosinolates. 4) C-glycosidic, in pseudonucleosides such as pseudouridine. Alpha and beta are the configuration of the bond, not its type by atom: cellulose bonds are beta (β-1,4) between glucose units, starch bonds are alpha."
     ]
    ],
    "key": [
@@ -36,7 +40,8 @@
     "Secondary wall: Thicker, stronger wall deposited after enlargement and strengthened by lignin",
     "Middle lamella: Pectin layer cementing neighbouring cells together",
     "Lignin: Material giving the secondary wall rigidity and toughness",
-    "Plasma membrane (plasmalemma): Selectively permeable membrane separating cytoplasm from the environment"
+    "Plasma membrane (plasmalemma): Selectively permeable membrane separating cytoplasm from the environment",
+    "Glycosidic bond types by linking atom: O, N, S and C; alpha/beta are configuration, not type"
    ],
    "table": {
     "headers": [
@@ -94,12 +99,17 @@
     [
      "Plasmodesmata",
      "Cytoplasmic channels connecting neighbouring cells through pits"
+    ],
+    [
+     "Glycosidic bond",
+     "Types by linking atom: O-glycosidic, N-glycosidic, S-glycosidic and C-glycosidic"
     ]
    ],
    "mistakes": [
     "The primary wall is not essentially lignified; lignin characterises the secondary wall.",
     "The wall is permeable; selective control of passage is mainly the plasma membrane's job.",
-    "Phospholipid heads face water outward and tails inward, not the reverse."
+    "Phospholipid heads face water outward and tails inward, not the reverse.",
+    "Alpha and beta are the configuration of a glycosidic bond, not its type; types by linking atom are O, N, S and C."
    ],
    "summary": "Distinguish the cell-wall layers and plasma-membrane structure and link them to protection, selective permeability and transport. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -112,7 +122,7 @@
      "Thicker, stronger wall deposited after enlargement and strengthened by lignin."
     ]
    ],
-   "keywords": "plant cell wall primary secondary middle lamella lignin plasma membrane phospholipid integral protein plasmodesmata جدار خلوي غشاء بلازمي The Plant Cell: Cell Wall and Plasma Membrane",
+   "keywords": "plant cell wall primary secondary middle lamella lignin plasma membrane phospholipid integral protein plasmodesmata جدار خلوي غشاء بلازمي The Plant Cell: Cell Wall and Plasma Membrane glycosidic bond types O-glycosidic N-glycosidic S-glycosidic C-glycosidic أنواع الروابط الجليكوسيدية",
    "order": 1,
    "source": "Plant Physiology book by Dr. Ezzat El-Shazly, pp. 1–8",
    "images": [
