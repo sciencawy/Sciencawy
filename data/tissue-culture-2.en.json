@@ -362,7 +362,7 @@
     ],
     [
      "Micronutrients",
-     "The medium contains the micronutrients: iron, zinc, manganese, boron, copper, cobalt, nickel and others. Iron is for chlorophyll synthesis and oxidation-reduction reactions; manganese activates photosynthesis and respiration enzymes; zinc activates chloroplast development enzymes; copper is important for cytochrome oxidase; and boron is for phenolic acid metabolism and lignin synthesis."
+     "The medium contains the micronutrients: iron, zinc, manganese, boron, copper, molybdenum, cobalt, nickel and others. Iron is for chlorophyll synthesis and oxidation-reduction reactions; manganese activates photosynthesis and respiration enzymes; zinc activates chloroplast development enzymes; copper is important for cytochrome oxidase; boron is for phenolic acid metabolism and lignin synthesis, molybdenum is a cofactor for nitrate reductase and nitrogen metabolism, cobalt is a component of vitamin B12, and nickel is a cofactor for urease."
     ],
     [
      "Types of media",
@@ -371,7 +371,7 @@
    ],
    "key": [
     "Macronutrients: Elements needed in large amounts: N, P, K, Ca, Mg and S",
-    "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni",
+    "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni",
     "Nitrogen: Macronutrient for synthesizing amino acids, proteins and secondary compounds",
     "Potassium: Macronutrient that balances negative ions in the plant cell",
     "Iron: Micronutrient for chlorophyll synthesis and redox reactions"
@@ -388,7 +388,7 @@
      ],
      [
       "Micronutrients",
-      "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni"
+      "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni"
      ],
      [
       "Nitrogen",
@@ -407,7 +407,7 @@
     ],
     [
      "Micronutrients",
-     "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni"
+     "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni"
     ],
     [
      "Nitrogen",
@@ -447,7 +447,7 @@
     ],
     [
      "Give an example or function linked to Micronutrients.",
-     "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni."
+     "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni."
     ]
    ],
    "keywords": "media components Macronutrients Micronutrients Nitrogen Potassium Iron B5 medium (Gamborg) White's medium Deionized water Medium Components: Macro and Micronutrients",
@@ -588,7 +588,7 @@
    "sections": [
     [
      "Auxins and cytokinins",
-     "Plant growth regulators are vital organic compounds naturally synthesized in specific places, moving to other parts of the plant body where they act and play the main role in growth and development. Auxins include IAA indole-3-acetic acid, IBA and NAA; they form roots, divide and elongate cells, and elongate stems. Cytokinins include BAP and BA benzyladenine; they differentiate shoots, form lateral buds and promote cell division."
+     "Plant growth regulators are vital organic compounds naturally synthesized in specific places, moving to other parts of the plant body where they act and play the main role in growth and development. Auxins include IAA indole-3-acetic acid, IBA and NAA; they form roots, divide and elongate cells, and elongate stems. Cytokinins include benzyladenine BA (also called BAP or 6-BA; these are names for one compound); they differentiate shoots, form lateral buds and promote cell division."
     ],
     [
      "Auxin to cytokinin ratio",
@@ -601,7 +601,7 @@
    ],
    "key": [
     "Auxin: Growth regulator promoting root formation and cell division and elongation, such as IAA, IBA and NAA",
-    "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP",
+    "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
     "IAA: Natural auxin commonly used in tissue culture media",
     "6-BA: Synthetic cytokinin commonly used to promote shoot formation",
     "Gibberellin GA3: Regulator stimulating normal development and shoot elongation"
@@ -618,7 +618,7 @@
      ],
      [
       "Cytokinin",
-      "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP"
+      "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)"
      ],
      [
       "IAA (indole-3-acetic acid)",
@@ -637,7 +637,7 @@
     ],
     [
      "Cytokinin",
-     "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP"
+     "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)"
     ],
     [
      "IAA (indole-3-acetic acid)",
@@ -677,7 +677,7 @@
     ],
     [
      "Give an example or function linked to Cytokinin.",
-     "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP."
+     "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)."
     ]
    ],
    "keywords": "growth regulators Auxin Cytokinin IAA (indole-3-acetic acid) 6-BA (6-benzyladenine) Gibberellin GA3 Abscisic acid (ABA) Polyamines Coconut water Plant Growth Regulators: Auxins, Cytokinins and Others",
@@ -1483,7 +1483,7 @@
     "Somaclonal variation: Genetic variation hidden in somatic cells, revealed when plants are regenerated from cultures",
     "Regeneration: Re-forming complete plants from cultured cells or tissues",
     "Fiji disease: Sugarcane disease for which resistant plants were bred by tissue culture",
-    "Downy mildew: Fungal disease whose resistance in sugarcane was bred through somaclonal variation",
+    "Downy mildew: Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
     "Late blight: Potato disease for which somaclonal variants more resistant than mother plants were isolated"
    ],
    "table": {
@@ -1506,7 +1506,7 @@
      ],
      [
       "Downy mildew",
-      "Fungal disease whose resistance in sugarcane was bred through somaclonal variation"
+      "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation"
      ]
     ]
    },
@@ -1525,7 +1525,7 @@
     ],
     [
      "Downy mildew",
-     "Fungal disease whose resistance in sugarcane was bred through somaclonal variation"
+     "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation"
     ],
     [
      "Late blight",
@@ -1813,7 +1813,7 @@
    "sections": [
     [
      "Synthesis pathways",
-     "Glucose-6-phosphate enters glycolysis and the pentose phosphate pathway, branching to the shikimate pathway producing aromatic amino acids, phenols, flavonoids and indole alkaloids, and the mevalonate pathway producing terpenes, steroids and carotenoids. Cultured plant cells can therefore synthesize the same active compounds as whole plants, such as alkaloids, glycosides and oils."
+     "Glucose-6-phosphate enters glycolysis and the pentose phosphate pathway, branching to the shikimate pathway producing aromatic amino acids, phenols, flavonoids and indole alkaloids, and the cytosolic mevalonate pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway. Cultured plant cells can therefore synthesize the same active compounds as whole plants, such as alkaloids, glycosides and oils."
     ],
     [
      "Suspensions and bioreactors",
@@ -1839,7 +1839,7 @@
    "key": [
     "Secondary metabolites: Active compounds such as alkaloids and flavonoids not directly in basic growth",
     "Shikimate pathway: Pathway producing aromatic amino acids, phenols and flavonoids",
-    "Mevalonate pathway: Pathway producing terpenes, steroids and carotenoids",
+    "Mevalonate pathway: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway",
     "Suspension culture: Cells or small aggregates suspended in agitated liquid medium",
     "Bioreactor: Large-scale production device controlling temperature, pH and dissolved oxygen"
    ],
@@ -1859,7 +1859,7 @@
      ],
      [
       "Mevalonate pathway",
-      "Pathway producing terpenes, steroids and carotenoids"
+      "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway"
      ],
      [
       "Suspension culture",
@@ -1878,7 +1878,7 @@
     ],
     [
      "Mevalonate pathway",
-     "Pathway producing terpenes, steroids and carotenoids"
+     "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway"
     ],
     [
      "Suspension culture",
@@ -1982,7 +1982,7 @@
    "sections": [
     [
      "Ti plasmid and gene transfer",
-     "Agrobacterium tumefaciens carries the Ti plasmid with the T-DNA region transferred to the plant genome, the virulence vir region, and genes for auxin, cytokinin and opine production. Gene transfer moves new genes into cells to be engineered, prokaryotic bacterial or eukaryotic plant cells, replacing tumour genes with the desired gene plus a selectable marker such as antibiotic resistance."
+     "Agrobacterium tumefaciens carries the Ti plasmid with the T-DNA region transferred to the plant genome, the virulence vir region, and genes for auxin, cytokinin and opine production. Gene transfer moves new genes into cells to be engineered, prokaryotic bacterial or eukaryotic plant cells, replacing tumour genes with the desired gene plus a selectable marker such as antibiotic or herbicide resistance."
     ],
     [
      "Steps to engineered plant",
@@ -1990,14 +1990,14 @@
     ],
     [
      "Therapeutic proteins",
-     "Genetically engineered plant cells produce human therapeutic proteins such as interferon, monoclonal antibodies, human haemoglobin, hormones and vaccine antigens, at lower cost and higher safety than animal systems as they carry no human viruses. Book tables compare large non-circular nuclear chromosomal DNA with small circular supercoiled plasmid DNA unaffected at pH 12."
+     "Genetically engineered plant cells produce human therapeutic proteins such as interferon, monoclonal antibodies, human haemoglobin, hormones and vaccine antigens, at lower cost and higher safety than animal systems as they carry no human viruses. Book tables compare large non-circular nuclear chromosomal DNA with small circular supercoiled plasmid DNA whose strands separate at pH 12 and renature on neutralisation."
     ]
    ],
    "key": [
     "Ti plasmid: Agrobacterium tumefaciens plasmid transferring T-DNA region to plant genome",
     "T-DNA region: Plasmid part integrating into plant cell genome carrying the desired gene",
     "Virulence: Plasmid genes needed to transfer T-DNA into the plant cell",
-    "Selectable marker: Antibiotic resistance gene selecting only genetically transformed cells",
+    "Selectable marker: Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
     "Transformation: Introducing a foreign gene into plant cells and integrating it into their genome"
    ],
    "table": {
@@ -2020,7 +2020,7 @@
      ],
      [
       "Selectable marker",
-      "Antibiotic resistance gene selecting only genetically transformed cells"
+      "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells"
      ]
     ]
    },
@@ -2039,7 +2039,7 @@
     ],
     [
      "Selectable marker",
-     "Antibiotic resistance gene selecting only genetically transformed cells"
+     "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells"
     ],
     [
      "Transformation",
@@ -2047,7 +2047,7 @@
     ],
     [
      "Monoclonal antibodies",
-     "Therapeutic proteins produced by genetically engineered plant cells"
+     "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells"
     ],
     [
      "Interferon",
@@ -2055,7 +2055,7 @@
     ],
     [
      "Supercoiled plasmid DNA",
-     "Small circular supercoiled DNA unaffected at pH 12"
+     "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation"
     ]
    ],
    "mistakes": [
@@ -2844,7 +2844,7 @@
    "topic": "Medium Components: Macro and Micronutrients",
    "question": "What is meant by Macronutrients?",
    "choices": [
-    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni",
+    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni",
     "Macronutrient that balances negative ions in the plant cell",
     "Elements needed in large amounts: N, P, K, Ca, Mg and S",
     "Gamborg medium used especially for protoplast culture"
@@ -2864,10 +2864,10 @@
     "Macronutrient for synthesizing amino acids, proteins and secondary compounds",
     "Micronutrient for chlorophyll synthesis and redox reactions",
     "One of the earliest nutrient media used in tissue and root culture",
-    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni"
+    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni"
    ],
    "correctIndex": 3,
-   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni.",
+   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -2915,7 +2915,7 @@
     "Gamborg medium used especially for protoplast culture",
     "Water preferred for medium preparation in some cases instead of distilled water",
     "Micronutrient for chlorophyll synthesis and redox reactions",
-    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni"
+    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni"
    ],
    "correctIndex": 2,
    "explanation": "Iron: Micronutrient for chlorophyll synthesis and redox reactions.",
@@ -2948,7 +2948,7 @@
    "choices": [
     "One of the earliest nutrient media used in tissue and root culture",
     "Water preferred for medium preparation in some cases instead of distilled water",
-    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni",
+    "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni",
     "Macronutrient that balances negative ions in the plant cell"
    ],
    "correctIndex": 0,
@@ -2995,7 +2995,7 @@
    "id": "tc-q56",
    "lessonId": "media-components",
    "topic": "Medium Components: Macro and Micronutrients",
-   "question": "Which term means: \"Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni\"?",
+   "question": "Which term means: \"Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni\"?",
    "choices": [
     "Micronutrients",
     "Potassium",
@@ -3003,7 +3003,7 @@
     "Deionized water"
    ],
    "correctIndex": 0,
-   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni.",
+   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -3159,7 +3159,7 @@
    "id": "tc-q66",
    "lessonId": "media-components",
    "topic": "Medium Components: Macro and Micronutrients",
-   "question": "True or false: White's medium: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni.",
+   "question": "True or false: White's medium: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni.",
    "choices": [
     "True",
     "False"
@@ -3174,11 +3174,11 @@
    "id": "tc-q67",
    "lessonId": "media-components",
    "topic": "Medium Components: Macro and Micronutrients",
-   "question": "Complete: The term meaning \"Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni\" is ......",
+   "question": "Complete: The term meaning \"Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Micronutrients",
-   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni.",
+   "explanation": "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -3587,7 +3587,7 @@
    "question": "What is meant by Auxin?",
    "choices": [
     "Growth regulator promoting root formation and cell division and elongation, such as IAA, IBA and NAA",
-    "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP",
+    "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
     "Synthetic cytokinin commonly used to promote shoot formation",
     "Regulator linked to maturation, senescence and stress tolerance"
    ],
@@ -3604,12 +3604,12 @@
    "question": "What is meant by Cytokinin?",
    "choices": [
     "Natural auxin commonly used in tissue culture media",
-    "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP",
+    "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
     "Regulator stimulating normal development and shoot elongation",
     "Organic molecules with two or more amino groups involved in division and morphogenesis"
    ],
    "correctIndex": 1,
-   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP.",
+   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP).",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -3657,7 +3657,7 @@
     "Regulator stimulating normal development and shoot elongation",
     "Regulator linked to maturation, senescence and stress tolerance",
     "Natural additive used to promote protocorm-like body formation",
-    "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP"
+    "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)"
    ],
    "correctIndex": 0,
    "explanation": "Gibberellin GA3: Regulator stimulating normal development and shoot elongation.",
@@ -3689,7 +3689,7 @@
    "question": "What is meant by Polyamines?",
    "choices": [
     "Natural additive used to promote protocorm-like body formation",
-    "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP",
+    "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
     "Organic molecules with two or more amino groups involved in division and morphogenesis",
     "Synthetic cytokinin commonly used to promote shoot formation"
    ],
@@ -3737,7 +3737,7 @@
    "id": "tc-q102",
    "lessonId": "growth-regulators",
    "topic": "Plant Growth Regulators: Auxins, Cytokinins and Others",
-   "question": "Which term means: \"Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP\"?",
+   "question": "Which term means: \"Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)\"?",
    "choices": [
     "6-BA (6-benzyladenine)",
     "Abscisic acid (ABA)",
@@ -3745,7 +3745,7 @@
     "Coconut water"
    ],
    "correctIndex": 2,
-   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP.",
+   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP).",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -3901,7 +3901,7 @@
    "id": "tc-q112",
    "lessonId": "growth-regulators",
    "topic": "Plant Growth Regulators: Auxins, Cytokinins and Others",
-   "question": "True or false: Polyamines: Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP.",
+   "question": "True or false: Polyamines: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP).",
    "choices": [
     "True",
     "False"
@@ -3916,11 +3916,11 @@
    "id": "tc-q113",
    "lessonId": "growth-regulators",
    "topic": "Plant Growth Regulators: Auxins, Cytokinins and Others",
-   "question": "Complete: The term meaning \"Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP\" is ......",
+   "question": "Complete: The term meaning \"Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Cytokinin",
-   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP.",
+   "explanation": "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP).",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -6184,7 +6184,7 @@
    "question": "What is meant by Somaclonal variation?",
    "choices": [
     "Re-forming complete plants from cultured cells or tissues",
-    "Fungal disease whose resistance in sugarcane was bred through somaclonal variation",
+    "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
     "Selected cells able to synthesize secondary compounds with specific activity",
     "Genetic variation hidden in somatic cells, revealed when plants are regenerated from cultures"
    ],
@@ -6217,7 +6217,7 @@
    "topic": "Somaclonal Variation and Its Use in Improvement",
    "question": "What is meant by Fiji disease?",
    "choices": [
-    "Fungal disease whose resistance in sugarcane was bred through somaclonal variation",
+    "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
     "Sugarcane disease for which resistant plants were bred by tissue culture",
     "Selected cells able to synthesize secondary compounds with specific activity",
     "Selecting cells tolerant to salinity or drought within cell cultures"
@@ -6236,11 +6236,11 @@
    "choices": [
     "Potato disease for which somaclonal variants more resistant than mother plants were isolated",
     "Genetic identity of propagated plants, threatened by somaclonal variation through callus",
-    "Fungal disease whose resistance in sugarcane was bred through somaclonal variation",
+    "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
     "Genetic variation hidden in somatic cells, revealed when plants are regenerated from cultures"
    ],
    "correctIndex": 2,
-   "explanation": "Downy mildew: Fungal disease whose resistance in sugarcane was bred through somaclonal variation.",
+   "explanation": "Downy mildew: Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -6288,7 +6288,7 @@
     "Selecting cells tolerant to salinity or drought within cell cultures",
     "Genetic identity of propagated plants, threatened by somaclonal variation through callus",
     "Re-forming complete plants from cultured cells or tissues",
-    "Fungal disease whose resistance in sugarcane was bred through somaclonal variation"
+    "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation"
    ],
    "correctIndex": 1,
    "explanation": "Genetic uniformity: Genetic identity of propagated plants, threatened by somaclonal variation through callus.",
@@ -6368,7 +6368,7 @@
    "id": "tc-q265",
    "lessonId": "somaclonal-variation",
    "topic": "Somaclonal Variation and Its Use in Improvement",
-   "question": "Which term means: \"Fungal disease whose resistance in sugarcane was bred through somaclonal variation\"?",
+   "question": "Which term means: \"Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation\"?",
    "choices": [
     "Pure cell lines",
     "Cell selection",
@@ -6376,7 +6376,7 @@
     "Downy mildew"
    ],
    "correctIndex": 3,
-   "explanation": "Downy mildew: Fungal disease whose resistance in sugarcane was bred through somaclonal variation.",
+   "explanation": "Downy mildew: Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -6526,11 +6526,11 @@
    "id": "tc-q275",
    "lessonId": "somaclonal-variation",
    "topic": "Somaclonal Variation and Its Use in Improvement",
-   "question": "Complete: The term meaning \"Fungal disease whose resistance in sugarcane was bred through somaclonal variation\" is ......",
+   "question": "Complete: The term meaning \"Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Downy mildew",
-   "explanation": "Downy mildew: Fungal disease whose resistance in sugarcane was bred through somaclonal variation.",
+   "explanation": "Downy mildew: Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -7296,7 +7296,7 @@
    "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
    "question": "What is meant by Secondary metabolites?",
    "choices": [
-    "Pathway producing terpenes, steroids and carotenoids",
+    "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway",
     "Measure of cell culture growth after drying and weighing cells",
     "Active compounds such as alkaloids and flavonoids not directly in basic growth",
     "Bacterial plasmid carrying hairy root induction genes"
@@ -7316,10 +7316,10 @@
     "Large-scale production device controlling temperature, pH and dissolved oxygen",
     "Dense fast-growing roots arising from Agrobacterium rhizogenes infection",
     "Steroidal drugs from Solanum khasianum fruits, medically equivalent to diosgenin",
-    "Pathway producing terpenes, steroids and carotenoids"
+    "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway"
    ],
    "correctIndex": 3,
-   "explanation": "Mevalonate pathway: Pathway producing terpenes, steroids and carotenoids.",
+   "explanation": "Mevalonate pathway: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -7367,7 +7367,7 @@
     "Bacterial plasmid carrying hairy root induction genes",
     "Isoquinoline alkaloid, antibacterial, produced by Coptis japonica cell cultures",
     "Dense fast-growing roots arising from Agrobacterium rhizogenes infection",
-    "Pathway producing terpenes, steroids and carotenoids"
+    "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway"
    ],
    "correctIndex": 2,
    "explanation": "Hairy roots: Dense fast-growing roots arising from Agrobacterium rhizogenes infection.",
@@ -7400,7 +7400,7 @@
    "choices": [
     "Steroidal drugs from Solanum khasianum fruits, medically equivalent to diosgenin",
     "Isoquinoline alkaloid, antibacterial, produced by Coptis japonica cell cultures",
-    "Pathway producing terpenes, steroids and carotenoids",
+    "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway",
     "Measure of cell culture growth after drying and weighing cells"
    ],
    "correctIndex": 0,
@@ -7447,7 +7447,7 @@
    "id": "tc-q332",
    "lessonId": "secondary-metabolites-suspension",
    "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
-   "question": "Which term means: \"Pathway producing terpenes, steroids and carotenoids\"?",
+   "question": "Which term means: \"Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway\"?",
    "choices": [
     "Mevalonate pathway",
     "Dry weight",
@@ -7455,7 +7455,7 @@
     "Berberine"
    ],
    "correctIndex": 0,
-   "explanation": "Mevalonate pathway: Pathway producing terpenes, steroids and carotenoids.",
+   "explanation": "Mevalonate pathway: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -7611,7 +7611,7 @@
    "id": "tc-q342",
    "lessonId": "secondary-metabolites-suspension",
    "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
-   "question": "True or false: Solasodine: Pathway producing terpenes, steroids and carotenoids.",
+   "question": "True or false: Solasodine: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway.",
    "choices": [
     "True",
     "False"
@@ -7626,11 +7626,11 @@
    "id": "tc-q343",
    "lessonId": "secondary-metabolites-suspension",
    "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
-   "question": "Complete: The term meaning \"Pathway producing terpenes, steroids and carotenoids\" is ......",
+   "question": "Complete: The term meaning \"Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Mevalonate pathway",
-   "explanation": "Mevalonate pathway: Pathway producing terpenes, steroids and carotenoids.",
+   "explanation": "Mevalonate pathway: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -7668,8 +7668,8 @@
    "question": "What is meant by Ti plasmid?",
    "choices": [
     "Plasmid part integrating into plant cell genome carrying the desired gene",
-    "Antibiotic resistance gene selecting only genetically transformed cells",
-    "Therapeutic proteins produced by genetically engineered plant cells",
+    "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
+    "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells",
     "Agrobacterium tumefaciens plasmid transferring T-DNA region to plant genome"
    ],
    "correctIndex": 3,
@@ -7701,10 +7701,10 @@
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
    "question": "What is meant by Virulence (vir) region?",
    "choices": [
-    "Antibiotic resistance gene selecting only genetically transformed cells",
+    "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
     "Plasmid genes needed to transfer T-DNA into the plant cell",
-    "Therapeutic proteins produced by genetically engineered plant cells",
-    "Small circular supercoiled DNA unaffected at pH 12"
+    "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells",
+    "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation"
    ],
    "correctIndex": 1,
    "explanation": "Virulence: Plasmid genes needed to transfer T-DNA into the plant cell.",
@@ -7720,11 +7720,11 @@
    "choices": [
     "Introducing a foreign gene into plant cells and integrating it into their genome",
     "Human therapeutic protein produced by genetically engineered plant cells",
-    "Antibiotic resistance gene selecting only genetically transformed cells",
+    "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
     "Agrobacterium tumefaciens plasmid transferring T-DNA region to plant genome"
    ],
    "correctIndex": 2,
-   "explanation": "Selectable marker: Antibiotic resistance gene selecting only genetically transformed cells.",
+   "explanation": "Selectable marker: Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7735,8 +7735,8 @@
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
    "question": "What is meant by Transformation?",
    "choices": [
-    "Therapeutic proteins produced by genetically engineered plant cells",
-    "Small circular supercoiled DNA unaffected at pH 12",
+    "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells",
+    "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation",
     "Plasmid part integrating into plant cell genome carrying the desired gene",
     "Introducing a foreign gene into plant cells and integrating it into their genome"
    ],
@@ -7752,13 +7752,13 @@
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
    "question": "What is meant by Monoclonal antibodies?",
    "choices": [
-    "Therapeutic proteins produced by genetically engineered plant cells",
+    "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells",
     "Human therapeutic protein produced by genetically engineered plant cells",
     "Agrobacterium tumefaciens plasmid transferring T-DNA region to plant genome",
     "Plasmid genes needed to transfer T-DNA into the plant cell"
    ],
    "correctIndex": 0,
-   "explanation": "Monoclonal antibodies: Therapeutic proteins produced by genetically engineered plant cells.",
+   "explanation": "Monoclonal antibodies: Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7769,10 +7769,10 @@
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
    "question": "What is meant by Interferon?",
    "choices": [
-    "Small circular supercoiled DNA unaffected at pH 12",
+    "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation",
     "Human therapeutic protein produced by genetically engineered plant cells",
     "Plasmid part integrating into plant cell genome carrying the desired gene",
-    "Antibiotic resistance gene selecting only genetically transformed cells"
+    "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells"
    ],
    "correctIndex": 1,
    "explanation": "Interferon: Human therapeutic protein produced by genetically engineered plant cells.",
@@ -7788,11 +7788,11 @@
    "choices": [
     "Agrobacterium tumefaciens plasmid transferring T-DNA region to plant genome",
     "Plasmid genes needed to transfer T-DNA into the plant cell",
-    "Small circular supercoiled DNA unaffected at pH 12",
+    "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation",
     "Introducing a foreign gene into plant cells and integrating it into their genome"
    ],
    "correctIndex": 2,
-   "explanation": "Supercoiled plasmid DNA: Small circular supercoiled DNA unaffected at pH 12.",
+   "explanation": "Supercoiled plasmid DNA: Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -7852,7 +7852,7 @@
    "id": "tc-q357",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "Which term means: \"Antibiotic resistance gene selecting only genetically transformed cells\"?",
+   "question": "Which term means: \"Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells\"?",
    "choices": [
     "Monoclonal antibodies",
     "Supercoiled plasmid DNA",
@@ -7860,7 +7860,7 @@
     "Selectable marker"
    ],
    "correctIndex": 3,
-   "explanation": "Selectable marker: Antibiotic resistance gene selecting only genetically transformed cells.",
+   "explanation": "Selectable marker: Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -7886,7 +7886,7 @@
    "id": "tc-q359",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "Which term means: \"Therapeutic proteins produced by genetically engineered plant cells\"?",
+   "question": "Which term means: \"Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells\"?",
    "choices": [
     "Supercoiled plasmid DNA",
     "Monoclonal antibodies",
@@ -7894,7 +7894,7 @@
     "Selectable marker"
    ],
    "correctIndex": 1,
-   "explanation": "Monoclonal antibodies: Therapeutic proteins produced by genetically engineered plant cells.",
+   "explanation": "Monoclonal antibodies: Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "hard"
@@ -7920,7 +7920,7 @@
    "id": "tc-q361",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "Which term means: \"Small circular supercoiled DNA unaffected at pH 12\"?",
+   "question": "Which term means: \"Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation\"?",
    "choices": [
     "T-DNA region",
     "Selectable marker",
@@ -7928,7 +7928,7 @@
     "Supercoiled plasmid DNA"
    ],
    "correctIndex": 3,
-   "explanation": "Supercoiled plasmid DNA: Small circular supercoiled DNA unaffected at pH 12.",
+   "explanation": "Supercoiled plasmid DNA: Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "hard"
@@ -7952,7 +7952,7 @@
    "id": "tc-q363",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "True or false: Virulence (vir) region: Therapeutic proteins produced by genetically engineered plant cells.",
+   "question": "True or false: Virulence (vir) region: Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells.",
    "choices": [
     "True",
     "False"
@@ -8010,11 +8010,11 @@
    "id": "tc-q367",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "Complete: The term meaning \"Antibiotic resistance gene selecting only genetically transformed cells\" is ......",
+   "question": "Complete: The term meaning \"Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Selectable marker",
-   "explanation": "Selectable marker: Antibiotic resistance gene selecting only genetically transformed cells.",
+   "explanation": "Selectable marker: Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -8023,11 +8023,11 @@
    "id": "tc-q368",
    "lessonId": "genetic-engineering-proteins",
    "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
-   "question": "Complete: The term meaning \"Therapeutic proteins produced by genetically engineered plant cells\" is ......",
+   "question": "Complete: The term meaning \"Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Monoclonal antibodies",
-   "explanation": "Monoclonal antibodies: Therapeutic proteins produced by genetically engineered plant cells.",
+   "explanation": "Monoclonal antibodies: Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -8041,7 +8041,7 @@
    "difficulty": "hard",
    "source": "First Semester Exam 2024-2025 (15 Jan 2025), Tissue culture section, p.2",
    "question": "Past exam question: Callus sterilization performed by ethanol 50%.",
-   "explanation": "Surface sterilization uses 70% ethyl alcohol for half a minute to two minutes, not 50%.",
+   "explanation": "False for two reasons: ethyl alcohol is used at 70%, not 50%, and it is for surface sterilization of explants before culture, not for sterilizing callus, which is already sterile in vitro.",
    "choices": [
     "True",
     "False"
@@ -8138,7 +8138,7 @@
    "type": "mcq",
    "difficulty": "hard",
    "source": "First Semester Exam 2024-2025 (15 Jan 2025), Tissue culture section, p.2",
-   "question": "Past exam question: The best solidifying agent used in plant tissue culture medium is",
+   "question": "Past exam question: The most commonly used solidifying agent in plant tissue culture medium is",
    "explanation": "Agar is the most common gelling agent; it melts at 100 C and gels at 45 C.",
    "choices": [
     "Agar",
@@ -8156,8 +8156,8 @@
    "type": "mcq",
    "difficulty": "hard",
    "source": "First Semester Exam 2024-2025 (15 Jan 2025), Tissue culture section, p.2",
-   "question": "Past exam question: The carbon source concentration used in tissue culture medium doesn't exceed",
-   "explanation": "Sucrose is commonly used at 3% as carbon and energy source.",
+   "question": "Past exam question: The carbon source concentration usually used in tissue culture medium is",
+   "explanation": "Sucrose is commonly used at 3% as carbon and energy source (it may be raised in special cases).",
    "choices": [
     "3%",
     "30%",
@@ -8193,9 +8193,9 @@
    "difficulty": "hard",
    "source": "First Semester Exam 2024-2025 (15 Jan 2025), Tissue culture section, p.2",
    "question": "Past exam question: .......... is most suitable for dissolving growth hormones.",
-   "explanation": "Auxins and cytokinins are commonly dissolved in a small amount of NaOH solution before dilution.",
+   "explanation": "Auxins and cytokinins are commonly dissolved in a small amount of NaOH (or KOH) solution before dilution; chloroform is an unsuitable solvent and is toxic to tissues.",
    "choices": [
-    "KOH",
+    "Chloroform",
     "NaOH",
     "Ionized water"
    ],
@@ -8227,7 +8227,7 @@
    "explanation": "Short-note topic from the exam paper; answer points are summarized from the course material.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Macronutrients (N, P, K, Ca, Mg, S), micronutrients (Fe, Zn, Mn, B, Cu, Co, Ni), vitamins (thiamine, pyridoxine, nicotinic acid), amino acids (glycine), carbon source (sucrose 3%), growth regulators (auxins and cytokinins), gelling agent (agar), adjusted pH, prepared with distilled water."
+   "answer": "Macronutrients (N, P, K, Ca, Mg, S), micronutrients (Fe, Zn, Mn, B, Cu, Mo, Co, Ni), vitamins (thiamine, pyridoxine, nicotinic acid), amino acids (glycine), carbon source (sucrose 3%), growth regulators (auxins and cytokinins), gelling agent (agar), adjusted pH, prepared with distilled water."
   },
   {
    "id": "tc-exam13",
@@ -8269,7 +8269,7 @@
    "explanation": "Short-note topic from the exam paper; answer points are summarized from the course material.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Iron (chlorophyll synthesis, redox), zinc (chloroplast enzymes), manganese (photosynthesis and respiration enzymes), boron (phenolic metabolism, lignin), copper (cytochrome oxidase), cobalt, nickel, iodine and molybdenum, needed in small amounts."
+   "answer": "Micronutrients needed by the tissue in small amounts: iron (chlorophyll synthesis and redox reactions), zinc (chloroplast development enzymes), manganese (photosynthesis and respiration enzymes), boron (phenolic acid metabolism and lignin synthesis), copper (cytochrome oxidase), molybdenum (cofactor for nitrate reductase and nitrogen metabolism), cobalt (component of vitamin B12, benefiting nitrogen fixation), nickel (cofactor for urease and nitrogen metabolism)."
   },
   {
    "id": "tc-exam16",
@@ -8296,12 +8296,12 @@
    "difficulty": "hard",
    "source": "First Semester Exam 2023-2024 (21 June 2024), Tissue culture section, p.2",
    "question": "Past exam question: Meristematic tissue culture can be relied on to obtain plants resistant to viral diseases.",
-   "explanation": "Meristem tips are virus-free due to rapid division and no direct vascular connection, giving virus-free plants.",
+   "explanation": "False: meristem tips are virus-free due to rapid division and no direct vascular connection, giving virus-free plants, not resistant ones; they can be reinfected on exposure to the virus.",
    "choices": [
     "True",
     "False"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
    "id": "tc-exam18",
@@ -8344,12 +8344,12 @@
    "difficulty": "hard",
    "source": "First Semester Exam 2023-2024 (21 June 2024), Tissue culture section, p.2",
    "question": "Past exam question: Callus sterilization take place by ethyl alcohol 70% conc.",
-   "explanation": "Explants are dipped in 70% ethyl alcohol for half a minute to two minutes in surface sterilization.",
+   "explanation": "False: 70% ethyl alcohol is for surface sterilization of explants before culture (half a minute to two minutes); callus is already sterile in-vitro tissue and alcohol would kill it.",
    "choices": [
     "True",
     "False"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
    "id": "tc-exam21",
@@ -8405,7 +8405,7 @@
    "explanation": "Short-note topic from the exam paper; answer points are summarized from the course material.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Organized: seed, embryo, ovary, pollen/anther, meristem and shoot tip, nodal cultures. Unorganized: callus culture, cell suspension culture, organogenesis, somatic embryogenesis and protoplast culture; plus endosperm culture."
+   "answer": "Organized: seed, embryo, ovary, pollen/anther, meristem and shoot tip, and nodal cultures, and the organized regeneration pathways: organogenesis (organ formation) and somatic embryogenesis. Unorganized: callus culture, cell suspension culture and protoplast culture. Endosperm culture is culture of triploid nutritive tissue, usually beginning with callus formation from which buds or embryos may then be regenerated."
   }
  ],
  "flashcards": [
@@ -8490,7 +8490,7 @@
   {
    "id": "tc-c14",
    "front": "Micronutrients",
-   "back": "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Co and Ni",
+   "back": "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni",
    "lessonId": "media-components"
   },
   {
@@ -8562,7 +8562,7 @@
   {
    "id": "tc-c26",
    "front": "Cytokinin",
-   "back": "Growth regulator promoting shoot differentiation and lateral buds, such as BA and BAP",
+   "back": "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
    "lessonId": "growth-regulators"
   },
   {
@@ -8826,7 +8826,7 @@
   {
    "id": "tc-c70",
    "front": "Downy mildew",
-   "back": "Fungal disease whose resistance in sugarcane was bred through somaclonal variation",
+   "back": "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
    "lessonId": "somaclonal-variation"
   },
   {
@@ -8922,7 +8922,7 @@
   {
    "id": "tc-c86",
    "front": "Mevalonate pathway",
-   "back": "Pathway producing terpenes, steroids and carotenoids",
+   "back": "Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway",
    "lessonId": "secondary-metabolites-suspension"
   },
   {
@@ -8970,7 +8970,7 @@
   {
    "id": "tc-c94",
    "front": "Selectable marker",
-   "back": "Antibiotic resistance gene selecting only genetically transformed cells",
+   "back": "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
    "lessonId": "genetic-engineering-proteins"
   },
   {
@@ -8982,7 +8982,7 @@
   {
    "id": "tc-c96",
    "front": "Monoclonal antibodies",
-   "back": "Therapeutic proteins produced by genetically engineered plant cells",
+   "back": "Identical antibodies from a single clone recognising one specific antigen, producible in genetically engineered plant cells",
    "lessonId": "genetic-engineering-proteins"
   }
  ],
