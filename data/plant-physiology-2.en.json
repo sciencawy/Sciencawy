@@ -509,7 +509,7 @@
     ],
     [
      "Passive and active transport",
-     "Passive transport moves with the concentration gradient without energy: simple diffusion through the lipid bilayer for lipid-soluble substances and gases, facilitated diffusion through channels and carrier proteins without ATP but selective and saturable, and osmosis for water. Active transport moves against the gradient, needs ATP and pump proteins, such as the H+-ATPase proton pump expelling protons and building an electrochemical gradient. Its types: uniport, one substance; symport, two substances in the same direction; antiport, two in opposite directions, such as H+ out exchanged for K+ in. Ion uptake from poor soil into a rich root is active, whereas water entry by osmosis is always passive."
+     "Passive transport moves with the concentration gradient without energy: simple diffusion through the lipid bilayer for lipid-soluble substances and gases, facilitated diffusion through channels and carrier proteins without ATP but selective and saturable, and osmosis for water. Primary active transport moves against the gradient and directly consumes ATP through pump proteins, such as the H+-ATPase proton pump expelling protons and building an electrochemical gradient. Secondary active transport uses that ready-made ion gradient without directly consuming ATP: symport, two substances in the same direction, and antiport, two in opposite directions, such as H+ out exchanged for K+ in. Uniport is transport of one substance; it describes the number of substances, not the energy type, and may be passive by facilitated diffusion with the gradient or active by a pump against the gradient. Ion uptake from poor soil into a rich root is active, whereas water entry by osmosis is always passive."
     ]
    ],
    "key": [
@@ -570,11 +570,11 @@
     ],
     [
      "Active transport",
-     "Transport against the concentration gradient needing ATP and pumps"
+     "Transport against the concentration gradient; primary by pumps directly consuming ATP, secondary by a ready-made ion gradient without direct ATP use"
     ],
     [
      "Antiport",
-     "Active transport of two substances in opposite directions"
+     "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP"
     ]
    ],
    "mistakes": [
@@ -6011,12 +6011,12 @@
    "question": "What is meant by Cofactor?",
    "choices": [
     "Non-protein component required for enzyme activity",
-    "Organic cofactor loosely bound, leaving after reaction, such as NAD",
-    "Cofactor tightly bound and remaining with the enzyme, such as haem",
+    "The enzyme protein alone, without the non-protein component",
+    "The reactant the enzyme binds and converts into product",
     "Enzyme region where substrate binds and catalysis occurs"
    ],
    "correctIndex": 0,
-   "explanation": "Cofactor: Non-protein component required for enzyme activity.",
+   "explanation": "Cofactor: a non-protein component required for enzyme activity; its subtypes include coenzymes and prosthetic groups.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -9999,7 +9999,7 @@
    "id": "pp-exam38",
    "lessonId": "krebs-etc",
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
-   "question": "True or false: Cytochrome C readily accepts and releases electrons and hydrogen to facilitate transfer of redox energy.",
+   "question": "True or false: Cytochrome C readily accepts and releases electrons to facilitate transfer of redox energy.",
    "choices": [
     "True",
     "False"
@@ -10212,8 +10212,8 @@
    "question": "Mention: Types of active transport through membranes.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Uniport, symport same direction, antiport opposite directions, all by pumps and ATP against the gradient.",
-   "explanation": "Uniport, symport same direction, antiport opposite directions, all by pumps and ATP against the gradient.",
+   "answer": "Primary active transport: pumps that directly consume ATP and move substances against the gradient, such as the H+-ATPase proton pump. Secondary active transport: symport (two substances in the same direction) and antiport (in opposite directions), which use a ready-made ion gradient built by pumps without directly consuming ATP. Uniport (one substance) describes the number of substances, not the energy type: it may be passive by facilitated diffusion with the gradient, or active by a pump against the gradient.",
+   "explanation": "Primary active transport: pumps that directly consume ATP and move substances against the gradient, such as the H+-ATPase proton pump. Secondary active transport: symport (two substances in the same direction) and antiport (in opposite directions), which use a ready-made ion gradient built by pumps without directly consuming ATP. Uniport (one substance) describes the number of substances, not the energy type: it may be passive by facilitated diffusion with the gradient, or active by a pump against the gradient.",
    "tag": "exam",
    "type": "short-answer",
    "difficulty": "hard",
@@ -10468,8 +10468,8 @@
    "question": "Complete: The types of glycosidic bonds are ......",
    "choices": [],
    "correctIndex": null,
-   "answer": "Alpha as in starch and beta as in cellulose.",
-   "explanation": "Alpha as in starch and beta as in cellulose.",
+   "answer": "By the linking atom: O-glycosidic (between two sugars, as in starch and cellulose), N-glycosidic (between sugar and nitrogenous base in nucleotides), S-glycosidic (in thioglycosides such as glucosinolates), and C-glycosidic (in pseudonucleosides such as pseudouridine). Alpha and beta are the configuration of the bond, not its type by atom.",
+   "explanation": "By the linking atom: O-glycosidic (between two sugars, as in starch and cellulose), N-glycosidic (between sugar and nitrogenous base in nucleotides), S-glycosidic (in thioglycosides such as glucosinolates), and C-glycosidic (in pseudonucleosides such as pseudouridine). Alpha and beta are the configuration of the bond, not its type by atom.",
    "tag": "exam",
    "type": "completion",
    "difficulty": "hard",
@@ -10993,11 +10993,11 @@
    "choices": [
     "Indole-3-acetic acid (IAA)",
     "6-Benzyl adenine (6BA)",
-    "2,4-Dichlorophenoxyacetic acid (2,4-D)",
+    "Gibberellic acid (GA3)",
     "All of them are auxins"
    ],
    "correctIndex": 0,
-   "explanation": "IAA and 2,4-D are common auxins; 6-BA is a cytokinin, not auxin.",
+   "explanation": "IAA is a common auxin in tissue culture medium; 6-BA is a cytokinin and gibberellic acid is a gibberellin, so neither is an auxin.",
    "tag": "exam",
    "type": "mcq",
    "difficulty": "hard",
@@ -11032,8 +11032,8 @@
     "4%",
     "40%"
    ],
-   "correctIndex": 0,
-   "explanation": "Sucrose usually 3%, not exceeding 3–4%.",
+   "correctIndex": 2,
+   "explanation": "Sucrose is usually 3%, and its concentration does not exceed 4% (usual range 3–4%).",
    "tag": "exam",
    "type": "mcq",
    "difficulty": "hard",
@@ -11064,11 +11064,11 @@
    "question": "Choose: ...... is most suitable for dissolving growth hormones.",
    "choices": [
     "KOH",
-    "NaOH",
-    "Ionized water"
+    "Mineral oil",
+    "Deionised water"
    ],
    "correctIndex": 0,
-   "explanation": "A little KOH or NaOH dissolves many hormones before adding to medium.",
+   "explanation": "A little KOH dissolves many growth hormones before adding them to the medium; mineral oil does not dissolve them, and deionised water alone is not enough for many of them.",
    "tag": "exam",
    "type": "mcq",
    "difficulty": "hard",
