@@ -89,7 +89,7 @@
     ],
     [
      "Urochordata",
-     "Notochord only in the larval tail, lost in the adult"
+     "Notochord typically only in the larval tail, lost in the adult"
     ],
     [
      "Cephalochordata",
@@ -343,7 +343,7 @@
     ],
     [
      "Dorsal ganglion",
-     "What the nerve cord becomes in the adult"
+     "What the nerve cord becomes in the adult ascidian"
     ],
     [
      "Retrogressive metamorphosis",
@@ -1064,7 +1064,7 @@
     ]
    ],
    "key": [
-    "Cycloid scales: Scales with growth rings indicating the fish's age",
+    "Cycloid scales: Smooth-edged scales with growth rings indicating the fish's age",
     "Homocercal tail: Lobes externally equal, as in Bolti",
     "Operculum: Bony cover over the four gills",
     "Occipital segment: Four bones: supra-, basi- and paired exoccipitals",
@@ -1078,7 +1078,7 @@
     "rows": [
      [
       "Cycloid scales",
-      "Scales with growth rings indicating the fish's age"
+      "Smooth-edged scales with growth rings indicating the fish's age"
      ],
      [
       "Homocercal tail",
@@ -1097,7 +1097,7 @@
    "terms": [
     [
      "Cycloid scales",
-     "Scales with growth rings indicating the fish's age"
+     "Smooth-edged scales with growth rings indicating the fish's age"
     ],
     [
      "Homocercal tail",
@@ -1137,7 +1137,7 @@
    "quick": [
     [
      "What is meant by Cycloid scales?",
-     "Scales with growth rings indicating the fish's age"
+     "Smooth-edged scales with growth rings indicating the fish's age"
     ],
     [
      "What is meant by Homocercal tail?",
@@ -1835,17 +1835,17 @@
     ],
     [
      "The three groups",
-     "Monotremes lay leathery eggs hatching after incubation: the echidna and platypus of Australia, New Guinea and Tasmania, with lower temperature than most warm-blooded animals. Marsupials bear incompletely developed young completing development in a pouch, like kangaroo and opossum. Placentals develop in the uterus nourished through the placenta, like humans and dogs."
+     "Monotremes lay leathery eggs hatching after incubation: the echidna and platypus of Australia, New Guinea and Tasmania, with lower temperature than most warm-blooded animals. Marsupials bear incompletely developed young usually completing development in a pouch, like kangaroo and opossum. Placentals develop in the uterus nourished through the placenta, like humans and dogs."
     ],
     [
      "Heart and arches",
-     "The heart is four-chambered: two auricles and two ventricles keeping oxygenated and deoxygenated blood apart. Arch arrangement resembles birds except the systemic arch is the left fourth with the lateral dorsal aorta behind it, while the right fourth becomes the subclavian artery. The alimentary canal usually ends in a separate anus, not a cloaca."
+     "The heart is four-chambered: two auricles and two ventricles keeping oxygenated and deoxygenated blood apart. Arch arrangement resembles birds except the systemic arch is the left fourth with the lateral dorsal aorta behind it, while the right fourth contributes to the right subclavian artery. The alimentary canal usually ends in a separate anus, not a cloaca."
     ]
    ],
    "key": [
     "Mammary glands: Female glands supplying milk to the young",
     "Monotremes: Egg-laying mammals: echidna and platypus",
-    "Marsupials: Bear incompletely developed young completing growth in a pouch",
+    "Marsupials: Bear incompletely developed young usually completing growth in a pouch",
     "Placentals: Embryo nourished through the placenta in the uterus",
     "Placenta: Organ connecting embryo to uterine wall for nourishment"
    ],
@@ -1865,7 +1865,7 @@
      ],
      [
       "Marsupials",
-      "Bear incompletely developed young completing growth in a pouch"
+      "Bear incompletely developed young usually completing growth in a pouch"
      ],
      [
       "Placentals",
@@ -1884,7 +1884,7 @@
     ],
     [
      "Marsupials",
-     "Bear incompletely developed young completing growth in a pouch"
+     "Bear incompletely developed young usually completing growth in a pouch"
     ],
     [
      "Placentals",
@@ -1903,8 +1903,8 @@
      "From the left fourth aortic arch in mammals"
     ],
     [
-     "Subclavian artery",
-     "From the right fourth arch in mammals"
+     "Right subclavian artery",
+     "Proximal part from the right fourth arch in mammals"
     ]
    ],
    "mistakes": [
@@ -2119,7 +2119,7 @@
     "Openings in the pharynx wall connecting it to the outside or to pouches",
     "Hollow dorsal nerve cord running above the notochord",
     "Extension of the body behind the anus",
-    "Notochord only in the larval tail, lost in the adult"
+    "Notochord typically only in the larval tail, lost in the adult"
    ],
    "correctIndex": 1,
    "explanation": "Dorsal hollow nerve cord: Hollow dorsal nerve cord running above the notochord.",
@@ -2185,7 +2185,7 @@
    "question": "What is meant by Endostyle?",
    "choices": [
     "Extension of the body behind the anus",
-    "Notochord only in the larval tail, lost in the adult",
+    "Notochord typically only in the larval tail, lost in the adult",
     "Flexible dorsal rod supporting the body, present at some life stage",
     "Glandular groove in the pharynx floor, equivalent to the vertebrate thyroid"
    ],
@@ -2252,7 +2252,7 @@
    "topic": "Chordata: the five characters and classification",
    "question": "What is meant by Myomeres?",
    "choices": [
-    "Notochord only in the larval tail, lost in the adult",
+    "Notochord typically only in the larval tail, lost in the adult",
     "Repeated muscle segments along the sides of the body",
     "Flexible dorsal rod supporting the body, present at some life stage",
     "Openings in the pharynx wall connecting it to the outside or to pouches"
@@ -2288,11 +2288,11 @@
    "choices": [
     "Notochord extends the whole body to the rostrum tip and persists for life",
     "Hollow dorsal nerve cord running above the notochord",
-    "Notochord only in the larval tail, lost in the adult",
+    "Notochord typically only in the larval tail, lost in the adult",
     "Glandular groove in the pharynx floor, equivalent to the vertebrate thyroid"
    ],
    "correctIndex": 2,
-   "explanation": "Urochordata: Notochord only in the larval tail, lost in the adult.",
+   "explanation": "Urochordata: Notochord typically only in the larval tail, lost in the adult.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -2301,7 +2301,7 @@
    "id": "ver-q14",
    "lessonId": "chordata-general",
    "topic": "Chordata: the five characters and classification",
-   "question": "Which term means: Notochord only in the larval tail, lost in the adult?",
+   "question": "Which term means: Notochord typically only in the larval tail, lost in the adult?",
    "choices": [
     "Notochord",
     "Pharyngeal slits",
@@ -2309,7 +2309,7 @@
     "Urochordata"
    ],
    "correctIndex": 3,
-   "explanation": "Urochordata: Notochord only in the larval tail, lost in the adult.",
+   "explanation": "Urochordata: Notochord typically only in the larval tail, lost in the adult.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -2403,7 +2403,7 @@
     "False"
    ],
    "correctIndex": 1,
-   "explanation": "False; correct: Notochord only in the larval tail, lost in the adult.",
+   "explanation": "False; correct: Notochord typically only in the larval tail, lost in the adult.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "easy"
@@ -2853,7 +2853,7 @@
     "Sessile tunicate class, e.g. Ascidia",
     "Keep larval characters and build a mucous house",
     "Covering enclosing the tunicate body",
-    "What the nerve cord becomes in the adult"
+    "What the nerve cord becomes in the adult ascidian"
    ],
    "correctIndex": 2,
    "explanation": "Tunic: Covering enclosing the tunicate body.",
@@ -2920,7 +2920,7 @@
    "choices": [
     "Pelagic tunicate class",
     "Keep larval characters and build a mucous house",
-    "What the nerve cord becomes in the adult",
+    "What the nerve cord becomes in the adult ascidian",
     "Element concentrated by Ciona up to two million times seawater"
    ],
    "correctIndex": 0,
@@ -2986,7 +2986,7 @@
    "topic": "Urochordata and tunicates: the ascidian and its metamorphosis",
    "question": "What is meant by Oral siphon?",
    "choices": [
-    "What the nerve cord becomes in the adult",
+    "What the nerve cord becomes in the adult ascidian",
     "Element concentrated by Ciona up to two million times seawater",
     "Water inlet for filter feeding",
     "Sessile tunicate class, e.g. Ascidia"
@@ -3023,10 +3023,10 @@
     "Loss of larval chordate characters on settling",
     "Covering enclosing the tunicate body",
     "Pelagic tunicate class",
-    "What the nerve cord becomes in the adult"
+    "What the nerve cord becomes in the adult ascidian"
    ],
    "correctIndex": 3,
-   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult.",
+   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult ascidian.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -3035,7 +3035,7 @@
    "id": "ver-q60",
    "lessonId": "urochordata",
    "topic": "Urochordata and tunicates: the ascidian and its metamorphosis",
-   "question": "Which term means: What the nerve cord becomes in the adult?",
+   "question": "Which term means: What the nerve cord becomes in the adult ascidian?",
    "choices": [
     "Dorsal ganglion",
     "Vanadium",
@@ -3043,7 +3043,7 @@
     "Appendicularia"
    ],
    "correctIndex": 0,
-   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult.",
+   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult ascidian.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -3094,7 +3094,7 @@
     "Water inlet for filter feeding"
    ],
    "correctIndex": 1,
-   "explanation": "Vanadium: Element concentrated by Ciona up to two million times seawater.",
+   "explanation": "Vanadium: Element concentrated by Ciona up to two million times seawater. Note: measured Ciona levels are far lower (about 0.6 mM in blood cells); the highest ascidian levels are in Ascidia species.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -3111,7 +3111,7 @@
     "Dorsal ganglion"
    ],
    "correctIndex": 2,
-   "explanation": "Vanadium: Element concentrated by Ciona up to two million times seawater.",
+   "explanation": "Vanadium: Element concentrated by Ciona up to two million times seawater. Note: measured Ciona levels are far lower (about 0.6 mM in blood cells); the highest ascidian levels are in Ascidia species.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -3135,7 +3135,7 @@
    "id": "ver-q66",
    "lessonId": "urochordata",
    "topic": "Urochordata and tunicates: the ascidian and its metamorphosis",
-   "question": "Thaliacea: What the nerve cord becomes in the adult.",
+   "question": "Thaliacea: What the nerve cord becomes in the adult ascidian.",
    "choices": [
     "True",
     "False"
@@ -3206,10 +3206,10 @@
    "id": "ver-q71",
    "lessonId": "urochordata",
    "topic": "Urochordata and tunicates: the ascidian and its metamorphosis",
-   "question": "Complete: the term meaning “What the nerve cord becomes in the adult” is …",
+   "question": "Complete: the term meaning “What the nerve cord becomes in the adult ascidian” is …",
    "choices": [],
    "correctIndex": null,
-   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult.",
+   "explanation": "Dorsal ganglion: What the nerve cord becomes in the adult ascidian.",
    "tag": "course",
    "type": "completion",
    "difficulty": "medium",
@@ -4562,7 +4562,7 @@
     "Skull, vertebral column, ribs and sternum"
    ],
    "correctIndex": 3,
-   "explanation": "Axial skeleton: Skull, vertebral column, ribs and sternum.",
+   "explanation": "Axial skeleton: Skull, vertebral column, ribs and sternum. Note: this is the generic list; the dogfish itself has no sternum.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -4579,7 +4579,7 @@
     "Claspers"
    ],
    "correctIndex": 0,
-   "explanation": "Axial skeleton: Skull, vertebral column, ribs and sternum.",
+   "explanation": "Axial skeleton: Skull, vertebral column, ribs and sternum. Note: this is the generic list; the dogfish itself has no sternum.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -5154,13 +5154,13 @@
    "topic": "Osteichthyes and Bolti: external form, skull and tail types",
    "question": "What is meant by Cycloid scales?",
    "choices": [
-    "Scales with growth rings indicating the fish's age",
+    "Smooth-edged scales with growth rings indicating the fish's age",
     "Lobes externally equal, as in Bolti",
     "Four bones: supra-, basi- and paired exoccipitals",
     "Bone formed directly in dermal connective tissue"
    ],
    "correctIndex": 0,
-   "explanation": "Cycloid scales: Scales with growth rings indicating the fish's age.",
+   "explanation": "Cycloid scales: Smooth-edged scales with growth rings indicating the fish's age.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -5169,7 +5169,7 @@
    "id": "ver-q194",
    "lessonId": "osteichthyes-bolti-external",
    "topic": "Osteichthyes and Bolti: external form, skull and tail types",
-   "question": "Which term means: Scales with growth rings indicating the fish's age?",
+   "question": "Which term means: Smooth-edged scales with growth rings indicating the fish's age?",
    "choices": [
     "Operculum",
     "Cycloid scales",
@@ -5177,7 +5177,7 @@
     "Protocercal tail"
    ],
    "correctIndex": 1,
-   "explanation": "Cycloid scales: Scales with growth rings indicating the fish's age.",
+   "explanation": "Cycloid scales: Smooth-edged scales with growth rings indicating the fish's age.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -5258,7 +5258,7 @@
    "choices": [
     "Transformation of cartilage into bone",
     "Symmetrical around the notochord, as in lamprey",
-    "Scales with growth rings indicating the fish's age",
+    "Smooth-edged scales with growth rings indicating the fish's age",
     "Four bones: supra-, basi- and paired exoccipitals"
    ],
    "correctIndex": 3,
@@ -5326,7 +5326,7 @@
    "choices": [
     "Symmetrical around the notochord, as in lamprey",
     "Bone formed directly in dermal connective tissue",
-    "Scales with growth rings indicating the fish's age",
+    "Smooth-edged scales with growth rings indicating the fish's age",
     "Bony cover over the four gills"
    ],
    "correctIndex": 1,
@@ -5392,7 +5392,7 @@
    "topic": "Osteichthyes and Bolti: external form, skull and tail types",
    "question": "What is meant by Lateral line?",
    "choices": [
-    "Scales with growth rings indicating the fish's age",
+    "Smooth-edged scales with growth rings indicating the fish's age",
     "Bony cover over the four gills",
     "Transformation of cartilage into bone",
     "Sense organ along the body side; two in Bolti"
@@ -5424,13 +5424,13 @@
    "id": "ver-q209",
    "lessonId": "osteichthyes-bolti-external",
    "topic": "Osteichthyes and Bolti: external form, skull and tail types",
-   "question": "Cycloid scales: Scales with growth rings indicating the fish's age.",
+   "question": "Cycloid scales: Smooth-edged scales with growth rings indicating the fish's age.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: Scales with growth rings indicating the fish's age.",
+   "explanation": "True: Smooth-edged scales with growth rings indicating the fish's age.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "easy"
@@ -7492,7 +7492,7 @@
    "topic": "Mammals: mammary glands and the three groups",
    "question": "What is meant by Monotremes?",
    "choices": [
-    "Bear incompletely developed young completing growth in a pouch",
+    "Bear incompletely developed young usually completing growth in a pouch",
     "Organ connecting embryo to uterine wall for nourishment",
     "From the left fourth aortic arch in mammals",
     "Egg-laying mammals: echidna and platypus"
@@ -7512,7 +7512,7 @@
     "Monotremes",
     "Placentals",
     "Parental care",
-    "Subclavian artery"
+    "Right subclavian artery"
    ],
    "correctIndex": 0,
    "explanation": "Monotremes: Egg-laying mammals: echidna and platypus.",
@@ -7526,13 +7526,13 @@
    "topic": "Mammals: mammary glands and the three groups",
    "question": "What is meant by Marsupials?",
    "choices": [
-    "Bear incompletely developed young completing growth in a pouch",
+    "Bear incompletely developed young usually completing growth in a pouch",
     "Embryo nourished through the placenta in the uterus",
     "Most developed in mammals, climax in humans",
-    "From the right fourth arch in mammals"
+    "Proximal part from the right fourth arch in mammals"
    ],
    "correctIndex": 0,
-   "explanation": "Marsupials: Bear incompletely developed young completing growth in a pouch.",
+   "explanation": "Marsupials: Bear incompletely developed young usually completing growth in a pouch.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -7541,7 +7541,7 @@
    "id": "ver-q342",
    "lessonId": "mammals",
    "topic": "Mammals: mammary glands and the three groups",
-   "question": "Which term means: Bear incompletely developed young completing growth in a pouch?",
+   "question": "Which term means: Bear incompletely developed young usually completing growth in a pouch?",
    "choices": [
     "Placenta",
     "Marsupials",
@@ -7549,7 +7549,7 @@
     "Mammary glands"
    ],
    "correctIndex": 1,
-   "explanation": "Marsupials: Bear incompletely developed young completing growth in a pouch.",
+   "explanation": "Marsupials: Bear incompletely developed young usually completing growth in a pouch.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -7578,7 +7578,7 @@
    "question": "Which term means: Embryo nourished through the placenta in the uterus?",
    "choices": [
     "Parental care",
-    "Subclavian artery",
+    "Right subclavian artery",
     "Placentals",
     "Monotremes"
    ],
@@ -7595,7 +7595,7 @@
    "question": "What is meant by Placenta?",
    "choices": [
     "Most developed in mammals, climax in humans",
-    "From the right fourth arch in mammals",
+    "Proximal part from the right fourth arch in mammals",
     "Organ connecting embryo to uterine wall for nourishment",
     "Egg-laying mammals: echidna and platypus"
    ],
@@ -7630,7 +7630,7 @@
    "choices": [
     "From the left fourth aortic arch in mammals",
     "Female glands supplying milk to the young",
-    "Bear incompletely developed young completing growth in a pouch",
+    "Bear incompletely developed young usually completing growth in a pouch",
     "Most developed in mammals, climax in humans"
    ],
    "correctIndex": 3,
@@ -7646,7 +7646,7 @@
    "question": "Which term means: Most developed in mammals, climax in humans?",
    "choices": [
     "Parental care",
-    "Subclavian artery",
+    "Right subclavian artery",
     "Monotremes",
     "Placentals"
    ],
@@ -7663,7 +7663,7 @@
    "question": "What is meant by Left systemic arch?",
    "choices": [
     "From the left fourth aortic arch in mammals",
-    "From the right fourth arch in mammals",
+    "Proximal part from the right fourth arch in mammals",
     "Egg-laying mammals: echidna and platypus",
     "Embryo nourished through the placenta in the uterus"
    ],
@@ -7694,15 +7694,15 @@
    "id": "ver-q351",
    "lessonId": "mammals",
    "topic": "Mammals: mammary glands and the three groups",
-   "question": "What is meant by Subclavian artery?",
+   "question": "What is meant by Right subclavian artery?",
    "choices": [
     "Female glands supplying milk to the young",
-    "From the right fourth arch in mammals",
-    "Bear incompletely developed young completing growth in a pouch",
+    "Proximal part from the right fourth arch in mammals",
+    "Bear incompletely developed young usually completing growth in a pouch",
     "Organ connecting embryo to uterine wall for nourishment"
    ],
    "correctIndex": 1,
-   "explanation": "Subclavian artery: From the right fourth arch in mammals.",
+   "explanation": "Right subclavian artery: Proximal part from the right fourth arch in mammals.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7711,15 +7711,15 @@
    "id": "ver-q352",
    "lessonId": "mammals",
    "topic": "Mammals: mammary glands and the three groups",
-   "question": "Which term means: From the right fourth arch in mammals?",
+   "question": "Which term means: Proximal part from the right fourth arch in mammals?",
    "choices": [
     "Monotremes",
     "Placentals",
-    "Subclavian artery",
+    "Right subclavian artery",
     "Parental care"
    ],
    "correctIndex": 2,
-   "explanation": "Subclavian artery: From the right fourth arch in mammals.",
+   "explanation": "Right subclavian artery: Proximal part from the right fourth arch in mammals.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -7749,7 +7749,7 @@
     "False"
    ],
    "correctIndex": 1,
-   "explanation": "False; correct: Bear incompletely developed young completing growth in a pouch.",
+   "explanation": "False; correct: Bear incompletely developed young usually completing growth in a pouch.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -7827,14 +7827,14 @@
    "id": "ver-q360",
    "lessonId": "mammals",
    "topic": "Mammals: mammary glands and the three groups",
-   "question": "Complete: the term meaning “From the right fourth arch in mammals” is …",
+   "question": "Complete: the term meaning “Proximal part from the right fourth arch in mammals” is …",
    "choices": [],
    "correctIndex": null,
-   "explanation": "Subclavian artery: From the right fourth arch in mammals.",
+   "explanation": "Right subclavian artery: Proximal part from the right fourth arch in mammals.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard",
-   "answer": "Subclavian artery"
+   "answer": "Right subclavian artery"
   },
   {
    "id": "ver-q361",
@@ -9884,7 +9884,7 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.2; Exam 2024-2025 p.2; Exam 2025-2026 p.2",
    "question": "Which of the following organs is NOT present in birds?",
-   "explanation": "No urinary bladder in birds.",
+   "explanation": "No urinary bladder in most birds; the ostrich has a bladder-like cloacal chamber, and a crop is also not present in all birds.",
    "choices": [
     "Crop",
     "Cloaca",
@@ -10010,7 +10010,7 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.3; Exam 2024-2025 p.3; Exam 2025-2026 p.2",
    "question": "Which of the following is a legless amphibian?",
-   "explanation": "Apoda are legless.",
+   "explanation": "Apoda are the legless amphibian order; a young tadpole is also temporarily legless before its limbs develop.",
    "choices": [
     "Salamander",
     "Newt",
@@ -10046,7 +10046,7 @@
    "difficulty": "medium",
    "source": "Exam 2023-2024 p.3; Exam 2024-2025 p.3",
    "question": "Birds and mammals share one common feature. What is it?",
-   "explanation": "Warm-blooded (endothermic).",
+   "explanation": "Warm-blooded (endothermic) is the intended common feature; pigmented skin is also shared by birds and mammals.",
    "choices": [
     "Pigmented skin",
     "Pneumatic bones",
@@ -10708,7 +10708,7 @@
    "difficulty": "medium",
    "source": "Exam 2024-2025 p.2",
    "question": "In autostylic suspension the lower jaw is suspended from the …",
-   "explanation": "Lower suspended from upper fused to skull.",
+   "explanation": "Lower jaw suspended from the upper jaw; the upper jaw (quadrate) is itself fused to the chondrocranium.",
    "choices": [
     "Chondrocranium",
     "Upper jaw",
@@ -11059,7 +11059,7 @@
    "difficulty": "medium",
    "source": "Exam 2025-2026 p.1",
    "question": "In urochordates notochord is present:",
-   "explanation": "Only in larval tail.",
+   "explanation": "Only in the larval tail in ascidians; appendicularians retain the tail notochord as adults.",
    "choices": [
     "Throughout the body",
     "In the abdominal region",
@@ -11203,7 +11203,7 @@
    "difficulty": "medium",
    "source": "Exam 2025-2026 p.2",
    "question": "Which are the precise biological terms?",
-   "explanation": "Precise terms: ectothermic and endothermic.",
+   "explanation": "Ectothermic and endothermic describe the heat source; poikilothermic and homeothermic are also precise terms, describing temperature variability, so the intended pair is the heat-source pair.",
    "choices": [
     "Ectothermic & Endothermic",
     "Poikilothermic & Homeothermic",
@@ -11497,7 +11497,7 @@
   {
    "id": "ver-c18",
    "front": "Dorsal ganglion",
-   "back": "What the nerve cord becomes in the adult",
+   "back": "What the nerve cord becomes in the adult ascidian",
    "lessonId": "urochordata"
   },
   {
@@ -11641,7 +11641,7 @@
   {
    "id": "ver-c42",
    "front": "Axial skeleton",
-   "back": "Skull, vertebral column, ribs and sternum",
+   "back": "Skull, vertebral column, ribs and sternum (generic list; no sternum in dogfish)",
    "lessonId": "chondrichthyes-dogfish-external"
   },
   {
@@ -11683,7 +11683,7 @@
   {
    "id": "ver-c49",
    "front": "Cycloid scales",
-   "back": "Scales with growth rings indicating the fish's age",
+   "back": "Smooth-edged scales with growth rings indicating the fish's age",
    "lessonId": "osteichthyes-bolti-external"
   },
   {
@@ -11911,7 +11911,7 @@
   {
    "id": "ver-c87",
    "front": "Marsupials",
-   "back": "Bear incompletely developed young completing growth in a pouch",
+   "back": "Bear incompletely developed young usually completing growth in a pouch",
    "lessonId": "mammals"
   },
   {
