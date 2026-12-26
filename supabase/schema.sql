@@ -305,17 +305,15 @@ drop policy if exists "own progress" on public.progress;
 create policy "own progress" on public.progress
   for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
+-- إدخال الآراء عبر الـWorker بس (service role) بحد معدل؛ مفيش إدخال مباشر من المتصفح.
 drop policy if exists "insert feedback" on public.feedback;
-create policy "insert feedback" on public.feedback
-  for insert with check (user_id is null or auth.uid() = user_id);
 
 drop policy if exists "own feedback" on public.feedback;
 create policy "own feedback" on public.feedback
   for select using (auth.uid() = user_id);
 
+-- إدخال بلاغات الأخطاء عبر الـWorker بس (service role) بحد معدل.
 drop policy if exists "insert error reports" on public.error_reports;
-create policy "insert error reports" on public.error_reports
-  for insert with check (user_id is null or auth.uid() = user_id);
 
 drop policy if exists "own usage" on public.usage_logs;
 create policy "own usage" on public.usage_logs
@@ -340,7 +338,7 @@ grant select on public.courses, public.lessons, public.questions, public.flashca
   to anon, authenticated;
 grant select, insert, update on public.profiles, public.progress to authenticated;
 grant select on public.enrollments, public.usage_logs to authenticated;
-grant insert on public.feedback, public.error_reports to anon, authenticated;
+revoke insert on public.feedback, public.error_reports from anon, authenticated;
 grant select on public.feedback to authenticated;
 
 -- ---------- ترقية جدول الأسئلة لبنك الأسئلة الموسع (628 سؤالًا) ----------

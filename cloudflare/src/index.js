@@ -174,6 +174,37 @@ function requireAdmin(request, env) {
   return Boolean(env.ADMIN_API_KEY) &&
     timingSafeEqual(request.headers.get("X-Admin-Key") || "", env.ADMIN_API_KEY);
 }
+
+const adminFailures = new Map(); // ip -> [timestamps]
+const errorReportHits = new Map();
+function rateLimited(map, key, max, windowMs) {
+  const now = Date.now();
+  const hits = (map.get(key) || []).filter((t) => now - t < windowMs);
+  map.set(key, hits);
+  return hits.length >= max;
+}
+function recordHit(map, key) {
+  const hits = map.get(key) || [];
+  hits.push(Date.now());
+  map.set(key, hits.slice(-200));
+}
+function clientIp(request) {
+  return request.headers.get("CF-Connecting-IP") || "unknown";
+}
+// يرجّع رد خطأ لو محاولات مفتاح الإدارة كترت أو المفتاح غلط، وnull لو تمام.
+function guardAdmin(request, env) {
+  const ip = clientIp(request);
+  if (rateLimited(adminFailures, ip, 10, 10 * 60 * 1000)) {
+    return fail(request, env, 429, "محاولات كتير. استنى شوية وحاول تاني.");
+  }
+  if (!requireAdmin(request, env)) {
+    recordHit(adminFailures, ip);
+    return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  }
+  adminFailures.delete(ip);
+  return null;
+}
+
 function base64FromBuffer(buffer) {
   const bytes = new Uint8Array(buffer);
   let binary = "";
@@ -223,7 +254,7 @@ async function handleAsk(request, env) {
     if (aiQuotaError(err)) {
       return fail(request, env, 429, "حصة الذكاء الاصطناعي المجانية خلصت النهاردة. جرّب بكرة، أو راجع الدروس مباشرة.");
     }
-    return fail(request, env, 502, `فشل التضمين: ${String((err && err.message) || err).slice(0, 300)}`);
+    return fail(request, env, 502, "المساعد ما قدرش يجهز إجابة دلوقتي. حاول تاني.");
   }
   const matches = await rpc(env, "match_chunks", {
     query_embedding: vectors[0],
@@ -283,7 +314,7 @@ async function handleAsk(request, env) {
   }
   }
   if (!answer && lastErr) {
-    return fail(request, env, 502, `فشل النموذج: ${String((lastErr && lastErr.message) || lastErr).slice(0, 300)}`);
+    return fail(request, env, 502, "المساعد ما قدرش يجهز إجابة دلوقتي. حاول تاني.");
   }
   if (!answer) {
     return fail(request, env, 502, "المساعد ما قدرش يجهز إجابة دلوقتي. حاول تاني.");
@@ -305,7 +336,7 @@ async function handleAsk(request, env) {
 }
 
 async function handleIngest(request, env) {
-  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  { const denied = guardAdmin(request, env); if (denied) return denied; }
   if (!configured(env)) return fail(request, env, 503, "الخدمة لسه مش مفعّلة: ناقص إعدادات Supabase أو Workers AI.");
   // يقبل JSON {course_slug, lesson_title?, source_label?, text, page_number?}
   // أو multipart بملفات نصية (.txt/.md) فقط. استخراج PDF/OCR يفضل في FastAPI/محليًا.
@@ -382,7 +413,7 @@ async function handleIngest(request, env) {
 
 // توليد embeddings لمقاطع seed اللي لسه من غير بصمة (إدارة فقط، دفعات صغيرة)
 async function handleEmbedMissing(request, env) {
-  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  { const denied = guardAdmin(request, env); if (denied) return denied; }
   if (!configured(env)) return fail(request, env, 503, "الخدمة لسه مش مفعّلة.");
   const body = await request.json().catch(() => ({}));
   const slug = String(body.course_slug || "molecular-biology");
@@ -476,7 +507,7 @@ async function insertBatches(env, table, rows, batchSize = 100) {
 }
 
 async function handleSetupSeed(request, env) {
-  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  { const denied = guardAdmin(request, env); if (denied) return denied; }
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "الخدمة لسه مش مفعّلة: ناقص إعدادات Supabase.");
   }
@@ -611,10 +642,7 @@ async function handleSetupSeed(request, env) {
       note: "الزرع اكتمل. الخطوة التالية: POST /ingest/embeddings بمفتاح الإدارة وكرره لحد ما embedded تبقى صفر.",
     });
   } catch (err) {
-    return fail(
-      request, env, 502,
-      `فشل زرع البيانات في مرحلة «${stage}». إعادة تشغيل /setup-seed آمنة لأنها بتمسح المقرر وتدخله من جديد. (${err&&err.status?err.status:""} ${err&&err.data?JSON.stringify(err.data).slice(0,300):""})`
-    );
+    return fail(request, env, 502, "فشل زرع البيانات. إعادة تشغيل /setup-seed آمنة لأنها بتمسح المقرر وتدخله من جديد.");
   }
 }
 
@@ -711,7 +739,7 @@ async function handleFeedbackSubmit(request, env) {
 }
 
 async function handleAdminFeedbackList(request, env) {
-  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  { const denied = guardAdmin(request, env); if (denied) return denied; }
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "خدمة الآراء لسه مش مفعّلة.");
   }
@@ -729,7 +757,7 @@ async function handleAdminFeedbackList(request, env) {
 }
 
 async function handleAdminFeedbackUpdate(request, env) {
-  if (!requireAdmin(request, env)) return fail(request, env, 401, "مفتاح الإدارة غير صحيح.");
+  { const denied = guardAdmin(request, env); if (denied) return denied; }
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "خدمة الآراء لسه مش مفعّلة.");
   }
@@ -763,6 +791,13 @@ async function handleAdminFeedbackUpdate(request, env) {
 }
 
 async function handleErrorReports(request, env) {
+  const ip = clientIp(request);
+  if (rateLimited(errorReportHits, ip, 10, 10 * 60 * 1000) ||
+      rateLimited(errorReportHits, "__all__", 200, 60 * 60 * 1000)) {
+    return fail(request, env, 429, "بلاغات كتير في وقت قصير. استنى شوية وحاول تاني.");
+  }
+  recordHit(errorReportHits, ip);
+  recordHit(errorReportHits, "__all__");
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
     return fail(request, env, 503, "خدمة البلاغات لسه مش مفعّلة.");
   }
@@ -796,22 +831,7 @@ export default {
     }
     try {
       if (path === "/health" && request.method === "GET") {
-        return json(request, env, 200, {
-          ok: true,
-          service: "sciencawy-worker",
-          configured: configured(env),
-          supabase_configured: Boolean(env.SUPABASE_URL && env.SUPABASE_SERVICE_ROLE_KEY),
-          ai_binding: Boolean(env.AI),
-          admin_configured: Boolean(env.ADMIN_API_KEY),
-          models: {
-            embedding: cfg(env, "EMBED_MODEL"),
-            llm: cfg(env, "LLM_MODEL"),
-          },
-          daily_limits: {
-            ask: intCfg(env, "DAILY_ASK_LIMIT"),
-          },
-          feedback: true,
-        });
+        return json(request, env, 200, { ok: true, service: "sciencawy-worker" });
       }
       if (path === "/ask" && request.method === "POST") return await handleAsk(request, env);
       if (path === "/ingest" && request.method === "POST") return await handleIngest(request, env);

@@ -426,11 +426,11 @@ window.SCIENCAWY_I18N = {
   "03 — طريقة المذاكرة": "03 — How to study",
   "04 — أسئلة شائعة": "04 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
-  "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 متاحة بالدروس والأسئلة والبطاقات والمساعد. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "Molecular Biology, Entomology 2 and Invertebrates 2 are available with lessons, questions, flashcards and the assistant. Any later paid course will have its price announced before payment.",
+  "المقررات السبعة متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، وفيها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "All seven courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2 and Vertebrates 2, including 883 documented actual-exam questions. Any later paid course will have its price announced before payment.",
   "05 — اطلب مقررك": "05 — Request your course",
-  "مقررات ساينساوي: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "Sciencawy courses: Molecular Biology, Entomology 2 and Invertebrates 2 — lessons, questions, flashcards and a study assistant.",
+  "مقررات ساينساوي السبعة: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "Sciencawy's seven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2 and Vertebrates 2 — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
@@ -445,8 +445,8 @@ window.SCIENCAWY_I18N = {
   "865 سؤالًا": "865 questions",
   "132 بطاقة": "132 cards",
   "مقرر تاني؟": "Another course?",
-  "البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
-    "Molecular Biology, Entomology 2 and Invertebrates 2 are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
+  "المقررات السبعة جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
+    "All seven courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 

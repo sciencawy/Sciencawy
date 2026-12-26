@@ -43,7 +43,7 @@ USE_DOCLING = os.getenv("USE_DOCLING", "false").lower() == "true"
 DAILY_ASK_LIMIT = int(os.getenv("DAILY_ASK_LIMIT", "30"))
 REQUIRE_ENROLLMENT = os.getenv("REQUIRE_ENROLLMENT", "false").lower() == "true"
 MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.35"))
-CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "*").split(",") if o.strip()]
+CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "https://sciencawy.github.io").split(",") if o.strip()]
 
 app = FastAPI(title="Sciencawy API", version="0.1.0")
 app.add_middleware(
