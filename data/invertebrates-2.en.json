@@ -20,7 +20,7 @@
    "sections": [
     [
      "Six bases of classification",
-     "Animal classification rests on: body cell number, level of organization (Protozoa, Parazoa such as sponges, and Metazoa), germ layers, symmetry, body cavity, and the embryonic origin of the mouth."
+     "Animal classification rests on: body cell number, level of organization (Protozoa, Parazoa such as sponges, and Metazoa), germ layers, symmetry, body cavity, and the embryonic origin of the mouth. In the embryo, protostomes generally form the mouth from the blastopore, whereas in deuterostomes (echinoderms and chordates) the blastopore becomes the anus and the mouth forms anew."
     ],
     [
      "Layers, symmetry and cavity",
@@ -142,7 +142,7 @@
    "sections": [
     [
      "The segmented body",
-     "Annelids are elongated worms divided into metameres separated internally by septa, ending in a pygidium bearing the anus. The head has two parts: the prostomium in front of the mouth and the peristomium around it. Most have paired appendages and small chitinous setae."
+     "Annelids are elongated worms divided into metameres separated internally by septa, ending in a pygidium bearing the anus. The head has two parts: the prostomium in front of the mouth and the peristomium around it. Polychaetes bear parapodia, most annelids bear small chitinous setae, and leeches lack both parapodia and setae."
     ],
     [
      "Body wall and movement",
@@ -150,7 +150,7 @@
     ],
     [
      "Internal systems",
-     "The gut is complete with mouth and anus and regionally specialized. Respiration is mostly cutaneous. Circulation is closed, with dorsal and ventral vessels joined laterally. The nervous system has a brain (paired cerebral ganglia) and a double ventral nerve cord with a ganglion per segment. Excretion is by a pair of nephridia per segment. Most are hermaphroditic; some have separate sexes."
+     "The gut is complete with mouth and anus and regionally specialized. Respiration is mostly cutaneous, with gills in some polychaetes. Circulation is closed, with dorsal and ventral vessels joined laterally. The nervous system has a brain (paired cerebral ganglia) and a double ventral nerve cord with a ganglion per segment. Excretion is by paired nephridia in most segments. Polychaetes usually have separate sexes; oligochaetes and leeches are hermaphroditic with cross-fertilization."
     ]
    ],
    "key": [
@@ -215,7 +215,7 @@
     ],
     [
      "Nephridia",
-     "Paired excretory organs in each segment"
+     "Paired excretory organs in most segments"
     ]
    ],
    "mistakes": [
@@ -494,7 +494,7 @@
    "sections": [
     [
      "Form and segmentation",
-     "Hirudinea include about 500 species, mostly freshwater. The body is flattened, without setae or parapodia, with a fixed 34 segments each subdivided externally into annuli. It has an anterior sucker around the mouth and a large posterior sucker for attachment and looping movement."
+     "Hirudinea include about 300 species in the course text, mostly freshwater. The body is flattened, without setae or parapodia, with a fixed 33 segments each subdivided externally into annuli. It has an anterior sucker around the mouth and a large posterior sucker for attachment and looping movement."
     ],
     [
      "Feeding and digestion",
@@ -571,7 +571,7 @@
     ]
    ],
    "mistakes": [
-    "External annuli outnumber the true 34 segments.",
+    "External annuli outnumber the true 33 segments.",
     "Leeches lack setae, unlike other annelids.",
     "Hirudin prevents clotting; it does not dissolve clots."
    ],
@@ -724,7 +724,7 @@
    "sections": [
     [
      "Trilobites",
-     "Trilobita are extinct marine forms named for the body divided lengthwise into three lobes: axial and two lateral, and across into head, thorax and abdomen. They had many paired appendages and compound eyes, among the oldest arthropods."
+     "Trilobita are extinct marine forms named for the body divided lengthwise into three lobes: axial and two lateral, and across into cephalon, thorax and pygidium. They had many paired appendages and compound eyes, among the oldest arthropods."
     ],
     [
      "Peripatus",
@@ -738,7 +738,7 @@
    "key": [
     "Trilobita: Extinct marine arthropods with three lobes",
     "Axial lobe: Middle lengthwise lobe",
-    "Onychophora: Primitive arthropods with fleshy clawed legs",
+    "Onychophora: Primitive claw-bearers with fleshy clawed legs",
     "Peripatus: Onychophoran example and connecting link",
     "Sticky slime: Ejected to immobilize prey"
    ],
@@ -758,7 +758,7 @@
      ],
      [
       "Onychophora",
-      "Primitive arthropods with fleshy clawed legs"
+      "Primitive claw-bearers with fleshy clawed legs"
      ],
      [
       "Peripatus",
@@ -777,7 +777,7 @@
     ],
     [
      "Onychophora",
-     "Primitive arthropods with fleshy clawed legs"
+     "Primitive claw-bearers with fleshy clawed legs"
     ],
     [
      "Peripatus",
@@ -954,11 +954,11 @@
     ],
     [
      "Respiration and digestion",
-     "Respiration is by book lungs: thin plates like book pages for gas exchange, sometimes tracheae. All spiders are carnivorous predators; they inject venom and enzymes and drink externally digested prey. Versus insects: spiders have 8 legs, two regions, no antennae or wings."
+     "Respiration is by book lungs: thin plates like book pages for gas exchange, sometimes tracheae. Spiders are mostly carnivorous predators; they inject venom and enzymes and drink externally digested prey. Versus insects: spiders have 8 legs, two regions, no antennae or wings."
     ]
    ],
    "key": [
-    "Chelicerae: First appendages for grasping and venom injection",
+    "Chelicerae: First appendages for grasping and tearing; venom injection in spiders",
     "Pedipalps: Appendage pair, sensory and sometimes reproductive",
     "Prosoma: Fused head and thorax",
     "Opisthosoma: Rear body region",
@@ -972,7 +972,7 @@
     "rows": [
      [
       "Chelicerae",
-      "First appendages for grasping and venom injection"
+      "First appendages for grasping and tearing; venom injection in spiders"
      ],
      [
       "Pedipalps",
@@ -991,7 +991,7 @@
    "terms": [
     [
      "Chelicerae",
-     "First appendages for grasping and venom injection"
+     "First appendages for grasping and tearing; venom injection in spiders"
     ],
     [
      "Pedipalps",
@@ -1031,7 +1031,7 @@
    "quick": [
     [
      "What is meant by Chelicerae?",
-     "First appendages for grasping and venom injection."
+     "First appendages for grasping and tearing; venom injection in spiders."
     ],
     [
      "Give an example or function related to Pedipalps.",
@@ -1061,7 +1061,7 @@
    "sections": [
     [
      "Body divisions",
-     "Scorpions are venomous and ovoviviparous. The body has a prosoma covered by a carapace, a mesosoma of 6 broad segments, and a metasoma of 6 narrow cylindrical segments ending in a telson with venom glands and sting."
+     "Scorpions are venomous and give live birth: some are ovoviviparous (eggs hatch internally) and some viviparous (embryos nourished internally). The body has a prosoma covered by a carapace, a mesosoma of 6 broad segments, and a metasoma of 6 narrow cylindrical segments ending in a telson with venom glands and sting."
     ],
     [
      "Appendages",
@@ -1298,7 +1298,7 @@
    "sections": [
     [
      "Branchiopoda and Artemia",
-     "Branchiopoda such as brine shrimp Artemia have flat leaf-like appendages for swimming, respiration and filtering. Its life cycle is fast, its resting cysts survive drying for years, and its nauplii are important live food in aquaculture."
+     "Branchiopoda such as brine shrimp Artemia have flat leaf-like appendages for swimming, respiration and filtering. Its life cycle is fast, its resting cysts survive drying for years, and its nauplii are important live food in aquaculture. Daphnia, the water flea, is a freshwater branchiopod with a bivalved carapace not covering the head and large second antennae for jump-like swimming; it reproduces parthenogenetically in favourable conditions, and its fertilized resting eggs are kept in an ephippium that withstands drying and freezing."
     ],
     [
      "Copepods and ostracods",
@@ -1306,7 +1306,7 @@
     ],
     [
      "Cirripedia",
-     "Cirripedia such as the barnacle Balanus are sessile adults attached to rocks and ships inside calcareous plates, with feathery thoracic cirri filter-feeding. Their larvae swim free then settle and transform, looking like molluscs but being crustaceans."
+     "Cirripedia such as the barnacle Balanus are sessile adults attached to rocks and ships inside calcareous plates, with feathery thoracic cirri filter-feeding. Their larvae swim free then settle and transform, looking like molluscs but being crustaceans. Lepas, the goose barnacle, is stalked by a peduncle and has five calcareous plates, whereas Balanus, the rock barnacle, is unstalked."
     ]
    ],
    "key": [
@@ -1396,6 +1396,113 @@
    "images": []
   },
   {
+   "id": "penaeus-malacostraca",
+   "title": "Malacostraca and the Prawn Penaeus japonicus",
+   "chapter": "Arthropoda",
+   "pages": "pp. 52–67",
+   "priority": "Core",
+   "objective": "Describe Malacostraca and Decapoda and the structure, appendages and systems of Penaeus japonicus.",
+   "sections": [
+    [
+     "From Malacostraca to Decapoda",
+     "Malacostraca typically have 19 body segments; the head joins some thoracic segments to form a cephalothorax, and the abdomen ends in a telson without jointed caudal styles. In the order Decapoda the first three thoracic appendage pairs are maxillipeds, the next five are walking legs, the gills lie in chambers at the sides of the cephalothorax, and the larva is typically a zoea. Swimming Natantia such as prawns are laterally compressed with a prominent rostrum and swimming pleopods, while crawling Reptantia such as crabs and lobsters are usually dorsoventrally flattened."
+    ],
+    [
+     "Prawn form and appendages",
+     "Penaeus japonicus is a marine prawn with two body regions: a rigid cephalothorax covered by a carapace extending forward into a serrated rostrum, and a flexible abdomen of 6 segments ending in a telson. Its compound eyes are stalked, on either side of the rostrum. It has 19 appendage pairs, one per segment: 13 on the cephalothorax (5 head pairs including two antenna pairs, and 8 thoracic pairs: 3 maxillipeds and 5 walking legs) and 6 abdominal pairs of pleopods, the last being uropods that form a tail fan with the telson for backward swimming. The appendages are primitively biramous and modified for different functions, an example of serial homology. The first pleopods of the male form a copulatory petasma, and the female has an external seminal receptacle, the thelycum, between the last thoracic legs."
+    ],
+    [
+     "Internal systems",
+     "The stomach has an anterior cardiac part with chitinous teeth that grind food and a posterior pyloric part that sieves it with setae; large digestive glands (hepatopancreas) open into the midgut, secreting enzymes and absorbing food. Circulation is open: a dorsal heart in a pericardial sinus with three pairs of ostia, and colourless blood containing the copper respiratory pigment haemocyanin, which turns blue when carrying oxygen. Respiration is by gills in two gill chambers covered by the sides of the carapace (branchiostegites); gills are pleurobranchiae, arthrobranchiae or podobranchiae according to their origin, with epipodites besides. Excretion is by antennal (green) glands at the base of the second antennae. Sexes are separate, the male usually smaller."
+    ]
+   ],
+   "key": [
+    "Rostrum: Serrated forward extension of the carapace",
+    "Maxillipeds: First three thoracic pairs assisting feeding",
+    "Pleopods: Abdominal appendages for swimming",
+    "Tail fan: Uropods and telson for backward swimming",
+    "Haemocyanin: Copper respiratory pigment in the blood"
+   ],
+   "table": {
+    "headers": [
+     "Term",
+     "Definition"
+    ],
+    "rows": [
+     [
+      "Rostrum",
+      "Serrated forward extension of the carapace"
+     ],
+     [
+      "Maxillipeds",
+      "First three thoracic pairs assisting feeding"
+     ],
+     [
+      "Pleopods",
+      "Abdominal appendages for swimming"
+     ],
+     [
+      "Tail fan",
+      "Uropods and telson for backward swimming"
+     ]
+    ]
+   },
+   "terms": [
+    [
+     "Rostrum",
+     "Serrated forward extension of the carapace"
+    ],
+    [
+     "Maxillipeds",
+     "First three thoracic pairs assisting feeding"
+    ],
+    [
+     "Pleopods",
+     "Abdominal appendages for swimming"
+    ],
+    [
+     "Tail fan",
+     "Uropods and telson for backward swimming"
+    ],
+    [
+     "Hepatopancreas",
+     "Gland secreting enzymes and absorbing food"
+    ],
+    [
+     "Haemocyanin",
+     "Copper respiratory pigment in the blood"
+    ],
+    [
+     "Serial homology",
+     "Appendages of similar origin modified for different functions"
+    ],
+    [
+     "Decapoda",
+     "Order with five pairs of thoracic walking legs"
+    ]
+   ],
+   "mistakes": [
+    "Decapoda means five pairs of walking legs, not ten pairs.",
+    "The telson is not a segment and bears no appendages; uropods are on the last abdominal segment.",
+    "Prawn circulation is open despite a heart and arteries; there are no closed capillaries."
+   ],
+   "summary": "Describe Malacostraca and Decapoda and the structure, appendages and systems of Penaeus japonicus. Review the terms and table, then solve the lesson questions.",
+   "quick": [
+    [
+     "What is the rostrum?",
+     "Serrated forward extension of the carapace."
+    ],
+    [
+     "How many appendage pairs does the prawn have and how are they distributed?",
+     "19 pairs: 13 on the cephalothorax and 6 on the abdomen."
+    ]
+   ],
+   "keywords": "penaeus malacostraca decapoda prawn shrimp rostrum pleopods uropods Malacostraca and the Prawn Penaeus japonicus",
+   "order": 13,
+   "source": "Invertebrate Zoology lecture notes, pp. 52–67",
+   "images": []
+  },
+  {
    "id": "mollusca-general",
    "title": "Phylum Mollusca: The General Bauplan",
    "chapter": "Mollusca",
@@ -1413,7 +1520,7 @@
     ],
     [
      "Systems and classification",
-     "Circulation is usually open with haemolymph, respiration by comb-like ctenidia or a lung in land forms, excretion by metanephridia opening into the mantle cavity, nerves as paired ganglia, and senses of touch, smell, balance and vision, highly developed in cephalopods. Classification by foot and shell form gives seven classes."
+     "Circulation is usually open with haemolymph, respiration by comb-like ctenidia or a lung in land forms, excretion by metanephridia opening into the mantle cavity, nerves as paired ganglia, and senses of touch, smell, balance and vision, highly developed in cephalopods. Classification by foot and shell form gives seven classes. The shell usually has three layers: outer organic periostracum, middle prismatic layer and inner nacre. The seven classes are Aplacophora, Monoplacophora, Polyplacophora, Gastropoda, Bivalvia, Scaphopoda and Cephalopoda."
     ]
    ],
    "key": [
@@ -1498,7 +1605,7 @@
     ]
    ],
    "keywords": "mollusca mantle radula bauplan رخويات برنس مبرد Phylum Mollusca: The General Bauplan",
-   "order": 13,
+   "order": 14,
    "source": "Invertebrates 2 material, pp. 199–222",
    "images": []
   },
@@ -1516,7 +1623,7 @@
     ],
     [
      "Chiton systems",
-     "The mantle cavity is two lateral grooves with many gills (up to about 80 pairs). The strong radula scrapes algae from rocks with iron-reinforced teeth. The nervous system is simple and ladder-like without clear ganglia. Fertilization is external in the mantle cavity, and their fossil record spans about 500 million years."
+     "The mantle cavity is two lateral grooves with many gills (up to about 80 pairs). The strong radula scrapes algae from rocks with iron-reinforced teeth. The nervous system is simple and ladder-like without clear ganglia. Sexes are separate and fertilization is usually external in the water, some species brooding eggs in the lateral groove; their fossil record spans about 500 million years."
     ],
     [
      "Monoplacophora",
@@ -1585,7 +1692,7 @@
     ],
     [
      "Retractor muscles",
-     "Pull the foot into the shell"
+     "Muscles linking the foot to the shell"
     ]
    ],
    "mistakes": [
@@ -1605,7 +1712,7 @@
     ]
    ],
    "keywords": "polyplacophora chiton monoplacophora كيتون Polyplacophora and Monoplacophora",
-   "order": 14,
+   "order": 15,
    "source": "Invertebrates 2 material, pp. 223–242",
    "images": [
     {
@@ -1631,7 +1738,7 @@
     ],
     [
      "Torsion",
-     "Torsion is unique to gastropods: the mantle cavity and visceral mass rotate 180 degrees in the larva, moving anus and mantle cavity from posterior to anterior above the head. Its result is fouling: contamination of feeding and respiratory areas by excrement, countered by continuous water currents and a lateral anus."
+     "Torsion is unique to gastropods: the mantle cavity and visceral mass rotate up to 180 degrees in the larva, moving anus and mantle cavity from posterior to anterior above the head. Its result is fouling: contamination of feeding and respiratory areas by excrement, countered by continuous water currents and a lateral anus."
     ],
     [
      "Shell and coiling",
@@ -1720,7 +1827,7 @@
     ]
    ],
    "keywords": "gastropoda torsion coiling shell fouling التواء قوقعة Gastropoda: Torsion and the Shell",
-   "order": 15,
+   "order": 16,
    "source": "Invertebrates 2 material, pp. 243–277",
    "images": [
     {
@@ -1749,7 +1856,7 @@
    "sections": [
     [
      "Habitat and form",
-     "The land snail such as Eremidia desertorum is a nocturnal desert herbivore, and Helix is a garden form. The body is head, foot and visceral mass inside a spiral shell, retracting in drought and sealing the aperture with a mucus epiphragm."
+     "The land snail such as Eremina desertorum is a nocturnal desert herbivore, and Helix is a garden form. The body is head, foot and visceral mass inside a spiral shell, retracting in drought and sealing the aperture with a mucus epiphragm."
     ],
     [
      "Digestion and respiration",
@@ -1841,8 +1948,8 @@
      "Lung opening on the body side."
     ]
    ],
-   "keywords": "land snail helix eremidia pneumostome lung قوقع بري Gastropod Example: The Land Snail",
-   "order": 16,
+   "keywords": "land snail helix eremina pneumostome lung قوقع بري Gastropod Example: The Land Snail",
+   "order": 17,
    "source": "Invertebrates 2 material, pp. 278–283",
    "images": [
     {
@@ -1864,7 +1971,7 @@
    "sections": [
     [
      "General traits",
-     "Bivalvia are aquatic, mostly marine, few freshwater, laterally compressed inside a shell of two valves joined by a dorsal hinge ligament and closed by adductor muscles. The head is greatly reduced, with no radula or head eyes, and the foot is wedge-shaped for burrowing."
+     "Bivalvia are aquatic, mostly marine, few freshwater, laterally compressed inside a shell of two valves joined by a dorsal hinge ligament and closed by adductor muscles. The head is greatly reduced, with no radula or head eyes, and the foot is wedge-shaped for burrowing. The course example Unio is a freshwater mussel whose wedge-shaped foot ploughs through mud and sand."
     ],
     [
      "Filter feeding and digestion",
@@ -1957,7 +2064,7 @@
     ]
    ],
    "keywords": "bivalvia pearl glochidium filter feeding مصراعين لؤلؤ Bivalvia and Pearl Formation",
-   "order": 17,
+   "order": 18,
    "source": "Invertebrates 2 material, pp. 284–317",
    "images": [
     {
@@ -2072,7 +2179,7 @@
     ]
    ],
    "keywords": "cephalopoda sepia octopus nautilus رأسيات الأرجل Cephalopoda: Sepia, Octopus and Nautilus",
-   "order": 18,
+   "order": 19,
    "source": "Invertebrates 2 material, pp. 318–331",
    "images": [
     {
@@ -2098,11 +2205,11 @@
     ],
     [
      "The water-vascular system",
-     "Their most distinctive system: a coelomic water-vascular system of seawater-filled canals connected to tube feet (podia) projecting from the body. Water pressure moves the feet for locomotion, grasping, feeding and partly respiration."
+     "Their most distinctive system is the water-vascular system of coelomic origin: canals filled with fluid close in composition to seawater, connected to tube feet (podia) projecting from the body. Fluid pressure moves the feet for locomotion, gripping, feeding and partly respiration. Sea stars and urchins also bear small pedicellariae that clean and defend the surface."
     ],
     [
      "Other systems",
-     "The haemal system is reduced within coelomic sinuses, respiration by skin gills (papulae) or tube feet, excretion without specialized kidneys (coelomocytes), nerves as a ring around the mouth with radial nerves. Sexes are separate with external fertilization, and regeneration capacity is high."
+     "The haemal system is reduced and surrounded by coelomic sinuses, respiration is by dermal papulae or tube feet, there are no specialized excretory organs (diffusion and coelomocytes), and nerves form a ring around the mouth with radial nerves. Sexes are usually separate, fertilization external, and regeneration is high."
     ]
    ],
    "key": [
@@ -2187,7 +2294,7 @@
     ]
    ],
    "keywords": "echinodermata water vascular ossicles شوكيات الجلد Phylum Echinodermata: General Traits",
-   "order": 19,
+   "order": 20,
    "source": "Invertebrates 2 material, pp. 332–337",
    "images": []
   },
@@ -2209,7 +2316,7 @@
     ],
     [
      "Feeding and regeneration",
-     "It everts its stomach into prey shells and digests externally. The nervous system is a ring with radial nerves. Sexes are separate with external fertilization; it regenerates lost arms, and some reproduce by fission and autotomy."
+     "It everts its stomach into prey shells and digests externally. The nervous system is a ring with radial nerves. Sexes are separate with external fertilization; it regenerates lost arms, and some reproduce by fission and autotomy. Its free-swimming larva is the bilaterally symmetrical bipinnaria."
     ]
    ],
    "key": [
@@ -2294,7 +2401,7 @@
     ]
    ],
    "keywords": "asteroidea sea star madreporite ampulla نجم البحر Sea Stars (Asteroidea) and Their Water-Vascular System",
-   "order": 20,
+   "order": 21,
    "source": "Invertebrates 2 material, pp. 338–352",
    "images": [
     {
@@ -2323,11 +2430,11 @@
    "sections": [
     [
      "Brittle stars",
-     "Ophiuroidea have slender jointed arms sharply set off from a central disc, arm ossicles in a linear vertebral series. Ambulacral grooves are closed, covered by ossicles, and tube feet lack suckers and are not used for locomotion; it moves by arm bending, active at night and hiding by day."
+     "Ophiuroidea have slender jointed arms sharply set off from a central disc, arm ossicles in a linear vertebral series. Ambulacral grooves are closed, covered by ossicles, and tube feet lack suckers and are not used for locomotion; it moves by arm bending, active at night and hiding by day. They have no anus, the madreporite lies on the oral surface, and the larva is the ophiopluteus."
     ],
     [
      "Sea urchins",
-     "Echinoidea have a spherical or disc body without arms; ossicles fuse into a rigid test of 10 double plates bearing movable spines. Tube feet emerge through podia pores in ambulacral areas, aiding movement and respiration."
+     "Echinoidea have a spherical or disc-shaped body without arms; the ossicles are fused into a rigid test of 10 double rows of plates (5 ambulacral and 5 interambulacral areas) bearing movable spines. Tube feet emerge through podia pores in the ambulacral areas and aid locomotion and respiration. The larva is the echinopluteus."
     ],
     [
      "Urchin feeding",
@@ -2416,7 +2523,7 @@
     ]
    ],
    "keywords": "ophiuroidea echinoidea brittle star sea urchin lantern Brittle Stars and Sea Urchins",
-   "order": 21,
+   "order": 22,
    "source": "Invertebrates 2 material, pp. 353–371",
    "images": [
     {
@@ -2449,11 +2556,11 @@
     ],
     [
      "Sea-cucumber systems",
-     "The water-vascular system is usually closed, not opening outside, and the haemal system is relatively developed. Respiration is by respiratory trees branching from the cloaca; it may eviscerate defensively then regenerate. Movement is slow by ventral feet and body-wall muscles."
+     "In the water-vascular system the madreporite lies free inside the coelom, so it does not open directly outside; the haemal system is relatively well developed and there is a single gonad. Respiration is by respiratory trees branching from the cloaca, and the viscera may be cast out (evisceration) in defence and then regenerated. Movement is slow, by ventral tube feet and body-wall muscles; the larva is the auricularia."
     ],
     [
      "Crinoids",
-     "Crinoidea belong to Pelmatozoa: mouth and anus lie on the upper oral surface, the body is a calyx covered by a tegmen, and feathery branching arms filter food via ciliated grooves; many are stalked when young or free-swimming as feather stars."
+     "Crinoidea belong to Pelmatozoa: mouth and anus lie on the upper oral surface, the body is a calyx covered by a tegmen, and feathery branching arms filter food via ciliated grooves; many are stalked when young or free-swimming as feather stars. They have no madreporite, spines or pedicellariae, and the larva is the doliolaria."
     ]
    ],
    "key": [
@@ -2538,7 +2645,7 @@
     ]
    ],
    "keywords": "holothuroidea crinoidea sea cucumber feather star خيار البحر Sea Cucumbers and Crinoids",
-   "order": 22,
+   "order": 23,
    "source": "Invertebrates 2 material, pp. 372–384",
    "images": [
     {
@@ -2942,7 +3049,7 @@
    "topic": "Phylum Annelida: General Traits and Systems",
    "question": "What is meant by Metamerism?",
    "choices": [
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Head region in front of the mouth",
     "Tissue walls separating segments internally",
     "Division of the body into repeated segments"
@@ -2976,7 +3083,7 @@
    "topic": "Phylum Annelida: General Traits and Systems",
    "question": "What is meant by Prostomium?",
    "choices": [
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Head region in front of the mouth",
     "Pressurized coelomic fluid supporting movement",
     "Tissue walls separating segments internally"
@@ -3044,7 +3151,7 @@
    "topic": "Phylum Annelida: General Traits and Systems",
    "question": "What is meant by Septa?",
    "choices": [
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Tissue walls separating segments internally",
     "Head region in front of the mouth",
     "Small chitinous bristles for anchoring and movement"
@@ -3112,7 +3219,7 @@
    "topic": "Phylum Annelida: General Traits and Systems",
    "question": "What is meant by Hydrostatic skeleton?",
    "choices": [
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Pressurized coelomic fluid supporting movement",
     "Head region in front of the mouth",
     "Gas exchange through the body wall"
@@ -3146,7 +3253,7 @@
    "topic": "Phylum Annelida: General Traits and Systems",
    "question": "What is meant by Cutaneous respiration?",
    "choices": [
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Tissue walls separating segments internally",
     "Division of the body into repeated segments",
     "Gas exchange through the body wall"
@@ -3181,12 +3288,12 @@
    "question": "What is meant by Nephridia?",
    "choices": [
     "Pressurized coelomic fluid supporting movement",
-    "Paired excretory organs in each segment",
+    "Paired excretory organs in most segments",
     "Tissue walls separating segments internally",
     "Gas exchange through the body wall"
    ],
    "correctIndex": 1,
-   "explanation": "Nephridia: Paired excretory organs in each segment.",
+   "explanation": "Nephridia: Paired excretory organs in most segments.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -3195,7 +3302,7 @@
    "id": "inv-q40",
    "lessonId": "annelida-general",
    "topic": "Phylum Annelida: General Traits and Systems",
-   "question": "Which term means: Paired excretory organs in each segment?",
+   "question": "Which term means: Paired excretory organs in most segments?",
    "choices": [
     "Hydrostatic skeleton",
     "Cutaneous respiration",
@@ -3203,7 +3310,7 @@
     "Prostomium"
    ],
    "correctIndex": 2,
-   "explanation": "Nephridia: Paired excretory organs in each segment.",
+   "explanation": "Nephridia: Paired excretory organs in most segments.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -3311,11 +3418,11 @@
    "id": "inv-q48",
    "lessonId": "annelida-general",
    "topic": "Phylum Annelida: General Traits and Systems",
-   "question": "Complete: the term meaning 'Paired excretory organs in each segment' is ......",
+   "question": "Complete: the term meaning 'Paired excretory organs in most segments' is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Nephridia",
-   "explanation": "Nephridia: Paired excretory organs in each segment.",
+   "explanation": "Nephridia: Paired excretory organs in most segments.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -4897,7 +5004,7 @@
    "question": "What is meant by Axial lobe?",
    "choices": [
     "Middle lengthwise lobe",
-    "Primitive arthropods with fleshy clawed legs",
+    "Primitive claw-bearers with fleshy clawed legs",
     "Eyes of many optical units",
     "Extinct marine arthropods with three lobes"
    ],
@@ -4932,11 +5039,11 @@
    "choices": [
     "Eyes of many optical units",
     "Ejected to immobilize prey",
-    "Primitive arthropods with fleshy clawed legs",
+    "Primitive claw-bearers with fleshy clawed legs",
     "Extinct marine arthropods with three lobes"
    ],
    "correctIndex": 2,
-   "explanation": "Onychophora: Primitive arthropods with fleshy clawed legs.",
+   "explanation": "Onychophora: Primitive claw-bearers with fleshy clawed legs.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -4945,7 +5052,7 @@
    "id": "inv-q150",
    "lessonId": "trilobita-onychophora",
    "topic": "Trilobita and Onychophora (Peripatus)",
-   "question": "Which term means: Primitive arthropods with fleshy clawed legs?",
+   "question": "Which term means: Primitive claw-bearers with fleshy clawed legs?",
    "choices": [
     "Axial lobe",
     "Trilobita",
@@ -4953,7 +5060,7 @@
     "Onychophora"
    ],
    "correctIndex": 3,
-   "explanation": "Onychophora: Primitive arthropods with fleshy clawed legs.",
+   "explanation": "Onychophora: Primitive claw-bearers with fleshy clawed legs.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -4965,7 +5072,7 @@
    "question": "What is meant by Peripatus?",
    "choices": [
     "Onychophoran example and connecting link",
-    "Primitive arthropods with fleshy clawed legs",
+    "Primitive claw-bearers with fleshy clawed legs",
     "Ejected to immobilize prey",
     "Extinct marine arthropods with three lobes"
    ],
@@ -5102,7 +5209,7 @@
    "choices": [
     "Combines traits of two phyla",
     "Air tubes for respiration",
-    "Primitive arthropods with fleshy clawed legs",
+    "Primitive claw-bearers with fleshy clawed legs",
     "Middle lengthwise lobe"
    ],
    "correctIndex": 0,
@@ -5162,13 +5269,13 @@
    "id": "inv-q163",
    "lessonId": "trilobita-onychophora",
    "topic": "Trilobita and Onychophora (Peripatus)",
-   "question": "True or false: Onychophora: Primitive arthropods with fleshy clawed legs.",
+   "question": "True or false: Onychophora: Primitive claw-bearers with fleshy clawed legs.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "Onychophora: Primitive arthropods with fleshy clawed legs.",
+   "explanation": "Onychophora: Primitive claw-bearers with fleshy clawed legs.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -5630,13 +5737,13 @@
    "topic": "Chelicerata and Spiders",
    "question": "What is meant by Chelicerae?",
    "choices": [
-    "First appendages for grasping and venom injection",
+    "First appendages for grasping and tearing; venom injection in spiders",
     "Appendage pair, sensory and sometimes reproductive",
     "Rear body region",
     "Fused head and thorax"
    ],
    "correctIndex": 0,
-   "explanation": "Chelicerae: First appendages for grasping and venom injection.",
+   "explanation": "Chelicerae: First appendages for grasping and tearing; venom injection in spiders.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -5645,7 +5752,7 @@
    "id": "inv-q194",
    "lessonId": "arachnida-spider",
    "topic": "Chelicerata and Spiders",
-   "question": "Which term means: First appendages for grasping and venom injection?",
+   "question": "Which term means: First appendages for grasping and tearing; venom injection in spiders?",
    "choices": [
     "Spinnerets",
     "Chelicerae",
@@ -5653,7 +5760,7 @@
     "Pedipalps"
    ],
    "correctIndex": 1,
-   "explanation": "Chelicerae: First appendages for grasping and venom injection.",
+   "explanation": "Chelicerae: First appendages for grasping and tearing; venom injection in spiders.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -5667,7 +5774,7 @@
     "Fused head and thorax",
     "Rear body region",
     "Appendage pair, sensory and sometimes reproductive",
-    "First appendages for grasping and venom injection"
+    "First appendages for grasping and tearing; venom injection in spiders"
    ],
    "correctIndex": 2,
    "explanation": "Pedipalps: Appendage pair, sensory and sometimes reproductive.",
@@ -5700,7 +5807,7 @@
    "choices": [
     "Fused head and thorax",
     "Silk-secreting organs at the abdomen tip",
-    "First appendages for grasping and venom injection",
+    "First appendages for grasping and tearing; venom injection in spiders",
     "Hard cuticular cover of the prosoma"
    ],
    "correctIndex": 0,
@@ -5735,7 +5842,7 @@
     "Silk-secreting organs at the abdomen tip",
     "Digesting prey outside the body then drinking it",
     "Rear body region",
-    "First appendages for grasping and venom injection"
+    "First appendages for grasping and tearing; venom injection in spiders"
    ],
    "correctIndex": 2,
    "explanation": "Opisthosoma: Rear body region.",
@@ -5768,7 +5875,7 @@
    "choices": [
     "Respiratory plates like book pages",
     "Silk-secreting organs at the abdomen tip",
-    "First appendages for grasping and venom injection",
+    "First appendages for grasping and tearing; venom injection in spiders",
     "Digesting prey outside the body then drinking it"
    ],
    "correctIndex": 0,
@@ -5800,7 +5907,7 @@
    "topic": "Chelicerata and Spiders",
    "question": "What is meant by Spinnerets?",
    "choices": [
-    "First appendages for grasping and venom injection",
+    "First appendages for grasping and tearing; venom injection in spiders",
     "Rear body region",
     "Silk-secreting organs at the abdomen tip",
     "Hard cuticular cover of the prosoma"
@@ -5871,7 +5978,7 @@
     "Respiratory plates like book pages",
     "Appendage pair, sensory and sometimes reproductive",
     "Digesting prey outside the body then drinking it",
-    "First appendages for grasping and venom injection"
+    "First appendages for grasping and tearing; venom injection in spiders"
    ],
    "correctIndex": 2,
    "explanation": "External digestion: Digesting prey outside the body then drinking it.",
@@ -5900,13 +6007,13 @@
    "id": "inv-q209",
    "lessonId": "arachnida-spider",
    "topic": "Chelicerata and Spiders",
-   "question": "True or false: Chelicerae: First appendages for grasping and venom injection.",
+   "question": "True or false: Chelicerae: First appendages for grasping and tearing; venom injection in spiders.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "Chelicerae: First appendages for grasping and venom injection.",
+   "explanation": "Chelicerae: First appendages for grasping and tearing; venom injection in spiders.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -7586,7 +7693,7 @@
    "choices": [
     "Multiple gill and kidney pairs",
     "Overlapping shell pieces",
-    "Pull the foot into the shell",
+    "Muscles linking the foot to the shell",
     "Strong radular teeth scraping rocks"
    ],
    "correctIndex": 1,
@@ -7652,7 +7759,7 @@
    "topic": "Polyplacophora and Monoplacophora",
    "question": "What is meant by Lateral grooves?",
    "choices": [
-    "Pull the foot into the shell",
+    "Muscles linking the foot to the shell",
     "Divided mantle cavity bearing gills",
     "Multiple gill and kidney pairs",
     "Mantle edge around the plates"
@@ -7756,7 +7863,7 @@
    "choices": [
     "Mollusc with eight dorsal plates",
     "Strong radular teeth scraping rocks",
-    "Pull the foot into the shell",
+    "Muscles linking the foot to the shell",
     "Multiple gill and kidney pairs"
    ],
    "correctIndex": 3,
@@ -7789,12 +7896,12 @@
    "question": "What is meant by Retractor muscles?",
    "choices": [
     "Multiple gill and kidney pairs",
-    "Pull the foot into the shell",
+    "Muscles linking the foot to the shell",
     "Mantle edge around the plates",
     "Single cap-like shell"
    ],
    "correctIndex": 1,
-   "explanation": "Retractor muscles: Pull the foot into the shell.",
+   "explanation": "Retractor muscles: Muscles linking the foot to the shell.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7803,7 +7910,7 @@
    "id": "inv-q328",
    "lessonId": "chitons-monoplacophora",
    "topic": "Polyplacophora and Monoplacophora",
-   "question": "Which term means: Pull the foot into the shell?",
+   "question": "Which term means: Muscles linking the foot to the shell?",
    "choices": [
     "Monoplacophora",
     "Repeated organs",
@@ -7811,7 +7918,7 @@
     "Valves / Plates"
    ],
    "correctIndex": 2,
-   "explanation": "Retractor muscles: Pull the foot into the shell.",
+   "explanation": "Retractor muscles: Muscles linking the foot to the shell.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7919,11 +8026,11 @@
    "id": "inv-q336",
    "lessonId": "chitons-monoplacophora",
    "topic": "Polyplacophora and Monoplacophora",
-   "question": "Complete: the term meaning 'Pull the foot into the shell' is ......",
+   "question": "Complete: the term meaning 'Muscles linking the foot to the shell' is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Retractor muscles",
-   "explanation": "Retractor muscles: Pull the foot into the shell.",
+   "explanation": "Retractor muscles: Muscles linking the foot to the shell.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -11207,7 +11314,7 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1؛ امتحان 2020-2021 ص1",
    "question": "In Annelida, dorsal and ventral blood vessels are connected by",
-   "explanation": "Lateral/commissural vessels connect them through body wall and appendages (as intended in the paper).",
+   "explanation": "Lateral (commissural) vessels in the body wall and parapodia connect the dorsal and ventral vessels; the parapodial gills are also vascular, so the paper's intended answer is 'All of these'.",
    "choices": [
     "Body wall",
     "Appendages",
@@ -11261,7 +11368,7 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1",
    "question": "Cyclops is belonging to class",
-   "explanation": "Cyclops belongs to the Copepoda (a crustacean group); Crustacea is the wider subphylum, not its class.",
+   "explanation": "Cyclops belongs to the Copepoda (a crustacean subclass in the course classification).",
    "choices": [
     "Anostraca",
     "Diplostraca",
@@ -11315,7 +11422,7 @@
    "difficulty": "hard",
    "source": "امتحان 2022-2023 ص1؛ امتحان 2020-2021 ص1",
    "question": "In excretory system of Annelida, segmented nephridia is",
-   "explanation": "One pair of nephridia per segment.",
+   "explanation": "Segmental nephridia are paired, one pair in most segments.",
    "choices": [
     "Single",
     "Paired",
@@ -11607,10 +11714,10 @@
    "source": "امتحان 2022-2023 ص2",
    "warning": "Question text from a partially legible exam scan; read its wording with care.",
    "question": "The functions of the mantle of Mollusca are ........ and reproduction by ........",
-   "explanation": "The mantle secretes the shell and forms the mantle cavity, which houses the gills for respiration; the genital openings discharge gametes into that cavity for spawning.",
+   "explanation": "The mantle secretes the shell and forms the mantle cavity housing the gills; genital openings discharge gametes into that cavity.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Respiration (and shell secretion); reproduction by releasing gametes into the mantle cavity formed by the mantle (spawning)"
+   "answer": "Shell secretion and protection by the mantle; reproduction by discharging gametes into the mantle cavity (spawning), which also houses the gills for respiration"
   },
   {
    "id": "inv-exam36",
@@ -11945,7 +12052,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "Annelids are metamerically segmented, coelomate animals",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Annelids are metamerically segmented true coelomates.",
    "choices": [
     "True",
     "False"
@@ -11961,7 +12068,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "Chitin is a polysaccharide found in the exoskeleton of Crabs",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Chitin is a polysaccharide in the crab exoskeleton.",
    "choices": [
     "True",
     "False"
@@ -11977,7 +12084,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1؛ امتحان تخلف 2025-2026 ص1",
    "question": "Arthropods are the first phylum to have a true coelom",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Annelids (and molluscs) have a true coelom before arthropods, whose coelom is much reduced.",
    "choices": [
     "True",
     "False"
@@ -12009,7 +12116,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "Open circulatory system was first developed in annelids",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Annelid circulation is closed; open circulation is typical of arthropods and most molluscs.",
    "choices": [
     "True",
     "False"
@@ -12025,7 +12132,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "Crabs and earthworms are both in the Phylum Arthropoda.",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Earthworms are annelids, not arthropods.",
    "choices": [
     "True",
     "False"
@@ -12041,7 +12148,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1؛ امتحان تخلف 2025-2026 ص1",
    "question": "Chloragogen cells on the wall of the intestine in earthworm is meant for digestion",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Chloragogen cells store glycogen/fat and handle waste (liver-like), not digestion.",
    "choices": [
     "True",
     "False"
@@ -12057,7 +12164,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1؛ امتحان تخلف 2025-2026 ص1؛ امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "All the segments in the Annelids are exactly the same",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Segments differ, especially head, clitellar and reproductive segments.",
    "choices": [
     "True",
     "False"
@@ -12073,7 +12180,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1؛ امتحان تخلف 2025-2026 ص1",
    "question": "Arthropods have a hard exoskeleton made mostly of chitin.",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "The arthropod exoskeleton is a chitin-protein cuticle.",
    "choices": [
     "True",
     "False"
@@ -12089,7 +12196,7 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص1",
    "question": "Trilobites are an extinct group of arthropods",
-   "explanation": "True/false as marked on the paper.",
+   "explanation": "Trilobites are extinct marine arthropods.",
    "choices": [
     "True",
     "False"
@@ -12223,14 +12330,14 @@
    "difficulty": "hard",
    "source": "امتحان 2023-2024 ص2",
    "question": "Special Gills in Bivalvia which are also used for filter-feeding have....",
-   "explanation": "Gill filaments are folded into U-shaped loops (as circled).",
+   "explanation": "In lamellibranch gills the elongated filaments fold back so the gill is W-shaped in section (each filament forms a U-shaped loop), as in the course text.",
    "choices": [
     "W shape",
     "V shape",
     "Z shape",
     "U shape"
    ],
-   "correctIndex": 3
+   "correctIndex": 0
   },
   {
    "id": "inv-exam70",
@@ -12553,7 +12660,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "Annelids are metamerically segmented, pseudo coelomate animals",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "Annelids are true coelomates, not pseudocoelomates.",
    "choices": [
     "True",
     "False"
@@ -12569,7 +12676,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "Octopus belongs to the class Cephalopoda.",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "Octopus is a cephalopod mollusc.",
    "choices": [
     "True",
     "False"
@@ -12585,7 +12692,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "The body cavity of Onychophores is haemocoel",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "Onychophorans have a haemocoel with a reduced coelom.",
    "choices": [
     "True",
     "False"
@@ -12601,7 +12708,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "Radula is a unique feature of molluscs.",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "The radula is unique to molluscs (absent in bivalves).",
    "choices": [
     "True",
     "False"
@@ -12617,7 +12724,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "Crabs and Spiders are both in the Phylum Arthropoda.",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "Crabs and spiders are both arthropods.",
    "choices": [
     "True",
     "False"
@@ -12633,7 +12740,7 @@
    "difficulty": "hard",
    "source": "امتحان تخلف 2025-2026 ص1",
    "question": "Sea urchins have sharp spines, to defend against predators.",
-   "explanation": "Annelids are true coelomates, chloragogen cells store/excrete, segments differ, onychophorans have a haemocoel; the rest are true.",
+   "explanation": "Sea-urchin spines defend against predators and aid movement.",
    "choices": [
     "True",
     "False"
@@ -12702,7 +12809,7 @@
    "explanation": "Segmentation alone does not unite annelids and arthropods.",
    "choices": [],
    "correctIndex": null,
-   "answer": "No. Leech and Nereis are annelids (soft body, no jointed appendages, parapodia/setae, closed circulation); Scolopendra, prawn and scorpion are arthropods (chitinous exoskeleton, jointed appendages, open circulation, moulting), separated further by tagmata, appendage number and respiratory organs."
+   "answer": "No. Leech and Nereis are annelids (soft segmented body, no jointed appendages or exoskeleton; Nereis has parapodia and setae and closed circulation, the leech has suckers, no setae/parapodia and a reduced haemocoelomic system); Scolopendra, prawn and scorpion are arthropods (chitinous exoskeleton, jointed appendages, open circulation, moulting), separated further by tagmata, appendage number and respiratory organs."
   },
   {
    "id": "inv-exam94",
@@ -12727,7 +12834,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "The body wall of Sub phyla Onychophora is muscular.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "The onychophoran body wall has circular and longitudinal muscle layers.",
    "choices": [
     "True",
     "False"
@@ -12743,7 +12850,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Major Nitrogenous excretory waste of Earthworm is uric acid",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Earthworms excrete mainly urea and ammonia, not uric acid.",
    "choices": [
     "True",
     "False"
@@ -12759,7 +12866,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Longitudinal muscles stretch an annelid's body to make it longer and thinner",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Longitudinal contraction shortens and fattens the segment; circular contraction lengthens it.",
    "choices": [
     "True",
     "False"
@@ -12775,7 +12882,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Nuchal sensory organ is only unique to polychaetes.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Nuchal organs are chemosensory organs unique to polychaetes.",
    "choices": [
     "True",
     "False"
@@ -12791,7 +12898,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Chloragogen cells on the wall of the intestine in earthworm is meant for excretion",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Chloragogen tissue stores and detoxifies waste, an excretory/storage role.",
    "choices": [
     "True",
     "False"
@@ -12807,7 +12914,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Major Nitrogenous excretory waste of arthropods is uric acid.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Terrestrial arthropods mainly excrete uric acid; aquatic crustaceans mainly excrete ammonia.",
    "choices": [
     "True",
     "False"
@@ -12823,7 +12930,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Peripatus is an arthropod having unjointed legs",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Peripatus is a primitive claw-bearer with unjointed fleshy legs, classed with doubtful arthropods in the course.",
    "choices": [
     "True",
     "False"
@@ -12839,7 +12946,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "When the blastopore is associated with the mouth the animal is a protostome.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Protostomes form the mouth from/near the blastopore.",
    "choices": [
     "True",
     "False"
@@ -12855,7 +12962,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "The body of annelids is divided into three regions.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Head, trunk and pygidium are the three annelid body regions.",
    "choices": [
     "True",
     "False"
@@ -12871,7 +12978,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Setae is not occur in clitellar region of Earthworm",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Setae are absent from the first, last and clitellar segments in the course account.",
    "choices": [
     "True",
     "False"
@@ -12887,7 +12994,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Anticoagulant secreted by leech is called heparin.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "The leech anticoagulant is hirudin, not heparin.",
    "choices": [
     "True",
     "False"
@@ -12903,7 +13010,7 @@
    "difficulty": "hard",
    "source": "امتحان 2024-2025 ص1",
    "question": "Arthropod phyla are classified as deuterostomes.",
-   "explanation": "Earthworm excretes mainly urea/ammonia, longitudinal muscles shorten the body, leech anticoagulant is hirudin, arthropods are protostomes.",
+   "explanation": "Arthropods are protostomes, not deuterostomes.",
    "choices": [
     "True",
     "False"
@@ -12964,7 +13071,7 @@
    "explanation": "Compare the four classes on the five headings.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Sea stars: tube feet with suckers, carnivorous (evert stomach), no special excretory organs, external fertilisation, bipinnaria larva. Brittle stars: arm rowing, tube feet without suckers, deposit/suspension feeding, ophiopluteus larva. Sea urchin: spines and tube feet, herbivorous with Aristotle's lantern, echinopluteus larva. Sea cucumber: body-wall muscles and tube feet, deposit feeding with tentacles, respiratory trees for excretion/respiration, auricularia larva."
+   "answer": "Sea stars: tube feet with suckers; carnivorous, everting the stomach; no special excretory organs; sexes separate, external fertilisation; bipinnaria larva. Brittle stars: rowing arm movements, tube feet without suckers; deposit/suspension feeding; no special excretory organs, bursae for gas exchange; sexes separate, external fertilisation; ophiopluteus larva. Sea urchin: spines and tube feet; grazing algae with Aristotle's lantern; no special excretory organs; sexes separate, external fertilisation; echinopluteus larva. Sea cucumber: body-wall muscles and ventral tube feet; deposit feeding with oral tentacles; respiratory trees serve respiration and excretion; sexes usually separate, external fertilisation; auricularia larva."
   },
   {
    "id": "inv-exam111",
@@ -13222,7 +13329,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Millipeds have two pair of legs per segment.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Millipedes have two leg pairs per apparent (double) segment.",
    "choices": [
     "True",
     "False"
@@ -13238,7 +13345,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Body of leech is metamerically divided into Fixed number of true segments",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Leeches have a fixed number of true segments (33 in Hirudo).",
    "choices": [
     "True",
     "False"
@@ -13254,7 +13361,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Brain in Annelida is located dorsally in the prostomium",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "The annelid brain (cerebral ganglia) lies dorsally in the prostomium.",
    "choices": [
     "True",
     "False"
@@ -13270,7 +13377,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "If a spider loses a leg, it will grow a new one",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Marked false as a blanket statement: an immature spider can regenerate a lost leg at a moult, but an adult after its final moult cannot.",
    "choices": [
     "True",
     "False"
@@ -13286,7 +13393,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1؛ امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "In excretory system of Annelida, segmented nephridia is paired",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Segmental nephridia are paired, one pair in most segments.",
    "choices": [
     "True",
     "False"
@@ -13302,7 +13409,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "All spiders can make silk",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "All spiders produce silk, though not all build webs.",
    "choices": [
     "True",
     "False"
@@ -13318,7 +13425,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Arthropods have a heart that pumps blood through the whole body.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "The dorsal heart pumps haemolymph into arteries and sinuses of an open system, not through a closed whole-body circuit.",
    "choices": [
     "True",
     "False"
@@ -13334,7 +13441,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Most primitive arthropods belong to velvet worms",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Velvet worms (onychophorans) are treated in the course as the most primitive, doubtful arthropods.",
    "choices": [
     "True",
     "False"
@@ -13350,7 +13457,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "In non-segmented Annelida, pressure is transmitted throughout coelom.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "In segmented annelids septa localize coelomic pressure; the statement as written is false.",
    "choices": [
     "True",
     "False"
@@ -13366,7 +13473,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Crustacea have cuticle hardened by calcium salts",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Crustacean cuticle is hardened by calcium salts.",
    "choices": [
     "True",
     "False"
@@ -13382,7 +13489,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Certain types of arthropods have exoskeletons.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "All arthropods have an exoskeleton, not only certain types.",
    "choices": [
     "True",
     "False"
@@ -13398,7 +13505,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "All spiders make a web",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Many spiders hunt without building a web.",
    "choices": [
     "True",
     "False"
@@ -13414,7 +13521,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Biramous appendages are typically found in Arachnida",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Biramous appendages are typical of crustaceans, not arachnids.",
    "choices": [
     "True",
     "False"
@@ -13430,7 +13537,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "The circulatory system of arthropods contains many veins and arteries.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Arthropod circulation is open, without a vein-and-artery closed network.",
    "choices": [
     "True",
     "False"
@@ -13446,7 +13553,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Polychaeta means \"many cilia\"",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Polychaeta means many setae (chaetae), not many cilia.",
    "choices": [
     "True",
     "False"
@@ -13462,7 +13569,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Main character of Arthropoda is segmentation and one pair of antenna",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Antennae vary: none in chelicerates, one pair in myriapods/insects, two pairs in crustaceans.",
    "choices": [
     "True",
     "False"
@@ -13478,7 +13585,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "In Annelida, a highly coiled tubule is for excretion",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "The coiled nephridial tubule is the excretory structure of annelids.",
    "choices": [
     "True",
     "False"
@@ -13494,7 +13601,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "An important character of Arthropoda is shell over the body",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "False: the arthropod covering is a jointed chitinous exoskeleton (cuticle), not a shell like a mollusc's.",
    "choices": [
     "True",
     "False"
@@ -13510,7 +13617,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص1؛ امتحان 2022-2023 (برنامج متعدد) ص1",
    "question": "Centipedes have poisonous fangs and one pair of short antennae.",
-   "explanation": "All arthropods have exoskeletons, biramous appendages are crustacean, Polychaeta means many setae, antennae vary (none in arachnids, two pairs in crustaceans), centipede antennae are long; open circulation has no veins.",
+   "explanation": "Centipede antennae are long, not short (the poison claws part is true).",
    "choices": [
     "True",
     "False"
@@ -13585,7 +13692,7 @@
    "explanation": "Sepia has 8 arms and 2 tentacles; octopus 8 arms.",
    "choices": [],
    "correctIndex": null,
-   "answer": "10 arms (8 arms + 2 tentacles); 8 arms"
+   "answer": "Sepia: 8 arms + 2 tentacles (10 appendages); octopus: 8 arms"
   },
   {
    "id": "inv-exam150",
@@ -13704,7 +13811,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص2",
    "question": "The largest Invertebrate is",
-   "explanation": "Diagnostic larva/feature as listed.",
+   "explanation": "The giant/colossal squid is the largest invertebrate by length among the choices.",
    "choices": [
     "Octopus",
     "Giant Clam",
@@ -13740,7 +13847,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص2",
    "question": "Which of the following is not true of echinoderms?",
-   "explanation": "Diagnostic larva/feature as listed.",
+   "explanation": "Echinoderms have no true gills like fish; gas exchange is by dermal branchiae (papulae), tube feet or respiratory trees, so 'respiration by gills' is the intended untrue statement.",
    "choices": [
     "Exclusively marine",
     "Respiration by gills",
@@ -13812,7 +13919,7 @@
    "difficulty": "hard",
    "source": "امتحان 2021-2022 ص2",
    "question": "Starfishes are",
-   "explanation": "Diagnostic larva/feature as listed.",
+   "explanation": "Most sea stars are carnivorous predators, though some also take detritus or algae.",
    "choices": [
     "Herbivorous",
     "Carnivorous",
@@ -14028,7 +14135,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2022-2023 ص2",
    "question": "The ................ is a body cavity formed during embryo development from the three germ layers and lined by mesodermal epithelium.",
-   "explanation": "All are coelomic cavities lined by mesothelium.",
+   "explanation": "Pericardial, pleural and peritoneal cavities are all coelomic cavities lined by mesodermal epithelium (mesothelium).",
    "choices": [
     "Pericardial cavity",
     "pleural cavity",
@@ -14245,7 +14352,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2023-2024 ص1",
    "question": "In annelids, waste resulting from ............ activity is removed by a pair of ............ in each segment of the body.",
-   "explanation": "Completion as in course notes.",
+   "explanation": "Metabolic waste is removed by paired nephridia in most segments.",
    "choices": [],
    "correctIndex": null,
    "answer": "metabolic activity; nephridia"
@@ -15081,7 +15188,7 @@
    "explanation": "Completion.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Two auricles (one in gastropods) and one ventricle; dorsally situated in pericardial cavity"
+   "answer": "Usually two auricles (reduced to one in many gastropods; two or four in cephalopods) and one ventricle; dorsally situated in the pericardial cavity"
   },
   {
    "id": "inv-exam241",
@@ -15448,7 +15555,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Annelids lack specialized excretory organs.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Annelids excrete by segmental nephridia.",
    "choices": [
     "True",
     "False"
@@ -15464,7 +15571,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Hirudo medicinalis, the medicinal leech, has suckers for attachment.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Hirudo attaches with anterior and posterior suckers.",
    "choices": [
     "True",
     "False"
@@ -15480,7 +15587,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Trochophore is a larval stage found in many annelids.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Many marine annelids have a trochophore larva.",
    "choices": [
     "True",
     "False"
@@ -15496,7 +15603,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "The respiratory system in most annelids relies on the skin for gas exchange.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Most annelids exchange gases across the moist skin.",
    "choices": [
     "True",
     "False"
@@ -15512,7 +15619,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Leeches are acoelomates and lack a true coelom.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Leeches are coelomates with a much-reduced coelom, not acoelomates.",
    "choices": [
     "True",
     "False"
@@ -15528,7 +15635,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "All arthropods have compound eyes as their primary visual organs",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Arachnids and myriapods have simple eyes; compound eyes are typical of crustaceans and insects.",
    "choices": [
     "True",
     "False"
@@ -15544,7 +15651,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "The body of crustaceans is typically divided into a cephalothorax and abdomen.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Crustaceans typically have a cephalothorax and abdomen.",
    "choices": [
     "True",
     "False"
@@ -15560,7 +15667,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Arthropods reproduce sexually, and fertilization is always external",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Fertilization is internal in terrestrial arthropods.",
    "choices": [
     "True",
     "False"
@@ -15576,7 +15683,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Tracheal tubes are the primary respiratory structures in most terrestrial arthropods",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Tracheae are the main respiratory structures of most terrestrial arthropods (book lungs in many arachnids).",
    "choices": [
     "True",
     "False"
@@ -15592,7 +15699,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Echinoderms can move using their tube feet, which are part of the water vascular system.",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Tube feet of the water-vascular system move echinoderms.",
    "choices": [
     "True",
     "False"
@@ -15608,7 +15715,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Artemia is a freshwater organism found in lakes and rivers",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Artemia lives in salt lakes and marshes, not freshwater.",
    "choices": [
     "True",
     "False"
@@ -15624,7 +15731,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Daphnia are typically found in saltwater environments",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Daphnia is a freshwater water flea.",
    "choices": [
     "True",
     "False"
@@ -15640,7 +15747,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Squids are examples of gastropods",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Squids are cephalopods, not gastropods.",
    "choices": [
     "True",
     "False"
@@ -15656,7 +15763,7 @@
    "difficulty": "hard",
    "source": "امتحان 221 2025-2026 (كيمياء حيوية) ص1",
    "question": "Mollusks are primarily marine organisms but can also be found in freshwater and terrestrial environments",
-   "explanation": "Annelids have nephridia; Artemia is saltwater, Daphnia freshwater, squids are cephalopods.",
+   "explanation": "Molluscs are mainly marine, with freshwater and terrestrial forms.",
    "choices": [
     "True",
     "False"
@@ -16311,13 +16418,13 @@
    "id": "inv-extra43",
    "lessonId": "hirudinea",
    "topic": "Hirudinea and the Leech",
-   "question": "True or false: External annuli outnumber the true 34 segments.",
+   "question": "True or false: External annuli outnumber the true 33 segments.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "External annuli outnumber the true 34 segments.",
+   "explanation": "External annuli outnumber the true 33 segments.",
    "tag": "exam-style",
    "type": "true-false",
    "difficulty": "hard"
@@ -16576,6 +16683,390 @@
    "tag": "exam-style",
    "type": "true-false",
    "difficulty": "hard"
+  },
+  {
+   "id": "inv-q529",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "To which order does Penaeus japonicus belong?",
+   "choices": [
+    "Decapoda",
+    "Anostraca",
+    "Diplostraca",
+    "Ostracoda"
+   ],
+   "correctIndex": 0,
+   "explanation": "The prawn is a decapod.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q530",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "How many body segments do Malacostraca typically have?",
+   "choices": [
+    "6 segments",
+    "34 segments",
+    "19 segments",
+    "10 segments"
+   ],
+   "correctIndex": 2,
+   "explanation": "Malacostraca typically have 19 segments.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q531",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "How many appendage pairs does Penaeus have?",
+   "choices": [
+    "10 pairs",
+    "13 pairs",
+    "6 pairs",
+    "19 pairs"
+   ],
+   "correctIndex": 3,
+   "explanation": "19 pairs: 13 cephalothoracic and 6 abdominal.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q532",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The first three thoracic appendage pairs of the prawn are:",
+   "choices": [
+    "Antennae",
+    "Maxillipeds",
+    "Walking legs",
+    "Pleopods"
+   ],
+   "correctIndex": 1,
+   "explanation": "The first three thoracic pairs are maxillipeds assisting feeding.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q533",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The rostrum of the prawn is:",
+   "choices": [
+    "The last abdominal segment",
+    "An excretory organ",
+    "A swimming appendage",
+    "A serrated forward extension of the carapace"
+   ],
+   "correctIndex": 3,
+   "explanation": "The rostrum is a serrated forward extension of the carapace.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q534",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The tail fan of the prawn consists of:",
+   "choices": [
+    "Uropods and telson",
+    "Antennae and rostrum",
+    "Walking legs and carapace",
+    "Maxillipeds and gills"
+   ],
+   "correctIndex": 0,
+   "explanation": "Uropods with the telson form a fan for backward swimming.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q535",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The function of the cardiac part of the prawn stomach is:",
+   "choices": [
+    "Absorbing food",
+    "Secreting haemocyanin",
+    "Grinding food with chitinous teeth",
+    "Sieving food with setae"
+   ],
+   "correctIndex": 2,
+   "explanation": "The cardiac stomach grinds; the pyloric part sieves.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q536",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The respiratory pigment in prawn blood is:",
+   "choices": [
+    "Melanin",
+    "Copper haemocyanin",
+    "Iron haemoglobin",
+    "Chlorocruorin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Haemocyanin is a copper pigment turning blue when oxygenated.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q537",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Penaeus respires by:",
+   "choices": [
+    "Book lungs",
+    "Tracheae",
+    "Respiratory trees",
+    "Gills in two gill chambers"
+   ],
+   "correctIndex": 3,
+   "explanation": "The gills lie in chambers covered by the carapace sides.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q538",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The excretory organ of the prawn is:",
+   "choices": [
+    "Segmental nephridia",
+    "Book lungs",
+    "Antennal glands at the base of the second antennae",
+    "Malpighian tubules"
+   ],
+   "correctIndex": 2,
+   "explanation": "Antennal (green) glands open at the base of the second antennae.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q539",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The abdomen of Penaeus has:",
+   "choices": [
+    "6 segments and a telson",
+    "5 segments without a telson",
+    "13 segments",
+    "19 segments"
+   ],
+   "correctIndex": 0,
+   "explanation": "The abdomen has 6 segments ending in a telson.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q540",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The male copulatory structure from the first pleopods is called:",
+   "choices": [
+    "Telson",
+    "Petasma",
+    "Thelycum",
+    "Rostrum"
+   ],
+   "correctIndex": 1,
+   "explanation": "The male has a petasma; the female a thelycum seminal receptacle.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q541",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Which is an example of serial homology in the prawn?",
+   "choices": [
+    "Body divided into two regions",
+    "Having a calcareous carapace",
+    "Primitively biramous appendages modified as antennae, legs and pleopods",
+    "Having two compound eyes"
+   ],
+   "correctIndex": 2,
+   "explanation": "Appendages share an origin but differ in function.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q542",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The typical larva of Decapoda is the:",
+   "choices": [
+    "Nauplius only",
+    "Trochophore",
+    "Glochidium",
+    "Zoea"
+   ],
+   "correctIndex": 3,
+   "explanation": "Decapods typically pass through a zoea stage.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q543",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The prawn heart lies in:",
+   "choices": [
+    "The base of the antennae",
+    "A dorsal pericardial sinus with three pairs of ostia",
+    "The posterior abdomen",
+    "Inside the stomach"
+   ],
+   "correctIndex": 1,
+   "explanation": "The dorsal heart has three pairs of ostia.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q544",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "The hepatopancreas of the prawn:",
+   "choices": [
+    "Secretes enzymes, absorbs food and opens into the midgut",
+    "Secretes ink",
+    "Produces eggs",
+    "Stores haemocyanin"
+   ],
+   "correctIndex": 0,
+   "explanation": "It secretes enzymes and absorbs food, opening into the midgut.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q545",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "True or false: Circulation in Penaeus is closed like that of annelids.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Prawn circulation is open, through sinuses without closed capillaries.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q546",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "True or false: The telson of the prawn is a segment bearing an appendage pair.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "The telson is not a segment and bears no appendages; uropods are on the last abdominal segment.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q547",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "True or false: Decapoda have five pairs of thoracic walking legs.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "Five walking-leg pairs follow three maxilliped pairs.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q548",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "True or false: The eyes of Penaeus are simple and unstalked.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Its compound eyes are stalked, beside the rostrum.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "easy"
+  },
+  {
+   "id": "inv-q549",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Complete: The serrated forward extension of the prawn carapace is the ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Rostrum",
+   "explanation": "The rostrum is a serrated forward extension of the carapace.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q550",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Complete: The abdominal swimming appendages of the prawn are the ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Pleopods",
+   "explanation": "The abdominal pleopods are used for swimming.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q551",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Complete: The copper respiratory pigment in prawn blood is ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Haemocyanin",
+   "explanation": "Haemocyanin is a copper pigment turning blue when oxygenated.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "medium"
+  },
+  {
+   "id": "inv-q552",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Malacostraca and the Prawn Penaeus japonicus",
+   "question": "Complete: The first three thoracic pairs in Decapoda are the ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Maxillipeds",
+   "explanation": "Maxillipeds assist in feeding.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "medium"
   }
  ],
  "flashcards": [
@@ -16810,7 +17301,7 @@
   {
    "id": "inv-c39",
    "front": "Onychophora",
-   "back": "Primitive arthropods with fleshy clawed legs",
+   "back": "Primitive claw-bearers with fleshy clawed legs",
    "lessonId": "trilobita-onychophora"
   },
   {
@@ -16870,7 +17361,7 @@
   {
    "id": "inv-c49",
    "front": "Chelicerae",
-   "back": "First appendages for grasping and venom injection",
+   "back": "First appendages for grasping and tearing; venom injection in spiders",
    "lessonId": "arachnida-spider"
   },
   {
@@ -17370,6 +17861,42 @@
    "front": "Tegmen",
    "back": "Skin covering the crinoid calyx",
    "lessonId": "holothuroidea-crinoidea"
+  },
+  {
+   "id": "inv-c133",
+   "front": "Rostrum",
+   "back": "Serrated forward extension of the carapace",
+   "lessonId": "penaeus-malacostraca"
+  },
+  {
+   "id": "inv-c134",
+   "front": "Maxillipeds",
+   "back": "First three thoracic pairs assisting feeding",
+   "lessonId": "penaeus-malacostraca"
+  },
+  {
+   "id": "inv-c135",
+   "front": "Pleopods",
+   "back": "Abdominal appendages for swimming",
+   "lessonId": "penaeus-malacostraca"
+  },
+  {
+   "id": "inv-c136",
+   "front": "Tail fan",
+   "back": "Uropods and telson for backward swimming",
+   "lessonId": "penaeus-malacostraca"
+  },
+  {
+   "id": "inv-c137",
+   "front": "Haemocyanin",
+   "back": "Copper respiratory pigment in the blood",
+   "lessonId": "penaeus-malacostraca"
+  },
+  {
+   "id": "inv-c138",
+   "front": "Decapoda",
+   "back": "Order with five pairs of thoracic walking legs",
+   "lessonId": "penaeus-malacostraca"
   }
  ],
  "examFocus": [
