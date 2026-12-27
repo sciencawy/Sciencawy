@@ -24,7 +24,7 @@
     ],
     [
      "Cell-wall layers",
-     "The wall is rigid, mostly polysaccharides — cellulose, hemicellulose and pectin — with lignin in the secondary wall. The middle lamella, made of pectin (calcium pectate), cements neighbouring cells. The primary wall is thin in young growing cells, rich in cellulose and hemicellulose, and permits elongation. The secondary wall is thicker and stronger, deposited after most enlargement ends; lignin gives it rigidity and support for vertical growth, so bryophytes lacking lignified walls rise only a few centimetres. Pits are thin areas, simple or bordered, connecting cells through plasmodesmata for exchange. The wall is almost fully permeable; it protects and shapes the cell but does not by itself control selective permeability."
+     "The wall is rigid, mostly polysaccharides — cellulose, hemicellulose and pectin — with lignin in the secondary wall. The middle lamella, made of pectin (calcium pectate), cements neighbouring cells. The primary wall is thin in young growing cells, cellulose microfibrils in a hemicellulose–pectin matrix, and permits elongation. The secondary wall is thicker and stronger, deposited after most enlargement ends; lignin gives it rigidity and support for vertical growth, so bryophytes lacking lignified walls rise only a few centimetres. Pit fields in primary walls bear plasmodesmata connecting neighbouring cytoplasms; bordered pits in secondary walls mainly allow water movement between conducting cells. The wall is almost fully permeable; it protects and shapes the cell but does not by itself control selective permeability."
     ],
     [
      "Plasma membrane and transport",
@@ -393,7 +393,7 @@
     ],
     [
      "Imbibition",
-     "Imbibition is absorption of water by solid particles without forming a solution, a type of diffusion along a diffusion gradient; the absorbing solids (imbibants) include protein, cellulose and pectin in cell walls and seeds, and the absorbed liquid is the imbibate. It brings volume increase (less than the water absorbed), release of heat of hydration, and imbibition pressure that can rupture seed coats and even concrete pavements. Protein imbibes most strongly, then starch, then cellulose weakest; so protein-rich legume seeds rupture before starchy cereal seeds. Rate rises with surface area, dryness and temperature, falls as external solution concentration rises, and is maximal near neutral pH for proteins. It is the first step of water uptake by roots and germinating seeds, and causes wood swelling in the rainy season."
+     "Imbibition is absorption of water by solid particles without forming a solution, a type of diffusion along a diffusion gradient; the absorbing solids (imbibants) include protein, cellulose and pectin in cell walls and seeds, and the absorbed liquid is the imbibate. It brings volume increase (less than the water absorbed), release of heat of hydration, and imbibition pressure that can rupture seed coats and even concrete pavements. Protein imbibes most strongly, then starch, then cellulose weakest; so protein-rich legume seeds rupture before starchy cereal seeds. Rate rises with surface area, dryness and temperature, falls as external solution concentration rises, and for proteins is least near neutral pH, rising toward acidic or alkaline pH. It is the first step of water uptake by roots and germinating seeds, and causes wood swelling in the rainy season."
     ],
     [
      "Diffusion",
@@ -519,7 +519,7 @@
     ],
     [
      "Passive and active transport",
-     "Passive transport moves with the concentration gradient without energy: simple diffusion through the lipid bilayer for lipid-soluble substances and gases, facilitated diffusion through channels and carrier proteins without ATP but selective and saturable, and osmosis for water. Primary active transport moves against the gradient and directly consumes ATP through pump proteins, such as the H+-ATPase proton pump expelling protons and building an electrochemical gradient. Secondary active transport uses that ready-made ion gradient without directly consuming ATP: symport, two substances in the same direction, and antiport, two in opposite directions, such as H+ out exchanged for K+ in. Uniport is transport of one substance; it describes the number of substances, not the energy type, and may be passive by facilitated diffusion with the gradient or active by a pump against the gradient. Ion uptake from poor soil into a rich root is active, whereas water entry by osmosis is always passive."
+     "Passive transport moves with the concentration gradient without energy: simple diffusion through the lipid bilayer for lipid-soluble substances and gases, facilitated diffusion through channels and carrier proteins without ATP but selective and saturable, and osmosis for water. Primary active transport moves against the gradient and directly consumes ATP through pump proteins, such as the H+-ATPase proton pump expelling protons and building an electrochemical gradient. Secondary active transport uses that ready-made ion gradient without directly consuming ATP: symport, two substances in the same direction, and antiport, two in opposite directions, such as H+ entering down its gradient while Na+ is expelled. Uniport is transport of one substance; it describes the number of substances, not the energy type, and may be passive by facilitated diffusion with the gradient or active by a pump against the gradient. Ion uptake from poor soil into a rich root is active, whereas water entry by osmosis is always passive."
     ]
    ],
    "key": [
@@ -633,7 +633,7 @@
    "sections": [
     [
      "Root hairs and the two pathways",
-     "Roots absorb most water and salts, especially root hairs, thin epidermal extensions in millions increasing absorptive surface; water and salts enter by diffusion and osmosis. Across the root cortex water takes two pathways: the apoplast through cell walls and intercellular spaces without crossing membranes, fast and independent of the osmotic gradient, but stopped at the Casparian strip in the endodermis; and the symplast through cytoplasm and plasmodesmata after crossing a membrane, slower, moving down the water-potential gradient, aided by cytoplasmic streaming. At the endodermis water must cross a cell membrane, so the plant controls what enters the vascular cylinder and xylem, thence to stem and leaves. Some plants have mycorrhiza, symbiotic root fungi extending absorptive surface and taking up phosphorus and nitrogen."
+     "Roots absorb most water and salts, especially root hairs, thin epidermal extensions in millions increasing absorptive surface; water and salts enter by diffusion and osmosis. Across the root cortex water takes two pathways: the apoplast through cell walls and intercellular spaces without crossing membranes, fast, driven by the water-potential and tension gradient without membrane crossing, but stopped at the Casparian strip in the endodermis; and the symplast through cytoplasm and plasmodesmata after crossing a membrane, slower, moving down the water-potential gradient, aided by cytoplasmic streaming. At the endodermis water must cross a cell membrane, so the plant controls what enters the vascular cylinder and xylem, thence to stem and leaves. Some plants have mycorrhiza, symbiotic root fungi extending absorptive surface and taking up water and minerals, especially phosphorus."
     ],
     [
      "Active and passive absorption",
@@ -641,7 +641,7 @@
     ],
     [
      "Ascent of water: cohesion and tension",
-     "Water rises in xylem from root to treetop by cohesion–tension theory: evaporation from transpiring leaves generates tension pulling a continuous water column in xylem vessels, hydrogen bonds cohere water molecules so the column does not break, and adhesion to vessel walls helps. Water moves from higher water potential in root to lower in stem, leaf and air at about 99% relative humidity. Capillarity alone cannot supply tall trees, and root pressure from active ion uptake and osmotic water entry helps short plants and drives guttation, but does not explain ascent to treetops."
+     "Water rises in xylem from root to treetop by cohesion–tension theory: evaporation from transpiring leaves generates tension pulling a continuous water column in xylem vessels, hydrogen bonds cohere water molecules so the column does not break, and adhesion to vessel walls helps. Water moves from higher water potential in root to lower in stem and leaf; leaf air spaces are near saturation while outside air has a much lower water potential. Capillarity alone cannot supply tall trees, and root pressure from active ion uptake and osmotic water entry helps short plants and drives guttation, but does not explain ascent to treetops."
     ]
    ],
    "key": [
@@ -992,7 +992,7 @@
    "sections": [
     [
      "Boron, copper and chlorine",
-     "Micronutrients or trace elements are needed in very small amounts but are indispensable: iron, boron, manganese, zinc, copper, molybdenum, chlorine and nickel. Boron, absorbed as borate, is needed for RNA base synthesis, cell division, tip growth, pollen germination and tube growth, wall formation and sugar transport. Deficiency: stunting and tip death, hollow hearts in beet, cracked celery stems, internal browning in cauliflower. Copper Cu++ is in oxidising enzymes and plastocyanin in photosynthesis and chlorophyll and lignin formation. Deficiency: yellowing and wilting of young leaves, tip death and delayed flowering. Chlorine Cl- is needed for photosynthesis, water splitting and oxygen release, raises osmotic pressure and tissue water and reduces some fungal diseases such as wheat stripe rust; deficiency is rare as it is available in air and water."
+     "Micronutrients or trace elements are needed in very small amounts but are indispensable: iron, boron, manganese, zinc, copper, molybdenum, chlorine and nickel. Boron, absorbed mainly as boric acid/borate, is needed for RNA base synthesis, cell division, tip growth, pollen germination and tube growth, wall formation and sugar transport. Deficiency: stunting and tip death, hollow heart in peanut, black heart in beet, cracked celery stems and hollow stem in cauliflower, broccoli and cabbage. Copper Cu++ is in oxidising enzymes and plastocyanin in photosynthesis and chlorophyll and lignin formation. Deficiency: distorted, bleached young leaves, apical-meristem necrosis and dieback, and delayed flowering. Chlorine Cl- is needed for photosynthesis, water splitting and oxygen release, raises osmotic pressure and tissue water and reduces some fungal diseases such as take-all disease of wheat; deficiency (chlorosis of young leaves and wilting) is rare as it is available in air and rainwater."
     ],
     [
      "Iron, manganese, molybdenum and zinc",
@@ -1107,7 +1107,7 @@
    "sections": [
     [
      "Nature and structure of enzymes",
-     "Enzymes are biological catalysts speeding chemical reactions in living systems millions of times without being consumed; most are proteins of 20 amino acids except a small group of catalytic RNA, ribozymes. The first discovered was amylase in 1833 from barley, converting starch to sugar; over 2000 enzymes are now known. The complete holoenzyme = protein apoenzyme + non-protein cofactor needed for activity. Cofactors include coenzymes, organic often vitamins loosely bound and leaving after reaction such as NAD, FAD and ATP; prosthetic groups tightly bound and remaining such as haem and biotin; and activating metal ions such as K+, Mg++, Ca++ and Zn++ shaping the active site to fit the substrate. Enzymes are usually named by adding -ase to substrate or reaction, like lipase and amylase, except old names like pepsin and trypsin."
+     "Enzymes are biological catalysts speeding chemical reactions in living systems millions of times without being consumed; most are proteins of 20 amino acids except a small group of catalytic RNA, ribozymes. The first discovered was amylase in 1833 from barley, converting starch to sugar; over 2000 enzymes are now known. The complete holoenzyme = protein apoenzyme + non-protein cofactor needed for activity. Cofactors include coenzymes, organic often vitamins loosely bound and leaving after reaction such as NAD+ and coenzyme A; prosthetic groups tightly bound and remaining such as haem and biotin; and activating metal ions such as K+, Mg++, Ca++ and Zn++ shaping the active site to fit the substrate. Enzymes are usually named by adding -ase to substrate or reaction, like lipase and amylase, except old names like pepsin and trypsin."
     ],
     [
      "Activation energy and mechanism",
@@ -1115,11 +1115,11 @@
     ],
     [
      "Enzyme specificity",
-     "Enzymes are highly specific for substrates, in four types: absolute specificity for one substrate and reaction like urease for urea; group specificity for a functional-group type in varied substrates; linkage specificity for a chemical-bond type regardless of the rest of the molecule; stereochemical specificity for a particular optical or geometric isomer, such as L- but not D-amino acids. Specificity is explained by active-site shape and its charge and chemical-group distribution. Sodium Na+ is smaller than potassium K+ but toxic to the cell: it distorts the active site so substrate cannot bind, and enters faster due to smallness raising osmotic concentration; K+ instead activates enzymes and is present in cytoplasm. Hence membrane pumps expel Na+ and take in K+."
+     "Enzymes are highly specific for substrates, in four types: absolute specificity for one substrate and reaction like urease for urea; group specificity for a functional-group type in varied substrates; linkage specificity for a chemical-bond type regardless of the rest of the molecule; stereochemical specificity for a particular optical or geometric isomer, such as L- but not D-amino acids. Specificity is explained by active-site shape and its charge and chemical-group distribution. Excess sodium Na+ is toxic to most plant cells and competes with potassium K+, which activates many enzymes and is kept high in the cytoplasm; selective channels, carriers and H+-driven antiporters maintain a high K+/Na+ ratio, expelling or compartmenting Na+."
     ]
    ],
    "key": [
-    "Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
+    "Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
     "Holoenzyme: Complete active enzyme: apoenzyme plus cofactor",
     "Apoenzyme: Protein part of the complete enzyme",
     "Cofactor: Non-protein component required for enzyme activity",
@@ -1133,7 +1133,7 @@
     "rows": [
      [
       "Enzyme",
-      "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed"
+      "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed"
      ],
      [
       "Holoenzyme",
@@ -1152,7 +1152,7 @@
    "terms": [
     [
      "Enzyme",
-     "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed"
+     "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed"
     ],
     [
      "Holoenzyme",
@@ -1192,7 +1192,7 @@
    "quick": [
     [
      "What is meant by Enzyme?",
-     "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed."
+     "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed."
     ],
     [
      "Give an example or function related to Holoenzyme.",
@@ -1222,15 +1222,15 @@
    "sections": [
     [
      "The six enzyme classes",
-     "1) Oxidoreductases transfer electrons and hydrogen between substrates, like dehydrogenases, oxidases and peroxidases, with NAD, FAD and NADP cofactors; oxidation loses electrons or hydrogen, reduction gains them. 2) Transferases transfer a functional group other than hydrogen between substrates, such as phosphate, amino and acetyl, usually needing ATP, like kinases and transaminases; phosphate goes to carbon 3 of glyceraldehyde because its bond is weaker than carbon 1. 3) Hydrolases break bonds by adding water, like lipase for fats, amylase for starch, protease for protein. 4) Lyases remove groups without water forming double bonds or the reverse, like fumarase. 5) Isomerases rearrange atoms within a molecule, like glucose-6-phosphate to fructose-6-phosphate. 6) Ligases join two molecules using ATP, like amino-acid ligases and glutamine synthetase; a synthetase is an ATP-needing ligase, a synthase does not transfer a functional group into product and usually needs no ATP."
+     "1) Oxidoreductases transfer electrons and hydrogen between substrates, like dehydrogenases, oxidases and peroxidases, with NAD, FAD and NADP cofactors; oxidation loses electrons or hydrogen, reduction gains them. 2) Transferases transfer a functional group other than hydrogen between substrates, such as phosphate, amino and acetyl, kinases transfer phosphate from ATP, whereas transaminases transfer amino groups without ATP. 3) Hydrolases break bonds by adding water, like lipase for fats, amylase for starch, protease for protein. 4) Lyases remove groups without water forming double bonds or the reverse, like fumarase. 5) Isomerases rearrange atoms within a molecule, like glucose-6-phosphate to fructose-6-phosphate. 6) Ligases join two molecules using ATP, like amino-acid ligases and glutamine synthetase; a synthetase is a ligase using ATP or a similar nucleoside triphosphate, whereas a synthase catalyses a synthesis without directly hydrolysing such a triphosphate."
     ],
     [
      "Factors affecting enzyme activity",
-     "Each enzyme has an optimum temperature of fastest action, about 37°C for many; below it slows from low kinetic energy and collisions, above it the protein denatures and active-site shape bonds break, stopping action. It has an optimum pH, often 6–8; deviation changes ionisation of active site and substrate, slowing or preventing complex formation, and extremes denature irreversibly. Raising substrate concentration raises rate until all active sites saturate, rate plateaus and enzyme becomes limiting. Raising enzyme concentration raises rate until substrate becomes limiting. Reaction end-products may inhibit the first enzyme of a pathway, and cofactors are required for many enzymes to function."
+     "Each enzyme has an optimum temperature of fastest action, which varies between enzymes and organisms; below it slows from low kinetic energy and collisions, above it the protein denatures and active-site shape bonds break, stopping action. It has an optimum pH, often 6–8; deviation changes ionisation of active site and substrate, slowing or preventing complex formation, and extremes denature irreversibly. Raising substrate concentration raises rate until all active sites saturate, rate plateaus and enzyme becomes limiting. Raising enzyme concentration raises rate until substrate becomes limiting. Reaction end-products may inhibit the first enzyme of a pathway, and cofactors are required for many enzymes to function."
     ],
     [
      "Enzyme inhibition",
-     "Specific inhibition: a competitive inhibitor resembles the substrate structurally and competes for the active site, overcome by raising substrate concentration, like malonate competing with succinate for succinic dehydrogenase. A non-competitive inhibitor binds elsewhere, changing the whole enzyme and active-site shape so substrate cannot bind, not overcome by more substrate. An uncompetitive inhibitor binds only the enzyme–substrate complex, not free enzyme. Feedback inhibition: the end product of a pathway inhibits its first enzyme, stopping synthesis when enough, an economical cell regulation. Non-specific inhibition is by general factors: substrate concentration, pH and temperature outside the optimum range."
+     "Specific inhibition: a competitive inhibitor resembles the substrate structurally and competes for the active site, overcome by raising substrate concentration, like malonate competing with succinate for succinic dehydrogenase. A non-competitive inhibitor binds elsewhere, changing the whole enzyme and active-site shape so substrate cannot bind, not overcome by more substrate. An uncompetitive inhibitor binds only the enzyme–substrate complex, not free enzyme. Feedback inhibition: the end product of a pathway inhibits its first enzyme, stopping synthesis when enough, an economical cell regulation. Extreme temperature or pH and excess substrate can also reduce activity, but they are not specific inhibitor types."
     ]
    ],
    "key": [
@@ -1344,7 +1344,7 @@
    "sections": [
     [
      "The equation, chloroplast and pigments",
-     "Photosynthesis is synthesis using light: 6CO2 + 6H2O → C6H12O6 + 6O2, light energy converted to chemical energy in carbohydrate bonds, released oxygen coming from water splitting, not carbon dioxide. It occurs in the leaf, mainly mesophyll, inside chloroplasts: double membrane, stroma and thylakoids stacked as grana bearing chlorophyll. Chlorophyll a is the primary pigment in plants and cyanobacteria, absorbing violet-blue and red and reflecting green; its head is porphyrin with magnesium and its tail phytol anchoring it in the membrane. Accessory pigments such as carotenoids and xanthophylls collect other wavelengths, pass energy to chlorophyll a and protect from excess light. Plants absorb visible light roughly 350–750 nm, and solar-to-carbohydrate conversion efficiency is low, about 1–5%."
+     "Photosynthesis is synthesis using light: 6CO2 + 6H2O → C6H12O6 + 6O2, light energy converted to chemical energy in carbohydrate bonds, released oxygen coming from water splitting, not carbon dioxide. It occurs in the leaf, mainly mesophyll, inside chloroplasts: double membrane, stroma and thylakoids stacked as grana bearing chlorophyll. Chlorophyll a is the primary pigment in plants and cyanobacteria, absorbing violet-blue and red and reflecting green; its head is porphyrin with magnesium and its tail phytol anchoring it in the membrane. Accessory pigments such as carotenoids and xanthophylls collect other wavelengths, pass energy to chlorophyll a and protect from excess light. Photosynthetically active radiation is roughly 400–700 nm, and solar-to-carbohydrate conversion efficiency under field conditions is low."
     ],
     [
      "The two photosystems and light reactions",
@@ -1581,7 +1581,7 @@
    "sections": [
     [
      "Respiration and its types",
-     "Respiration releases energy from organic molecules by oxidation, storing it in ATP. Aerobic respiration uses oxygen with complete oxidation: C6H12O6 + 6O2 → 6CO2 + 6H2O + energy, absorbing oxygen, releasing CO2, making ATP and heat and reducing dry weight. Anaerobic respiration without oxygen and incomplete oxidation equals fermentation in plants and yeast: glucose → ethanol + CO2 + net 2 ATP. Aerobic stages: glycolysis in cytoplasm, oxidative decarboxylation and Krebs cycle in mitochondrial matrix, electron transport and oxidative phosphorylation on the inner membrane. ATP is the cell energy currency: adenosine triphosphate, a nucleotide of adenine base, ribose sugar and three phosphate groups; hydrolysing its terminal bond releases about 32 kJ/mol driving active transport, synthesis and movement."
+     "Respiration releases energy from organic molecules by oxidation, storing it in ATP. Aerobic respiration uses oxygen with complete oxidation: C6H12O6 + 6O2 → 6CO2 + 6H2O + energy, absorbing oxygen, releasing CO2, making ATP and heat and reducing dry weight. Anaerobic respiration without oxygen and incomplete oxidation equals fermentation in plants and yeast: glucose → ethanol + CO2 + net 2 ATP. Aerobic stages: glycolysis in cytoplasm, oxidative decarboxylation and Krebs cycle in mitochondrial matrix, electron transport and oxidative phosphorylation on the inner membrane. ATP is the cell energy currency: adenosine triphosphate, a nucleotide of adenine base, ribose sugar and three phosphate groups; hydrolysing its terminal phosphate bond releases about 30.5 kJ/mol under standard conditions driving active transport, synthesis and movement."
     ],
     [
      "Glycolysis steps and accounting",
@@ -1829,11 +1829,11 @@
     ],
     [
      "Culture medium",
-     "Tissue-culture medium has three basic components: essential mineral elements as salts, organic supplement of vitamins and amino acids, and a carbon source usually sucrose. Macronutrients at high concentration — nitrogen, phosphorus, potassium, calcium, magnesium, sulfur — usually 0.1% of dry weight; micronutrients in traces — manganese, iodine, copper, cobalt, boron, molybdenum, iron, zinc; potassium is a macronutrient, not micro, in callus medium. Key vitamins are thiamine B1 and myo-inositol; amino acids glycine, glutamine and asparagine; casein hydrolysate is a cheap source. Sucrose is a cheap readily assimilated carbon source, concentration usually not exceeding 3–4%; glucose, fructose, maltose, galactose and sorbitol may be used. Agar is the best solidifying agent; medium may be liquid or solid, pH adjusted and sterilised by autoclave."
+     "Tissue-culture medium has three basic components: essential mineral elements as salts, organic supplement of vitamins and amino acids, and a carbon source usually sucrose. Macronutrients supplied at high concentration — nitrogen, phosphorus, potassium, calcium, magnesium, sulfur (in plant tissue each at least about 0.1% of dry weight); medium micronutrients in traces — manganese, iodine, copper, cobalt, boron, molybdenum, iron, zinc; potassium is a macronutrient, not micro, in callus medium. Key vitamins are thiamine B1 and myo-inositol; amino acids glycine, glutamine and asparagine; casein hydrolysate is a cheap source. Sucrose is a cheap readily assimilated carbon source, concentration usually not exceeding 3–4%; glucose, fructose, maltose, galactose and sorbitol may be used. Agar is the best solidifying agent; medium may be liquid or solid, pH adjusted and sterilised by autoclave."
     ],
     [
      "Growth hormones and ratios",
-     "Growth regulators fall in five classes: auxins, cytokinins, gibberellins, abscisic acid and ethylene. Natural auxin IAA is unstable in medium; stable analogues are used — 2,4-D very effective for callus, NAA and IBA for rooting; auxin promotes cell division, elongation and root formation and does not inhibit root growth at suitable concentrations. Cytokinins such as kinetin and BAP or 6-BA promote cell division and shoot formation. Auxin:cytokinin ratio decides fate: high above 10:1 rooting, low below 1:10 shooting, equal 1:1 callus. Gibberellin GA3 elongates stems and breaks seed dormancy and does not mainly induce callus shooting. Abscisic acid ABA inhibits division and promotes somatic embryos and dormancy. Ethylene gas ripens fruit and may accumulate in culture vessels hindering growth, needing ventilation. Hormones are usually dissolved in a little KOH, NaOH or alcohol before adding to medium."
+     "Growth regulators fall in five classes: auxins, cytokinins, gibberellins, abscisic acid and ethylene. Natural auxin IAA is unstable in medium; stable analogues are used — 2,4-D very effective for callus, NAA and IBA for rooting; auxin promotes cell division, elongation and root formation and does not inhibit root growth at suitable concentrations. Cytokinins such as kinetin and BAP or 6-BA promote cell division and shoot formation. The relative auxin:cytokinin ratio decides fate: relatively high auxin favours rooting, relatively high cytokinin favours shooting, and a balanced ratio favours callus; exact concentrations vary with species and medium. Gibberellin GA3 elongates stems and breaks seed dormancy and does not mainly induce callus shooting. Abscisic acid ABA inhibits division and promotes somatic embryos and dormancy. Ethylene gas ripens fruit and may accumulate in culture vessels hindering growth, needing ventilation. Hormones are usually dissolved in a little KOH, NaOH or alcohol before adding to medium."
     ]
    ],
    "key": [
@@ -1940,7 +1940,7 @@
    "sections": [
     [
      "Steps, sterilisation and hardening",
-     "Commercial steps: 1) Prepare medium and sterilise by autoclave heat, moisture and pressure, pour into vessels. 2) Choose a healthy virus-free mother plant and explant type, wash with water, soap and antiseptic. 3) Surface-sterilise the explant with 70% ethyl alcohol then sodium hypochlorite or calcium hypochlorite, rinse in sterile distilled water, inoculate in a laminar-flow cabinet; sterilisation is not by 50% alcohol alone nor by sterilising callus after it forms. 4) Incubate in a growth room about 15–25°C with preferred light 3000–5000 lux; high light does not initiate explant formation. 5) Repeated subculture every 3–6 weeks for multiplication. 6) Separate shoots and root on rooting medium for one to three weeks. 7) Hardening: move rooted plants to a humid greenhouse then gradually to field conditions. Laboratory departments: medium preparation and sterilisation, sterile inoculation, growth incubation, greenhouse hardening."
+     "Commercial steps: 1) Prepare medium and sterilise by autoclave heat, moisture and pressure, pour into vessels. 2) Choose a healthy virus-free mother plant and explant type, wash with water, soap and antiseptic. 3) Surface-sterilise the explant with 70% ethyl alcohol then sodium hypochlorite or calcium hypochlorite, rinse in sterile distilled water, inoculate in a laminar-flow cabinet; sterilisation is not by 50% alcohol alone nor by sterilising callus after it forms. 4) Incubate in a growth room about 15–20°C as stated in the book with preferred light 3000–5000 lux; high light does not initiate explant formation. 5) Repeated subculture every 3–6 weeks for multiplication. 6) Separate shoots and root on rooting medium for one to three weeks. 7) Hardening: move rooted plants to a humid greenhouse then gradually to field conditions. Laboratory departments: medium preparation and sterilisation, sterile inoculation, growth incubation, greenhouse hardening."
     ],
     [
      "Culture types and applications",
@@ -3860,7 +3860,7 @@
     "Solution with higher osmotic pressure than cell sap, drawing water out",
     "Passive transport through channels or carriers without ATP",
     "Transport against the concentration gradient needing ATP and pumps",
-    "Active transport of two substances in opposite directions"
+    "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP"
    ],
    "correctIndex": 0,
    "explanation": "Hypertonic solution: Solution with higher osmotic pressure than cell sap, drawing water out.",
@@ -3876,7 +3876,7 @@
    "choices": [
     "Transport against the concentration gradient needing ATP and pumps",
     "Passive transport through channels or carriers without ATP",
-    "Active transport of two substances in opposite directions",
+    "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP",
     "Water diffusion through a semipermeable membrane from higher to lower water potential, without ATP"
    ],
    "correctIndex": 1,
@@ -3891,7 +3891,7 @@
    "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
    "question": "What is meant by Active transport?",
    "choices": [
-    "Active transport of two substances in opposite directions",
+    "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP",
     "Water diffusion through a semipermeable membrane from higher to lower water potential, without ATP",
     "Transport against the concentration gradient needing ATP and pumps",
     "Maximum pressure developed in a solution separated from its solvent by a semipermeable membrane"
@@ -3911,10 +3911,10 @@
     "Water diffusion through a semipermeable membrane from higher to lower water potential, without ATP",
     "Maximum pressure developed in a solution separated from its solvent by a semipermeable membrane",
     "Shrinkage of the protoplast from the wall in a hypertonic solution",
-    "Active transport of two substances in opposite directions"
+    "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP"
    ],
    "correctIndex": 3,
-   "explanation": "Antiport: Active transport of two substances in opposite directions.",
+   "explanation": "Antiport: Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -4081,7 +4081,7 @@
    "id": "pp-q131",
    "lessonId": "osmosis-transport",
    "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
-   "question": "True or false: Active transport: Active transport of two substances in opposite directions.",
+   "question": "True or false: Active transport: Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP.",
    "choices": [
     "True",
     "False"
@@ -4102,7 +4102,7 @@
     "False"
    ],
    "correctIndex": 1,
-   "explanation": "False: Antiport: Active transport of two substances in opposite directions; the stated definition is Osmosis.",
+   "explanation": "False: Antiport: Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP; the stated definition is Osmosis.",
    "tag": "exam-style",
    "type": "true-false",
    "difficulty": "hard"
@@ -4150,11 +4150,11 @@
    "id": "pp-q136",
    "lessonId": "osmosis-transport",
    "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
-   "question": "Complete: The term meaning \"Active transport of two substances in opposite directions\" is ......",
+   "question": "Complete: The term meaning \"Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP\" is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "Antiport",
-   "explanation": "Antiport: Active transport of two substances in opposite directions.",
+   "explanation": "Antiport: Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -4206,15 +4206,15 @@
    "id": "pp-q140",
    "lessonId": "osmosis-transport",
    "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
-   "question": "A carrier expels H+ and takes in K+ oppositely with ATP; its type?",
+   "question": "A carrier uses the H+ gradient to expel Na+ in the opposite direction; its type?",
    "choices": [
     "Facilitated diffusion",
-    "Active antiport",
+    "Secondary active antiport",
     "Osmosis",
     "Passive uniport"
    ],
    "correctIndex": 1,
-   "explanation": "Two substances opposite directions with energy: active antiport.",
+   "explanation": "Two substances in opposite directions driven by an ion gradient: secondary active antiport, without directly consuming ATP.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "hard"
@@ -4625,7 +4625,7 @@
    "id": "pp-q167",
    "lessonId": "water-absorption-ascent",
    "topic": "Water Absorption and Ascent in the Plant",
-   "question": "A rapidly transpiring plant's uptake is unaffected by root oxygen lack; absorption is?",
+   "question": "A rapidly transpiring plant absorbs mainly by leaf pull rather than root respiration; absorption is?",
    "choices": [
     "Active",
     "Osmotic only",
@@ -5970,12 +5970,12 @@
    "question": "What is meant by Enzyme?",
    "choices": [
     "Complete active enzyme: apoenzyme plus cofactor",
-    "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
+    "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
     "Protein part of the complete enzyme",
     "Non-protein component required for enzyme activity"
    ],
    "correctIndex": 1,
-   "explanation": "Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "explanation": "Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "easy"
@@ -6057,7 +6057,7 @@
     "Enzyme region where substrate binds and catalysis occurs",
     "Energy needed to start a reaction, lowered by the enzyme",
     "Cofactor tightly bound and remaining with the enzyme, such as haem",
-    "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed"
+    "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed"
    ],
    "correctIndex": 2,
    "explanation": "Prosthetic group: Cofactor tightly bound and remaining with the enzyme, such as haem.",
@@ -6072,7 +6072,7 @@
    "question": "What is meant by Active site?",
    "choices": [
     "Energy needed to start a reaction, lowered by the enzyme",
-    "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
+    "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
     "Complete active enzyme: apoenzyme plus cofactor",
     "Enzyme region where substrate binds and catalysis occurs"
    ],
@@ -6089,7 +6089,7 @@
    "question": "What is meant by Activation energy?",
    "choices": [
     "Energy needed to start a reaction, lowered by the enzyme",
-    "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
+    "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
     "Complete active enzyme: apoenzyme plus cofactor",
     "Protein part of the complete enzyme"
    ],
@@ -6103,7 +6103,7 @@
    "id": "pp-q261",
    "lessonId": "enzymes-basics",
    "topic": "Enzymes: Nature, Specificity and Mechanism",
-   "question": "Which term means: \"Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed\"?",
+   "question": "Which term means: \"Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed\"?",
    "choices": [
     "Holoenzyme",
     "Apoenzyme",
@@ -6111,7 +6111,7 @@
     "Cofactor"
    ],
    "correctIndex": 2,
-   "explanation": "Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "explanation": "Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "tag": "exam-style",
    "type": "mcq",
    "difficulty": "medium"
@@ -6171,13 +6171,13 @@
    "id": "pp-q265",
    "lessonId": "enzymes-basics",
    "topic": "Enzymes: Nature, Specificity and Mechanism",
-   "question": "True or false: Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "question": "True or false: Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "choices": [
     "True",
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "explanation": "True: Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -6276,7 +6276,7 @@
    "id": "pp-q272",
    "lessonId": "enzymes-basics",
    "topic": "Enzymes: Nature, Specificity and Mechanism",
-   "question": "True or false: Activation energy: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "question": "True or false: Activation energy: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "choices": [
     "True",
     "False"
@@ -6346,8 +6346,8 @@
    "question": "Identify the scientific term: Enzyme.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
-   "explanation": "Enzyme: Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "answer": "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
+   "explanation": "Enzyme: Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "tag": "exam-style",
    "type": "short-answer",
    "difficulty": "hard"
@@ -8566,7 +8566,7 @@
    "id": "pp-q420",
    "lessonId": "krebs-etc",
    "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
-   "question": "Cyanide stopped electron transport; blocked final acceptor?",
+   "question": "Cyanide inhibits complex IV; electrons cannot reach which final acceptor?",
    "choices": [
     "NAD+",
     "Oxygen",
@@ -9557,7 +9557,7 @@
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: the Calvin cycle uses them to reduce CO2 to carbohydrate.",
+   "explanation": "True for the Calvin cycle overall: ATP and NADPH are used in the reduction and regeneration stages to build carbohydrate from CO2; the rubisco fixation step itself uses neither directly.",
    "tag": "exam",
    "type": "true-false",
    "difficulty": "hard",
@@ -9621,7 +9621,7 @@
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: the fluid-mosaic model.",
+   "explanation": "True as the general fluid-mosaic model stated in the book; note that plastid membranes are rich in glycosylglycerides instead of phospholipids.",
    "tag": "exam",
    "type": "true-false",
    "difficulty": "hard",
@@ -9838,8 +9838,8 @@
    "question": "Past-exam question: Identify the scientific term: Enzyme.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
-   "explanation": "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "answer": "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
+   "explanation": "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed.",
    "tag": "exam",
    "type": "short-answer",
    "difficulty": "hard",
@@ -10450,8 +10450,8 @@
    "question": "Complete: Facilitated diffusion is considered as ...... while antiport is considered as ......",
    "choices": [],
    "correctIndex": null,
-   "answer": "Passive transport without ATP; active transport with ATP against the gradient.",
-   "explanation": "Passive transport without ATP; active transport with ATP against the gradient.",
+   "answer": "Passive transport without ATP; coupled transport in opposite directions, usually secondary active using an ion gradient rather than directly consuming ATP.",
+   "explanation": "Passive transport without ATP; coupled transport in opposite directions, usually secondary active using an ion gradient rather than directly consuming ATP.",
    "tag": "exam",
    "type": "completion",
    "difficulty": "hard",
@@ -10716,8 +10716,8 @@
    "question": "Briefly discuss: Macro and micronutrients of plants.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Macro in large amounts N, P, K, Ca, Mg, S; micro in traces Fe, B, Mn, Zn, Cu, Mo, Cl, each with function and deficiency symptoms.",
-   "explanation": "Macro in large amounts N, P, K, Ca, Mg, S; micro in traces Fe, B, Mn, Zn, Cu, Mo, Cl, each with function and deficiency symptoms.",
+   "answer": "Macro in large amounts N, P, K, Ca, Mg, S; micro in traces Fe, B, Mn, Zn, Cu, Mo, Cl, Ni, each with function and deficiency symptoms.",
+   "explanation": "Macro in large amounts N, P, K, Ca, Mg, S; micro in traces Fe, B, Mn, Zn, Cu, Mo, Cl, Ni, each with function and deficiency symptoms.",
    "tag": "exam",
    "type": "short-answer",
    "difficulty": "hard",
@@ -11007,7 +11007,7 @@
     "All of them are auxins"
    ],
    "correctIndex": 0,
-   "explanation": "IAA is a common auxin in tissue culture medium; 6-BA is a cytokinin and gibberellic acid is a gibberellin, so neither is an auxin.",
+   "explanation": "IAA is the natural auxin and the only auxin among the choices; in media, stable analogues such as 2,4-D are more commonly used because IAA is unstable to heat and light. 6-BA is a cytokinin and gibberellic acid is a gibberellin.",
    "tag": "exam",
    "type": "mcq",
    "difficulty": "hard",
@@ -11545,7 +11545,7 @@
   {
    "id": "pp-c55",
    "front": "Enzyme",
-   "back": "Protein catalyst speeding a biochemical reaction by lowering activation energy, unconsumed",
+   "back": "Biological catalyst, usually a protein, speeding a biochemical reaction by lowering activation energy, unconsumed",
    "lessonId": "enzymes-basics"
   },
   {
