@@ -395,7 +395,7 @@
         ],
         [
           "Distinctive shapes",
-          "Clavate clubs gradually, capitate clubs abruptly (butterflies), lamellate has fan-like plates (beetles), geniculate bends like an elbow (ants), plumose is feathery (male mosquito), pilose is covered with fine hairs (female mosquito), and aristate is pouch-like with a lateral bristle."
+          "Clavate clubs gradually (butterflies), capitate clubs abruptly (some beetles), lamellate has fan-like plates (beetles), geniculate bends like an elbow (ants), plumose is feathery (male mosquito), pilose is covered with fine hairs (female mosquito), and aristate is pouch-like with a lateral bristle."
         ]
       ],
       "key": [
@@ -585,7 +585,7 @@
         ]
       ],
       "mistakes": [
-        "Only the labrum is unpaired; other parts are paired.",
+        "The labrum is unpaired and the labium is a fused pair; mandibles and maxillae are paired.",
         "The butterfly proboscis comes from maxillary galeae, not the lip."
       ],
       "summary": "Understand the basic chewing pattern and its siphoning and sponging modifications. Review the terms and table, then solve the lesson questions.",
@@ -626,7 +626,7 @@
         ],
         [
           "Male mosquito",
-          "Its mouthparts cannot pierce skin, so it does not bite humans or transmit disease; it feeds on plant juices, and both mandibles and maxillae are absent."
+          "Its mouthparts cannot pierce skin, so it does not bite humans or transmit disease; it feeds on plant juices/nectar, and the piercing mandibles and maxillary stylets are absent or strongly reduced (the maxillary palps remain)."
         ],
         [
           "Honey bee",
@@ -700,7 +700,7 @@
       ],
       "mistakes": [
         "The salivary duct is in the hypopharynx; the food channel is between it and the labrum.",
-        "Male mosquitoes do not bite because piercing jaws are absent."
+        "Male mosquitoes do not bite because piercing mandibles and maxillary stylets are absent or strongly reduced."
       ],
       "summary": "Distinguish female and male mosquito and honey bee mouthparts and each part's role. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -861,7 +861,7 @@
         ],
         [
           "Membranous and modified wings",
-          "Membranous wings are thin and transparent in Odonata and Neuroptera. In Diptera the hind wing is reduced to a haltere for balance. Beetle forewings are hardened elytra protecting the hind wings; Hemiptera hemelytra are hardened in the basal two-thirds, membranous at the tip, and function in flight."
+          "Membranous wings are thin and transparent in Odonata and Neuroptera. In Diptera the hind wing is reduced to a haltere for balance. Beetle forewings are hardened elytra protecting the hind wings; Hemiptera hemelytra are hardened in the basal two-thirds and membranous at the tip; they mainly protect the folded membranous hind wings, which provide most of the flight power."
         ],
         [
           "Other types",
@@ -935,7 +935,7 @@
       ],
       "mistakes": [
         "A haltere is a modified hind wing, not a leg or antenna.",
-        "Elytra protect; hemelytra also function in flight."
+        "Elytra and hemelytra are protective forewings; the membranous hind wings provide most flight power."
       ],
       "summary": "Know thoracic segments, sclerites and modified wing types with examples. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1228,7 +1228,7 @@
         ],
         [
           "None and gradual",
-          "The material gives aphids as showing no obvious metamorphosis, the young resembling the mother. In gradual metamorphosis the nymph resembles a wingless adult; external wing buds appear in late molts and complete with sexual maturity, as in grasshoppers and mantids."
+          "In true ametaboly (e.g. silverfish) the young resembles a small adult and molting may continue after maturity. Aphids are sometimes given as a look-alike example because parthenogenetic young resemble the mother, but they are hemimetabolous, not truly ametabolous. In gradual metamorphosis the nymph resembles a wingless adult; external wing buds appear in late molts and complete with sexual maturity, as in grasshoppers and mantids."
         ],
         [
           "Incomplete and complete",
@@ -1349,7 +1349,7 @@
         ],
         [
           "Identification key",
-          "The picture key starts with pairs of segmented thoracic legs and fleshy abdominal legs: five or fewer pairs with abdominal legs indicates caterpillars and loopers, more than five indicates sawflies, and without abdominal legs thoracic leg length decides."
+          "The picture key starts from three pairs of segmented thoracic legs, then counts the fleshy abdominal prolegs: five or fewer pairs indicates caterpillars and loopers, more than five indicates sawflies, and without abdominal prolegs thoracic leg length decides."
         ],
         [
           "Pupal types",
@@ -1820,7 +1820,7 @@
         ],
         [
           "Female",
-          "Ovaries of ovarioles: oogonia then oocytes undergo meiosis to one egg and three polar bodies; eggs grow with yolk like a chain of beads. They pass through lateral then common oviducts to the bursa copulatrix. The spermatophore is stored in the spermatheca; at ovulation the egg passes its opening, sperm enter through the micropyle and fertilize it, followed by oviposition."
+          "Ovaries of ovarioles: oogonia then oocytes undergo meiosis to one egg and three polar bodies; eggs grow with yolk like a chain of beads. They pass through lateral then common oviducts to the bursa copulatrix. The spermatophore is received in the bursa copulatrix and its sperm are transferred to and stored in the spermatheca; at ovulation the egg passes its opening, sperm enter through the micropyle and fertilize it, followed by oviposition."
         ]
       ],
       "key": [
@@ -1941,7 +1941,7 @@
         ],
         [
           "Stomodaeal system",
-          "The stomodaeal system innervates internal organs: frontal ganglion for pharynx and swallowing, recurrent nerve to hypocerebral ganglion for heart, corpora cardiaca and foregut, and gastric nerves to ingluvial ganglia for hindgut. The system is decentralized; a headless insect may live for days if the neck is sealed."
+          "The stomodaeal system innervates internal organs: frontal ganglion for pharynx and swallowing, recurrent nerve to hypocerebral ganglion for heart, corpora cardiaca and foregut, and gastric nerves to ingluvial ganglia serving the gut. The system is decentralized; a headless insect may live for days if the neck is sealed."
         ]
       ],
       "key": [
@@ -9068,8 +9068,8 @@
       "type": "completion",
       "choices": [],
       "correctIndex": null,
-      "answer": "Trichogen cell.",
-      "explanation": "Trichogen cell.",
+      "answer": "Trichogen cell (it forms the seta shaft; the tormogen forms the socket and a sensory neuron sits at the base).",
+      "explanation": "Trichogen cell (it forms the seta shaft; the tormogen forms the socket and a sensory neuron sits at the base).",
       "difficulty": "medium",
       "source": "Exam 2023 p.1؛ repeated 2025 p.1"
     },
@@ -9199,7 +9199,7 @@
         "False"
       ],
       "correctIndex": 1,
-      "explanation": "Mandibles are reduced/absent in sucking type as taught.",
+      "explanation": "In siphoning and sponging types mandibles are absent/reduced; in piercing-sucking types they are modified into slender stylets, not well-developed chewing jaws.",
       "difficulty": "medium",
       "source": "Exam 2023 p.2؛ repeated 2025 p.2"
     },
@@ -9314,8 +9314,8 @@
       "type": "completion",
       "choices": [],
       "correctIndex": null,
-      "answer": "Susceptible host, via the vector.",
-      "explanation": "Susceptible host, via the vector.",
+      "answer": "Susceptible host: the pathogen passes from the reservoir through the vector to a susceptible host.",
+      "explanation": "Susceptible host: the pathogen passes from the reservoir through the vector to a susceptible host.",
       "difficulty": "medium",
       "source": "Exam 2025 p.1"
     },
