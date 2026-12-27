@@ -130,7 +130,7 @@
   var RESULTS_KEY = "sciencawy_daily_results";
   var PROGRESS_KEY = "sciencawy_daily_progress";
   var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2",
-    "tissue-culture-2", "genetics-2", "vertebrates-2"];
+    "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2"];
   var FALLBACK_COURSES = [
     { slug: "molecular-biology", title: "البيولوجيا الجزيئية", title_en: "Molecular Biology" },
     { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2" },
@@ -138,7 +138,10 @@
     { slug: "plant-physiology-2", title: "فسيولوجي النبات 2", title_en: "Plant Physiology 2" },
     { slug: "tissue-culture-2", title: "زراعة الأنسجة 2", title_en: "Tissue Culture 2" },
     { slug: "genetics-2", title: "الوراثة 2", title_en: "Genetics 2" },
-    { slug: "vertebrates-2", title: "الفقاريات 2", title_en: "Vertebrates 2" }
+    { slug: "vertebrates-2", title: "الفقاريات 2", title_en: "Vertebrates 2" },
+    { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology" },
+    { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry" },
+    { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry" }
   ];
 
   var courses = FALLBACK_COURSES.slice();
@@ -178,7 +181,7 @@
     document.body.classList.toggle("course-theme-vertebrates", scope === "vertebrates-2");
     document.body.classList.toggle("course-theme-molecular",
       ["entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2",
-        "genetics-2", "vertebrates-2"].indexOf(scope) === -1);
+        "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2"].indexOf(scope) === -1);
   }
   function renderHero() {
     var eyebrow = document.querySelector("[data-challenge-eyebrow]");

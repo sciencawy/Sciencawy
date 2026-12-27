@@ -406,7 +406,7 @@ window.SCIENCAWY_I18N = {
   "زراعة الأنسجة 2": "Tissue Culture 2",
   "الوراثة 2": "Genetics 2",
   "الفقاريات 2": "Vertebrates 2",
-  "22 درسًا · 865 سؤالًا · 132 بطاقة": "22 lessons · 865 questions · 132 cards",
+  "23 درسًا · 889 سؤالًا · 138 بطاقة": "23 lessons · 889 questions · 138 cards",
   "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 cards",
   "17 درسًا · 529 سؤالًا · 102 بطاقة": "17 lessons · 529 questions · 102 cards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
@@ -426,11 +426,11 @@ window.SCIENCAWY_I18N = {
   "03 — طريقة المذاكرة": "03 — How to study",
   "04 — أسئلة شائعة": "04 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
-  "المقررات السبعة متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، وفيها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "All seven courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2 and Vertebrates 2, including 883 documented actual-exam questions. Any later paid course will have its price announced before payment.",
+  "المقررات العشرة متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، ومدخل علم البكتيريا، والكيمياء الفيزيائية، والكيمياء العضوية الأليفاتية، وفي سبعة منها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "All ten courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry and Aliphatic Organic Chemistry, including 883 documented actual-exam questions in seven of them. Any later paid course will have its price announced before payment.",
   "05 — اطلب مقررك": "05 — Request your course",
-  "مقررات ساينساوي السبعة: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "Sciencawy's seven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2 and Vertebrates 2 — lessons, questions, flashcards and a study assistant.",
+  "مقررات ساينساوي العشرة: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "Sciencawy's ten courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry and Aliphatic Organic Chemistry — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
@@ -439,14 +439,20 @@ window.SCIENCAWY_I18N = {
   "17 درسًا": "17 lessons",
   "529 سؤالًا": "529 questions",
   "102 بطاقة": "102 cards",
-  "22 درسًا و865 سؤالًا و132 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
-    "22 lessons, 865 questions and 132 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
+  "23 درسًا و889 سؤالًا و138 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
+    "23 lessons, 889 questions and 138 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
+  "مدخل علم البكتيريا": "Introduction to Bacteriology",
+  "الكيمياء الفيزيائية": "Physical Chemistry",
+  "الكيمياء العضوية الأليفاتية": "Aliphatic Organic Chemistry",
+  "17 درسًا · 408 سؤالًا · 102 بطاقة": "17 lessons · 408 questions · 102 cards",
+  "14 درسًا · 336 سؤالًا · 84 بطاقة": "14 lessons · 336 questions · 84 cards",
+  "22 درسًا · 484 سؤالًا · 132 بطاقة": "22 lessons · 484 questions · 132 cards",
   "22 درسًا": "22 lessons",
   "865 سؤالًا": "865 questions",
   "132 بطاقة": "132 cards",
   "مقرر تاني؟": "Another course?",
-  "المقررات السبعة جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
-    "All seven courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
+  "المقررات العشرة جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
+    "All ten courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 
@@ -491,7 +497,7 @@ window.SCIENCAWY_I18N = {
   "تقدمك في ساينساوي: دروس منجزة ومحاولات امتحان وأخطاء ترجع تحلها وتصلحها.": "Your Sciencawy progress: finished lessons, exam attempts and mistakes to revisit and fix.",
   "التدريب الذكي": "Smart training",
   "مش ملخصات وبس: تدريب على الامتحان نفسه": "Not just summaries: training for the exam itself",
-  "883 سؤالًا من امتحانات فعلية في المقررات السبعة، كل سؤال مذكور مصدره، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "883 questions from actual past exams across the seven courses, each with its source cited, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
+  "883 سؤالًا من امتحانات فعلية في سبعة من المقررات، كل سؤال مذكور مصدره، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "883 questions from actual past exams across seven of the courses, each with its source cited, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
   "أسئلة امتحانات فعلية بمصدرها": "Sourced past-exam questions",
   "اتدرب على اللي جه فعلًا، مع نقاط الامتحان محسوبة من توزيعها على الدروس.": "Train on what actually came, with exam points computed from their spread across lessons.",
   "اتدرب على الفعلي ←": "Train on past exams →",

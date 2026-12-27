@@ -461,6 +461,9 @@ const SEED_DATA_URLS = {
   "tissue-culture-2": "https://sciencawy.github.io/Sciencawy/data/tissue-culture-2.json",
   "genetics-2": "https://sciencawy.github.io/Sciencawy/data/genetics-2.json",
   "vertebrates-2": "https://sciencawy.github.io/Sciencawy/data/vertebrates-2.json",
+  "bacteriology-2": "https://sciencawy.github.io/Sciencawy/data/bacteriology-2.json",
+  "physical-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/physical-chemistry-2.json",
+  "organic-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/organic-chemistry-2.json",
 };
 
 // نفس منطق lesson_body في scripts/make_seed.py

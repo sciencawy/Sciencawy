@@ -38,7 +38,10 @@
       { href: "course.html?slug=plant-physiology-2", ar: "مقرر فسيولوجي النبات 2", en: "Plant Physiology 2 course" },
       { href: "course.html?slug=tissue-culture-2", ar: "مقرر زراعة الأنسجة 2", en: "Tissue Culture 2 course" },
       { href: "course.html?slug=genetics-2", ar: "مقرر الوراثة 2", en: "Genetics 2 course" },
-      { href: "course.html?slug=vertebrates-2", ar: "مقرر الفقاريات 2", en: "Vertebrates 2 course" }
+      { href: "course.html?slug=vertebrates-2", ar: "مقرر الفقاريات 2", en: "Vertebrates 2 course" },
+      { href: "course.html?slug=bacteriology-2", ar: "مقرر مدخل علم البكتيريا", en: "Introduction to Bacteriology course" },
+      { href: "course.html?slug=physical-chemistry-2", ar: "مقرر الكيمياء الفيزيائية", en: "Physical Chemistry course" },
+      { href: "course.html?slug=organic-chemistry-2", ar: "مقرر الكيمياء العضوية الأليفاتية", en: "Aliphatic Organic Chemistry course" }
     ];
     // رابط مشروع Supabase مشتق من عنوانه العام في الإعدادات (مش سر).
     var ref = String((S.config && S.config.SUPABASE_URL) || "")

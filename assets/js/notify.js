@@ -23,7 +23,10 @@
     "plant-physiology-2": ["فسيولوجي النبات 2", "Plant Physiology 2"],
     "tissue-culture-2": ["زراعة الأنسجة 2", "Tissue Culture 2"],
     "genetics-2": ["الوراثة 2", "Genetics 2"],
-    "vertebrates-2": ["الفقاريات 2", "Vertebrates 2"]
+    "vertebrates-2": ["الفقاريات 2", "Vertebrates 2"],
+    "bacteriology-2": ["مدخل علم البكتيريا", "Introduction to Bacteriology"],
+    "physical-chemistry-2": ["الكيمياء الفيزيائية", "Physical Chemistry"],
+    "organic-chemistry-2": ["الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry"]
   };
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------

@@ -11,7 +11,10 @@
     { slug: "plant-physiology-2", title: "فسيولوجي النبات 2", title_en: "Plant Physiology 2" },
     { slug: "tissue-culture-2", title: "زراعة الأنسجة 2", title_en: "Tissue Culture 2" },
     { slug: "genetics-2", title: "الوراثة 2", title_en: "Genetics 2" },
-    { slug: "vertebrates-2", title: "الفقاريات 2", title_en: "Vertebrates 2" }
+    { slug: "vertebrates-2", title: "الفقاريات 2", title_en: "Vertebrates 2" },
+    { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology" },
+    { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry" },
+    { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry" }
   ];
   var TOTAL_QUESTIONS = 40;
   var DURATION_SEC = 60 * 60;
