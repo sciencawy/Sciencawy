@@ -2,13 +2,10 @@
   "use strict";
   var S = window.Sciencawy;
   var G = window.SciencawyGuard || {};
-  var form = document.querySelector("#auth-form");
   var status = document.querySelector("#auth-status");
-  var logoutBtn = document.querySelector("#logout");
   var googleBtn = document.querySelector("#google-login");
   var accountActions = document.querySelector("#account-actions");
   var adminLink = document.querySelector("#admin-link");
-  var action = "login";
 
   var returnTo = null;
   try {
@@ -35,7 +32,6 @@
   // بعد أي دخول ناجح: الأدمن يروح لوجهته، والطالب الناقص بياناته يكملها
   // الأول، والمكتمل يرجع لصفحته أو للمقررات.
   function afterLogin(session, message) {
-    logoutBtn.hidden = false;
     showAccountActions(session);
     if (message) status.textContent = message;
     var user = (session && session.user) || {};
@@ -141,12 +137,10 @@
 
   if (!oauthHandled && S.session()) {
     status.textContent = S.t("إنت مسجل دخولك بالفعل.", "You are already logged in.");
-    logoutBtn.hidden = false;
     showAccountActions(S.session());
     if (S.refreshSession) {
       S.refreshSession().then(function (session) {
         if (!session) {
-          logoutBtn.hidden = true;
           showAccountActions(null);
           status.textContent = returnTo ? loginFirstMessage()
             : S.t("سجّل دخولك الأول علشان تستخدم المساعد الذكي.",
@@ -165,16 +159,6 @@
       !status.textContent) {
     status.textContent = loginFirstMessage();
   }
-
-  form.querySelectorAll("[data-auth-action]").forEach(function (btn) {
-    btn.addEventListener("click", function () { action = btn.dataset.authAction; });
-  });
-  logoutBtn.addEventListener("click", function () {
-    S.saveSession(null);
-    logoutBtn.hidden = true;
-    showAccountActions(null);
-    status.textContent = S.t("اتسجل خروجك.", "You have been logged out.");
-  });
 
   if (googleBtn) {
     googleBtn.addEventListener("click", function () {
