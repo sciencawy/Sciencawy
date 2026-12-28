@@ -6,6 +6,21 @@
   var logoutBtn = document.querySelector("#logout");
   var action = "login";
 
+  // الصفحة اللي الطالب كان رايحها قبل ما الحارس يحوّله للدخول.
+  // safeReturn من guard.js بيقبل صفحة داخلية محروسة فقط، فمفيش
+  // تحويل لنطاق خارجي ولا حلقة رجوع لصفحة الدخول نفسها.
+  var returnTo = null;
+  try {
+    var rawReturn = new URLSearchParams(window.location.search).get("return");
+    if (rawReturn && window.SciencawyGuard) {
+      returnTo = window.SciencawyGuard.safeReturn(rawReturn);
+    }
+  } catch (e) { returnTo = null; }
+  function loginFirstMessage() {
+    return S.t("سجّل دخولك الأول علشان تدخل على المادة، وبعد الدخول هنرجّعك لنفس الصفحة اللي كنت رايحها.",
+               "Log in first to open the course, and we will take you back to the page you were heading to.");
+  }
+
   if (!S.supabaseReady) {
     S.showNotice(S.t("تسجيل الدخول لسه مش متفعّل: خدمة الحسابات مش مضبوطة بعد.", "Login is not enabled yet: the accounts service is not set up."));
   }
@@ -17,11 +32,22 @@
       S.refreshSession().then(function (session) {
         if (!session) {
           logoutBtn.hidden = true;
-          status.textContent = S.t("سجّل دخولك الأول علشان تستخدم المساعد الذكي.",
-                                   "Log in first to use the smart assistant.");
+          status.textContent = returnTo ? loginFirstMessage()
+            : S.t("سجّل دخولك الأول علشان تستخدم المساعد الذكي.",
+                  "Log in first to use the smart assistant.");
+        } else if (returnTo) {
+          window.location.replace(returnTo);
         }
-      }).catch(function () { /* خطأ شبكة: سيب الحالة كما هي */ });
+      }).catch(function () {
+        /* خطأ شبكة: الجلسة محفوظة، ارجع للصفحة المطلوبة بها */
+        if (returnTo) window.location.replace(returnTo);
+      });
+    } else if (returnTo) {
+      window.location.replace(returnTo);
     }
+  }
+  if (!S.session() && returnTo) {
+    status.textContent = loginFirstMessage();
   }
   form.querySelectorAll("[data-auth-action]").forEach(function (btn) {
     btn.addEventListener("click", function () { action = btn.dataset.authAction; });
@@ -76,6 +102,7 @@
           });
           logoutBtn.hidden = false;
           status.textContent = action === "signup" ? S.t("اتعمل حسابك واتسجل دخولك.", "Your account was created and you are logged in.") : S.t("أهلًا بيك، اتسجل دخولك.", "Welcome, you are logged in.");
+          if (returnTo) window.location.replace(returnTo);
         } else {
           status.textContent = S.t("اتعمل الحساب. أكّد بريدك الإلكتروني لو وصلك رابط تأكيد، وبعدين سجل دخولك.", "Account created. Confirm your email if you received a confirmation link, then log in.");
         }
