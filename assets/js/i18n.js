@@ -406,7 +406,7 @@ window.SCIENCAWY_I18N = {
   "زراعة الأنسجة 2": "Tissue Culture 2",
   "الوراثة 2": "Genetics 2",
   "الفقاريات 2": "Vertebrates 2",
-  "23 درسًا · 889 سؤالًا · 138 بطاقة": "23 lessons · 889 questions · 138 cards",
+  "23 درسًا · 935 سؤالًا · 138 بطاقة": "23 lessons · 935 questions · 138 cards",
   "18 درسًا · 664 سؤالًا · 72 بطاقة": "18 lessons · 664 questions · 72 cards",
   "17 درسًا · 563 سؤالًا · 102 بطاقة": "17 lessons · 563 questions · 102 cards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
@@ -439,8 +439,8 @@ window.SCIENCAWY_I18N = {
   "17 درسًا": "17 lessons",
   "563 سؤالًا": "563 questions",
   "102 بطاقة": "102 cards",
-  "23 درسًا و889 سؤالًا و138 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
-    "23 lessons, 889 questions and 138 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
+  "23 درسًا و935 سؤالًا و138 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
+    "23 lessons, 935 questions and 138 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
   "مدخل علم البكتيريا": "Introduction to Bacteriology",
   "الكيمياء الفيزيائية": "Physical Chemistry",
   "الكيمياء العضوية الأليفاتية": "Aliphatic Organic Chemistry",

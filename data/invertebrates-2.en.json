@@ -5,9 +5,9 @@
   "subtitle": "Organized review content",
   "status": "published",
   "access": "Open to students",
-  "description": "Original simplified review summaries based on the course material, with educational figures from the material, questions, flashcards and an assistant answering from the lessons with sources.",
+  "description": "Full detailed lessons with educational figures, questions, flashcards and a study assistant from the course material.",
   "notice": "Content is original review summaries based on the course material, not a copy of the material file. No grade or specific exam-question promises.",
-  "coverage": "Covers classification bases, annelids, arthropods, molluscs and echinoderms in the second-year biology material, in focused review form."
+  "coverage": "Covers in detail classification bases, annelids, arthropods, molluscs and echinoderms for second-year Biology, with definitions, anatomy and system functions, life cycles, classification and examples, comparison tables, numbers, exceptions and common mistakes."
  },
  "lessons": [
   {
@@ -29,6 +29,22 @@
     [
      "The phyla at a glance",
      "Cnidaria are radial and diploblastic; Platyhelminthes are bilateral, triploblastic and acoelomate; Nematoda have a pseudocoelom; Annelida are segmented; Arthropoda have jointed appendages and an exoskeleton; Mollusca have a soft body and muscular foot; Echinodermata have five parts and a spiny covering. Our course focuses on the last four phyla."
+    ],
+    [
+     "The six bases in logical order",
+     "Animal classification does not start with a phylum name but with six graded questions: how many cells, what level of organisation, how many germ layers, what symmetry, is there a body cavity and of what kind, and where does the mouth arise in the embryo? Cell number separates unicellular protozoans from multicellular animals; organisation separates Parazoa such as sponges — specialised cells without true tissues and organs — from Metazoa with tissues, organs and systems. Germ layers, symmetry, coelom and mouth origin then place the phylum within Metazoa. Notice: the order of the questions is itself a mental map; answer them for any animal and you place it without blind memorisation."
+    ],
+    [
+     "Fates of the three germ layers",
+     "Germ layers are not just numbers to memorise; each has a fate. Outer ectoderm forms skin, nervous system and sense organs; middle mesoderm forms muscles, skeleton, circulatory system, kidneys and gonads; inner endoderm lines the gut and its derivatives. Diploblastic animals such as cnidarians lack mesoderm, so they have no organised true muscles or complex internal organs, with jelly-like mesoglea between the layers. In triploblastic animals, the appearance of mesoderm is what permitted organs, systems and a body cavity. Notice: absence of mesoderm explains the whole simplicity of cnidarians, not merely the number 'two layers'."
+    ],
+    [
+     "The body cavity: three states, not two",
+     "A true coelom is a fluid-filled cavity lined entirely by mesodermal peritoneum, separating body wall from gut so each moves independently; the fluid acts as a hydrostatic skeleton and organs hang in mesenteries. In acoelomates such as flatworms, mesodermal tissue fills the space between wall and gut, so there is no cavity at all. In pseudocoelomates such as nematodes a cavity exists but is not lined by mesoderm on the gut side. Notice: the precise difference is not whether a space exists, but whether mesoderm lines it on both sides."
+    ],
+    [
+     "Protostomes, deuterostomes and our four phyla",
+     "In protostomes the blastopore usually becomes the mouth and the coelom forms by splitting mesoderm; they include annelids, arthropods and molluscs — three of our course phyla. In deuterostomes the blastopore becomes the anus, the mouth forms from a new opening, and the coelom pouches from the embryonic gut; they include echinoderms and chordates. This explains a neat paradox: a sea star is evolutionarily closer to humans than to an earthworm despite its strange shape. The shared trochophore larva of annelids and molluscs evidences their kinship. Notice: adult echinoderm radial symmetry is secondary; its larva is bilateral like other deuterostomes."
     ]
    ],
    "key": [
@@ -36,7 +52,9 @@
     "Radial symmetry: Body divisible around a central axis into similar parts",
     "Bilateral symmetry: Right and left body halves are similar",
     "True coelom: Body cavity lined by mesoderm",
-    "Pseudocoelom: Cavity without a complete mesodermal lining"
+    "Pseudocoelom: Cavity without a complete mesodermal lining",
+    "Six bases: cells, organisation, layers, symmetry, coelom, mouth origin.",
+    "Echinoderms are deuterostomes; annelids, arthropods and molluscs are protostomes."
    ],
    "table": {
     "headers": [
@@ -59,6 +77,18 @@
      [
       "True coelom",
       "Body cavity lined by mesoderm"
+     ],
+     [
+      "Parazoa",
+      "Multicellular without true tissues and organs, e.g. sponges"
+     ],
+     [
+      "Blastopore",
+      "Embryonic opening becoming mouth or anus"
+     ],
+     [
+      "Trochophore",
+      "Ciliated swimming larva of annelids and molluscs"
      ]
     ]
    },
@@ -94,12 +124,26 @@
     [
      "Metazoa",
      "Multicellular animals with tissues and organs"
+    ],
+    [
+     "Parazoa",
+     "Multicellular without true tissues and organs, e.g. sponges"
+    ],
+    [
+     "Blastopore",
+     "Embryonic opening becoming mouth or anus"
+    ],
+    [
+     "Trochophore",
+     "Ciliated swimming larva of annelids and molluscs"
     ]
    ],
    "mistakes": [
     "Sponges are Parazoa, not truly organized Metazoa.",
     "A pseudocoelom is not a true coelom; it lacks mesodermal lining.",
-    "Adult echinoderms are radial but their larvae are bilateral."
+    "Adult echinoderms are radial but their larvae are bilateral.",
+    "Not all radial symmetry is primitive; echinoderm radiality is secondary and the larva bilateral.",
+    "A pseudocoelom is a real space, just not mesoderm-lined on the gut side."
    ],
    "summary": "Distinguish animals by cell number, organization, germ layers, symmetry, body cavity and mouth origin, and link each phylum to its hallmark trait. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -110,9 +154,13 @@
     [
      "Give an example or function related to Radial symmetry.",
      "Body divisible around a central axis into similar parts."
+    ],
+    [
+     "Why is a sea star evolutionarily closer to humans than an earthworm?",
+     "It is a deuterostome like chordates: blastopore becomes anus and mouth forms anew, while the worm is a protostome."
     ]
    ],
-   "keywords": "classification germ layers symmetry coelom phyla تصنيف تماثل تجويف Bases of Animal Classification and the Major Phyla",
+   "keywords": "classification germ layers symmetry coelom phyla تصنيف تماثل تجويف Bases of Animal Classification and the Major Phyla The six bases in logical order Fates of the three germ layers The body cavity: three states, not two Protostomes, deuterostomes and our four phyla",
    "order": 1,
    "source": "Invertebrates 2 material, pp. 6–30",
    "images": [
@@ -151,6 +199,22 @@
     [
      "Internal systems",
      "The gut is complete with mouth and anus and regionally specialized. Respiration is mostly cutaneous, with gills in some polychaetes. Circulation is closed, with dorsal and ventral vessels joined laterally. The nervous system has a brain (paired cerebral ganglia) and a double ventral nerve cord with a ganglion per segment. Excretion is by paired nephridia in most segments. Polychaetes usually have separate sexes; oligochaetes and leeches are hermaphroditic with cross-fertilization."
+    ],
+    [
+     "Numbers, distribution and classification",
+     "Annelids are a successful phylum in water and on land, about 15,000 species in the course material, from under 3 mm to over 3 m, including earthworms, sand worms, fan worms and leeches, spread through seas, brackish and fresh water and moist soil. The course divides them into two classes: Polychaeta, and Clitellata with subclasses Oligochaeta and Hirudinea. Notice: presence or absence of a clitellum is the first key to the division — polychaetes never have one, clitellates have a permanent or seasonal temporary one."
+    ],
+    [
+     "Prostomium and peristomium: correcting the slide table",
+     "The slides' comparison table of prostomium and peristomium is garbled; correctly, the prostomium is the part in front of the mouth, bearing no mouth but sense organs such as tentacles, palps and eyes in polychaetes, and pushing the body into soil or sediment. The peristomium is the first true segment surrounding the mouth on all sides, sometimes bearing sensory cirri. The body ends posteriorly in the pygidium bearing the anus. Notice: prostomium and pygidium are not true trunk segments, so do not count them as segments."
+    ],
+    [
+     "Body wall and setae with their functions",
+     "From outside inward the body wall is: thin flexible cuticle secreted by a one-layered columnar epidermis, a thin circular muscle layer, a thick longitudinal muscle layer, then peritoneum lining the coelom and forming septa and vessel-bearing mesenteries. Setae are chitinous bristles secreted by the epidermis, usually repeated in every segment, serving as anchors in burrowing and crawling, preventing slipping and capture, sometimes aiding swimming, protection and camouflage. Notice: setae are chitinous but no exoskeleton; the annelid body is soft and relies on coelomic fluid pressure."
+    ],
+    [
+     "Systems in exam detail: gut, circulation, excretion, nerves",
+     "The gut is complete and regionalised: pharynx possibly with teeth or jaws, oesophagus, storage crop, grinding gizzard, and intestine with a dorsal typhlosole fold increasing absorption area, surrounded by chloragogen cells that synthesise glycogen and fats, convert amino acids to urea and ammonia in a liver-like role, and move to repair wounds. Circulation is closed: a dorsal vessel pumps blood forward and a ventral vessel backward, joined by capillary networks, with five pairs of lateral hearts in the earthworm. Excretion is by a pair of nephridia per segment: ciliated nephrostome funnel collecting from coelomic fluid, coiled tubule wrapped in capillaries reabsorbing, a bladder, then a nephridiopore. Nerves are a two-ganglion brain above the pharynx and a double ventral cord with a ganglion per segment; senses include eyes, taste buds, tactile tentacles and statocyst balance organs. Notice: every system repeats segmentally except the main gut and vessels."
     ]
    ],
    "key": [
@@ -158,7 +222,9 @@
     "Prostomium: Head region in front of the mouth",
     "Peristomium: Segment surrounding the mouth",
     "Septa: Tissue walls separating segments internally",
-    "Setae: Small chitinous bristles for anchoring and movement"
+    "Setae: Small chitinous bristles for anchoring and movement",
+    "Division: Polychaeta without clitellum; Clitellata with one (oligochaetes, leeches).",
+    "Typhlosole increases absorption; chloragogen cells are liver-like in function."
    ],
    "table": {
     "headers": [
@@ -181,6 +247,18 @@
      [
       "Septa",
       "Tissue walls separating segments internally"
+     ],
+     [
+      "Pygidium",
+      "Terminal part bearing the anus"
+     ],
+     [
+      "Typhlosole",
+      "Dorsal intestinal fold increasing absorption area"
+     ],
+     [
+      "Nephrostome",
+      "Ciliated funnel collecting waste from coelomic fluid"
      ]
     ]
    },
@@ -216,12 +294,26 @@
     [
      "Nephridia",
      "Paired excretory organs in most segments"
+    ],
+    [
+     "Pygidium",
+     "Terminal part bearing the anus"
+    ],
+    [
+     "Typhlosole",
+     "Dorsal intestinal fold increasing absorption area"
+    ],
+    [
+     "Nephrostome",
+     "Ciliated funnel collecting waste from coelomic fluid"
     ]
    ],
    "mistakes": [
     "The prostomium is not a complete true segment; it lies before the mouth.",
     "Annelid circulation is closed, unlike most arthropods and molluscs.",
-    "Leeches are the exception: their coelom is reduced and tissue-filled."
+    "Leeches are the exception: their coelom is reduced and tissue-filled.",
+    "The prostomium is before the mouth and does not bear it; the peristomium surrounds the mouth.",
+    "Most annelids are not hermaphroditic; polychaetes are usually dioecious, hermaphroditism is in clitellates."
    ],
    "summary": "Understand metamerism, body wall, movement, digestion, circulation and excretion in annelids. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -232,9 +324,13 @@
     [
      "Give an example or function related to Prostomium.",
      "Head region in front of the mouth."
+    ],
+    [
+     "Order the body-wall layers from outside inward.",
+     "Cuticle, epidermis, thin circular muscle, thick longitudinal muscle, peritoneum lining the coelom."
     ]
    ],
-   "keywords": "annelida metamerism prostomium setae nephridia حلقيات تعقيل Phylum Annelida: General Traits and Systems",
+   "keywords": "annelida metamerism prostomium setae nephridia حلقيات تعقيل Phylum Annelida: General Traits and Systems Numbers, distribution and classification Prostomium and peristomium: correcting the slide table Body wall and setae with their functions Systems in exam detail: gut, circulation, excretion, nerves",
    "order": 2,
    "source": "Invertebrates 2 material, pp. 31–55",
    "images": [
@@ -266,6 +362,22 @@
     [
      "Feeding and systems",
      "Free-swimming forms are predators with an eversible pharynx and jaws; sedentary forms deposit-feed or filter-feed with fan-like tentacles. Circulation is closed, excretion by nephridia, respiration by gills or body surface."
+    ],
+    [
+     "Nereis: the example exams ask for by name",
+     "Nereis, the sand or rag/clam worm, is the model polychaete and its name recurs in actual exams, including its economic importance and comparison with earthworm and leech. Its body is long and segmented with a distinct head: prostomium bearing a pair of anterior tentacles, a pair of palps and four eyes, and peristomium bearing four pairs of sensory cirri around the mouth. Its eversible pharynx carries a pair of serrated chitinous jaws, suddenly turning out to seize prey and retracting with it. It lives in sandy and muddy burrows on shores and estuaries, feeding on organic matter and small prey. Notice: economically it is key food for fish and crustaceans in shore food webs and is used as fishing bait."
+    ],
+    [
+     "The two-branched parapodium and locomotion",
+     "A parapodium is not a simple outgrowth but biramous: a dorsal notopodium and ventral neuropodium, each with a bundle of setae and a supporting aciculum rod acting as the foot's internal skeleton, plus dorsal and ventral sensory cirri. The worm moves by muscular contraction waves passing along the body with parapodia beating as paddles, crawling on the bottom or swimming. The thin vascular parapodial surface also serves partly in respiration, and in some species parapodia modify into feeding fans, mucous bags for food collection, or water-current makers. Notice: the biramous parapodium resembles a crustacean limb in shape but is neither jointed nor skeletal."
+    ],
+    [
+     "Sense organs and three feeding modes",
+     "Head sense organs are detailed in the course: prostomial tentacles for touch, palps for touch, taste and smell, nuchal organs for smell and chemoreception detecting prey, peristomial cirri for touch, and eyes that form no image but detect light-intensity changes. Feeding takes three forms: free-swimming predators with eversible pharynx and jaws, sedentary deposit feeders swallowing sediment and extracting organics, and sedentary filter feeders with ciliated fan tentacles. The gut runs pharynx and jaws, cuticle-lined oesophagus, midgut secreting enzymes posteriorly and absorbing, hindgut and anus. Notice: feeding mode follows lifestyle, free-living or tube-dwelling sedentary."
+    ],
+    [
+     "Reproduction, trochophore and the heteronereis change",
+     "Sexes are usually separate, gonads repeat in many segments, fertilisation is external in water, and a ciliated swimming trochophore larva hatches, settles and becomes a young worm; some species also reproduce asexually by lateral budding. In Nereis and relatives, epitoky occurs: the mature worm transforms into a heteronereis stage with large eyes and broad flattened parapodia for swimming, rising en masse to the surface at night in set seasons to release gametes — swarming. Notice: no clitellum or cocoon here; external fertilisation and a free larva are the exact opposite of the earthworm."
     ]
    ],
    "key": [
@@ -273,7 +385,9 @@
     "Prostomial tentacles: Tactile sensory appendages on the head",
     "Eversible pharynx: Turned outward to catch prey",
     "Deposit feeding: Eating sediment and extracting food",
-    "Filter feeding: Filtering particles from water with tentacles"
+    "Filter feeding: Filtering particles from water with tentacles",
+    "Nereis: distinct head, four eyes, eversible jawed pharynx; food-web and bait importance.",
+    "Parapodium has two branches: dorsal notopodium and ventral neuropodium with supporting acicula."
    ],
    "table": {
     "headers": [
@@ -296,6 +410,18 @@
      [
       "Deposit feeding",
       "Eating sediment and extracting food"
+     ],
+     [
+      "Nereis",
+      "Marine sand worm, model polychaete"
+     ],
+     [
+      "Heteronereis",
+      "Swarming sexual swimming stage of Nereis"
+     ],
+     [
+      "Nuchal organs",
+      "Head smell and chemoreception organs"
      ]
     ]
    },
@@ -331,12 +457,26 @@
     [
      "Dioecious",
      "Separate male and female"
+    ],
+    [
+     "Nereis",
+     "Marine sand worm, model polychaete"
+    ],
+    [
+     "Heteronereis",
+     "Swarming sexual swimming stage of Nereis"
+    ],
+    [
+     "Nuchal organs",
+     "Head smell and chemoreception organs"
     ]
    ],
    "mistakes": [
     "Polychaetes lack a clitellum; it defines Clitellata.",
     "Parapodia are not jointed legs like arthropods'.",
-    "Not all are predators; sedentary ones filter or deposit-feed."
+    "Not all are predators; sedentary ones filter or deposit-feed.",
+    "Nereis eyes detect light but form no image.",
+    "Polychaete fertilisation is external with a trochophore, no cocoon as in earthworms."
    ],
    "summary": "Recognize polychaetes by their distinct head, parapodia and feeding modes. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -347,9 +487,13 @@
     [
      "Give an example or function related to Prostomial tentacles.",
      "Tactile sensory appendages on the head."
+    ],
+    [
+     "Compare Nereis, earthworm and leech in clitellum and parapodia.",
+     "Nereis has no clitellum but parapodia; earthworm has a clitellum, no parapodia, few setae; leech has a temporary clitellum, no setae or parapodia, and two suckers."
     ]
    ],
-   "keywords": "polychaeta parapodia sand worm عديدة الأشواك Class Polychaeta",
+   "keywords": "polychaeta parapodia sand worm عديدة الأشواك Class Polychaeta Nereis: the example exams ask for by name The two-branched parapodium and locomotion Sense organs and three feeding modes Reproduction, trochophore and the heteronereis change",
    "order": 3,
    "source": "Invertebrates 2 material, pp. 56–63",
    "images": [
@@ -381,6 +525,22 @@
     [
      "Reproduction",
      "Hermaphroditic but cross-fertilizing: two worms join by mucus. The clitellum secretes a cocoon that slides forward collecting eggs and sperm, then closes and is buried; young hatch directly with no larva."
+    ],
+    [
+     "Class traits, habitat and nocturnal behaviour",
+     "Oligochaetes number over 3,000 species in the course, mostly terrestrial earthworms burrowing in moist soil and emerging at night to feed on detritus and vegetation, with a few freshwater forms. The prostomium lacks sensory structures; there is no distinct head, no eyes and no parapodia, and setae are few and short, protruding directly from the body wall. The wall has a protective collagenous cuticle secreted by the epidermis, segmental pores leaking coelomic fluid to lubricate the surface, and numerous mucous glands. Notice: skin moisture is not a preference but a breathing requirement, hence nocturnal activity in damp soil."
+    ],
+    [
+     "Digestion step by step, typhlosole and chloragogen",
+     "The gut in the order exams demand: mouth, pharynx pumping food in, oesophagus, crop storing temporarily, muscular cuticle-lined gizzard grinding, intestine where most chemical digestion and absorption occur, anus. The worm eats soil itself and the intestine sorts out nutrients for absorption, while the typhlosole — a longitudinal dorsal fold — greatly increases absorption area. Around the intestine, chloragogen cells store nutrients, synthesise glycogen and fats and eliminate some metabolic wastes. Notice: crop always precedes gizzard — storage, then grinding, then digestion; reversing them is a common exam error."
+    ],
+    [
+     "Senses and nerves without eyes",
+     "Earthworms have no eyes, but their skin is rich in chemo- and mechanoreceptor sensory cells, with chemoreceptors especially on the prostomium, many free tactile nerve endings, and photoreceptors in the epidermis distinguishing light from dark so the worm flees strong light that would dry it and expose it to predators. The nervous system is a ganglionic mass forming an anterior brain usually dorsal to the pharynx, a paired ventral cord in primitive forms or single in advanced ones, with a segmental ganglion swelling in each segment. Excretion is by paired metameric metanephridia whose ciliated funnels remove waste from coelomic fluid and open outside by excretory pores. Notice: no eye does not mean no light sense."
+    ],
+    [
+     "Reproduction in detail and ecological-economic importance",
+     "Hermaphroditic with cross-fertilisation: two worms are held together by clitellar mucus and ventral setae and exchange sperm, which travel to seminal receptacles for storage, then separate. Each clitellum then secretes a cocoon sheath that slides forward, passing the oviduct openings to collect eggs, then the seminal receptacles to collect stored sperm, so fertilisation occurs inside the cocoon, which slips off, seals and is buried, hatching juvenile worms directly with no larva. Ecologically and economically: their casts are rich in plant nutrients, burrows aerate soil and improve drainage, they turn over organic matter, and they are food for birds and fish and fishing bait. Notice: earthworm economic importance appears in actual exams — memorise soil aeration and nutrient-rich casts together."
     ]
    ],
    "key": [
@@ -388,7 +548,9 @@
     "Crop: Region for temporary food storage",
     "Gizzard: Muscular region for grinding food",
     "Cocoon: Case protecting fertilized eggs in soil",
-    "Hermaphrodite: Bears both male and female organs"
+    "Hermaphrodite: Bears both male and female organs",
+    "Gut order: pharynx, oesophagus, crop, gizzard, intestine with typhlosole.",
+    "Importance: soil aeration, nutrient-rich casts, food and bait."
    ],
    "table": {
     "headers": [
@@ -411,6 +573,18 @@
      [
       "Cocoon",
       "Case protecting fertilized eggs in soil"
+     ],
+     [
+      "Seminal receptacles",
+      "Sacs storing the partner's sperm"
+     ],
+     [
+      "Worm casts",
+      "Faeces rich in plant nutrients"
+     ],
+     [
+      "Photoreceptors",
+      "Epidermal cells sensing light without eyes"
      ]
     ]
    },
@@ -446,12 +620,26 @@
     [
      "Direct development",
      "Young hatch like adults with no larva"
+    ],
+    [
+     "Seminal receptacles",
+     "Sacs storing the partner's sperm"
+    ],
+    [
+     "Worm casts",
+     "Faeces rich in plant nutrients"
+    ],
+    [
+     "Photoreceptors",
+     "Epidermal cells sensing light without eyes"
     ]
    ],
    "mistakes": [
     "Earthworms are hermaphrodites but usually do not self-fertilize.",
     "The gizzard grinds and the crop stores, not the reverse.",
-    "Dry skin means suffocation; respiration is cutaneous."
+    "Dry skin means suffocation; respiration is cutaneous.",
+    "Fertilisation occurs inside the sliding cocoon, not while the worms are joined.",
+    "Exchanged sperm are stored first and used later."
    ],
    "summary": "Explain earthworm structure, feeding, respiration and cocoon reproduction. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -462,9 +650,13 @@
     [
      "Give an example or function related to Crop.",
      "Region for temporary food storage."
+    ],
+    [
+     "Why does the earthworm emerge at night?",
+     "Its cutaneous breathing needs moist skin; night is less drying and hot and safer from predators, and its photoreceptors warn it of light."
     ]
    ],
-   "keywords": "oligochaeta earthworm clitellum cocoon gizzard دودة الأرض Oligochaeta and the Earthworm",
+   "keywords": "oligochaeta earthworm clitellum cocoon gizzard دودة الأرض Oligochaeta and the Earthworm Class traits, habitat and nocturnal behaviour Digestion step by step, typhlosole and chloragogen Senses and nerves without eyes Reproduction in detail and ecological-economic importance",
    "order": 4,
    "source": "Invertebrates 2 material, pp. 64–75",
    "images": [
@@ -503,6 +695,22 @@
     [
      "Respiration and reproduction",
      "Respiration is mostly through skin; a few have gills. Hermaphroditic with cross-fertilization; the male system lies in segments 13–21 with nine pairs of testes, the female in segment 12, and the clitellum forms an egg cocoon."
+    ],
+    [
+     "Form, numbers, colour and exact segmentation",
+     "Leeches number about 500 species in the course slides, mostly 10–15 cm long and some to 35 cm, dorsoventrally flattened, broader near the posterior end and narrower anteriorly, dorsal surface yellow-green and ventral orange-yellow or orange-red in the course example. Segmentation is fixed: 33 true segments or somites, each except the first two and last seven subdivided externally into annuli, a typical segment having five annuli. The clitellum is temporary, formed by segments 9, 10 and 11 only in the breeding season. They live in freshwater ponds, marshes and streams, without parapodia or setae. Notice: counting external annuli never equals the true segment number."
+    ],
+    [
+     "Body wall, botryoidal tissue and reduced coelom",
+     "The body wall has five layers in the course: thin cuticle, simple columnar epidermis with modified glandular mucous cells, dermis with matrix, pigment cells, muscle fibres and a capillary network, muscles — outer circular crossed by oblique fibres and inner longitudinal — then botryoidal tissue beneath the longitudinal muscles surrounding the gut and filling the whole coelom except haemocoelomic spaces, probably excretory in function. Hence there is no hydrostatic skeleton as in earthworms; locomotion is by looping with the two suckers and swimming by undulation. Notice: coelom reduction is the leeches' most important exception within annelids."
+    ],
+    [
+     "Digestion by numbers: jaws, crop, stomach, rectum",
+     "The buccal region has three serrated chitinous jaws cutting the skin, the pharynx in segments 4–7 acts as a suction pump, and salivary glands opening into it secrete hirudin — a peptide anticoagulant, not an enzyme as the slides say — keeping blood liquid during and after sucking. The crop extends over 11 segments, 8–18, with lateral diverticula storing an enormous blood quantity digested very slowly; the stomach is the digestive region in segment 19, the intestine absorbs, and the rectum runs slightly upward to a mid-dorsal anus on segment 26. Notice: these segment numbers are direct exam questions: pharynx 4–7, crop 8–18, stomach 19, anus 26."
+    ],
+    [
+     "Excretion, nerves, reproduction and medical-economic importance",
+     "Excretion is by 17 pairs of nephridia in segments 7–23. Nerves are a pair of suprapharyngeal ganglia above the pharynx joined by circumpharyngeal connectives to a double ventral cord running inside the ventral blood sinus. Hermaphroditic with cross-fertilisation like earthworms, but fertilisation is internal in the vagina and fertilised ova pass into a cocoon. The male system lies in segments 13–21: nine pairs of testes in coelomic sacs, short vasa efferentia then a long vas deferens coiling anteriorly in segment 11 as epididymis or seminal vesicle, then an ejaculatory duct to a prostate gland from which a curved muscular penis opens by the male pore on segment 11. The female system is in segment 12: ovaries in an ovisac, oviducts and vagina, the common oviduct wall bearing albumen-secreting cells as an albumen gland, female pore on segment 12. Medically and economically, Hirudo medicinalis is used in microsurgery to relieve venous congestion, its hirudin underlies anticoagulant drugs, and leeches feed fish and water birds. Notice: male pore 11 precedes female pore 12, opposite to many students' expectation."
     ]
    ],
    "key": [
@@ -510,7 +718,9 @@
     "Annuli: Surface subdivisions of each segment",
     "Hirudin: Salivary substance preventing blood clotting",
     "Serrated jaws: Three chitinous jaws cutting the skin",
-    "Botryoidal tissue: Tissue filling the reduced coelom"
+    "Botryoidal tissue: Tissue filling the reduced coelom",
+    "Segment numbers: pharynx 4–7, crop 8–18, stomach 19, anus 26, nephridia 7–23.",
+    "Hirudin is a peptide anticoagulant; the medicinal leech is used surgically."
    ],
    "table": {
     "headers": [
@@ -533,6 +743,14 @@
      [
       "Serrated jaws",
       "Three chitinous jaws cutting the skin"
+     ],
+     [
+      "Diverticula",
+      "Crop pouches storing the blood meal"
+     ],
+     [
+      "Hirudo medicinalis",
+      "Medicinal leech, source of hirudin"
      ]
     ]
    },
@@ -568,12 +786,22 @@
     [
      "Nine pairs of testes",
      "In segments 13–21"
+    ],
+    [
+     "Diverticula",
+     "Crop pouches storing the blood meal"
+    ],
+    [
+     "Hirudo medicinalis",
+     "Medicinal leech, source of hirudin"
     ]
    ],
    "mistakes": [
     "External annuli outnumber the true 33 segments.",
     "Leeches lack setae, unlike other annelids.",
-    "Hirudin prevents clotting; it does not dissolve clots."
+    "Hirudin prevents clotting; it does not dissolve clots.",
+    "Hirudin is a peptide, not an enzyme, and prevents rather than dissolves clots.",
+    "The leech clitellum is temporary and seasonal, segments 9–11, not permanent as in earthworms."
    ],
    "summary": "Recognize the leech by its suckers, jaws, long crop and reproduction. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -584,9 +812,13 @@
     [
      "Give an example or function related to Annuli.",
      "Surface subdivisions of each segment."
+    ],
+    [
+     "Why does one blood meal last a leech months?",
+     "Its crop spanning segments 8–18 with diverticula stores a huge volume, hirudin keeps it liquid, and stomach-intestine digestion is very slow."
     ]
    ],
-   "keywords": "hirudinea leech sucker hirudin علقة ممص Hirudinea and the Leech",
+   "keywords": "hirudinea leech sucker hirudin علقة ممص Hirudinea and the Leech Form, numbers, colour and exact segmentation Body wall, botryoidal tissue and reduced coelom Digestion by numbers: jaws, crop, stomach, rectum Excretion, nerves, reproduction and medical-economic importance",
    "order": 5,
    "source": "Invertebrates 2 material, pp. 76–92",
    "images": [
@@ -618,6 +850,22 @@
     [
      "Molting and success",
      "Growth is by ecdysis under hormonal control: the old skeleton separates and is shed, the body expands, then the new skeleton hardens. Their success comes from the protective skeleton, specialized appendages, small size, reproductive capacity and adaptability. Economically: food such as shrimp and crab, honey and pollination, but also disease vectors, pests and stings."
+    ],
+    [
+     "Distribution and full general characters",
+     "Arthropods are the largest animal phylum, about 900,000 described species in the course material forming some 80% of known animal species, in almost every habitat, even your room. Their traits: bilateral symmetry; segmented body grouped into tagmata such as head-thorax-abdomen or cephalothorax-abdomen; jointed appendages primitively one pair per segment, modified as jaws, gills and legs; cuticular exoskeleton of protein, lipid, chitin and often calcium carbonate, secreted by the epidermis and moulted periodically; complex striated muscles for rapid action and smooth for viscera, no cilia; adult coelom reduced, most of the cavity a blood-filled haemocoel of sinuses; complete gut with mouthparts modified from appendages. Notice: a true coelom exists in the embryo then reduces — do not call them primarily acoelomate."
+    ],
+    [
+     "Exoskeleton layers and moulting step by step",
+     "The skeleton is a thin outer protein epicuticle — in terrestrial arthropods such as insects and spiders containing waxes reducing evaporative water loss — over a thick inner chitin-protein procuticle divided into outer exocuticle and inner endocuticle. At joints it is thin and flexible, moving easily. Moulting or ecdysis is hormonally controlled: epidermal cells release enzymes digesting the old skeleton's base and much of the endocuticle, secrete a new skeleton beneath the old, the old splits along specific lines and the animal pulls out, expanding before the new one hardens. The following days are dangerous: the new skeleton is soft and the animal, exposed to predators and desiccation, must hide. Notice: advantages are protection, support, muscle attachment, joint flexibility and waterproofing; disadvantages are weight and obligatory moulting."
+    ],
+    [
+     "Phylum systems: breathing, excretion, nerves, reproduction",
+     "Circulation is open with a dorsal contractile heart, arteries and blood sinuses bathing the organs. Breathing varies with habitat: body surface in some aquatic insect larvae, gills on thoracic or abdominal appendages in crustaceans, tracheae piping air directly to cells in insects, book lungs in arachnids, tracheal lungs in some true spiders. Excretion is by paired coxal, antennal or maxillary glands homologous with annelid metameric nephridia, or Malpighian tubules in insects and spiders. Nerves follow the annelid plan: dorsal brain, ring around the gullet and double ventral ganglion chain fusing in some species, with well-developed senses. Sexes are usually separate with paired organs and ducts, fertilisation usually internal, eggs laid or live-bearing, metamorphosis common, parthenogenesis in some. Notice: diversity of respiratory and excretory organs is what distinguishes its classes in exams."
+    ],
+    [
+     "Secret of diversity and two-sided economic importance",
+     "The course gives five causes of diversity and abundance: the highly protective exoskeleton; segmentation and appendages for more efficient locomotion; air piped directly to cells by tracheae on land; highly developed sense organs; and reduced competition through metamorphosis, larva and adult using different niches. Economically beneficial: food such as lobsters, crabs and shrimps, bee honey, plankton as fish food, insects as food for birds and animals, silkworm silk, and crop pollination. Harmful: disease vectors such as tsetse fly, sand fly and female Anopheles of malaria, painful stings and bites few injecting dangerous toxins, and agricultural and stored-product pests. Notice: economic-importance questions want both sides with examples, not only the beneficial."
     ]
    ],
    "key": [
@@ -625,7 +873,9 @@
     "Epicuticle: Thin waxy outer layer",
     "Procuticle: Thick inner chitinous layer",
     "Ecdysis / Molting: Shedding the old skeleton to grow",
-    "Open circulation: Blood bathing organs in sinuses"
+    "Open circulation: Blood bathing organs in sinuses",
+    "Five diversity causes: skeleton, appendages, direct air, senses, metamorphosis reducing competition.",
+    "Excretion by coxal/antennal/maxillary glands or Malpighian tubules by class."
    ],
    "table": {
     "headers": [
@@ -648,6 +898,14 @@
      [
       "Ecdysis / Molting",
       "Shedding the old skeleton to grow"
+     ],
+     [
+      "Haemocoel",
+      "Blood-sinus cavity bathing the organs"
+     ],
+     [
+      "Malpighian tubules",
+      "Excretory organs of insects and spiders"
      ]
     ]
    },
@@ -683,12 +941,22 @@
     [
      "Dorsal heart",
      "Contractile heart on the dorsal side"
+    ],
+    [
+     "Haemocoel",
+     "Blood-sinus cavity bathing the organs"
+    ],
+    [
+     "Malpighian tubules",
+     "Excretory organs of insects and spiders"
     ]
    ],
    "mistakes": [
     "The skeleton does not grow with the body; growth is in jumps by molting.",
     "Arthropod blood usually does not carry oxygen; respiration is separate.",
-    "The epicuticle has almost no chitin; chitin is in the procuticle."
+    "The epicuticle has almost no chitin; chitin is in the procuticle.",
+    "The arthropod coelom is reduced in adults, not absent from the start.",
+    "Moulting begins by digesting the old skeleton's base and secreting a new one beneath before shedding."
    ],
    "summary": "Understand jointed appendages, exoskeleton layers, molting, arthropod success and economic importance. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -699,9 +967,13 @@
     [
      "Give an example or function related to Epicuticle.",
      "Thin waxy outer layer."
+    ],
+    [
+     "List the five causes of arthropod diversity.",
+     "Protective exoskeleton, segmentation and appendages for efficient locomotion, air piped to cells, developed senses, metamorphosis reducing larva-adult competition."
     ]
    ],
-   "keywords": "arthropoda exoskeleton ecdysis chitin مفصليات انسلاخ Phylum Arthropoda: Exoskeleton and Molting",
+   "keywords": "arthropoda exoskeleton ecdysis chitin مفصليات انسلاخ Phylum Arthropoda: Exoskeleton and Molting Distribution and full general characters Exoskeleton layers and moulting step by step Phylum systems: breathing, excretion, nerves, reproduction Secret of diversity and two-sided economic importance",
    "order": 6,
    "source": "Invertebrates 2 material, pp. 93–108",
    "images": [
@@ -733,6 +1005,22 @@
     [
      "The connecting link",
      "Annelid traits: worm-like body, fleshy legs, nephridial excretion, body-wall muscles. Arthropod traits: molting chitinous cuticle, antennae, tracheal respiration, dorsal heart and open circulation. Hence it is an evolutionary link."
+    ],
+    [
+     "Trilobites in detail and correcting the appendages",
+     "Trilobita takes its name from tri, three, and lobos, lobe: the body divides longitudinally into three lobes, a central axial and two lateral, and transversely into three tagmata — cephalon for feeding and sensing, thorax for locomotion, and abdomen or pygidium for viscera. All are marine and all extinct, among the oldest arthropods and their most famous fossils. They bear one pair of antennae and compound eyes, and their appendages are in fact biramous — a walking branch and a gill branch — not uniramous as the course slides state. Notice: the three lobes are longitudinal and the three tagmata transverse; confusing them is a classic exam error."
+    ],
+    [
+     "Onychophora: numbers, habitat and head structure",
+     "Onychophora, from onychos claw and phoros bearing, are called velvet or walking worms, about 70 species in the course, 1.4–15 cm long, living in rain forests and moist leafy habitats in tropical and subtropical regions and some temperate Southern Hemisphere areas; terrestrial, primitive, worm-like, without clear external segmentation, and nocturnal. The indistinct head of three segments bears a pair of antennae, a pair of jaws, a pair of oral papillae and a pair of simple eyes. The ventral mouth has claw-like mandibles surrounded by oral papillae that expel a defensive secretion. The trunk bears paired short unjointed clawed legs numbering 14–42 pairs. Notice: leg number varies between species; no fixed number to memorise."
+    ],
+    [
+     "Glue predation and Peripatus internal systems",
+     "Most velvet worms are predaceous on caterpillars, insects, snails and worms: slime glands shoot glue from the oral papillae at a distance, immobilising prey, which is then torn by the jaws while paired salivary glands opening into a median dorsal groove in the preoral cavity pass secretions in, partly digesting tissue externally before sucking. Crawling uses legs plus body extension and contraction. The gut is foregut pharynx and oesophagus, midgut stomach-intestine, hindgut rectum, anus at the hind end. Breathing is by tracheae spreading through the body opening by minute spiracles; excretion by nephridia with a long ciliated funnel, coiled duct and contractile vesicle. Nerves are paired supra-pharyngeal brain ganglia, two circumpharyngeal connectives and paired lateral longitudinal cords joined by transverse commissures like a ladder. The body wall is cuticle, epidermis, dermis and muscles. Notice: its partial external digestion resembles spiders functionally, not structurally."
+    ],
+    [
+     "The connecting link: annelid versus arthropod traits precisely",
+     "Annelid-like traits: internal segmentation, circular and longitudinal body-wall musculature, nephridial excretion, cilia and flagella in excretory and reproductive organs, and fleshy unjointed legs like primitive parapodia. Arthropod-like traits: tracheal breathing, haemocoelic body cavity, non-waxy chitinous exoskeleton that moults, and mouthparts with jaws and antennae. Sexes are separate with paired gonads; most are viviparous, some oviparous. Notice: being a connecting link does not make it a direct arthropod ancestor; it retains shared primitive traits, and its non-waxy cuticle chains it to humidity, the secret of its habitat."
     ]
    ],
    "key": [
@@ -740,7 +1028,9 @@
     "Axial lobe: Middle lengthwise lobe",
     "Onychophora: Primitive claw-bearers with fleshy clawed legs",
     "Peripatus: Onychophoran example and connecting link",
-    "Sticky slime: Ejected to immobilize prey"
+    "Sticky slime: Ejected to immobilize prey",
+    "Trilobite appendages are biramous, not uniramous.",
+    "Peripatus: 14–42 pairs of fleshy legs, glue slime, non-waxy cuticle."
    ],
    "table": {
     "headers": [
@@ -763,6 +1053,18 @@
      [
       "Peripatus",
       "Onychophoran example and connecting link"
+     ],
+     [
+      "Velvet worms",
+      "Onychophora such as Peripatus"
+     ],
+     [
+      "Oral papillae",
+      "Shoot adhesive slime at prey"
+     ],
+     [
+      "Pygidium",
+      "Posterior visceral tagma of trilobites"
      ]
     ]
    },
@@ -798,12 +1100,26 @@
     [
      "Connecting link",
      "Combines traits of two phyla"
+    ],
+    [
+     "Velvet worms",
+     "Onychophora such as Peripatus"
+    ],
+    [
+     "Oral papillae",
+     "Shoot adhesive slime at prey"
+    ],
+    [
+     "Pygidium",
+     "Posterior visceral tagma of trilobites"
     ]
    ],
    "mistakes": [
     "Peripatus legs are fleshy and unjointed, unlike true arthropods.",
     "Trilobites are wholly extinct; no living species.",
-    "The three lobes are lengthwise, not head-thorax-abdomen."
+    "The three lobes are lengthwise, not head-thorax-abdomen.",
+    "Peripatus is not a direct arthropod ancestor but retains shared primitive traits.",
+    "Peripatus legs number 14–42 pairs variably, no fixed count."
    ],
    "summary": "Recognize extinct trilobites and Peripatus as a link between annelids and arthropods. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -814,9 +1130,13 @@
     [
      "Give an example or function related to Axial lobe.",
      "Middle lengthwise lobe."
+    ],
+    [
+     "Why does Peripatus live only in humidity?",
+     "Its chitinous cuticle is non-waxy and cannot prevent water loss, and its tracheae open by minute spiracles, so it dries rapidly in dry air."
     ]
    ],
-   "keywords": "trilobita onychophora peripatus connecting link Trilobita and Onychophora (Peripatus)",
+   "keywords": "trilobita onychophora peripatus connecting link Trilobita and Onychophora (Peripatus) Trilobites in detail and correcting the appendages Onychophora: numbers, habitat and head structure Glue predation and Peripatus internal systems The connecting link: annelid versus arthropod traits precisely",
    "order": 7,
    "source": "Invertebrates 2 material, pp. 109–120",
    "images": []
@@ -840,6 +1160,22 @@
     [
      "Scolopendra",
      "A nocturnal centipede of warm regions: head and flattened trunk, long antennae, and the first trunk appendages modified into maxillipeds with poison claws injecting venom into prey. Its bite is painful to humans."
+    ],
+    [
+     "Full general characters of myriapods",
+     "Myriapoda, from myriads, many-footed: body of only two regions, head and long segmented trunk, one pair of antennae on the head, simple eyes, mandibles and maxillae, tracheal breathing, excretion by one or two pairs of Malpighian tubules, sexes separate, and never wings. Legs are uniramous and jointed. Notice: two regions like spiders, but with antennae, jaws and legs on many segments — do not confuse them with chelicerates."
+    ],
+    [
+     "Centipede versus millipede: complete exam comparison",
+     "Chilopoda such as Scolopendra: one leg pair per segment, dorsoventrally flattened body, long antennae, fast venomous predators with maxillipeds. Diplopoda such as Iulus: two leg pairs per apparent segment because each apparent segment is a diplosegment of two fused segments, cylindrical body, short antennae, slow harmless vegetarians feeding on plants and detritus, defending by curling into a ball and spraying chemicals including hydrocyanic acid in some species as in the course. Notice: milli thousand, centi hundred and pede foot are approximate names; no millipede has a thousand legs nor centipede exactly a hundred."
+    ],
+    [
+     "Scolopendra: head and trunk structure",
+     "Scolopendra, called centipede, is nocturnal in tropical and subtropical countries, carnivorous on insects, spiders, worms and slugs, living in soil and beneath stones, bark and logs in moist places and human dwellings. The long flat body is head and trunk: the distinct head is covered dorsally by a cephalic shield and bears a pair of antennae, a pair of mandibles and two pairs of maxillae. Trunk segments are numerous, each bearing a single leg pair, the last pair longer and backward-directed, sensory and defensive. Its chitinous exoskeleton is soft and flexible with very low calcium, the genital opening is at the hind end, sexes are separate, and it harms humans with a painful bite. Notice: its poorly calcified skeleton ties it to humidity like other myriapods."
+    ],
+    [
+     "Maxillipeds, venom mechanism and defence",
+     "The first pair of trunk appendages is modified into maxillipeds or forcipules, each with a sharp claw connected to a poison gland — modified legs, not true jaws despite the name — seizing prey and injecting venom to paralyse it before the jaws tear it. Its bite to humans is painful with swelling but rarely dangerous to a healthy adult. Contrast this offensive defence with the millipede's passive curling and chemical spray without biting. Notice: the venom claw sits at the front of the trunk, not the head, the recognition mark of Scolopendra in any identification question."
     ]
    ],
    "key": [
@@ -847,7 +1183,9 @@
     "Chilopoda / Centipedes: One leg pair per segment, predatory",
     "Diplopoda / Millipedes: Two leg pairs per apparent segment",
     "Maxillipeds: First trunk appendages with poison claws",
-    "Trunk: Long segmented part behind the head"
+    "Trunk: Long segmented part behind the head",
+    "The millipede apparent segment is double, hence two leg pairs.",
+    "Millipedes defend by curling and chemical spray, not biting."
    ],
    "table": {
     "headers": [
@@ -870,6 +1208,18 @@
      [
       "Maxillipeds",
       "First trunk appendages with poison claws"
+     ],
+     [
+      "Diplosegment",
+      "Two fused segments with two leg pairs in millipedes"
+     ],
+     [
+      "Cephalic shield",
+      "Dorsal cover of the Scolopendra head"
+     ],
+     [
+      "Iulus",
+      "Example vegetarian millipede"
      ]
     ]
    },
@@ -905,12 +1255,26 @@
     [
      "Predator",
      "Hunts other animals"
+    ],
+    [
+     "Diplosegment",
+     "Two fused segments with two leg pairs in millipedes"
+    ],
+    [
+     "Cephalic shield",
+     "Dorsal cover of the Scolopendra head"
+    ],
+    [
+     "Iulus",
+     "Example vegetarian millipede"
     ]
    ],
    "mistakes": [
     "Centipedes do not have exactly 100 legs; the number varies.",
     "Millipedes have two pairs per apparent segment, not one.",
-    "Poison claws are modified legs, not true jaws."
+    "Poison claws are modified legs, not true jaws.",
+    "Centipede and millipede names are approximate; real counts vary.",
+    "Millipedes do not bite or inject venom with claws."
    ],
    "summary": "Distinguish centipedes and millipedes and the structure and poison claws of Scolopendra. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -921,9 +1285,13 @@
     [
      "Give an example or function related to Chilopoda / Centipedes.",
      "One leg pair per segment, predatory."
+    ],
+    [
+     "Why do millipedes have two leg pairs per apparent segment?",
+     "Each apparent segment is a diplosegment of two fused true segments, each bearing one leg pair."
     ]
    ],
-   "keywords": "myriapoda scolopendra centipede millipede maxillipeds Myriapoda and Scolopendra",
+   "keywords": "myriapoda scolopendra centipede millipede maxillipeds Myriapoda and Scolopendra Full general characters of myriapods Centipede versus millipede: complete exam comparison Scolopendra: head and trunk structure Maxillipeds, venom mechanism and defence",
    "order": 8,
    "source": "Invertebrates 2 material, pp. 121–130",
    "images": [
@@ -955,6 +1323,22 @@
     [
      "Respiration and digestion",
      "Respiration is by book lungs: thin plates like book pages for gas exchange, sometimes tracheae. Spiders are mostly carnivorous predators; they inject venom and enzymes and drink externally digested prey. Versus insects: spiders have 8 legs, two regions, no antennae or wings."
+    ],
+    [
+     "Chelicerata and class Arachnida",
+     "Chelicerata include horseshoe crabs, spiders, ticks, mites and scorpions: a prosoma of fused head and thorax for sensing, feeding and locomotion, and an opisthosoma containing digestive, reproductive, excretory and respiratory organs. Prosomal appendages are six pairs: chelicerae, the first pincer-like feeding pair; pedipalps for sensing or feeding; and four pairs of walking legs — five in horseshoe crabs. Eyes are usual, antennae never, and most suck liquid food from prey. Class Arachnida: mostly carnivores eating insects — not all as the slides claim, since some mites eat plants or fungi — no antennae, many with eight simple eyes, excretion by coxal glands and/or Malpighian tubules, book lungs and tracheae opening by spiracles, sexes separate. Notice: absence of antennae and jaws is the chelicerate fingerprint."
+    ],
+    [
+     "Sea spiders Pycnogonida: the unexplained actual-exam question",
+     "Pycnogonida are a chelicerate class whose general characters an actual exam asks for; they are neither true spiders nor arachnids. Marine and bottom-living, the body is tiny relative to long jointed legs, usually four walking pairs and some five or six, looking like legs walking without a body. The head bears a tubular proboscis with the mouth at its tip, sucking fluids from soft prey such as sea anemones and hydroids, plus small appendages: chelicerae, palps and ovigers, especially in males, which carry and tend egg masses until hatching. The abdomen is greatly reduced and short, with no specialised respiratory or excretory organs: gas and waste exchange across the thin leg surface, and gut and gonad branches extend into the legs because the body is so small. Notice: the male carries the eggs, opposite to true spiders where the female usually guards the egg sac."
+    ],
+    [
+     "The spider inside: prosoma and abdomen",
+     "Prosoma joins abdomen by a slim pedicel waist allowing abdominal movement during silk spinning and mating displays. The prosoma is covered by a carapace; externally simple eyes usually eight, sometimes six, chelicerae with piercing fangs, pedipalps helping food handling, touch and taste and modified in males as mating organs, four pairs of jointed legs with two or three terminal claws, and brush-like scopulae especially on the legs for grip. Internally are jaw and limb muscles, a brain ganglion mass, venom glands, and a muscular pumping stomach drawing liquid food into oesophagus and pharynx. The abdomen has thinner flexible cuticle expanding with feeding and egg growth; externally book-lung covers, a gonopore in the groove between the front book-lung pair, in most female araneomorphs a separate plaque-like epigynum mating opening, and spinnerets usually four or six. Internally are book lungs, silk glands, reproductive organs, a midline dorsal heart with open circulation into the body space, and hindgut diverticula absorbing nutrients into which Malpighian tubules open. Notice: heart, silk and lungs lie in the abdomen; brain and pumping stomach in the prosoma."
+    ],
+    [
+     "Silk, external digestion and the insect comparison",
+     "Spinnerets are tubular or conical; silk is liquid protein from abdominal silk glands solidifying into filament on exposure to air and drawing, used for webs, egg-sac wrapping, ballooning and movement. Book lungs are thin leaf-like lamellae inside an air cavity reached by spiracles, like book pages, for gas exchange, sometimes with tracheae alongside. Spiders are predators: venom injected by chelicerae paralyses prey, digestive enzymes are poured on or into it for external digestion, and the pumping stomach sucks up the liquid; they neither chew nor swallow solid pieces. The insect-spider comparison is examinable: insect three regions, three leg pairs, one antennal pair, often wings, compound eyes; spider two regions, four leg pairs, no antennae or wings, simple eyes. Notice: pedipalps are neither a fifth leg pair nor antennae."
     ]
    ],
    "key": [
@@ -962,7 +1346,9 @@
     "Pedipalps: Appendage pair, sensory and sometimes reproductive",
     "Prosoma: Fused head and thorax",
     "Opisthosoma: Rear body region",
-    "Book lungs: Respiratory plates like book pages"
+    "Book lungs: Respiratory plates like book pages",
+    "Sea spiders: sucking proboscis, reduced abdomen, male carries eggs on ovigers.",
+    "Spider heart, silk and lungs are abdominal; brain and pumping stomach prosomal."
    ],
    "table": {
     "headers": [
@@ -985,6 +1371,18 @@
      [
       "Opisthosoma",
       "Rear body region"
+     ],
+     [
+      "Pycnogonida",
+      "Marine chelicerates with proboscis and long legs"
+     ],
+     [
+      "Ovigers",
+      "Male sea-spider appendages carrying eggs"
+     ],
+     [
+      "Pedicel",
+      "Narrow waist joining spider prosoma and abdomen"
      ]
     ]
    },
@@ -1020,12 +1418,26 @@
     [
      "External digestion",
      "Digesting prey outside the body then drinking it"
+    ],
+    [
+     "Pycnogonida",
+     "Marine chelicerates with proboscis and long legs"
+    ],
+    [
+     "Ovigers",
+     "Male sea-spider appendages carrying eggs"
+    ],
+    [
+     "Pedicel",
+     "Narrow waist joining spider prosoma and abdomen"
     ]
    ],
    "mistakes": [
     "A spider is not an insect: 8 legs, two regions, no antennae.",
     "Chelicerae are neither antennae nor mandibles.",
-    "Silk emerges liquid and hardens when drawn in air."
+    "Silk emerges liquid and hardens when drawn in air.",
+    "Sea spiders are neither true spiders nor arachnids, but their own chelicerate class.",
+    "Not all arachnids are carnivores; some mites eat plants and fungi."
    ],
    "summary": "Recognize chelicerates and the spider by two body regions, chelicerae, book lungs and spinnerets. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1036,9 +1448,13 @@
     [
      "Give an example or function related to Pedipalps.",
      "Appendage pair, sensory and sometimes reproductive."
+    ],
+    [
+     "Give the general characters of sea spiders.",
+     "Marine, tiny body with long legs usually four pairs, sucking proboscis, reduced abdomen, no respiratory or excretory organs, gut and gonad branches in legs, male carries eggs."
     ]
    ],
-   "keywords": "chelicerata arachnida spider book lungs spinnerets عنكبوت Chelicerata and Spiders",
+   "keywords": "chelicerata arachnida spider book lungs spinnerets عنكبوت Chelicerata and Spiders Chelicerata and class Arachnida Sea spiders Pycnogonida: the unexplained actual-exam question The spider inside: prosoma and abdomen Silk, external digestion and the insect comparison",
    "order": 9,
    "source": "Invertebrates 2 material, pp. 131–153",
    "images": [
@@ -1070,6 +1486,22 @@
     [
      "Predation",
      "A nocturnal predator: it seizes prey with pincers and paralyses it with the telson sting curved over the back, then tears it with chelicerae and drinks its juices. Young are born alive and climb onto the mother's back."
+    ],
+    [
+     "Body regions with correct numbers",
+     "The scorpion is a venomous live-bearing arthropod of tropical and subtropical countries, a predaceous carnivore preying mostly on insects and spiders, secretive by day in cracks, crevices and burrows or under stones and active at night. The body has three regions: prosoma, broad mesosoma or pre-abdomen, and narrow cylindrical metasoma or post-abdomen like a tail. Course slides say each region is six-segmented; scientifically the prosoma is six fused segments, the mesosoma seven segments, and the metasoma five segments followed by the telson bearing venom glands and sting, with the anus on the post-ventral side of the last metasomal segment. Notice: if a question follows the slides they say six and six, but real structure is seven, five and telson."
+    ],
+    [
+     "Prosoma: eyes and six appendage pairs",
+     "The prosoma is covered dorsally by a carapace and ventrally by a sternum, bearing a pair of median eyes and two or three pairs of lateral eyes on the carapace, all simple with feeble vision relying more on touch and vibration. Ventrally it bears the mouth and six appendage pairs: small chelate chelicerae for tearing, large chelate pedipalps with pincers for seizing — very large but not very strong — and four pairs of walking legs. Notice: appendage order from the front — chelicerae, pedipalps, then legs — is the order of all chelicerates."
+    ],
+    [
+     "Mesosoma: genital operculum, pectines and stigmata",
+     "Mesosomal segments bear distinctive organs in order: the first a genital operculum covering the genital opening, the second the pectines, comb-like sensory organs on the ventral surface exploring the ground chemically and tactilely and helping recognise sex and mate, and the third, fourth, fifth and sixth each a pair of stigmata or spiracles leading into book lungs. Respiratory organs are book lungs, excretory organs a pair of Malpighian tubules and a pair of coxal glands, and sexes are separate. Notice: pectines are unique to scorpions among arachnids, an instant recognition mark."
+    ],
+    [
+     "Predation, reproduction and protection",
+     "The scorpion seizes prey with its pedipalps, paralyses it by injecting venom with the telson sting curved over the back, tears it with the chelicerae and slowly drinks its juices — a slow eater feeding on crickets, insects and sometimes small rodents and lizards. Some species are ovoviviparous, eggs hatching internally, others viviparous nourishing embryos internally; either way live newborns climb on the mother's back for nearly a week until their first moult. Growth is by periodic moulting. The large pincers hold while it stings quickly; some species are very aggressive and their venom can kill a human, and camouflage blends it with the environment. Notice: pincer size does not measure venom danger; often small pincers mean stronger venom."
     ]
    ],
    "key": [
@@ -1077,7 +1509,9 @@
     "Metasoma: 6 narrow cylindrical tail-like segments",
     "Telson: Terminal part bearing the sting",
     "Pincers: Huge pedipalps for grasping",
-    "Ovoviviparous: Eggs hatch internally, young born alive"
+    "Ovoviviparous: Eggs hatch internally, young born alive",
+    "Pectines on the second mesosomal segment are unique to scorpions.",
+    "Scientifically mesosoma seven segments, metasoma five plus telson."
    ],
    "table": {
     "headers": [
@@ -1100,6 +1534,14 @@
      [
       "Pincers",
       "Huge pedipalps for grasping"
+     ],
+     [
+      "Genital operculum",
+      "Covers the genital opening on first mesosomal segment"
+     ],
+     [
+      "Stigmata",
+      "Openings leading to book lungs"
      ]
     ]
    },
@@ -1135,12 +1577,22 @@
     [
      "Nocturnal predator",
      "Hunts at night"
+    ],
+    [
+     "Genital operculum",
+     "Covers the genital opening on first mesosomal segment"
+    ],
+    [
+     "Stigmata",
+     "Openings leading to book lungs"
     ]
    ],
    "mistakes": [
     "The scorpion 'tail' is not a true tail; it is a segmented metasoma.",
     "Large pincers grasp; venom is in the telson, not them.",
-    "Scorpions give live birth, not external eggs."
+    "Scorpions give live birth, not external eggs.",
+    "Large scorpion pincers do not mean more dangerous venom; often the reverse.",
+    "The telson is not a sixth segment but a terminal part after five metasomal segments."
    ],
    "summary": "Describe the scorpion's three body divisions, large pincers, sting and live birth. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1151,9 +1603,13 @@
     [
      "Give an example or function related to Metasoma.",
      "6 narrow cylindrical tail-like segments."
+    ],
+    [
+     "Order the scorpion mesosomal organs from the front.",
+     "Genital operculum, then pectines, then four pairs of stigmata on segments 3–6 leading to book lungs."
     ]
    ],
-   "keywords": "scorpion mesosoma metasoma telson عقرب The Scorpion: Structure and Feeding",
+   "keywords": "scorpion mesosoma metasoma telson عقرب The Scorpion: Structure and Feeding Body regions with correct numbers Prosoma: eyes and six appendage pairs Mesosoma: genital operculum, pectines and stigmata Predation, reproduction and protection",
    "order": 10,
    "source": "Invertebrates 2 material, pp. 154–165",
    "images": [
@@ -1185,6 +1641,22 @@
     [
      "Reproduction and larva",
      "Sexes are usually separate, and development passes through a distinctive nauplius larva: oval body, three appendage pairs and a single median eye, then later stages. Many are plankton, fundamental in food chains."
+    ],
+    [
+     "Crustacean traits and the five head appendages",
+     "Crustaceans are marine, freshwater and terrestrial, bearing jaw-like mandibles and maxillae instead of chelicerate chelicerae, each segment usually with one appendage pair. The head often joins the thorax as a cephalothorax; the exoskeleton is chitinous, hardened by calcium carbonate without a waxy cuticle. The five-segmented head bears five appendage pairs in order: antennules, antennae, mandibles, maxillules and maxillae. Notice: two antennal pairs alone distinguish crustaceans from all land arthropods."
+    ],
+    [
+     "The biramous limb with named parts",
+     "The typical limb is biramous: a protopod base branching into inner endopod and outer exopod, with extensions on the outer side, epipods, often flattened as gills or gill cleaners, and extensions toward the body, endites, often forming a spiny grinding surface. This one plan modifies for every function — sensing, chewing, swimming, walking, breathing, egg-carrying — serial homology. Striated muscles form a major part of the body in antagonistic groups: flexors draw a limb toward the body, extensors straighten it out. Notice: limb-part names are direct identification questions in practical and theory."
+    ],
+    [
+     "Breathing, excretion, nerves and digestion",
+     "Smaller crustaceans exchange gases across thinner cuticle areas; larger ones use feather-like gills, with the second maxilla's bailer drawing water continuously over the gill filaments. Excretion is by antennal or maxillary glands, called green glands in decapods: a labyrinth connects by an excretory tubule to a dorsal bladder opening by an external pore, with resorption of salts and amino acids as filtrate passes through tubule and bladder. Nerves: supra-oesophageal ganglia connect to eyes and both antennal pairs; the suboesophageal ganglion supplies mouth, appendages, oesophagus and antennal glands; a double ventral cord has a ganglion pair for each somite controlling its appendages. The digestive gland is the hepatopancreas, combining liver, intestine and pancreas functions. Notice: the gill-water bailer is the second maxilla, not the legs."
+    ],
+    [
+     "Course classification and the nauplius larva",
+     "The course classification has five classes: Branchiopoda such as Artemia and Daphnia, Ostracoda such as Cypris, Copepoda such as Cyclops, Cirripedia such as Balanus and Lepas, and Malacostraca including Decapoda with infraorders Macrura, long-tailed prawns; Anomura, such as the hermit crab Pagurus; and Brachyura, short-tailed blue crab. Sexes are usually separate and development passes through a nauplius stage: an oval larva with three appendage pairs and one median eye, the crustacean fingerprint in life cycles. Notice: the sessile barnacle sits inside these classes despite its mollusc-like appearance."
     ]
    ],
    "key": [
@@ -1192,7 +1664,9 @@
     "Protopod: Appendage base from which rami branch",
     "Nauplius larva: Larva with three appendage pairs and median eye",
     "Antennal glands: Excretory organs at the antenna base",
-    "Cephalothorax: Fused head and thorax under a carapace"
+    "Cephalothorax: Fused head and thorax under a carapace",
+    "Five head appendage pairs: two antennae, mandibles, two maxillae.",
+    "Course classification: five classes ending in Malacostraca with Decapoda."
    ],
    "table": {
     "headers": [
@@ -1215,6 +1689,18 @@
      [
       "Antennal glands",
       "Excretory organs at the antenna base"
+     ],
+     [
+      "Endopod",
+      "Inner branch of the biramous limb"
+     ],
+     [
+      "Epipods",
+      "Outer extensions serving as gills or cleaners"
+     ],
+     [
+      "Bailer",
+      "Second-maxilla extension drawing water over gills"
      ]
     ]
    },
@@ -1250,12 +1736,26 @@
     [
      "Two antenna pairs",
      "Unique crustacean trait"
+    ],
+    [
+     "Endopod",
+     "Inner branch of the biramous limb"
+    ],
+    [
+     "Epipods",
+     "Outer extensions serving as gills or cleaners"
+    ],
+    [
+     "Bailer",
+     "Second-maxilla extension drawing water over gills"
     ]
    ],
    "mistakes": [
     "Only crustaceans have two antenna pairs among arthropods.",
     "Nauplius is a crustacean larva, not insect.",
-    "Not all are marine; some are freshwater or terrestrial like woodlice."
+    "Not all are marine; some are freshwater or terrestrial like woodlice.",
+    "The crustacean skeleton lacks wax; hence most are aquatic and lose water on land.",
+    "The nauplius has three appendage pairs and a median eye, no compound eyes."
    ],
    "summary": "Recognize crustaceans by two antenna pairs, biramous appendages, gills and the nauplius larva. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1266,9 +1766,13 @@
     [
      "Give an example or function related to Protopod.",
      "Appendage base from which rami branch."
+    ],
+    [
+     "Order the five crustacean head appendages.",
+     "Antennules, antennae, mandibles, maxillules, maxillae."
     ]
    ],
-   "keywords": "crustacea biramous nauplius قشريات نوبليوس Crustacea: General Traits",
+   "keywords": "crustacea biramous nauplius قشريات نوبليوس Crustacea: General Traits Crustacean traits and the five head appendages The biramous limb with named parts Breathing, excretion, nerves and digestion Course classification and the nauplius larva",
    "order": 11,
    "source": "Invertebrates 2 material, pp. 166–178",
    "images": [
@@ -1307,6 +1811,22 @@
     [
      "Cirripedia",
      "Cirripedia such as the barnacle Balanus are sessile adults attached to rocks and ships inside calcareous plates, with feathery thoracic cirri filter-feeding. Their larvae swim free then settle and transform, looking like molluscs but being crustaceans. Lepas, the goose barnacle, is stalked by a peduncle and has five calcareous plates, whereas Balanus, the rock barnacle, is unstalked."
+    ],
+    [
+     "Artemia in detail: structure, cycle and aquaculture",
+     "The brine shrimp Artemia, order Anostraca: body head, thorax and abdomen; head with stalked compound eyes, a sessile simple median eye and the five usual cephalic appendage pairs, second antennae in the male converted into large powerful two-segmented claspers, mandibles without palps and maxillae very small and reduced. The thorax of 12 segments carries 11 pairs of leaf-like phyllopodia serving as respiratory organs, filter feeding and locomotion together; the 12th thoracic segment bears the genital opening; the abdomen is slender, six limbless segments and a telson. Its life cycle is fast and resting cysts withstand drought for years; its nauplii as live food for rearing fish and crustacean larvae have been among the most important steps in marine aquaculture, for nutritional value, easy production, visibility as prey, mobility in water and high acceptability to larvae. Notice: its leaf-like limbs are triple-function, the meaning of Branchiopoda, gill-feet."
+    ],
+    [
+     "Daphnia and Cypris: water flea and seed shrimp",
+     "Daphnia, order Diplostraca, is a freshwater water flea with a bivalved carapace not covering the head, large second antennae for jumping swimming, one fused compound eye, reproducing parthenogenetically in suitable conditions producing females, its fertilised resting eggs kept in an ephippium case withstanding drought and freezing. Ostracoda such as Cypris, called mussel or seed shrimps, live in freshwater ponds, the poorly segmented body entirely enclosed in a bivalved carapace like a mussel shell, a large median eye at the anterior end, trunk appendages two pairs — first for crawling on the bottom, second for cleaning — antennules and antennae large for swimming, omnivorous on small organisms and detritus. Notice: Daphnia's carapace leaves the head out; Cypris's covers the whole body."
+    ],
+    [
+     "Cyclops: structure and cycle by moult numbers",
+     "Copepoda such as Cyclops occur in nearly every freshwater and saltwater habitat, most feeding directly on phytoplankton, absorbing oxygen directly into their bodies without gills, excreting by maxillary glands. Body head, thorax and abdomen: head merged with the first two thoracic segments, followed by five free thoracic segments, then a narrow three-segmented abdomen. Thoracic appendages are six pairs, two on the cephalothorax and four on free segments, each pair's coxopodites connected by a transverse copula plate making both appendages move forward and backward together like oars. Life cycle: fertilised egg hatches as nauplius undergoing six moults to an adult-like copepodid, then six further moults to adult. Planktonic copepods are the most abundant animals on Earth, important to global ecology and the carbon cycle, their secondary productivity and ocean carbon-sink contribution exceeding krill and perhaps all other groups together, through small size, faster growth and even distribution. Notice: six and six moults is an explicit exam number."
+    ],
+    [
+     "Barnacles: sessile Cirripedia",
+     "Cirripedia such as Balanus the rock barnacle and Lepas the goose barnacle: adults sessile attached to rocks and ships inside calcareous plates, thoracic appendages feathery cirri emerging to filter food from water, head reduced and antennae modified into an attachment organ. Larvae swim freely as nauplius then cypris, settling head-first and metamorphosing, so they look like molluscs yet are crustaceans; their old placement with molluscs was an error the larvae exposed. Lepas is fixed by a peduncle stalk with five calcareous plates; Balanus has no stalk, attached directly. Most are hermaphroditic with cross-fertilisation between neighbours because of sessility. Notice: the barnacle cypris larva is not Cypris the ostracod despite the similar name."
     ]
    ],
    "key": [
@@ -1314,7 +1834,9 @@
     "Cysts: Eggs surviving drying for years",
     "Cyclops: Copepod with a single median eye",
     "Egg sacs: Carried by female copepods",
-    "Ostracoda: Body inside a bivalved shell"
+    "Ostracoda: Body inside a bivalved shell",
+    "Artemia: 11 pairs of triple-function leaf limbs, resting cysts for aquaculture.",
+    "Cyclops: six nauplius moults and six copepodid moults to adult."
    ],
    "table": {
     "headers": [
@@ -1337,6 +1859,14 @@
      [
       "Egg sacs",
       "Carried by female copepods"
+     ],
+     [
+      "Phyllopodia",
+      "Artemia leaf limbs for breathing, filtering, locomotion"
+     ],
+     [
+      "Ephippium",
+      "Case keeping Daphnia resting eggs against drought"
      ]
     ]
    },
@@ -1372,12 +1902,22 @@
     [
      "Aquaculture",
      "Rearing aquatic organisms"
+    ],
+    [
+     "Phyllopodia",
+     "Artemia leaf limbs for breathing, filtering, locomotion"
+    ],
+    [
+     "Ephippium",
+     "Case keeping Daphnia resting eggs against drought"
     ]
    ],
    "mistakes": [
     "The barnacle is a crustacean, not a mollusc, despite shell and sessility.",
     "Cyclops has one median eye, not compound eyes.",
-    "Artemia cysts are the secret of its live-food use."
+    "Artemia cysts are the secret of its live-food use.",
+    "The barnacle cypris larva is not Cypris the ostracod.",
+    "Daphnia reproduces parthenogenetically in suitable conditions, not always sexually."
    ],
    "summary": "Distinguish Branchiopoda, Copepoda, Ostracoda and Cirripedia and their examples. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1388,9 +1928,13 @@
     [
      "Give an example or function related to Cysts.",
      "Eggs surviving drying for years."
+    ],
+    [
+     "Why are Artemia nauplii ideal live aquaculture food?",
+     "Nutritional value, easy production from resting cysts, visibility as prey, mobility in water and high acceptability to fish and crustacean larvae."
     ]
    ],
-   "keywords": "artemia cyclops copepoda ostracoda cirripedia barnacle Small Crustacean Classes: Artemia and Cyclops",
+   "keywords": "artemia cyclops copepoda ostracoda cirripedia barnacle Small Crustacean Classes: Artemia and Cyclops Artemia in detail: structure, cycle and aquaculture Daphnia and Cypris: water flea and seed shrimp Cyclops: structure and cycle by moult numbers Barnacles: sessile Cirripedia",
    "order": 12,
    "source": "Invertebrates 2 material, pp. 178–198",
    "images": []
@@ -1414,6 +1958,22 @@
     [
      "Internal systems",
      "The stomach has an anterior cardiac part with chitinous teeth that grind food and a posterior pyloric part that sieves it with setae; large digestive glands (hepatopancreas) open into the midgut, secreting enzymes and absorbing food. Circulation is open: a dorsal heart in a pericardial sinus with three pairs of ostia, and colourless blood containing the copper respiratory pigment haemocyanin, which turns blue when carrying oxygen. Respiration is by gills in two gill chambers covered by the sides of the carapace (branchiostegites); gills are pleurobranchiae, arthrobranchiae or podobranchiae according to their origin, with epipodites besides. Excretion is by antennal (green) glands at the base of the second antennae. Sexes are separate, the male usually smaller."
+    ],
+    [
+     "Decapoda and its three infraorders",
+     "Order Decapoda of the higher crustaceans divides in the course into three infraorders: Macrura, long-tailed prawns and lobsters, abdomen long and muscular with a clear tail fan for backward swimming; Anomura, such as the hermit crab Pagurus living in empty snail shells with a soft twisted abdomen, and coconut crab; and Brachyura, short-tailed blue crab, abdomen short and folded under the broad cephalothorax, no swimming tail fan but sideways walking. Natantia swimmers such as prawns are laterally compressed with a prominent rostrum and swimming pleopods; Reptantia crawlers such as crabs and lobsters are usually dorsoventrally flattened. Notice: abdomen shape alone separates the three infraorders in identification questions."
+    ],
+    [
+     "The prawn's nineteen appendage pairs counted",
+     "Penaeus bears nineteen appendage pairs, one per body segment: five head pairs — antennules, antennae, mandibles, maxillules, maxillae; eight thoracic — three maxilliped pairs helping food handling and five walking-leg pairs, the first often clawed; and six abdominal — five pleopod swimming pairs and finally uropods. Uropods with the telson form a tail fan driving the animal backward by sudden abdominal flexion in escape. Appendages are primitively biramous, modified for different functions — serial homology. The male's first pleopods modify into a petasma mating organ; the female bears an external thelycum sperm receptacle between the last thoracic legs. Notice: ten walking legs are five pairs, whence Decapoda."
+    ],
+    [
+     "Prawn internal systems in detail",
+     "The stomach has two parts: a wide anterior cardiac part with chitinous teeth and plates grinding food like a mill, and a posterior pyloric part filtering it with setae and plates so liquid passes to the midgut and large particles return for grinding. Large hepatopancreas digestive glands open into the midgut, secreting enzymes, absorbing and storing food — the green edible part in the prawn head. Circulation is open: a dorsal muscular heart in a pericardial sinus with three pairs of ostia admitting blood, arteries distributing it to sinuses bathing organs, blood colourless with copper haemocyanin pigment turning blue when carrying oxygen. Breathing is by feathery gills inside two branchial chambers covered by the carapace sides, branchiostegites, water moved by the second-maxilla bailer; gill types by origin are pleurobranchiae on the body wall, arthrobranchiae on the limb joint, and podobranchiae on the limb base, with epipodites cleaning them. Excretion is by green antennal glands at the base of the second antennae. Notice: the three gill-type names by origin are a direct question."
+    ],
+    [
+     "Life cycle and economic importance",
+     "Sexes are separate, the male usually smaller, fertilisation external: the female releases eggs into water, fertilised eggs hatch as nauplius, then protozoea stages with eyes and thoracic segments, then mysis resembling a small prawn, then postlarva settling in rich estuaries and shallows before migrating to sea to mature. This sea-estuary cycle makes estuaries and mangroves natural nurseries whose destruction strikes the catch. Economically prawns are among the most valuable crustaceans as food and trade, captured and farmed, Penaeus being the marine-aquaculture example. Notice: the general decapod larva is zoea, but Penaeus begins as nauplius like primitive crustaceans."
     ]
    ],
    "key": [
@@ -1421,7 +1981,9 @@
     "Maxillipeds: First three thoracic pairs assisting feeding",
     "Pleopods: Abdominal appendages for swimming",
     "Tail fan: Uropods and telson for backward swimming",
-    "Haemocyanin: Copper respiratory pigment in the blood"
+    "Haemocyanin: Copper respiratory pigment in the blood",
+    "Infraorders: Macrura long-tailed, Anomura hermit, Brachyura short folded tail.",
+    "Gill types by origin: pleuro-, arthro- and podobranchiae."
    ],
    "table": {
     "headers": [
@@ -1444,6 +2006,18 @@
      [
       "Tail fan",
       "Uropods and telson for backward swimming"
+     ],
+     [
+      "Petasma",
+      "Modified first pleopods of the male prawn"
+     ],
+     [
+      "Thelycum",
+      "External sperm receptacle of the female prawn"
+     ],
+     [
+      "Pagurus",
+      "Anomuran hermit crab in empty shells"
      ]
     ]
    },
@@ -1479,12 +2053,26 @@
     [
      "Decapoda",
      "Order with five pairs of thoracic walking legs"
+    ],
+    [
+     "Petasma",
+     "Modified first pleopods of the male prawn"
+    ],
+    [
+     "Thelycum",
+     "External sperm receptacle of the female prawn"
+    ],
+    [
+     "Pagurus",
+     "Anomuran hermit crab in empty shells"
     ]
    ],
    "mistakes": [
     "Decapoda means five pairs of walking legs, not ten pairs.",
     "The telson is not a segment and bears no appendages; uropods are on the last abdominal segment.",
-    "Prawn circulation is open despite a heart and arteries; there are no closed capillaries."
+    "Prawn circulation is open despite a heart and arteries; there are no closed capillaries.",
+    "The telson is not a segment and bears no appendages; uropods sit on the last abdominal segment.",
+    "Penaeus hatches as nauplius, not directly as zoea."
    ],
    "summary": "Describe Malacostraca and Decapoda and the structure, appendages and systems of Penaeus japonicus. Review the terms and table, then solve the lesson questions.",
    "quick": [
@@ -1495,9 +2083,13 @@
     [
      "How many appendage pairs does the prawn have and how are they distributed?",
      "19 pairs: 13 on the cephalothorax and 6 on the abdomen."
+    ],
+    [
+     "Count the prawn's nineteen appendage pairs.",
+     "Five head, eight thoracic (3 maxillipeds, 5 walking), six abdominal (5 pleopods and uropods)."
     ]
    ],
-   "keywords": "penaeus malacostraca decapoda prawn shrimp rostrum pleopods uropods Malacostraca and the Prawn Penaeus japonicus",
+   "keywords": "penaeus malacostraca decapoda prawn shrimp rostrum pleopods uropods Malacostraca and the Prawn Penaeus japonicus Decapoda and its three infraorders The prawn's nineteen appendage pairs counted Prawn internal systems in detail Life cycle and economic importance",
    "order": 13,
    "source": "Invertebrate Zoology lecture notes, pp. 52–67",
    "images": []
@@ -1521,6 +2113,22 @@
     [
      "Systems and classification",
      "Circulation is usually open with haemolymph, respiration by comb-like ctenidia or a lung in land forms, excretion by metanephridia opening into the mantle cavity, nerves as paired ganglia, and senses of touch, smell, balance and vision, highly developed in cephalopods. Classification by foot and shell form gives seven classes. The shell usually has three layers: outer organic periostracum, middle prismatic layer and inner nacre. The seven classes are Aplacophora, Monoplacophora, Polyplacophora, Gastropoda, Bivalvia, Scaphopoda and Cephalopoda."
+    ],
+    [
+     "Evolutionary position and unique characters",
+     "Molluscs are a major true-coelomate group of the protostome, schizocoelous branch with spiral cleavage and determinate mosaic development; many have a trochophore larva like marine annelids, so developmental evidence shows molluscs and annelids share a common ancestor, and because molluscs are unsegmented they diverged from it before metamerism arose. Three unique characters: mantle, dorsal tissue secreting calcareous spicules or one or more shells; radula, a toothed cuticular band in the buccal cavity — not the oesophagus as slides state — for feeding, lost in bivalves; and a ventral muscular foot for locomotion or clinging. Notice: radula, mantle and foot are a trio found in no other phylum."
+    ],
+    [
+     "The thirteen phylum characters in order",
+     "Body bilaterally symmetrical, asymmetry in some, unsegmented, often with definite head. Ventral wall specialised as a muscular foot modified chiefly for locomotion; dorsal wall forms mantle folds enclosing the mantle cavity, modified into gills or lungs and secreting the shell, absent in some. Surface epithelium usually ciliated with mucous glands and sensory endings. Coelom limited mainly around the heart and perhaps gonad lumen and part of kidneys. Complex digestion usually with radula, anus usually emptying into the mantle cavity. Open circulation — mostly closed in cephalopods — with usually three-chambered heart, vessels, sinuses and respiratory pigments. Gas exchange by gills, lungs, mantle or body surface. One or two metanephridial kidneys opening into the pericardial cavity and usually emptying into the mantle cavity. Nervous system of paired cerebral, pleural, pedal and visceral ganglia with nerve cords and subepidermal plexus, ganglia centralised in a nerve ring in gastropods and cephalopods. Sense organs of touch, smell, taste, equilibrium and vision in some, eyes highly developed in cephalopods. Internal and external ciliary tracts often functionally important. Both monoecious and dioecious forms, spiral cleavage, primitively trochophore larva, many with veliger, some direct development. Notice: this list is the complete general-characters answer."
+    ],
+    [
+     "The bauplan and its functions: head-foot and visceral mass",
+     "The bauplan has two parts: head-foot, the more active, containing feeding, cephalic sensory and locomotor organs and depending primarily on muscular action; and visceral mass, containing digestive, circulatory, respiratory and reproductive organs and depending primarily on ciliary tracts. The mantle cavity houses ctenidia or a lung, receives faecal material from the anus and excretory and reproductive products, and sometimes incoming water carries food for suspension feeding. The foot is usually a ventral sole with muscular contraction waves for creeping, modified as a limpet attachment disc, laterally compressed hatchet foot of bivalves for burrowing, or jet-propulsion siphon in squids and octopuses; secreted mucus aids adhesion or a slime track for small ciliary gliders. Feeding is of two basic types: herbivory or predation, macrophagy, and suspension microphagy. Notice: one foot modifies for creeping, burrowing and jetting by class."
+    ],
+    [
+     "Shell, circulation and the seven classes",
+     "The shell usually has three layers: outer organic periostracum, middle prismatic, inner nacreous nacre, secreted by the mantle at its edge and repaired from inside. The main cavity is an open haemocoel circulatory space, blood is haemolymph with amoebocytes, and gas exchange occurs through the body surface, particularly mantle, and specialised ctenidia, secondary gills and lungs. Classification by foot and shell type gives seven classes: Aplacophora, Monoplacophora, Polyplacophora chitons, Gastropoda snails and slugs, Bivalvia such as Anodonta, Scaphopoda tusk shells, and Cephalopoda squids, Sepia and octopuses. Notice: Bivalvia synonyms Pelecypoda and Lamellibranchiata and Cephalopoda synonym Siphonopoda appear in exams."
     ]
    ],
    "key": [
@@ -1528,7 +2136,9 @@
     "Radula: Toothed ribbon scraping food",
     "Visceral mass: Dorsal part bearing internal organs",
     "Mantle cavity: Space housing gills and openings",
-    "Ctenidia: Feathery gills in the mantle cavity"
+    "Ctenidia: Feathery gills in the mantle cavity",
+    "Molluscs and annelids share an ancestor, evidenced by trochophore and spiral cleavage.",
+    "The radula lies in the buccal cavity, not oesophagus, and is lost in bivalves."
    ],
    "table": {
     "headers": [
@@ -1551,6 +2161,18 @@
      [
       "Mantle cavity",
       "Space housing gills and openings"
+     ],
+     [
+      "Spiral cleavage",
+      "Embryonic cleavage pattern of protostomes"
+     ],
+     [
+      "Veliger",
+      "Mollusc larva after trochophore, with shell and foot"
+     ],
+     [
+      "Nacre",
+      "Inner pearly shell layer"
      ]
     ]
    },
@@ -1586,12 +2208,26 @@
     [
      "Metanephridia",
      "Excretory organs opening into mantle cavity"
+    ],
+    [
+     "Spiral cleavage",
+     "Embryonic cleavage pattern of protostomes"
+    ],
+    [
+     "Veliger",
+     "Mollusc larva after trochophore, with shell and foot"
+    ],
+    [
+     "Nacre",
+     "Inner pearly shell layer"
     ]
    ],
    "mistakes": [
     "The radula is absent in bivalves; they filter-feed.",
     "The molluscan true coelom is reduced, not spacious as in annelids.",
-    "The shell is secreted by the mantle, not the whole skin."
+    "The shell is secreted by the mantle, not the whole skin.",
+    "Molluscs are unsegmented despite kinship with segmented annelids.",
+    "The molluscan true coelom is reduced around heart, kidneys and gonads."
    ],
    "summary": "Understand the mantle, foot, radula, visceral mass and mantle cavity in molluscs. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1602,9 +2238,13 @@
     [
      "Give an example or function related to Radula.",
      "Toothed ribbon scraping food."
+    ],
+    [
+     "What evidences mollusc-annelid kinship?",
+     "Shared trochophore larva, spiral cleavage and determinate development; both are schizocoelous protostomes."
     ]
    ],
-   "keywords": "mollusca mantle radula bauplan رخويات برنس مبرد Phylum Mollusca: The General Bauplan",
+   "keywords": "mollusca mantle radula bauplan رخويات برنس مبرد Phylum Mollusca: The General Bauplan Evolutionary position and unique characters The thirteen phylum characters in order The bauplan and its functions: head-foot and visceral mass Shell, circulation and the seven classes",
    "order": 14,
    "source": "Invertebrates 2 material, pp. 199–222",
    "images": []
@@ -1628,6 +2268,22 @@
     [
      "Monoplacophora",
      "Monoplacophora have a single cap-like shell and a weak muscular foot disc, but repeated organs: 3–6 gill pairs, 6–7 kidney pairs, and 8 pairs of foot retractor muscles. They were known only as fossils until living ones were found in the deep sea."
+    ],
+    [
+     "The chiton: its ten course characters",
+     "Polyplacophora, Greek many-plate-bearing, is defined by a shell of seven to eight separate plates. Course characters: mostly bilaterally symmetrical and dorsoventrally flattened; elliptical body convex dorsally, flattened ventrally; distinct head without eyes or tentacles; shell of eight longitudinal plates; flat ventral foot bordered laterally by a groove containing gills; well-developed radula of 17 teeth in each row; coiled intestine with terminal anus; a pair of nephridia extending from pericardium to lateral groove; a pair of gonoducts unrelated to the pericardium; sexes separate. About 800 species, typically 3–10 cm, all marine, generally intertidal attached to rocks. Notice: 17 teeth per radular row, not in the whole radula."
+    ],
+    [
+     "Chiton shell layers, groove and clinging locomotion",
+     "Shell plates have course layers: thin rapidly eroded periostracum, tegmentum, a unique layer providing medium and protection, thin columnar-crystal hypostracum, mesostracum and prismatic myostracum. The mantle cavity forms two lateral grooves, one each side, with up to about 80 bipectinate gills; the foot extends along the entire ventral surface covered by the shell above. Locomotion is by subtle pedal waves; when disturbed it presses the girdle tightly against the substrate and lifts the foot's centre, generating suction aided by mucus secretions, clinging powerfully in heavy wave action. Notice: clinging is by suction and girdle, not suckers."
+    ],
+    [
+     "Chiton nerves, senses, digestion and life cycle",
+     "The nervous system is simple and ladder-like, ganglia lacking in many species and poorly developed in others. Senses are reduced: adults lack statocysts, tentacles and head eyes, but aesthetes in the plates function as light, chemical and mechanical receptors. The gut is linear with mouth and anus at opposite ends; food is usually algae scraped from the substrate by a radula with iron-oxide-capped teeth, a few species carnivorous, and paired pharyngeal sugar glands release amylase secretions into the stomach. Life cycle: ova fertilised in the mantle cavity hatch as trochophore, then adult; some species brood eggs in the groove. The fossil record extends back some 500 million years, evolutionary relationships to other molluscs are unclear, they diverged early from the main line, and there is no reason to think other molluscs evolved directly from chiton ancestors. Notice: aesthetes compensate for absent head eyes."
+    ],
+    [
+     "Monoplacophora: repeated organs without segmentation",
+     "Monoplacophora, one-plate-bearing: single cap-like shell, foot a weak ventral muscular disc with eight pairs of retractor muscles, shallow mantle cavity around the foot enclosing 3–6 pairs of ctenidia, two pairs of gonads, 3–7 pairs of metanephridia and two pairs of heart atria. It has a radula and distinct small head without eyes, tentacles only around the mouth, a crystalline style and posterior anus. Limpet-like in appearance, about 15 described species in six genera in the course, mostly extinct as fossils and discovered living in deep sea after being thought extinct. Notice: repeated gills, kidneys and muscles do not mean true annelid-like segmentation — a deliberate exam trap."
     ]
    ],
    "key": [
@@ -1635,7 +2291,9 @@
     "Valves / Plates: Overlapping shell pieces",
     "Girdle: Mantle edge around the plates",
     "Lateral grooves: Divided mantle cavity bearing gills",
-    "Iron-reinforced teeth: Strong radular teeth scraping rocks"
+    "Iron-reinforced teeth: Strong radular teeth scraping rocks",
+    "Chiton plate aesthetes are light and chemical receptors replacing head eyes.",
+    "Monoplacophora: 3–6 gill, 3–7 kidney and 8 retractor-muscle pairs."
    ],
    "table": {
     "headers": [
@@ -1658,6 +2316,18 @@
      [
       "Lateral grooves",
       "Divided mantle cavity bearing gills"
+     ],
+     [
+      "Aesthetes",
+      "Sensory receptors in chiton plates"
+     ],
+     [
+      "Tegmentum",
+      "Unique protective chiton shell layer"
+     ],
+     [
+      "Crystalline style",
+      "Enzyme rod in monoplacophoran stomach"
      ]
     ]
    },
@@ -1693,12 +2363,26 @@
     [
      "Retractor muscles",
      "Muscles linking the foot to the shell"
+    ],
+    [
+     "Aesthetes",
+     "Sensory receptors in chiton plates"
+    ],
+    [
+     "Tegmentum",
+     "Unique protective chiton shell layer"
+    ],
+    [
+     "Crystalline style",
+     "Enzyme rod in monoplacophoran stomach"
     ]
    ],
    "mistakes": [
     "Chiton plates are usually 8, not a single shell.",
     "Repeated organs in Monoplacophora do not mean true segmentation.",
-    "Chitons are marine rock-dwellers, not terrestrial."
+    "Chitons are marine rock-dwellers, not terrestrial.",
+    "Monoplacophoran organ repetition is not true segmentation.",
+    "Chitons lack head eyes but sense light through aesthetes."
    ],
    "summary": "Recognize the chiton by eight plates and Monoplacophora by one shell and repeated organs. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1709,9 +2393,13 @@
     [
      "Give an example or function related to Valves / Plates.",
      "Overlapping shell pieces."
+    ],
+    [
+     "How does a disturbed chiton cling to rock?",
+     "It presses its girdle to the surface and lifts its foot centre, generating mucus-aided suction resisting waves."
     ]
    ],
-   "keywords": "polyplacophora chiton monoplacophora كيتون Polyplacophora and Monoplacophora",
+   "keywords": "polyplacophora chiton monoplacophora كيتون Polyplacophora and Monoplacophora The chiton: its ten course characters Chiton shell layers, groove and clinging locomotion Chiton nerves, senses, digestion and life cycle Monoplacophora: repeated organs without segmentation",
    "order": 15,
    "source": "Invertebrates 2 material, pp. 223–242",
    "images": [
@@ -1743,6 +2431,22 @@
     [
      "Shell and coiling",
      "Coiling is the spiral winding of shell and visceral mass, different from torsion. Shell parts: apex, whorls separated by sutures, the final largest body whorl, the aperture, and the columella, the coiling axis where the retractor muscle attaches."
+    ],
+    [
+     "General gastropod characters",
+     "Gastropoda, stomach-foot, is defined by visceral mass and nervous system twisting 90–180° in torsion during embryonic development, and a proteinaceous foot shield, the operculum, in many. Over 35,000 living marine, terrestrial and freshwater snail and slug species, asymmetrical molluscs with a single spirally coiled shell, shell lost or reduced in some groups during development. Visceral mass and mantle rotate on the foot; gut and nervous system are twisted. Muscular creeping foot modified for swimming and burrowing in some taxa; head with statocysts and eyes reduced or lost, 1–2 tentacle pairs, complex radula, 1–2 nephridia; mantle usually forming a cavity housing ctenidia, osphradia and hypobranchial glands, ctenidia sometimes lost and replaced by secondary gas-exchange structures. Notice: the operculum closes the shell aperture like a trapdoor on withdrawal."
+    ],
+    [
+     "Shell: layers, environment, sizes and importance",
+     "Gastropod shells are diverse in size and shape: outer thin organic periostracum and two or three calcareous layers, outer prismatic, middle lamellate and inner nacreous, with a rich fossil record to about 600 million years. Terrestrial distribution is controlled by soil mineral salts, temperature, humidity and pH. Sizes range microscopic to two feet, some fossils five to six feet, some living 5–15 years. The shell protects, some with protective colouration, some used as food by birds, beetles, mammals and fish. Some gastropods are intermediate hosts for parasites; most feed on living plants. The body has three parts: well-developed ventral head attached to a ventral muscular foot, head and foot bilaterally symmetrical, and a third visceral hump whose asymmetry comes from two processes, torsion and coiling. Notice: head and foot are symmetrical; only the hump is not."
+    ],
+    [
+     "Torsion mechanism, results and theories",
+     "Torsion occurs in gastropods alone of all molluscs: mantle cavity and visceral mass twist horizontally 90–180° counterclockwise relative to the lower body, moving mantle cavity, gills, anus and two nephridiopores from back to front above the head, making the body asymmetrical. It takes place in the veliger stage, usually rapidly within minutes. Before torsion mouth is anterior and anus and mantle cavity posterior; after, anus and mantle cavity are anterior above mouth and head, left gill, kidney and heart auricle now on the right and vice versa, and nerve cords twist into a figure eight. Its result is fouling: contamination of feeding and respiratory areas by excrement and sediment, a serious sanitation problem as wastes wash back over gills. But it lets the sensitive head withdraw into the shell with the tougher foot as barrier. Proposed explanations, none entirely satisfying: Garstang saw a veliger adaptation protecting soft head and larval velum from predators; others an adult adaptation making room for head retraction or directing mantle cavity with gills and water-sensing osphradia anteriorly. Notice: torsion is mass rotation, not shell winding."
+    ],
+    [
+     "Shell parts, coiling and the columellar muscle",
+     "Shell terminology: aperture the opening, lip or peristome its margin, apex the smallest whorls, body whorl the largest holding most visceral mass, columella the little column at the revolution axis, operculum the trapdoor, plait folds on the columella, protoconch the nuclear embryonic whorl often remaining on the adult shell, sculpture surface ornament with lira ridges, spire the part above the body whorl, suture junctions between whorls, teleoconch the whole shell without protoconch, umbilicus a basal depression where whorls move apart, whorl each complete spiral rotation. Shell shape falls in three height-width groups: oblong much taller, globose or conical about equal, depressed wider. Coiling, spiral winding of shell and visceral mass, is not torsion: early gastropods had planospiral shells with all whorls in one plane; aperture on the right means dextral coiling, on the left sinistral. The columellar muscle drives major body movements: protraction from the shell, retraction into it, twisting, raising the shell above the substratum and lowering it back. Notice: protoconch is embryonic, teleoconch the rest of the shell."
     ]
    ],
    "key": [
@@ -1750,7 +2454,9 @@
     "Fouling: Contamination of breathing/feeding by waste",
     "Coiling: Spiral winding of the shell",
     "Apex: Oldest shell tip",
-    "Whorls: Spiral shell turns"
+    "Whorls: Spiral shell turns",
+    "Torsion occurs in the veliger within minutes, twisting nerves into a figure eight.",
+    "Garstang's theory: torsion protects the larval head and velum."
    ],
    "table": {
     "headers": [
@@ -1773,6 +2479,18 @@
      [
       "Apex",
       "Oldest shell tip"
+     ],
+     [
+      "Operculum",
+      "Protein trapdoor closing the shell aperture"
+     ],
+     [
+      "Protoconch",
+      "Embryonic whorl remaining on the adult shell"
+     ],
+     [
+      "Osphradia",
+      "Chemosensory organs in the mantle cavity"
      ]
     ]
    },
@@ -1808,12 +2526,26 @@
     [
      "Columella",
      "Central coiling axis"
+    ],
+    [
+     "Operculum",
+     "Protein trapdoor closing the shell aperture"
+    ],
+    [
+     "Protoconch",
+     "Embryonic whorl remaining on the adult shell"
+    ],
+    [
+     "Osphradia",
+     "Chemosensory organs in the mantle cavity"
     ]
    ],
    "mistakes": [
     "Torsion is not coiling; one is rotation, the other spiral winding.",
     "Torsion occurs in the larva, not the adult.",
-    "A slug is a gastropod despite lacking a visible shell."
+    "A slug is a gastropod despite lacking a visible shell.",
+    "Dextral versus sinistral is by aperture side, not apex direction.",
+    "Fouling is a result of torsion, not its cause."
    ],
    "summary": "Explain torsion, its results, its difference from coiling, and shell parts. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1824,9 +2556,13 @@
     [
      "Give an example or function related to Fouling.",
      "Contamination of breathing/feeding by waste."
+    ],
+    [
+     "What benefit offsets torsion's fouling?",
+     "It lets the sensitive head withdraw into the shell behind the tough foot and directs mantle cavity, gills and osphradia anteriorly."
     ]
    ],
-   "keywords": "gastropoda torsion coiling shell fouling التواء قوقعة Gastropoda: Torsion and the Shell",
+   "keywords": "gastropoda torsion coiling shell fouling التواء قوقعة Gastropoda: Torsion and the Shell General gastropod characters Shell: layers, environment, sizes and importance Torsion mechanism, results and theories Shell parts, coiling and the columellar muscle",
    "order": 16,
    "source": "Invertebrates 2 material, pp. 243–277",
    "images": [
@@ -1865,6 +2601,22 @@
     [
      "Nerves and reproduction",
      "Nerves: two cerebral ganglia, a circum-oesophageal ring and a sub-oesophageal mass of 8 ganglia. Hermaphroditic with cross-fertilization, laying eggs in soil that hatch into small snails directly with no swimming larva."
+    ],
+    [
+     "Eremina: habitat, external form and shell",
+     "Eremina desertorum lives in desert, is nocturnal and phytophagous. External features are head, foot and visceral hump: head-foot adapted for creeping, foot containing a pedal gland secreting mucus and part of the viscera, visceral hump spirally coiled and completely covered by a coiled shell it never leaves during life. Its globular shell has four whorls, the biggest lowest being the body whorl and the oldest the apex. It withdraws in drought, closing the aperture with a mucous epiphragm and aestivating — a key desert adaptation. Notice: four whorls is the course example's explicit number."
+    ],
+    [
+     "Eremina internal systems by name",
+     "Digestion: mouth and buccal cavity, muscular pharynx, oesophagus, S-shaped stomach, intestine, rectum, anus. Circulation: two-chambered heart, ventricle and auricle. Excretion: triangular kidney connecting to the pericardium by a urinocardial canal, with ureter and excretory pore. Nerves: two cerebral ganglia, circumoesophageal ring, suboesophageal ganglionic mass of eight ganglia, and two ganglia above the buccal mass connecting with the cerebral ganglia. Breathing is by a vascular mantle-cavity lung opening by a pneumostome. Notice: its heart has two chambers, not three as in bivalves, one gill being lost with torsion."
+    ],
+    [
+     "Life cycle step by step",
+     "Hermaphrodite with cross-fertilisation and direct development: two animals exchange spermatophores stored in a spermatheca. After ova mature they pass through the hermaphrodite duct and are fertilised in the seminal receptacle, surrounded by yolk from the albumen gland, pass through the oviduct acquiring an outer cover, and are laid in crevices until hatching as small snails directly with no swimming larva. Notice: fertilisation is internal and delayed by storage, as in earthworm and leech."
+    ],
+    [
+     "Terrestrial adaptations versus aquatic forms",
+     "The land snail models gastropod transition to land: lung instead of gills, kidney conserving water by excreting near-solid uric acid, mucous epiphragm sealing the shell in drought and aestivation, nocturnal activity, plant food, pedal mucus reducing friction and water loss, shelled eggs in soil and direct development without aquatic larva. Contrast an aquatic gastropod such as Littorina: ctenidial gills, operculum, swimming veliger larva and usually external fertilisation. Some gastropods are intermediate hosts for parasitic worms such as schistosomes — their medical importance. Notice: each land adaptation modifies an aquatic organ rather than inventing a wholly new one."
     ]
    ],
    "key": [
@@ -1872,7 +2624,9 @@
     "Pneumostome: Lung opening on the body side",
     "Lung: Mantle cavity modified for air breathing",
     "Epiphragm: Seals the shell aperture in drought",
-    "Circum-oesophageal ring: Nerve ring around the oesophagus"
+    "Circum-oesophageal ring: Nerve ring around the oesophagus",
+    "Eremina shell has four whorls, heart two chambers, kidney triangular.",
+    "Spermatophores are stored in a spermatheca; eggs get albumen yolk."
    ],
    "table": {
     "headers": [
@@ -1895,6 +2649,14 @@
      [
       "Epiphragm",
       "Seals the shell aperture in drought"
+     ],
+     [
+      "Pedal gland",
+      "Secretes snail foot mucus for creeping"
+     ],
+     [
+      "Spermatophore",
+      "Sperm capsule exchanged in mating"
      ]
     ]
    },
@@ -1930,12 +2692,22 @@
     [
      "Mucus",
      "Eases crawling and protects the foot"
+    ],
+    [
+     "Pedal gland",
+     "Secretes snail foot mucus for creeping"
+    ],
+    [
+     "Spermatophore",
+     "Sperm capsule exchanged in mating"
     ]
    ],
    "mistakes": [
     "Land snails breathe with a lung, not gills.",
     "Hermaphroditic but usually cross-fertilizing.",
-    "The anus near the pneumostome results from torsion."
+    "The anus near the pneumostome results from torsion.",
+    "The land snail heart has two chambers, not three.",
+    "Land snail development is direct, with no veliger larva."
    ],
    "summary": "Describe the land snail: habitat, digestion, nerves, reproduction and lung breathing. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1946,9 +2718,13 @@
     [
      "Give an example or function related to Pneumostome.",
      "Lung opening on the body side."
+    ],
+    [
+     "Give two desert adaptations of Eremina.",
+     "Nocturnal plant feeding, withdrawal into a shell sealed by epiphragm with aestivation in drought, plus lung and water-conserving kidney."
     ]
    ],
-   "keywords": "land snail helix eremina pneumostome lung قوقع بري Gastropod Example: The Land Snail",
+   "keywords": "land snail helix eremina pneumostome lung قوقع بري Gastropod Example: The Land Snail Eremina: habitat, external form and shell Eremina internal systems by name Life cycle step by step Terrestrial adaptations versus aquatic forms",
    "order": 17,
    "source": "Invertebrates 2 material, pp. 278–283",
    "images": [
@@ -1980,6 +2756,22 @@
     [
      "Pearls and reproduction",
      "A pearl forms when a foreign body lodges between mantle and shell and the mantle secretes nacre layers around it. Sexes are usually separate with external fertilization; larvae are trochophore and veliger in marine forms, and glochidium in freshwater forms, temporarily parasitic on fish gills."
+    ],
+    [
+     "Bivalve characters, classification and importance",
+     "Bivalvia or Pelecypoda — mussels, clams, scallops, oysters and shipworms — have two unique characters: two-valved shell and laterally flattened body. Aquatic, mostly marine, some freshwater 10–15%, bilaterally symmetrical and laterally compressed, shell of two lateral valves hinged together, no cephalisation: head indistinct, pharynx, jaws, radula and tentacles absent, ventral muscular foot, bilobed right and left mantle, paired ctenidia one each side, coelom reduced to a dorsal pericardium. Coiled gut with large paired digestive gland, heart in pericardium with median ventricle and two auricles, paired kidney excretion, paired ganglia nerves, statocyst and osphradium senses, sexes separate, indirect development through trochophore. Classification long rested on gill structure; Lamellibranchia is no longer valid, its members distributed among four subclasses largely by hinge characters. Ecologically they dominate shallow-water benthic biomass; economically food such as oysters and scallops, buttons and pearls, environmental pollution indicators, and introduced zebra and quagga mussels exert dramatic freshwater effects. Notice: absent head and radula are compensated by gill filter feeding."
+    ],
+    [
+     "Body, mantle, siphons and locomotion",
+     "The visceral mass is suspended from the dorsal midline, muscular foot attached anteroventrally, ctenidia hanging each side covered by a mantle fold, posterior mantle edges modified into dorsal excurrent and ventral incurrent openings. In some marine forms the mantle draws out into long muscular siphons allowing burrowing in mud or sand while extending siphons to water above, as in razor clam siphon adaptations. Locomotion extends a slender muscular foot between the valves for burrowing; scallops and file shells swim jerkily by clapping valves together creating jet propulsion. Notice: the siphon is a mantle extension, not the foot."
+    ],
+    [
+     "Gills, filtering, heart, kidneys, nerves and senses",
+     "Gas exchange occurs through mantle and gills; most gills are highly modified for filter feeding in W shape, filaments lying beside each other forming platelike lamellae. Most are filter feeders, some deposit feeders: incurrent water brings particles sticking to gill mucus, carried by cilia and sorting to labial palps then mouth, with a stomach and rotating crystalline style sac secreting enzymes. The three-chambered heart in the pericardial cavity, two atria and a ventricle, beats slowly at 0.2–30 times per minute; part of the blood is oxygenated in the mantle returning through atria to ventricle, the rest circulates through sinuses to kidneys then gills for oxygenation and back to atria. A pair of U-shaped kidneys lies ventral and posterior to the heart, glandular part opening into pericardium, bladder part emptying into the suprabranchial chamber. Nerves are three pairs of widely separated ganglia connected by commissures — not four pairs as another course slide states — senses poorly developed: paired foot statocysts, paired mantle-cavity osphradia of uncertain function, tactile cells, sometimes simple mantle pigment cells, and scallops Aequipecten and Chlamys bear a row of small blue eyes along each mantle edge with cornea, lens, retina and pigmented layer, mantle-edge tentacles tactile and chemoreceptor. Notice: scallop eyes sit on the mantle, not a nonexistent head."
+    ],
+    [
+     "Reproduction, Unio, Anodonta and pearl",
+     "Sexes are usually separate, gametes discharged into the suprabranchial chamber and carried out with excurrent flow, an oyster producing 50 million eggs in one season, fertilisation external in most. Embryo develops trochophore, veliger, then spat juvenile shelled form settling after oyster larvae swim about two weeks; oysters take about four years to commercial size. Glochidium is the larva of some freshwater mussels, temporarily parasitic on fish gills. Unio lives in freshwater ponds, lakes, streams and rivers, sedentary moving slowly through mud or sand by its muscle, filter-feeding on microscopic plant and animal organisms; shell two valves united by hinge ligament, umbo the oldest first-formed part with concentric growth lines below, locomotion by extending muscular foot, respiration by gills, sexes separate with paired testes and ovary and ducts opening into the suprabranchial mantle chamber near the excretory pore, external fertilisation, trochophore and veliger in marine forms and glochidium in freshwater. Unio excretion is paired kidneys, ureters and tubules opening in pericardium and suprabranchial cavity; kidney and gonad cavities are coelom remnants, and some kidneys osmoregulate. Anodonta rubens is another freshwater mussel example. Pearls form when a foreign body sticks between oyster mantle and shell, irritating it to cover it with the same shell-making chemicals in nacre layers until a pearl forms. Notice: the umbo is the shell's oldest part, not newest."
     ]
    ],
    "key": [
@@ -1987,7 +2779,9 @@
     "Hinge ligament: Joins valves dorsally and opens them",
     "Adductor muscles: Close the valves",
     "Lamellibranch gills: Large gills for breathing and filtering",
-    "Siphon: Water inlet or outlet tube"
+    "Siphon: Water inlet or outlet tube",
+    "Bivalve heart beats 0.2–30/min; an oyster makes 50 million eggs a season.",
+    "Nerves are three ganglion pairs, not four; scallop eyes are on the mantle."
    ],
    "table": {
     "headers": [
@@ -2010,6 +2804,14 @@
      [
       "Lamellibranch gills",
       "Large gills for breathing and filtering"
+     ],
+     [
+      "Umbo",
+      "Oldest part of the bivalve shell"
+     ],
+     [
+      "Spat",
+      "Juvenile shelled oyster after larval settlement"
      ]
     ]
    },
@@ -2045,12 +2847,22 @@
     [
      "Veliger",
      "Swimming marine larva with ciliated velum"
+    ],
+    [
+     "Umbo",
+     "Oldest part of the bivalve shell"
+    ],
+    [
+     "Spat",
+     "Juvenile shelled oyster after larval settlement"
     ]
    ],
    "mistakes": [
     "Bivalves have no head or radula; they only filter.",
     "A pearl is mantle secretion around a foreign body, not always sand.",
-    "Glochidium is freshwater, veliger marine."
+    "Glochidium is freshwater, veliger marine.",
+    "The umbo is oldest, growth lines follow it.",
+    "A pearl is nacre layers around an irritant, not always a sand grain."
    ],
    "summary": "Understand the two-valved shell, gill filter feeding, pearls and the glochidium larva. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2061,9 +2873,13 @@
     [
      "Give an example or function related to Hinge ligament.",
      "Joins valves dorsally and opens them."
+    ],
+    [
+     "How does a scallop swim without a swimming foot?",
+     "It claps its valves together, jetting water out and moving jerkily opposite the jet."
     ]
    ],
-   "keywords": "bivalvia pearl glochidium filter feeding مصراعين لؤلؤ Bivalvia and Pearl Formation",
+   "keywords": "bivalvia pearl glochidium filter feeding مصراعين لؤلؤ Bivalvia and Pearl Formation Bivalve characters, classification and importance Body, mantle, siphons and locomotion Gills, filtering, heart, kidneys, nerves and senses Reproduction, Unio, Anodonta and pearl",
    "order": 18,
    "source": "Invertebrates 2 material, pp. 284–317",
    "images": [
@@ -2095,6 +2911,22 @@
     [
      "Nautilus and circulation",
      "Nautilus has an external spiral shell divided into gas-filled chambers for buoyancy, living in the last chamber, with many suckerless tentacles. Cephalopod circulation is fully closed with vessels, capillaries and accessory branchial hearts, unlike other molluscs."
+    ],
+    [
+     "The twelve cephalopod characters",
+     "Cephalopoda are exclusively marine, body bilaterally symmetrical with head and trunk, spiral shell absent in octopus, head bearing large eyes and mouth, trunk a symmetrical uncoiled visceral mass, mantle enclosing a posterior ventral mantle cavity, foot altered into a series of sucker-bearing arms, mouth with jaws and radula, two or four bipectinate gills, closed circulation with heart and two or four auricles, excretion by two or four nephridia, and movement by forcefully expelling water from the siphon. A highly developed group reaching a high organisation level, sexes separate, head relatively big with a pair of highly developed vertebrate-like camera eyes, and head tentacles ten in Decapoda or eight in Octopoda. Notice: gill, auricle and kidney numbers double in Nautilus alone."
+    ],
+    [
+     "Nervous system and camera eye",
+     "The nervous system is well developed and considered the most developed among invertebrates: fusion and concentration of ganglia forming a brain surrounded by a cartilage-like cranial capsule, with large optic lobes processing the camera eye's cornea, lens, iris and retina image, so cuttlefish and octopus see images, learn, and change colour by nerve-controlled chromatophores for camouflage and communication. Its eye resembles the vertebrate eye functionally but arose independently — convergent evolution — with nerve fibres behind the retina so no blind spot. Notice: eye similarity is convergence, not kinship."
+    ],
+    [
+     "Sepia and octopus in detail",
+     "Sepia the marine cuttlefish: bilaterally symmetrical body divided into head, neck and trunk, head with a pair of large eyes and five pairs of longitudinal arms, sucker rows on the inner flat surface, the fifth pair long tentacles with terminal sucker clubs for striking prey. Mantle thick and muscular enclosing a large ventral mantle cavity containing viscera, funnel tubular opening into the mantle cavity, shell internal as a calcareous chambered cuttlebone for neutral buoyancy. Respiration by ctenidia, a pair on each side of the mantle cavity; excretion by paired kidneys — not a single kidney as slides state; ink sac associated with digestion discharging pigment through the anus as a cloud confusing predators and possibly a mild narcotic. Complete closed circulation of arteries, veins and capillaries; heart receives oxygenated blood from gills and sends it to tissues, an accessory branchial heart at each gill raising pressure and pushing blood through the gill. Sexes separate, a male arm modified for spermatophore transfer. Octopus, devil fish: head with a pair of eyes and eight elongated equal arms each with suckers in two rows, the male's third right arm modified into a spoon-shaped hectocotylus transferring spermatophores into the female mantle cavity for egg fertilisation, shell absent, body sac-like, producing ink as a smoky defensive screen, marine and cosmopolitan on the sea bottom. Notice: Sepia has ten appendages, octopus eight, and the mating arm is the third right in octopus."
+    ],
+    [
+     "Nautilus, jet propulsion and comparison",
+     "Nautilus, pearly nautilus, is marine in shallow water near coral reefs, body enclosed in a calcareous spirally coiled many-chambered gas-filled shell for buoyancy, living in the last chamber, arms numerous and short without suckers — many tentacles around the mouth — two pairs of gills, kidneys and auricles, sexes separate, feeding nocturnally on crabs and shellfish, used extensively for ornament. Cephalopod movement is jet propulsion: the muscular mantle contracts expelling mantle-cavity water through the directed funnel, driving the animal opposite the jet, funnel steering direction and fins assisting in Sepia. Quick comparison: Nautilus external chambered shell and two gill pairs; Sepia internal shell, one gill pair and two tentacles; octopus no shell and eight arms. Notice: Nautilus is the primitive member retaining doubled traits the advanced forms lost."
     ]
    ],
    "key": [
@@ -2102,7 +2934,9 @@
     "Siphon / Funnel: Expels water for jet movement",
     "Cuttlebone: Internal calcareous shell for buoyancy",
     "Ink sac: Secretes ink for camouflage and escape",
-    "Branchial hearts: Accessory hearts at the gills"
+    "Branchial hearts: Accessory hearts at the gills",
+    "The cephalopod camera eye is convergent, with no blind spot.",
+    "The octopus mating arm is the spoon-shaped third right arm."
    ],
    "table": {
     "headers": [
@@ -2125,6 +2959,18 @@
      [
       "Ink sac",
       "Secretes ink for camouflage and escape"
+     ],
+     [
+      "Hectocotylus",
+      "Modified male arm transferring spermatophores"
+     ],
+     [
+      "Chromatophores",
+      "Nerve-controlled pigment cells for camouflage"
+     ],
+     [
+      "Jet propulsion",
+      "Expelling mantle water through the funnel to move"
      ]
     ]
    },
@@ -2160,12 +3006,26 @@
     [
      "Suckers",
      "Grasping discs on arms"
+    ],
+    [
+     "Hectocotylus",
+     "Modified male arm transferring spermatophores"
+    ],
+    [
+     "Chromatophores",
+     "Nerve-controlled pigment cells for camouflage"
+    ],
+    [
+     "Jet propulsion",
+     "Expelling mantle water through the funnel to move"
     ]
    ],
    "mistakes": [
     "Cephalopod circulation is closed, an exception among molluscs.",
     "Octopus has 8 arms; cuttlefish 8 arms plus 2 tentacles.",
-    "Sepia's shell is internal, Nautilus's external."
+    "Sepia's shell is internal, Nautilus's external.",
+    "Sepia excretion is by paired kidneys, not a single kidney.",
+    "Sepia's two tentacles are a fifth long pair beyond eight arms."
    ],
    "summary": "Recognize cephalopods by arms around the mouth, closed circulation and advanced nervous system. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2176,9 +3036,13 @@
     [
      "Give an example or function related to Siphon / Funnel.",
      "Expels water for jet movement."
+    ],
+    [
+     "Compare Nautilus, Sepia and octopus in shell and gills.",
+     "Nautilus external chambered shell and two gill pairs; Sepia internal shell and one gill pair; octopus no shell and one gill pair."
     ]
    ],
-   "keywords": "cephalopoda sepia octopus nautilus رأسيات الأرجل Cephalopoda: Sepia, Octopus and Nautilus",
+   "keywords": "cephalopoda sepia octopus nautilus رأسيات الأرجل Cephalopoda: Sepia, Octopus and Nautilus The twelve cephalopod characters Nervous system and camera eye Sepia and octopus in detail Nautilus, jet propulsion and comparison",
    "order": 19,
    "source": "Invertebrates 2 material, pp. 318–331",
    "images": [
@@ -2210,6 +3074,22 @@
     [
      "Other systems",
      "The haemal system is reduced and surrounded by coelomic sinuses, respiration is by dermal papulae or tube feet, there are no specialized excretory organs (diffusion and coelomocytes), and nerves form a ring around the mouth with radial nerves. Sexes are usually separate, fertilization external, and regeneration is high."
+    ],
+    [
+     "A character combination found in no other phylum",
+     "Echinoderms have a combination of characteristics found in no other phylum: an endoskeleton of large plates or small scattered ossicles, a water-vascular system, pedicellariae, dermal branchiae, and basic pentaradial symmetry in adults. All are exclusively marine. Notice: these five answer what distinguishes the phylum, though pedicellariae and dermal branchiae may be absent in some classes such as crinoids and brittle stars."
+    ],
+    [
+     "The fourteen general characters in order",
+     "Body unsegmented, radial, rounded, cylindrical, star-shaped or pentamerous. No head or brain, few specialised sense organs. Nervous system with circumoral ring and radial nerves, usually two or three network systems at different body levels. Endoskeleton of dermal calcareous ossicles with spines or calcareous spicules in the dermis. Water-vascular system of coelomic origin extending from the body surface as tentacle-like podia or tube feet. Locomotion by tube feet projecting from ambulacral areas or grooves. Digestive system usually complete — anus absent in brittle stars and some others — coelom extensive forming perivisceral cavity and water-vascular cavity, enterocoelous in type, coelomic fluid with amoebocytes. Haemal blood system much reduced, surrounded by perihaemal coelomic sinuses. Respiration by dermal branchiae, tube feet, respiratory tree in holothurians and bursae in ophiuroids. Excretory organs absent. Sexes separate, fertilisation usually external. Development indirect through free-swimming larvae. Autotomy and regeneration of lost parts conspicuous. Notice: absent excretory organs are offset by diffusion across thin surfaces."
+    ],
+    [
+     "Water-vascular system and endoskeleton",
+     "The water-vascular system is a coelom-derived canal network filled with fluid close to seawater, connecting to tube feet projecting from ambulacral areas; fluid pressure with ampulla and muscle contraction moves the feet for locomotion, gripping, feeding and partly respiration and excretion. The endoskeleton is porous calcareous stereom ossicles beneath the skin of mesodermal origin, bearing movable spines, fused into a rigid urchin test, or reduced microscopic in sea cucumbers, joined by muscles and catch collagen that stiffens and softens rapidly under nervous control. Pedicellariae are small stalked jaws cleaning the surface of sediment and settling larvae and defending it. Notice: the skeleton is internal despite spines appearing outside the skin."
+    ],
+    [
+     "The classes compared quickly",
+     "Five main classes: Asteroidea sea stars, arms continuous with disc, open grooves, suckered tube feet; Ophiuroidea brittle stars, slender jointed arms distinct from disc, closed grooves, suckerless tube feet; Echinoidea urchins, no arms, fused rigid test and Aristotle's lantern; Holothuroidea sea cucumbers, elongated cylindrical, microscopic ossicles, oral tentacles and respiratory trees; Crinoidea crinoids, calyx and feathery arms with mouth and anus uppermost. Their bilateral larvae are distinctive: bipinnaria for sea stars, ophiopluteus for brittle stars, echinopluteus for urchins, auricularia for sea cucumbers, doliolaria for crinoids. Notice: larva name matches its class in identification questions."
     ]
    ],
    "key": [
@@ -2217,7 +3097,9 @@
     "Ossicles: Calcareous skeletal plates under skin",
     "Endoskeleton: Skeleton inside the body, not outside",
     "Water-vascular system: Water canals moving tube feet",
-    "Tube feet / Podia: Tubular appendages for movement and grasping"
+    "Tube feet / Podia: Tubular appendages for movement and grasping",
+    "Five distinguishing traits: endoskeleton, water-vascular system, pedicellariae, dermal branchiae, pentaradial symmetry.",
+    "Class larvae: bipinnaria, ophiopluteus, echinopluteus, auricularia, doliolaria."
    ],
    "table": {
     "headers": [
@@ -2240,6 +3122,18 @@
      [
       "Water-vascular system",
       "Water canals moving tube feet"
+     ],
+     [
+      "Pedicellariae",
+      "Small jaws cleaning and defending the echinoderm surface"
+     ],
+     [
+      "Dermal branchiae",
+      "Thin projections for gas exchange"
+     ],
+     [
+      "Catch collagen",
+      "Tissue stiffening and softening under nervous control"
      ]
     ]
    },
@@ -2275,12 +3169,26 @@
     [
      "Reduced haemal system",
      "Simple blood system in coelomic sinuses"
+    ],
+    [
+     "Pedicellariae",
+     "Small jaws cleaning and defending the echinoderm surface"
+    ],
+    [
+     "Dermal branchiae",
+     "Thin projections for gas exchange"
+    ],
+    [
+     "Catch collagen",
+     "Tissue stiffening and softening under nervous control"
     ]
    ],
    "mistakes": [
     "The skeleton is internal despite visible external spines.",
     "Adults are pentamerous, larvae bilateral.",
-    "No head or brain; a nerve ring around the mouth."
+    "No head or brain; a nerve ring around the mouth.",
+    "Not all echinoderms lack an anus; brittle stars essentially alone do.",
+    "Pedicellariae are absent in brittle stars and crinoids despite being a general phylum trait."
    ],
    "summary": "Understand pentamerous symmetry, the ossicle endoskeleton and the water-vascular system. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2291,9 +3199,13 @@
     [
      "Give an example or function related to Ossicles.",
      "Calcareous skeletal plates under skin."
+    ],
+    [
+     "Name the five echinoderm class larvae.",
+     "Sea stars bipinnaria, brittle stars ophiopluteus, urchins echinopluteus, cucumbers auricularia, crinoids doliolaria."
     ]
    ],
-   "keywords": "echinodermata water vascular ossicles شوكيات الجلد Phylum Echinodermata: General Traits",
+   "keywords": "echinodermata water vascular ossicles شوكيات الجلد Phylum Echinodermata: General Traits A character combination found in no other phylum The fourteen general characters in order Water-vascular system and endoskeleton The classes compared quickly",
    "order": 20,
    "source": "Invertebrates 2 material, pp. 332–337",
    "images": []
@@ -2317,6 +3229,22 @@
     [
      "Feeding and regeneration",
      "It everts its stomach into prey shells and digests externally. The nervous system is a ring with radial nerves. Sexes are separate with external fertilization; it regenerates lost arms, and some reproduce by fission and autotomy. Its free-swimming larva is the bilaterally symmetrical bipinnaria."
+    ],
+    [
+     "Class definition, example and external form",
+     "Asteroidea are star-shaped with arms not sharply marked off from the central disc, ambulacral grooves open with tube feet on the oral side, tube feet often with suckers, anus and madreporite aboral, pedicellariae present; course example Astropecten. The aboral surface is uppermost with spines, dermal papulae, pedicellariae and a perforated madreporite plate; the oral surface below has mouth, open grooves with rows of suckered tube feet and a simple ocellus eye at each arm tip. Notice: the madreporite is aboral here, oral in brittle stars."
+    ],
+    [
+     "Skeleton, coelom, excretion and respiration",
+     "Beneath the epidermis is a mesodermal endoskeleton of small calcareous ossicles bound by connective tissue, with catch collagen changing from liquid to solid very quickly when stimulated by the nervous system, fixing body posture without muscular effort; body-wall muscles move the rays and partially close ambulacral grooves by drawing their margins together. The body coelom is fluid-filled with amoeboid coelomocytes bathing internal organs and projecting into papulae, its ciliated peritoneal lining circulating fluid around the cavity and into papulae. Respiratory gas exchange and nitrogenous waste excretion, principally ammonia, occur by diffusion through thin papula and tube-foot walls. Notice: no kidneys; diffusion and amoebocytes perform excretion."
+    ],
+    [
+     "The water-vascular hydraulic mechanism in full",
+     "The system is canals and specialised tube feet with dermal ossicles forming a hydraulic system, primary functions locomotion and food gathering plus respiration and excretion. It operates hydraulically as an effective locomotor mechanism: muscular pressure on coelomic fluid stiffens tube feet for walking, the ampulla atop each foot is a fluid reservoir, connective tissue in the foot wall keeps its cylinder at relatively constant diameter, ampulla muscle contraction forces fluid into the podium extending it, and valves in lateral canals prevent backflow into radial canals. Conversely longitudinal foot muscles retract the podium forcing fluid back into the ampulla, one-sided contraction bends it toward that side, and small end muscles raise the disc-like tip centre creating suction on a firm substrate. Tube feet are innervated centrally and nervous coordination moves them in a single direction though not in unison. Water path: madreporite, stone canal, ring canal, radial canal per arm, lateral canals with ampullae and feet. Notice: ampulla extends, foot retracts, valves prevent backflow."
+    ],
+    [
+     "Feeding, haemal system, nerves, reproduction, regeneration, development",
+     "A sea star opens a bivalve shell by continuous tube-foot pulling until its adductor muscles tire, everts its cardiac stomach inside the shell, digests prey externally and absorbs it, then retracts the stomach. The haemal system mainly distributes digested nutrients. Nerves are three units in disc and arms: oral ectoneural ring around the mouth with a main radial nerve per arm coordinating tube feet; deep hyponeural system aboral to the oral; aboral ring around the anus with radial nerves along each ray roof; and an epidermal nerve plexus freely connecting them with the body wall. Senses are weak, responding to temperature, chemical composition and light intensity, with tactile organs, scattered sensory cells and an ocellus at each arm tip; mostly nocturnally active. Sexes separate, fertilisation external, arms regenerate readily even if all lost provided disc remains, autotomy casts off an injured arm near its base and regeneration takes months. Development: some produce benthic egg masses with juveniles developing inside, some brood eggs under the oral side or in aboral structures with direct development, some brood viviparously in adult gonads, but most produce free-swimming planktonic bipinnaria larvae. Notice: three nerve units, not one brain."
     ]
    ],
    "key": [
@@ -2324,7 +3252,9 @@
     "Ampulla: Muscular sac pushing water into the foot",
     "Ambulacral grooves: Oral grooves carrying tube feet",
     "Aboral surface: Upper surface opposite the mouth",
-    "Oral surface: Lower surface bearing the mouth"
+    "Oral surface: Lower surface bearing the mouth",
+    "Water path: madreporite, stone, ring, radial, lateral canals, ampulla and foot.",
+    "Catch collagen fixes posture without muscular effort."
    ],
    "table": {
     "headers": [
@@ -2347,6 +3277,14 @@
      [
       "Aboral surface",
       "Upper surface opposite the mouth"
+     ],
+     [
+      "Papulae",
+      "Thin projections for gas exchange and excretion"
+     ],
+     [
+      "Ocellus",
+      "Simple eye at a sea-star arm tip"
      ]
     ]
    },
@@ -2382,12 +3320,22 @@
     [
      "Autotomy",
      "Shedding a body part defensively"
+    ],
+    [
+     "Papulae",
+     "Thin projections for gas exchange and excretion"
+    ],
+    [
+     "Ocellus",
+     "Simple eye at a sea-star arm tip"
     ]
    ],
    "mistakes": [
     "Sea-star arms merge with the disc, unlike brittle stars.",
     "The ampulla extends the foot; foot muscles retract it.",
-    "Digestion starts externally with the everted stomach."
+    "Digestion starts externally with the everted stomach.",
+    "Sea-star tube feet move in one direction, not in perfect unison.",
+    "Regenerating a whole arm needs part of the central disc remaining."
    ],
    "summary": "Describe the sea star's oral and aboral surfaces, tube-foot mechanism, feeding and regeneration. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2398,9 +3346,13 @@
     [
      "Give an example or function related to Ampulla.",
      "Muscular sac pushing water into the foot."
+    ],
+    [
+     "How does a sea star open and eat a bivalve?",
+     "It pulls the valves with tube feet until adductors tire, everts its stomach inside, digests externally and absorbs."
     ]
    ],
-   "keywords": "asteroidea sea star madreporite ampulla نجم البحر Sea Stars (Asteroidea) and Their Water-Vascular System",
+   "keywords": "asteroidea sea star madreporite ampulla نجم البحر Sea Stars (Asteroidea) and Their Water-Vascular System Class definition, example and external form Skeleton, coelom, excretion and respiration The water-vascular hydraulic mechanism in full Feeding, haemal system, nerves, reproduction, regeneration, development",
    "order": 21,
    "source": "Invertebrates 2 material, pp. 338–352",
    "images": [
@@ -2439,6 +3391,22 @@
     [
      "Urchin feeding",
      "It scrapes algae from rocks with a complex five-toothed chewing apparatus: Aristotle's lantern. Respiration is by tube feet and peristomial gills."
+    ],
+    [
+     "Brittle stars: full defining characters",
+     "Ophiuroidea defining characters: well-developed arm ossicles in a linear series of articulating vertebrae joined by connective tissue and muscles, and oral surface with five pairs of bursal-slit invaginations for gas exchange and embryo brood chambers. Benthic marine, ambulacral grooves closed and covered by ossicles, tube feet without suckers and not used for locomotion, pedicellariae absent, anus absent, arms movable and jointed each a column of vertebral ossicles, locomotion by arm movement, five movable jaw plates around the mouth, stomach saclike with no intestine, five pairs of bursae opening on the oral surface by genital slits at arm bases with water circulating for gas exchange, sex usually separate, larva ophiopluteus. Notice: no anus, no pedicellariae, no suckers — three defining absences."
+    ],
+    [
+     "Brittle-star biology, behaviour and ecology",
+     "Active at night, feeding on varied small particles, podia important for transferring food to the mouth, some extending arms into water catching suspended particles by mucous strands between arm and spines in suspension feeding. Secretive on hard substrates where little or no light penetrates, browsing the seafloor or suspension-feeding, some carnivorous. Regeneration and autotomy are even more pronounced than in sea stars, sacrificing an arm to escape and regrowing it. Notice: its tube feet serve feeding and sensing, not walking."
+    ],
+    [
+     "Sea urchins: test and defining characters",
+     "Echinoidea defining characters: ossicles joined into a rigid test, podia pores passing through ambulacral plates, adults generally with a complex ossicle-muscle Aristotle's lantern partly protrudable from the mouth for grazing and chewing. Body rounded spherical or hemispherical without arms, radial symmetry, surface covered with movable medium to long spines. The compact test has ten double plate rows: five ambulacral areas homologous with sea-star arms bearing tube feet radiating to the aboral surface, and five interambulacral. Podia and spines serve locomotion, spines movable articulating with ossicles. Inside are coiled gut and complex chewing mechanism in regular urchins and sand dollars, with a ciliated siphon connecting oesophagus to intestine letting water bypass the stomach to concentrate food for intestinal digestion. They eat algae and organic material grazing with teeth, sexes separate shedding eggs and sperm into the sea for external fertilisation, pencil urchins brooding young in depressions between spines. Notice: five ambulacral areas are sea-star arms merged into a ball."
+    ],
+    [
+     "Urchin feeding, breathing and regular versus irregular locomotion",
+     "They feed by scraping algae off rocks with the complex Aristotle's lantern of five ever-growing calcareous teeth moved by muscles and ossicles. Respiration uses peristomial gills but podia are the most important organ. Regular urchins are spherical, moving by tube feet with spine assistance, preferring rock and hard bottom; irregular urchins such as sand dollars and heart urchins are flattened, burrowing in sandy substrate and moving by spines, mouth and anus shifted from the poles. Sexes separate, gametes shed into the sea. Notice: the lantern occurs in regular urchins and sand dollars, reduced in heart urchins."
     ]
    ],
    "key": [
@@ -2446,7 +3414,9 @@
     "Vertebral ossicles: Arm ossicles in a linear series",
     "Test: Fused ossicles in the sea urchin",
     "Aristotle's lantern: Five-toothed chewing apparatus",
-    "Podia pores: Pores where tube feet emerge"
+    "Podia pores: Pores where tube feet emerge",
+    "Brittle stars: five bursa pairs for gas exchange and brooding.",
+    "Urchin five ambulacral areas are homologous with sea-star arms."
    ],
    "table": {
     "headers": [
@@ -2469,6 +3439,10 @@
      [
       "Aristotle's lantern",
       "Five-toothed chewing apparatus"
+     ],
+     [
+      "Bursae",
+      "Oral pouches of brittle stars for gas exchange and brooding"
      ]
     ]
    },
@@ -2504,12 +3478,18 @@
     [
      "Movable spines",
      "Spines on ball-and-socket joints"
+    ],
+    [
+     "Bursae",
+     "Oral pouches of brittle stars for gas exchange and brooding"
     ]
    ],
    "mistakes": [
     "Brittle-star feet lack suckers and do not move it; arms do.",
     "The urchin test is fused and rigid, not separate ossicles.",
-    "Aristotle's lantern is for chewing and scraping, not light."
+    "Aristotle's lantern is for chewing and scraping, not light.",
+    "The brittle-star stomach is saclike without intestine or anus; waste exits the mouth.",
+    "Irregular urchins move mainly by spines, not tube feet."
    ],
    "summary": "Compare Ophiuroidea and Echinoidea in arms, skeleton, feet and feeding. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2520,9 +3500,13 @@
     [
      "Give an example or function related to Vertebral ossicles.",
      "Arm ossicles in a linear series."
+    ],
+    [
+     "Compare sea star and brittle star in grooves, feet and anus.",
+     "Sea star open grooves, suckered feet, aboral anus; brittle star closed grooves, suckerless feet, no anus."
     ]
    ],
-   "keywords": "ophiuroidea echinoidea brittle star sea urchin lantern Brittle Stars and Sea Urchins",
+   "keywords": "ophiuroidea echinoidea brittle star sea urchin lantern Brittle Stars and Sea Urchins Brittle stars: full defining characters Brittle-star biology, behaviour and ecology Sea urchins: test and defining characters Urchin feeding, breathing and regular versus irregular locomotion",
    "order": 22,
    "source": "Invertebrates 2 material, pp. 353–371",
    "images": [
@@ -2561,6 +3545,22 @@
     [
      "Crinoids",
      "Crinoidea belong to Pelmatozoa: mouth and anus lie on the upper oral surface, the body is a calyx covered by a tegmen, and feathery branching arms filter food via ciliated grooves; many are stalked when young or free-swimming as feather stars. They have no madreporite, spines or pedicellariae, and the larva is the doliolaria."
+    ],
+    [
+     "Sea cucumber form, wall and tube feet",
+     "Holothuroidea, compared with other echinoderms, are greatly elongated in the oral-aboral axis with ossicles much reduced in most, hence soft-bodied. The body wall is usually leathery with tiny embedded ossicles, a few species with large ossicles forming dermal armour, containing circular and longitudinal muscles along the ambulacra. Locomotor tube feet are restricted to the five ambulacral areas or occur all over, but most have well-developed feet only in ambulacra applied to the substratum; the substratum side with three ambulacra is called a sole. Dorsal ambulacral tube feet, if present, are usually without suckers and may modify as sensory papillae; all tube feet except oral tentacles may be absent in burrowing forms. Oral tentacles are 10–30 retractile modified tube feet around the mouth. Notice: its sole has three areas and back two, pentaradial symmetry secondarily bilateral."
+    ],
+    [
+     "Sea cucumber systems, feeding and movement",
+     "Its haemal system is better developed than in other echinoderms, and its water-vascular madreporite lies free in the coelom, not connecting outside. Sexes usually separate, some hermaphroditic; alone among echinoderms it has a single gonad, usually one or two tubule clusters joining at a gonoduct. Fertilisation is external, larva a free auricularia, some brooding young inside the body or on its surface. Breathing is by respiratory trees branching from the cloaca with water pumped through, and it may eviscerate defensively then regenerate. Movement is sluggish, partly by ventral tube feet and partly by muscular body-wall contraction waves. Most sedentary species trap suspended particles in mucus of outstretched oral tentacles or pick them from the surrounding surface, then stuff tentacles into the pharynx one by one ingesting food; others crawl grazing the seafloor with tentacles. Notice: inserting tentacles one by one is the sea-cucumber feeding signature."
+    ],
+    [
+     "Crinoids and Pelmatozoa",
+     "Subphylum Pelmatozoa has mouth and anus on the oral surface, cup or calyx body, open ambulacral grooves and no madreporite. Class Crinoidea has five arms branching at the base bearing pinnules, ciliated ambulacral groove on the oral surface with tentacle-like tube feet for food gathering, and spines, madreporite and pedicellariae absent. Feather stars have long many-branched arms and free-moving adults; many crinoids are deep-water forms but feather stars mostly inhabit shallow water. Notice: absent madreporite, spines and pedicellariae are three crinoid absences."
+    ],
+    [
+     "Crinoid structure, digestion, nerves and reproduction",
+     "The body disc or calyx is covered with leathery tegmen containing calcareous plates; five branching arms form many more arms each with many lateral pinnules; calyx and arms together are the crown; the sea feather has a long jointed stalk attached to the aboral side, composed of plates bearing cirri for clinging. Digestion and nutrition: mouth on the oral surface opens into a short oesophagus leading to a long intestine ending at an anus on the same oral surface — not aboral as one course slide states — feeding on small organisms caught in ambulacral grooves by tube feet and mucus net, open ciliated grooves carrying food to the mouth. Its nervous system has an oral ring and a radial nerve to each arm. Reproduction: sexes separate, gonads simply cell masses in the genital cavity of arm and pinnules, gametes escaping by rupture of the pinnule wall, brooding in some sea feathers, larva doliolaria. Notice: crinoid gonads lie in arms and pinnules, not the calyx."
     ]
    ],
    "key": [
@@ -2568,7 +3568,9 @@
     "Oral tentacles: Modified feet around mouth collecting food",
     "Respiratory trees: Branching respiratory organs from cloaca",
     "Evisceration: Expelling viscera defensively then regenerating",
-    "Calyx: Cup-shaped crinoid body"
+    "Calyx: Cup-shaped crinoid body",
+    "Sea cucumbers alone have a single gonad and free internal madreporite.",
+    "Crinoid gonads lie in arms and pinnules; anus is oral like the mouth."
    ],
    "table": {
     "headers": [
@@ -2591,6 +3593,10 @@
      [
       "Evisceration",
       "Expelling viscera defensively then regenerating"
+     ],
+     [
+      "Crown",
+      "Crinoid calyx and arms together"
      ]
     ]
    },
@@ -2626,12 +3632,18 @@
     [
      "Feather star",
      "Free-swimming crinoid"
+    ],
+    [
+     "Crown",
+     "Crinoid calyx and arms together"
     ]
    ],
    "mistakes": [
     "Sea cucumbers lie horizontally, mouth at one end, not below.",
     "Sea-cucumber tentacles are modified tube feet.",
-    "In crinoids mouth and anus are both on the upper surface."
+    "In crinoids mouth and anus are both on the upper surface.",
+    "The crinoid anus is on the upper oral surface, not aboral.",
+    "Sea-cucumber tentacles are 10–30 modified tube feet."
    ],
    "summary": "Recognize Holothuroidea by cylindrical body and tentacles, and Crinoids by calyx and feathery arms. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2642,9 +3654,13 @@
     [
      "Give an example or function related to Oral tentacles.",
      "Modified feet around mouth collecting food."
+    ],
+    [
+     "Compare sea cucumber and crinoid in mouth and madreporite.",
+     "Sea cucumber mouth is terminal with madreporite free inside the coelom; crinoid mouth and anus are uppermost with no madreporite."
     ]
    ],
-   "keywords": "holothuroidea crinoidea sea cucumber feather star خيار البحر Sea Cucumbers and Crinoids",
+   "keywords": "holothuroidea crinoidea sea cucumber feather star خيار البحر Sea Cucumbers and Crinoids Sea cucumber form, wall and tube feet Sea cucumber systems, feeding and movement Crinoids and Pelmatozoa Crinoid structure, digestion, nerves and reproduction",
    "order": 23,
    "source": "Invertebrates 2 material, pp. 372–384",
    "images": [
@@ -17067,6 +18083,746 @@
    "tag": "course",
    "type": "completion",
    "difficulty": "medium"
+  },
+  {
+   "id": "inv-q553",
+   "lessonId": "classification",
+   "topic": "Protostomes and deuterostomes",
+   "question": "An animal whose blastopore becomes the anus, mouth forms anew, larva bilateral and adult pentamerous. Its phylum?",
+   "choices": [
+    "Echinodermata",
+    "Mollusca",
+    "Annelida",
+    "Arthropoda"
+   ],
+   "correctIndex": 0,
+   "explanation": "Deuterostomes include echinoderms and chordates; pentaradial symmetry is secondary and the larva bilateral.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q554",
+   "lessonId": "classification",
+   "topic": "Body cavity",
+   "question": "True or false: a pseudocoelom is a real cavity not lined by mesoderm on the gut side.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: it differs from a true coelom by lacking complete mesodermal lining, not by lacking a space.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q555",
+   "lessonId": "annelida-general",
+   "topic": "Prostomium and peristomium",
+   "question": "A part before the mouth bearing sensory tentacles but no mouth, and another surrounding the mouth. They are?",
+   "choices": [
+    "Peristomium then prostomium",
+    "Prostomium then peristomium",
+    "Pygidium then clitellum",
+    "Clitellum then pygidium"
+   ],
+   "correctIndex": 1,
+   "explanation": "Prostomium is before the mouth with sense organs; peristomium is the first segment surrounding the mouth.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q556",
+   "lessonId": "annelida-general",
+   "topic": "Annelid digestion",
+   "question": "Complete: the dorsal intestinal fold increasing absorption in annelids is the ______, and liver-like cells around the intestine are ______ cells.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Typhlosole increases absorption area; chloragogen cells synthesise glycogen and fats and convert amino acids.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "typhlosole, chloragogen"
+  },
+  {
+   "id": "inv-q557",
+   "lessonId": "polychaeta",
+   "topic": "Nereis",
+   "question": "A marine worm with distinct head, four eyes, eversible jawed pharynx, biramous parapodia and no clitellum is?",
+   "choices": [
+    "Earthworm",
+    "Medicinal leech",
+    "Nereis",
+    "Peripatus"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nereis is the model polychaete, important as fish and crustacean food and fishing bait.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q558",
+   "lessonId": "polychaeta",
+   "topic": "Heteronereis",
+   "question": "Mature Nereis transforming into a large-eyed, broad-parapodia stage rising en masse at night to release gametes is called?",
+   "choices": [
+    "Lateral budding",
+    "Aestivation",
+    "Moulting",
+    "Epitoky swarming"
+   ],
+   "correctIndex": 3,
+   "explanation": "Heteronereis is the swarming sexual swimming stage with external fertilisation, no clitellum or cocoon.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q559",
+   "lessonId": "oligochaeta",
+   "topic": "Earthworm reproduction",
+   "question": "Where does earthworm egg fertilisation actually occur?",
+   "choices": [
+    "Inside the sliding cocoon after collecting eggs and stored sperm",
+    "While the worms are joined",
+    "In soil after egg laying",
+    "Directly inside the seminal receptacle"
+   ],
+   "correctIndex": 0,
+   "explanation": "Exchanged sperm are stored first; the cocoon collects eggs then sperm and fertilisation occurs inside it.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q560",
+   "lessonId": "oligochaeta",
+   "topic": "Earthworm senses",
+   "question": "True or false: earthworms have no eyes but distinguish light from dark by epidermal photoreceptors.",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "correctIndex": 1,
+   "explanation": "True: photoreceptors and chemo/mechanoreceptors in the skin compensate for absent eyes and distinct head.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q561",
+   "lessonId": "hirudinea",
+   "topic": "Leech segment numbers",
+   "question": "The correct leech organ order by segment numbers is?",
+   "choices": [
+    "Crop 4–7, pharynx 8–18, stomach 26",
+    "Pharynx 4–7, crop 8–18, stomach 19, anus 26",
+    "Stomach 8–18, crop 19, anus 7",
+    "Pharynx 13–21, crop 12, stomach 26"
+   ],
+   "correctIndex": 1,
+   "explanation": "Pharynx 4–7 suction pump, crop 8–18 with storage diverticula, stomach 19 digestion, dorsal anus on 26.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q562",
+   "lessonId": "hirudinea",
+   "topic": "Hirudin and medical use",
+   "question": "A peptide salivary substance preventing blood clotting, its producer leech used in microsurgery. Substance and animal?",
+   "choices": [
+    "Slime and Peripatus",
+    "Digestive enzyme and Nereis",
+    "Hirudin and Hirudo medicinalis",
+    "Venom and Scolopendra"
+   ],
+   "correctIndex": 2,
+   "explanation": "Hirudin is a peptide anticoagulant, not an enzyme; the medicinal leech relieves venous congestion surgically.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q563",
+   "lessonId": "arthropoda-general",
+   "topic": "Moulting",
+   "question": "The correct start sequence of arthropod moulting is?",
+   "choices": [
+    "Shed old then secrete new",
+    "Expand body then epidermis separates",
+    "Harden new then digest old",
+    "Digest old base and secrete new beneath, then old splits and animal emerges"
+   ],
+   "correctIndex": 3,
+   "explanation": "Epidermal enzymes digest the old base and a new skeleton is secreted beneath before shedding; expansion precedes hardening.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q564",
+   "lessonId": "arthropoda-general",
+   "topic": "Arthropod excretion",
+   "question": "Complete: arthropod excretion is by coxal, antennal or maxillary glands homologous with annelid ______, or by ______ tubules in insects and spiders.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Paired glands are remnants of a segmental nephridial system; Malpighian tubules are the land alternative in insects and spiders.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "nephridia, Malpighian"
+  },
+  {
+   "id": "inv-q565",
+   "lessonId": "trilobita-onychophora",
+   "topic": "Trilobite appendages",
+   "question": "True or false: trilobite appendages are biramous with walking and gill branches.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: describing them as uniramous in slides is an error; branches serve walking and breathing.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q566",
+   "lessonId": "trilobita-onychophora",
+   "topic": "Peripatus and humidity",
+   "question": "Why is Peripatus confined to moist dark places despite its tracheae?",
+   "choices": [
+    "Its cuticle is non-waxy and cannot prevent water loss",
+    "It has no legs",
+    "It lives in water",
+    "It has no respiratory system"
+   ],
+   "correctIndex": 0,
+   "explanation": "Non-waxy chitinous cuticle and minute spiracles make it dry rapidly; fleshy legs number 14–42 pairs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q567",
+   "lessonId": "myriapoda",
+   "topic": "Millipedes",
+   "question": "A slow cylindrical animal with two leg pairs per apparent segment curling into a ball and spraying chemicals. Why two pairs?",
+   "choices": [
+    "It has venomous maxillipeds",
+    "Apparent segment is a diplosegment of two fused segments",
+    "Its appendages are biramous",
+    "Its abdomen has two regions"
+   ],
+   "correctIndex": 1,
+   "explanation": "Millipedes are vegetarian, defending by curling and spray; each apparent segment is double with two leg pairs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q568",
+   "lessonId": "myriapoda",
+   "topic": "Scolopendra",
+   "question": "The venom claw of Scolopendra: its position and origin?",
+   "choices": [
+    "A true head jaw",
+    "Last trunk legs",
+    "First trunk appendages modified into maxillipeds",
+    "Modified antenna"
+   ],
+   "correctIndex": 2,
+   "explanation": "Maxillipeds are first trunk appendages with a claw connected to a poison gland, not true jaws despite the name.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q569",
+   "lessonId": "arachnida-spider",
+   "topic": "Sea spiders",
+   "question": "A marine animal with tiny body, long legs usually four pairs, sucking proboscis, reduced abdomen and egg-carrying male is?",
+   "choices": [
+    "True spider",
+    "Barnacle",
+    "Horseshoe crab",
+    "Sea spider Pycnogonida"
+   ],
+   "correctIndex": 3,
+   "explanation": "Sea spiders are their own chelicerate class, no respiratory or excretory organs, gut and gonad branches in legs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q570",
+   "lessonId": "arachnida-spider",
+   "topic": "Inside the spider",
+   "question": "Which distribution of spider organs is correct?",
+   "choices": [
+    "Brain and pumping stomach in prosoma; heart, silk and lungs in abdomen",
+    "Heart, silk and lungs in prosoma",
+    "Venom glands in abdomen, silk in prosoma",
+    "Lungs in legs, heart in waist"
+   ],
+   "correctIndex": 0,
+   "explanation": "Prosoma for sensing, locomotion and pumping; abdomen for breathing, silk, circulation and reproduction.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q571",
+   "lessonId": "scorpion",
+   "topic": "Scorpion pectines",
+   "question": "A comb-like ventral organ on the second mesosomal segment exploring ground and helping sex recognition, unique to scorpions, is?",
+   "choices": [
+    "Telson",
+    "Pectines",
+    "Genital operculum",
+    "Stigmata"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mesosomal order: genital operculum, pectines, then stigmata on segments 3–6 to book lungs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q572",
+   "lessonId": "scorpion",
+   "topic": "Scorpion segment numbers",
+   "question": "True or false: scientifically the scorpion mesosoma has seven segments and metasoma five followed by the telson.",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "correctIndex": 1,
+   "explanation": "True: the slides' six-and-six is an inaccurate simplification, and the telson is not a segment.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q573",
+   "lessonId": "crustacea-general",
+   "topic": "Crustacean head appendages",
+   "question": "The correct order of the five crustacean head appendage pairs is?",
+   "choices": [
+    "Mandibles, antennules, antennae, maxillae",
+    "Antennae, maxillae, antennules, mandibles",
+    "Antennules, antennae, mandibles, maxillules, maxillae",
+    "Chelicerae, pedipalps, walking legs"
+   ],
+   "correctIndex": 2,
+   "explanation": "Two antennal pairs first, then mandibles and maxillae — the crustacean fingerprint.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q574",
+   "lessonId": "crustacea-general",
+   "topic": "Biramous limb",
+   "question": "Complete: the crustacean limb base is the ______, inner branch ______, outer ______, and outer gill extensions ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Extensions toward the body, endites, often form a grinding surface; one plan modifies for all functions.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "protopod, endopod, exopod, epipods"
+  },
+  {
+   "id": "inv-q575",
+   "lessonId": "crustacea-classes",
+   "topic": "Artemia",
+   "question": "A crustacean with 11 leaf-limb pairs for breathing, filtering and locomotion, drought-resistant resting eggs and nauplii as aquaculture food is?",
+   "choices": [
+    "Cyclops",
+    "Balanus",
+    "Cypris",
+    "Artemia"
+   ],
+   "correctIndex": 3,
+   "explanation": "Artemia is a branchiopod; its nauplii are live food for value, easy production, mobility and larval acceptability.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q576",
+   "lessonId": "crustacea-classes",
+   "topic": "Cyclops life cycle",
+   "question": "Cyclops life cycle after egg hatching is?",
+   "choices": [
+    "Nauplius six moults to copepodid then six moults to adult",
+    "Nauplius without moults then adult",
+    "Veliger then glochidium",
+    "Trochophore then spat"
+   ],
+   "correctIndex": 0,
+   "explanation": "Six and six moults; copepods are Earth's most abundant animals, important to the carbon cycle.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q577",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Decapod infraorders",
+   "question": "A crab with short abdomen folded under a broad cephalothorax walking sideways, and a hermit crab in an empty shell. Their infraorders?",
+   "choices": [
+    "Macrura then Brachyura",
+    "Brachyura then Anomura",
+    "Anomura then Macrura",
+    "Both Macrura"
+   ],
+   "correctIndex": 1,
+   "explanation": "Brachyura short folded tail, Anomura includes hermits, Macrura long-tailed prawns.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q578",
+   "lessonId": "penaeus-malacostraca",
+   "topic": "Prawn appendages",
+   "question": "Complete: prawn appendages are ______ pairs: five head, eight thoracic, six abdominal; male mating organ ______ and female sperm receptacle ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Thoracic are three maxillipeds and five walking; abdominal five pleopods and uropods forming a fan with telson.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "19, petasma, thelycum"
+  },
+  {
+   "id": "inv-q579",
+   "lessonId": "mollusca-general",
+   "topic": "Mollusc kinship",
+   "question": "Evidence for mollusc-annelid kinship despite molluscs lacking segmentation is?",
+   "choices": [
+    "Calcareous shell",
+    "Muscular foot",
+    "Trochophore larva, spiral cleavage and protostomy",
+    "Open circulation"
+   ],
+   "correctIndex": 2,
+   "explanation": "Molluscs diverged from the common ancestor before metamerism, leaving embryological evidence.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q580",
+   "lessonId": "mollusca-general",
+   "topic": "Radula",
+   "question": "True or false: the radula is a toothed band in the buccal cavity, lost in filter-feeding bivalves.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: it lies in the buccal cavity not oesophagus, absent in bivalves due to gill filtering.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q581",
+   "lessonId": "chitons-monoplacophora",
+   "topic": "Chiton aesthetes",
+   "question": "A chiton has no head eyes yet responds to light. The responsible organ?",
+   "choices": [
+    "Nuchal organs",
+    "Mantle eyes",
+    "Mantle osphradia",
+    "Aesthetes in shell plates"
+   ],
+   "correctIndex": 3,
+   "explanation": "Aesthetes are light, chemical and mechanical receptors in the plates; nerves are simple and ladder-like.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q582",
+   "lessonId": "chitons-monoplacophora",
+   "topic": "Monoplacophora",
+   "question": "A mollusc with one cap shell, 3–6 gill pairs, 3–7 kidney pairs and 8 retractor pairs. Correct conclusion?",
+   "choices": [
+    "Monoplacophoran with repeated organs, not true segmentation",
+    "Truly segmented like annelids",
+    "Bivalve",
+    "Torted gastropod"
+   ],
+   "correctIndex": 0,
+   "explanation": "Organ repetition is not segmentation; known as fossils then found living in deep sea.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q583",
+   "lessonId": "gastropoda-torsion",
+   "topic": "Torsion and coiling",
+   "question": "Visceral mass rotating 180° in a veliger within minutes versus spiral shell winding. They are?",
+   "choices": [
+    "Coiling then torsion",
+    "Torsion then coiling",
+    "Both torsion",
+    "Both coiling"
+   ],
+   "correctIndex": 1,
+   "explanation": "Torsion rotates the mass, twisting nerves into a figure eight and causing fouling; coiling is spiral winding, dextral or sinistral.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q584",
+   "lessonId": "gastropoda-torsion",
+   "topic": "Shell parts",
+   "question": "Complete: the embryonic whorl of a gastropod shell is the ______, the rest of the shell the ______, and the coiling axis column the ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "The columellar muscle protracts, retracts, raises and lowers the shell.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "protoconch, teleoconch, columella"
+  },
+  {
+   "id": "inv-q585",
+   "lessonId": "gastropod-example",
+   "topic": "Eremina",
+   "question": "A nocturnal desert snail with four shell whorls, two-chambered heart and triangular kidney is?",
+   "choices": [
+    "Littorina",
+    "Anodonta",
+    "Eremina desertorum",
+    "Sepia"
+   ],
+   "correctIndex": 2,
+   "explanation": "Eremina is phytophagous, withdrawing and sealing its shell with an epiphragm, aestivating in drought.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q586",
+   "lessonId": "gastropod-example",
+   "topic": "Land snail cycle",
+   "question": "The correct land-snail cycle order is?",
+   "choices": [
+    "Veliger then trochophore then adult",
+    "Clitellar cocoon then juvenile worms",
+    "External fertilisation in water then glochidium",
+    "Exchange and store spermatophores, fertilisation, albumen yolk, eggs in crevices hatching small snails"
+   ],
+   "correctIndex": 3,
+   "explanation": "Direct development without a swimming larva, a key land adaptation.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q587",
+   "lessonId": "bivalvia",
+   "topic": "Oyster heart and eggs",
+   "question": "Which bivalve numbers are correct?",
+   "choices": [
+    "Heart 0.2–30/min, oyster 50 million eggs a season",
+    "Heart 60–100/min, thousand eggs a season",
+    "Two-chambered heart, hundred eggs",
+    "No heart, million eggs"
+   ],
+   "correctIndex": 0,
+   "explanation": "Slow three-chambered heart and huge egg output offsetting larval loss; spat after about two weeks.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q588",
+   "lessonId": "bivalvia",
+   "topic": "Scallop nerves and eyes",
+   "question": "True or false: bivalve nerves are three ganglion pairs, and scallop blue eyes sit on the mantle edge, not a head.",
+   "choices": [
+    "False",
+    "True"
+   ],
+   "correctIndex": 1,
+   "explanation": "True: no distinct head; mantle eyes have cornea, lens, retina and pigmented layer.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q589",
+   "lessonId": "cephalopoda",
+   "topic": "Cephalopod comparison",
+   "question": "An animal with external chambered shell, two gill pairs and many suckerless arms is?",
+   "choices": [
+    "Sepia",
+    "Nautilus",
+    "Octopus",
+    "Squid"
+   ],
+   "correctIndex": 1,
+   "explanation": "Nautilus is primitive with doubled traits; Sepia internal shell, octopus none, both one gill pair.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q590",
+   "lessonId": "cephalopoda",
+   "topic": "Camera eye",
+   "question": "Octopus and vertebrate eye similarity with no blind spot in octopus exemplifies?",
+   "choices": [
+    "Direct kinship",
+    "Segmentation",
+    "Convergent evolution",
+    "Torsion"
+   ],
+   "correctIndex": 2,
+   "explanation": "The eyes arose independently for one function; octopus fibres lie behind the retina, so no blind spot.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q591",
+   "lessonId": "echinodermata-general",
+   "topic": "Echinoderm larvae",
+   "question": "Complete: sea-star larva ______, brittle star ______, urchin ______, sea cucumber ______, crinoid ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "All are bilateral larvae despite pentamerous adults, evidencing deuterostomy.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "bipinnaria, ophiopluteus, echinopluteus, auricularia, doliolaria"
+  },
+  {
+   "id": "inv-q592",
+   "lessonId": "echinodermata-general",
+   "topic": "Distinguishing traits",
+   "question": "Which combination occurs only in echinoderms?",
+   "choices": [
+    "Radula, mantle and foot",
+    "Parapodia and clitellum",
+    "Jointed appendages and chitinous skeleton",
+    "Ossicle endoskeleton, water-vascular system, pedicellariae, dermal branchiae, pentaradial symmetry"
+   ],
+   "correctIndex": 3,
+   "explanation": "The five together are the phylum fingerprint, though pedicellariae and branchiae are absent in some classes.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q593",
+   "lessonId": "asteroidea",
+   "topic": "Sea-star water path",
+   "question": "The correct water path in the sea-star vascular system is?",
+   "choices": [
+    "Madreporite then stone then ring then radial then lateral canal to ampulla and foot",
+    "Radial canal then madreporite then ampulla",
+    "Ampulla then ring then madreporite",
+    "Foot then stone then radial"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ampulla contraction extends the foot, foot muscles retract it, lateral valves prevent backflow.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q594",
+   "lessonId": "asteroidea",
+   "topic": "Catch collagen",
+   "question": "A sea star holds posture on rock for hours without continuous muscular effort. Mechanism?",
+   "choices": [
+    "Chitinous skeleton",
+    "Catch collagen stiffening under nervous control",
+    "Suckers alone",
+    "Haemolymph pressure"
+   ],
+   "correctIndex": 1,
+   "explanation": "Catch collagen changes liquid to solid rapidly on nervous stimulation, locking ossicles.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q595",
+   "lessonId": "ophiuroidea-echinoidea",
+   "topic": "Brittle versus sea star",
+   "question": "An animal with closed grooves, suckerless feet, no anus or pedicellariae, moving by bending jointed arms is?",
+   "choices": [
+    "Sea star",
+    "Sea urchin",
+    "Brittle star",
+    "Crinoid"
+   ],
+   "correctIndex": 2,
+   "explanation": "Its five bursa pairs serve gas exchange and brooding; stomach saclike without intestine; larva ophiopluteus.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q596",
+   "lessonId": "ophiuroidea-echinoidea",
+   "topic": "Urchin test",
+   "question": "Complete: the urchin test has ______ double plate rows: five ______ areas bearing tube feet and five ______, and its chewing apparatus is ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Ambulacral areas are homologous with sea-star arms; tube feet exit through pores in their plates.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "10, ambulacral, interambulacral, Aristotle's lantern"
+  },
+  {
+   "id": "inv-q597",
+   "lessonId": "holothuroidea-crinoidea",
+   "topic": "Sea cucumber",
+   "question": "A cylindrical echinoderm with 10–30 oral tentacles, single gonad, free internal madreporite and respiratory trees is?",
+   "choices": [
+    "Crinoid",
+    "Brittle star",
+    "Sea urchin",
+    "Sea cucumber"
+   ],
+   "correctIndex": 3,
+   "explanation": "It inserts tentacles into its pharynx one by one, may eviscerate defensively then regenerate; larva auricularia.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "inv-q598",
+   "lessonId": "holothuroidea-crinoidea",
+   "topic": "Crinoid",
+   "question": "True or false: crinoid mouth and anus lie on the upper oral surface, with no madreporite, spines or pedicellariae.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: gonads lie in arms and pinnules, gametes escape by pinnule-wall rupture; larva doliolaria.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
   }
  ],
  "flashcards": [
