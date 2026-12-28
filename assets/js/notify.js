@@ -129,13 +129,13 @@
   var S = window.Sciencawy;
   var mount = document.querySelector("[data-notify]");
   if (!mount) {
-    // لو الصفحة ما فيهاش مكان مخصص، نحط الكارت أول المحتوى.
+    // لو الصفحة ما فيهاش مكان مخصص، نحط الكارت آخر المحتوى عشان ما يزحمش أول الشاشة.
     var host = document.querySelector("main .container");
     if (!host) return;
     mount = document.createElement("div");
     mount.setAttribute("data-notify", "");
     mount.setAttribute("data-no-i18n", "");
-    host.insertBefore(mount, host.firstChild);
+    host.appendChild(mount);
   }
 
   var registryTitles = null; // slug -> {ar, en}
