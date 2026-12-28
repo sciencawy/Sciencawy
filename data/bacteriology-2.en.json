@@ -33,6 +33,22 @@
         [
           "Arrangement and colonies",
           "Cells may remain single or stay together after division: in pairs (diplo), chains (strepto) or grape-like clusters (staphylo). Cocci in chains are streptococci, in clusters staphylococci, and rods in chains streptobacilli. A colony is visible growth on solid medium arising usually from one cell or colony-forming unit; it is described by size, shape, margin, elevation, colour, shine and consistency. Uniform colonies support culture purity."
+        ],
+        [
+          "Prokaryote versus eukaryote",
+          "The decisive contrast is internal organisation, not size: in bacteria the genetic material lies in the nucleoid region of the cytoplasm without a nuclear membrane, there are no mitochondria, endoplasmic reticulum or Golgi apparatus, ribosomes are 70S, the wall is usually peptidoglycan, and reproduction is mostly binary fission. Eukaryotes have a membrane-bound nucleus, membranous organelles, 80S cytoplasmic ribosomes and mitosis. Notice: DNA, ribosomes and a plasma membrane are shared; the difference is the absence of a nucleus and membranous organelles, not an absence of organisation."
+        ],
+        [
+          "Size and shape exceptions",
+          "The 0.5–2.0 micrometre range is typical, not a law: mycoplasmas are far smaller (about 0.2 micrometres) and lack a wall, while rare giant bacteria such as Thiomargarita are almost visible to the naked eye. Shape can also change with culture age and medium, called pleomorphism, as in old cells or under antibiotic pressure. Notice: exceptional size does not make a cell eukaryotic; the verdict rests on internal organisation and the lack of a true nucleus."
+        ],
+        [
+          "What determines shape and arrangement?",
+          "The cell wall and internal cytoskeletal proteins such as MreB for rod shape and FtsZ for the division site determine form, so a weakened wall changes shape. Arrangement after division reflects division planes: one plane gives chains or pairs, several irregular planes give clusters, two planes give tetrads, and three planes give cubical sarcinae. Notice: an arrangement name is a microscopic description, not necessarily a genus name; chains do not always mean Streptococcus."
+        ],
+        [
+          "Describing a colony precisely",
+          "A colony on solid medium is described by size, overall form (circular, irregular or rhizoid), margin (entire, lobate or undulate), elevation (flat, convex or raised), colour, opacity, shine, consistency (dry, mucoid or viscid) and sometimes odour. A mucoid colony often signals abundant capsule or polysaccharide, and a swarming one strong motility as in Proteus. Notice: uniform colonies support culture purity, while two clearly different forms warn of a mixture or contamination needing re-isolation."
         ]
       ],
       "key": [
@@ -41,7 +57,9 @@
         "Bacilli: Rod-shaped bacterial cells",
         "Cocci: Spherical bacterial cells",
         "Coccobacillus: A short cell intermediate between coccus and rod",
-        "Vibrio: Curved, comma-shaped cells"
+        "Vibrio: Curved, comma-shaped cells",
+        "Prokaryote: nucleoid without membrane, 70S ribosomes, no membranous organelles",
+        "A mucoid colony usually signals abundant capsule; a swarming one, strong motility"
       ],
       "table": {
         "headers": [
@@ -64,6 +82,18 @@
           [
             "Cocci",
             "Spherical bacterial cells"
+          ],
+          [
+            "Eukaryote",
+            "Membrane-bound nucleus, membranous organelles, 80S ribosomes"
+          ],
+          [
+            "Mycoplasma",
+            "Very small bacteria without a cell wall"
+          ],
+          [
+            "Swarming colony",
+            "Surface spreading from strong motility, as in Proteus"
           ]
         ]
       },
@@ -115,12 +145,26 @@
         [
           "Pathogen",
           "An organism that causes disease in the host it attacks"
+        ],
+        [
+          "Pleomorphism",
+          "Change of cell shape in one species with age, medium or stress"
+        ],
+        [
+          "Tetrads and Sarcinae",
+          "Cocci in groups of four or eight according to division planes"
+        ],
+        [
+          "Mucoid colony",
+          "A viscid shiny colony from abundant capsule or polysaccharide"
         ]
       ],
       "mistakes": [
         "Not all bacteria are pathogens; only a small fraction cause disease.",
         "Shape and arrangement aid description, but species identification also needs staining and other tests.",
-        "A colony is not one giant cell but a population produced by many divisions."
+        "A colony is not one giant cell but a population produced by many divisions.",
+        "Size alone does not separate prokaryotes from eukaryotes; giant bacteria and small eukaryotic cells exist.",
+        "Chain or cluster arrangement is a description, not a final genus identification."
       ],
       "summary": "Distinguish prokaryotic bacteria, their size, shapes, cell arrangements and colony description. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -131,6 +175,10 @@
         [
           "Give an example or function related to Typical bacterial size.",
           "About 0.5–2.0 micrometres in diameter."
+        ],
+        [
+          "Why is Thiomargarita not a eukaryote despite its size?",
+          "It lacks a true membrane-bound nucleus and membranous organelles."
         ]
       ],
       "keywords": "bacteria prokaryote size bacilli cocci spiral vibrio diplo strepto staphylo colony morphology بكتيريا أشكال مستعمرة Nature, Shapes, Arrangements and Colonies of Bacteria طبيعة البكتيريا وأشكالها وترتيبها والمستعمرات",
@@ -161,6 +209,22 @@
         [
           "Friend and enemy",
           "Benefits include decomposing dead matter, fixing nitrogen, oxygen production by photosynthetic bacteria, cheese, yoghurt and vinegar production, antibiotics such as streptomycin, leather tanning, converting sewage sludge to methane, cellulose digestion in ruminants and vitamin K production in the intestine. Harms include diseases such as cholera, tuberculosis and tetanus, food spoilage and food poisoning by toxins such as that of Clostridium botulinum."
+        ],
+        [
+          "Steps of binary fission",
+          "Binary fission begins with replication of the circular chromosome from its origin; the two copies separate toward the poles as the cell elongates, then the FtsZ protein assembles in a mid-cell ring recruiting septum and new-wall proteins, forming a septum that divides the cell into two usually genetically identical daughters. Generation time is about 20 minutes for E. coli under optimal conditions and about 30 minutes for Staphylococcus aureus. Notice: fission needs no mitotic spindle; the mid-cell ring and septum are its mechanism."
+        ],
+        [
+          "Budding, fragmentation and conidia",
+          "In budding the daughter grows from a polar protrusion and receives a genome copy before separating, as in some stalked aquatic bacteria. Fragmentation cuts a bacterial filament into pieces or gonidia, each growing into a new cell. Some actinobacteria form conidia on aerial filaments to disperse the species, but these are not heat-resistant endospores. Notice: do not confuse conidia with endospores; extreme resistance is essentially the endospore's trait alone."
+        ],
+        [
+          "Gene transfer in detail",
+          "Transformation requires a competent recipient cell that takes up free DNA from the medium and integrates it by homologous recombination; Griffith and then Avery showed the hereditary material is DNA. Transduction is generalised if the phage carries a random fragment of donor chromosome, and specialised if it carries genes beside its integration site. Conjugation transfers the F plasmid through a sex pilus and may transfer the donor chromosome in Hfr strains. Notice: all three move genes without true sexual reproduction and do not by themselves increase cell number."
+        ],
+        [
+          "Economic importance on two scales",
+          "On the benefit side: nitrogen fixation in root nodules and by cyanobacteria, decomposition and element recycling, dairy, vinegar and pickle fermentations, production of antibiotics, enzymes and vitamins, sewage treatment and methane production, and cellulose digestion in the rumen. On the harm side: human, animal and plant disease, food spoilage, and toxin poisoning as with Clostridium botulinum. Notice: the same species may help in one place and harm in another; E. coli is normal in the gut yet pathogenic in other strains and sites."
         ]
       ],
       "key": [
@@ -169,7 +233,9 @@
         "Fragmentation: Division of protoplasm into minute bodies that grow when conditions improve",
         "Gonidia: Minute bodies produced by fragmentation of bacterial protoplasm",
         "Endospore: A dormant resistant structure formed inside the cell for survival under stress",
-        "Transformation: Entry of genetic material from one bacterial cell into another, changing its character"
+        "Transformation: Entry of genetic material from one bacterial cell into another, changing its character",
+        "The mid-cell FtsZ ring builds the septum in binary fission",
+        "Transformation: free DNA and competence; transduction: phage; conjugation: sex pilus and F plasmid"
       ],
       "table": {
         "headers": [
@@ -192,6 +258,18 @@
           [
             "Gonidia",
             "Minute bodies produced by fragmentation of bacterial protoplasm"
+          ],
+          [
+            "Transformation",
+            "Free DNA plus a competent cell"
+          ],
+          [
+            "Transduction",
+            "A phage carrying donor DNA"
+          ],
+          [
+            "Conjugation",
+            "Cell contact and a sex pilus"
           ]
         ]
       },
@@ -243,12 +321,26 @@
         [
           "Food poisoning",
           "Illness from bacterial toxins in food, such as botulinum toxin"
+        ],
+        [
+          "Competence",
+          "A cell's ability to take up free DNA in transformation"
+        ],
+        [
+          "Specialised transduction",
+          "Phage transfer of genes beside its chromosomal integration site"
+        ],
+        [
+          "Hfr strain",
+          "Conjugation donor with F plasmid integrated into the chromosome, transferring chromosomal genes"
         ]
       ],
       "mistakes": [
         "An endospore is mainly for survival; one spore gives one cell, not a colony directly.",
         "Transformation needs no virus, transduction uses a phage, and conjugation needs cell contact.",
-        "Most bacteria are not pathogens; many are beneficial or harmless."
+        "Most bacteria are not pathogens; many are beneficial or harmless.",
+        "Gene transfer is not reproduction increasing numbers; fission is the main multiplication.",
+        "Conidia are not highly heat-resistant endospores."
       ],
       "summary": "Compare reproduction methods and genetic-transfer routes and summarise bacterial benefits and harms. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -259,6 +351,10 @@
         [
           "Give an example or function related to Budding.",
           "A small outgrowth receiving a genome copy, then separating as a daughter cell."
+        ],
+        [
+          "What distinguishes generalised from specialised transduction?",
+          "Generalised carries a random fragment; specialised, genes beside the phage integration site."
         ]
       ],
       "keywords": "binary fission budding fragmentation endospore transformation transduction conjugation nitrogen fixation economic importance تكاثر اقتران Bacterial Reproduction, Genetic Recombination and Economic Importance تكاثر البكتيريا وإعادة التركيب الوراثي وأهميتها الاقتصادية",
@@ -289,6 +385,22 @@
         [
           "Pili",
           "Pili, or fimbriae, are short protein appendages made of pilin. Common pili are numerous, about 200, cover the surface and help attachment to host cells and colonisation, as in Neisseria gonorrhoeae. Sex pili are longer and fewer, usually 1–6, take part in conjugation and genetic transfer, and may be receptors for male-specific bacteriophages."
+        ],
+        [
+          "Flagellar structure and motor",
+          "A flagellum consists of a flagellin filament, a hook, and a basal body anchored in the envelope by rings: two rings in Gram-positive cells at the plasma membrane and peptidoglycan, with extra rings in Gram-negative cells at the outer membrane and periplasm. The motor turns by proton motive force across the membrane; counterclockwise rotation bundles peritrichous flagella into a straight run, while reversal unbundles them into a tumble. Notice: the flagellum rotates like a propeller and does not bend in waves like a eukaryotic flagellum."
+        ],
+        [
+          "Taxis and steering mechanism",
+          "Membrane receptors sense attractants and repellents; the cell lengthens straight runs toward an attractant and shortens them away from it, so movement is a biased random walk, not straight swimming to a target. Taxis types include chemical, light, oxygen, magnetic and thermal. Spirochetes move by periplasmic endoflagella that rotate the helical body like a corkscrew through viscous media. Notice: taxis needs temporal comparison of concentration during movement, not an eye seeing the target."
+        ],
+        [
+          "Pili: adhesion, conjugation and twitching",
+          "Common pili or fimbriae are short and numerous (about 200), ending in adhesins that bind surfaces and epithelial cells, the first colonisation step in Neisseria gonorrhoeae and uropathogenic E. coli. Sex pili are longer and few (1–6), transferring plasmids in conjugation and receiving certain phages. Some type IV pili retract and pull the cell in twitching motility. Notice: a pilus is not a short flagellum; its job is adhesion or transfer, not swimming."
+        ],
+        [
+          "Detecting motility and its pitfalls",
+          "Motility is detected directly by hanging drop in living cells, by semisolid medium where turbidity spreads from the stab line, or indirectly by flagellar stains that thicken the filament, electron microscopy, or anti-flagellin antibodies. Brownian movement is random jiggling in place without displacement, and currents in the drop can mimic swimming. Notice: judging motility requires real displacement from place to place, examined promptly before cells weaken."
         ]
       ],
       "key": [
@@ -297,7 +409,9 @@
         "Lophotrichous: A tuft of flagella at one end of the cell",
         "Amphitrichous: Flagella at both ends of the cell",
         "Peritrichous: Flagella distributed all around the cell surface",
-        "Tumbling: Reorientation movement usually from clockwise flagellar rotation"
+        "Tumbling: Reorientation movement usually from clockwise flagellar rotation",
+        "The flagellar motor turns by proton motive force: run then tumble",
+        "Common pili adhere and colonise; sex pili transfer plasmids"
       ],
       "table": {
         "headers": [
@@ -320,6 +434,18 @@
           [
             "Amphitrichous",
             "Flagella at both ends of the cell"
+          ],
+          [
+            "Run",
+            "Counterclockwise rotation, flagella bundled"
+          ],
+          [
+            "Tumble",
+            "Reversed rotation, bundle disperses"
+          ],
+          [
+            "Brownian movement",
+            "Jiggling in place without displacement"
           ]
         ]
       },
@@ -371,12 +497,26 @@
         [
           "Sex pili",
           "Few longer pili involved in conjugation and gene transfer"
+        ],
+        [
+          "Basal body",
+          "Flagellar base and rings anchored in the cell envelope"
+        ],
+        [
+          "Endoflagella",
+          "Periplasmic flagella rotating the spirochete body"
+        ],
+        [
+          "Twitching motility",
+          "Cell pulling by retracting type IV pili"
         ]
       ],
       "mistakes": [
         "Common pili attach; sex pili conjugate — do not mix their roles.",
         "Brownian jiggling is not true directed motility.",
-        "Flagellar basal-ring number differs between Gram-positive and Gram-negative cells."
+        "Flagellar basal-ring number differs between Gram-positive and Gram-negative cells.",
+        "The bacterial flagellum rotates; it does not bend in waves.",
+        "Brownian jiggling is not true motility unless the cell displaces."
       ],
       "summary": "Describe flagella and pili, their arrangement, motility detection and types of taxis. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -387,6 +527,10 @@
         [
           "Give an example or function related to Monotrichous.",
           "One flagellum at a cell pole."
+        ],
+        [
+          "How does a cell steer toward an attractant without seeing it?",
+          "It lengthens runs when concentration improves and shortens them when it worsens."
         ]
       ],
       "keywords": "flagella flagellin monotrichous lophotrichous amphitrichous peritrichous pili fimbriae chemotaxis hanging drop أسواط شعيرات Flagella, Pili, Motility and Taxis الأسواط والشعيرات والحركة والانجذاب",
@@ -417,6 +561,22 @@
         [
           "Porins and periplasm",
           "In Gram-negative bacteria, protein channels called porins in the outer membrane allow passive passage of many ions, sugars and amino acids. The region between cytoplasmic and outer membranes is the periplasm, containing peptidoglycan and proteins for substrate binding, hydrolysis and receiving extracellular signals. High protein and peptidoglycan concentration makes periplasm gel-like rather than a free liquid."
+        ],
+        [
+          "Order of envelope layers",
+          "From inside out in Gram-positive cells: plasma membrane, then thick peptidoglycan with teichoic acids, then capsule if present. In Gram-negative cells: plasma membrane, then periplasm with thin peptidoglycan, then an outer membrane with LPS and porins, then capsule if present. The whole covering is the cell envelope, and the protoplast is everything inside the plasma membrane. Notice: the capsule lies outside the wall and does not replace it; an encapsulated cell may be Gram-positive or Gram-negative."
+        ],
+        [
+          "Capsule: composition and exception",
+          "The capsule is usually high-molecular-weight polysaccharide firmly attached to the wall; if loose and diffuse it is a slime layer, and together they form the glycocalyx. The famous exception is the protein capsule of Bacillus anthracis made of poly-D-glutamic acid. Its functions: resisting phagocytosis, adhesion, resisting drying, and barring some substances; it is also an antigenic determinant used in serotyping. Notice: losing the capsule can turn a virulent strain avirulent, as in Griffith's experiment."
+        ],
+        [
+          "Transport across the plasma membrane",
+          "The membrane is a phospholipid bilayer with proteins; water, gases and small uncharged molecules diffuse through, while ions, sugars and amino acids need carriers: facilitated transport with the gradient, active transport against it using ATP or proton motive force, and group translocation that chemically modifies the substance during entry, such as glucose phosphorylation. Notice: porins in the Gram-negative outer membrane are passive channels, whereas crossing the plasma membrane is selective and regulated."
+        ],
+        [
+          "Membrane as energy and synthesis site",
+          "Without mitochondria, the plasma membrane generates proton motive force by an electron transport chain, builds wall and capsule components, secretes enzymes and toxins, and receives signals. The Gram-negative periplasm is a compartment of hydrolytic, binding and transport proteins, gel-like from concentrated protein and peptidoglycan. The outer membrane bars bile salts, detergents and some large-molecule antibiotics. Notice: this is why Gram-negative cells resist substances that readily reach Gram-positive cells."
         ]
       ],
       "key": [
@@ -425,7 +585,9 @@
         "Slime layer: A polysaccharide layer loosely attached to the wall",
         "Glycocalyx: A sugar coat outside the wall, as capsule or slime layer",
         "Phagocytosis: Engulfment of microbes by immune cells for digestion",
-        "Plasma membrane: A phospholipid bilayer permeability barrier and site of transport and energy"
+        "Plasma membrane: A phospholipid bilayer permeability barrier and site of transport and energy",
+        "Capsule lies outside the wall, protein only exceptionally in Bacillus anthracis",
+        "The plasma membrane is the site of proton motive force, selective transport and synthesis"
       ],
       "table": {
         "headers": [
@@ -448,6 +610,18 @@
           [
             "Glycocalyx",
             "A sugar coat outside the wall, as capsule or slime layer"
+          ],
+          [
+            "Gram-positive",
+            "Plasma membrane plus thick peptidoglycan"
+          ],
+          [
+            "Gram-negative",
+            "Plasma membrane plus periplasm plus outer membrane"
+          ],
+          [
+            "Loose capsule",
+            "Slime layer"
           ]
         ]
       },
@@ -499,12 +673,26 @@
         [
           "Permeability barrier",
           "A structure regulating molecular passage and preventing free movement of most molecules"
+        ],
+        [
+          "Group translocation",
+          "Entry with chemical modification, such as glucose phosphorylation"
+        ],
+        [
+          "Serotyping",
+          "Distinguishing strains by surface antigens such as capsule and LPS"
+        ],
+        [
+          "Active transport",
+          "Transport against the gradient using ATP or proton motive force"
         ]
       ],
       "mistakes": [
         "The capsule lies outside the wall and does not replace the plasma membrane.",
         "Periplasm is characteristic of the Gram-negative two-membrane layout.",
-        "A capsule may increase virulence by resisting phagocytosis, but not all bacteria have one."
+        "A capsule may increase virulence by resisting phagocytosis, but not all bacteria have one.",
+        "The capsule is not a wall and does not replace it.",
+        "Porins are in the outer membrane, not the plasma membrane."
       ],
       "summary": "Distinguish cell-envelope layers and functions of capsule, slime layer, membrane and periplasm. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -515,6 +703,10 @@
         [
           "Give an example or function related to Capsule.",
           "A polysaccharide layer strongly attached to the cell wall."
+        ],
+        [
+          "What is the protein exception to polysaccharide capsules?",
+          "The Bacillus anthracis capsule of poly-D-glutamic acid."
         ]
       ],
       "keywords": "cell envelope capsule slime layer glycocalyx plasma membrane porins periplasm proton motive force كبسولة غشاء Cell Envelope, Capsule and Plasma Membrane الغلاف الخلوي والكبسولة والغشاء البلازمي",
@@ -532,7 +724,7 @@
       "sections": [
         [
           "Wall function",
-          "The cell wall determines and maintains bacterial shape and gives strength preventing osmotic rupture; it forms about 20–40% of the cell according to the material, is distinctive to bacteria and is a target of some antibiotics such as penicillin. Wall-composition differences underlie Gram-stain division of most medically important bacteria into Gram-positive and Gram-negative groups."
+          "The cell wall determines and maintains bacterial shape and gives strength preventing osmotic rupture; it forms about 20–40% of cell mass approximately in some bacteria according to the material, a mass share not a thickness ratio, is distinctive to bacteria and is a target of some antibiotics such as penicillin. Wall-composition differences underlie Gram-stain division of most medically important bacteria into Gram-positive and Gram-negative groups."
         ],
         [
           "Gram-positive and Gram-negative",
@@ -545,6 +737,22 @@
         [
           "Teichoic acids and LPS",
           "Teichoic and lipoteichoic acids occur only in Gram-positive bacteria, contain glycerol or ribitol and phosphate, extend through peptidoglycan to the surface and act as antigenic determinants and phage-attachment sites. LPS occurs only in Gram-negative bacteria and consists of lipid A anchoring it in the outer membrane as the endotoxic part, plus surface polysaccharide forming O antigen. LPS is pyrogenic and heat-resistant, and O-sugar differences distinguish strains such as E. coli O157."
+        ],
+        [
+          "Wall thickness and proportion: correcting a generalisation",
+          "Gram-positive peptidoglycan is thick and multilayered (about 20–80 nanometres) and highly cross-linked; Gram-negative peptidoglycan is thin (about 2–7 nanometres) but carries an outer membrane above it, so its whole envelope is not necessarily thinner in all components. The 20–40% figure in the material is an approximate share of wall components in cell mass in some bacteria, not a thickness ratio and not constant for all species. Notice: do not call the Gram-negative wall thinner therefore weaker; the outer membrane is a strong permeability barrier despite thin peptidoglycan."
+        ],
+        [
+          "Peptidoglycan synthesis and penicillin: correcting a generalisation",
+          "Peptidoglycan is built from NAM–NAG units carrying tetrapeptides, cross-linked by transpeptidase enzymes, the penicillin-binding proteins (PBPs). Penicillins and cephalosporins inhibit these enzymes, weakening the wall during growth until the cell bursts osmotically. Penicillin does not act on Gram-positive bacteria only; some broad-spectrum penicillins reach Gram-negative cells through porins, while the outer membrane and beta-lactamase enzymes limit others. Notice: the target exists in both groups; the difference is access to it and resistance."
+        ],
+        [
+          "Teichoic and lipoteichoic acids",
+          "Teichoic acids are glycerol or ribitol phosphate chains linked to peptidoglycan in Gram-positive cells; lipoteichoic acids are anchored by lipid in the plasma membrane and extend through the wall to the surface. Both give the wall negative charge, bind magnesium ions, act as phage receptors and antigenic determinants, and contribute to adhesion and virulence. Teichoic acids are absent from Gram-negative cells. Notice: lipoteichoic acid connects membrane to surface, while wall teichoic acid is linked to peptidoglycan itself."
+        ],
+        [
+          "LPS and wall exceptions",
+          "Lipopolysaccharide sits in the outer leaflet of the outer membrane: lipid A anchors it and is the endotoxic portion causing fever and shock, then a core polysaccharide, then the O chain whose sugars differ between strains such as E. coli O157. Exceptions: mycoplasmas have no wall and do not Gram-stain, mycobacteria have a waxy mycolic-acid acid-fast wall, and archaea have pseudopeptidoglycan not affected by penicillin like bacteria. Notice: the Gram stain describes most medical bacteria, not all prokaryotes."
         ]
       ],
       "key": [
@@ -553,7 +761,9 @@
         "NAG (N-acetylglucosamine): Unit alternating with NAM in peptidoglycan chains",
         "Gram-positive: Bacteria with thick peptidoglycan appearing purple in Gram stain",
         "Gram-negative: Bacteria with thin peptidoglycan and outer membrane appearing pink",
-        "Outer membrane: A second Gram-negative membrane containing LPS and porins"
+        "Outer membrane: A second Gram-negative membrane containing LPS and porins",
+        "20–40% is an approximate mass share, not thickness; thick Gram-positive peptidoglycan is 20–80 nm",
+        "Penicillin targets PBPs in both groups; outer membrane and beta-lactamase limit Gram-negative access"
       ],
       "table": {
         "headers": [
@@ -576,6 +786,18 @@
           [
             "Gram-positive",
             "Bacteria with thick peptidoglycan appearing purple in Gram stain"
+          ],
+          [
+            "Gram-positive",
+            "Thick peptidoglycan plus teichoic acids, no outer membrane"
+          ],
+          [
+            "Gram-negative",
+            "Thin peptidoglycan plus outer membrane with LPS and porins"
+          ],
+          [
+            "Mycoplasma",
+            "No wall, no Gram result"
           ]
         ]
       },
@@ -627,12 +849,26 @@
         [
           "Lysozyme",
           "An enzyme cleaving the NAM–NAG bond in peptidoglycan"
+        ],
+        [
+          "Penicillin-binding proteins (PBPs)",
+          "Peptidoglycan cross-linking enzymes inhibited by penicillins"
+        ],
+        [
+          "Beta-lactamase",
+          "Enzyme breaking the penicillin ring and inactivating it"
+        ],
+        [
+          "Acid-fast",
+          "Waxy wall retaining stain despite acid, as in mycobacteria"
         ]
       ],
       "mistakes": [
         "Gram-negative bacteria have thin peptidoglycan, not no wall.",
         "Teichoic acids are Gram-positive; LPS is Gram-negative.",
-        "Endotoxicity comes from lipid A; surface antigenic distinction from O polysaccharide."
+        "Endotoxicity comes from lipid A; surface antigenic distinction from O polysaccharide.",
+        "Penicillin is not for Gram-positive bacteria only; its target is in both groups and access differs.",
+        "Thin Gram-negative peptidoglycan does not mean a weak envelope; the outer membrane is a barrier."
       ],
       "summary": "Compare Gram-positive and Gram-negative walls and peptidoglycan, teichoic acids and lipopolysaccharide. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -643,6 +879,10 @@
         [
           "Give an example or function related to NAM (N-acetylmuramic acid).",
           "Peptidoglycan unit to which tetrapeptides attach."
+        ],
+        [
+          "Why may a narrow-spectrum penicillin fail against Gram-negative cells despite PBPs?",
+          "The outer membrane hinders access and beta-lactamase may destroy it."
         ]
       ],
       "keywords": "cell wall peptidoglycan NAM NAG gram positive gram negative teichoic acid lipopolysaccharide lipid A O antigen جدار جرام Cell Wall, Gram-Positive and Gram-Negative Walls and Components الجدار الخلوي وموجبة وسالبة الجرام ومكوناته",
@@ -673,6 +913,22 @@
         [
           "Supercoiling, ribosomes and spores",
           "Unfolded E. coli chromosome is about 1.5 mm, over 500 times cell length, so it is supercoiled into loops of about 10,000 base pairs. Bacterial genomes are about 0.16–10 megabases; E. coli has about 5 megabases and 4,400 genes. Prokaryotic ribosomes are 70S from 30S and 50S subunits for protein synthesis, and inclusions store glycogen, polyphosphate or sulfur. Endospores resist heat, irradiation and cold, and their central, subterminal or terminal position is classificatory."
+        ],
+        [
+          "Gram stain errors and interpretation",
+          "Steps: crystal violet, then iodine mordant forming a large complex, then alcohol decoloriser that dehydrates thick Gram-positive peptidoglycan trapping the complex and dissolves Gram-negative outer-membrane lipids letting it leak, then safranin counterstain colouring Gram-negative cells pink. Over-decolorising makes Gram-positive cells look negative, under-decolorising keeps Gram-negative cells purple, and old cultures or antibiotics give Gram-variable staining. Notice: decoloriser timing is the riskiest step, and a thick smear distorts the result."
+        ],
+        [
+          "Cytoplasmic inclusions",
+          "Inclusions are reserve granules: glycogen and poly-beta-hydroxybutyrate for carbon and energy, polyphosphate for phosphate and energy, elemental sulfur in phototrophic and lithotrophic sulfur bacteria, gas vesicles for buoyancy in aquatic bacteria, and magnetosomes orienting some in magnetic fields. Cytoplasm is about 80% water with proteins, ribosomes and salts but no membranous organelles. Notice: an inclusion is a store, not an organelle; usually no complex functional membrane surrounds it."
+        ],
+        [
+          "Genome and plasmid types",
+          "The chromosome is usually a single circular haploid molecule, supercoiled in protein-bound loops inside the nucleoid occupying about one third of cell volume; the E. coli chromosome is about 5 megabases and 4,400 genes and about 1.5 millimetres stretched out. Plasmids are small extra DNA: F for conjugation, R for antibiotic resistance, Col for bacteriocins, and virulence plasmids carrying toxins and adhesins. Notice: losing a plasmid usually does not kill the cell, but may cost it resistance or virulence."
+        ],
+        [
+          "Ribosome and endospore structure",
+          "The 70S ribosome of 30S and 50S subunits makes protein, and its difference from eukaryotic 80S makes it a target of aminoglycosides, tetracyclines and macrolides. The endospore has layers: a core with DNA, protective SASP proteins and calcium dipicolinate conferring heat resistance, a peptidoglycan cortex, a protein coat and sometimes an exosporium. Its central, subterminal or terminal position is a taxonomic character. Notice: one spore germinates into one cell; its function is survival, not reproduction."
         ]
       ],
       "key": [
@@ -681,7 +937,9 @@
         "Decolorizer: Alcohol removing stain especially from Gram-negative cells",
         "Safranin: Counterstain colouring Gram-negative cells pink",
         "Nucleoid: Cytoplasmic region containing the chromosome without a nuclear membrane",
-        "Plasmid: A small DNA piece outside the main chromosome"
+        "Plasmid: A small DNA piece outside the main chromosome",
+        "Decoloriser is the riskiest Gram step; excess flips Gram-positive appearance",
+        "F, R, Col and virulence plasmids; loss usually does not kill but removes their traits"
       ],
       "table": {
         "headers": [
@@ -704,6 +962,18 @@
           [
             "Safranin",
             "Counterstain colouring Gram-negative cells pink"
+          ],
+          [
+            "Crystal violet plus iodine",
+            "Large complex inside the cell"
+          ],
+          [
+            "Alcohol",
+            "Dehydrates Gram-positive wall, dissolves Gram-negative outer membrane"
+          ],
+          [
+            "Safranin",
+            "Colours Gram-negative cells pink"
           ]
         ]
       },
@@ -755,12 +1025,26 @@
         [
           "Megabase",
           "One million base pairs in genome size"
+        ],
+        [
+          "Gram-variable",
+          "Unstable Gram result from culture age or antibiotics"
+        ],
+        [
+          "Dipicolinic acid",
+          "Spore-core component with calcium conferring heat resistance"
+        ],
+        [
+          "R plasmid",
+          "Plasmid carrying antibiotic-resistance genes, transferable by conjugation"
         ]
       ],
       "mistakes": [
         "Iodine is the mordant; safranin is the counterstain.",
         "The nucleoid is not a true nucleus because it lacks a nuclear membrane.",
-        "30S and 50S subunits form 70S; sedimentation coefficients do not add arithmetically."
+        "30S and 50S subunits form 70S; sedimentation coefficients do not add arithmetically.",
+        "Safranin is the counterstain, not the mordant; iodine is the mordant.",
+        "The endospore is for survival, not increasing numbers."
       ],
       "summary": "Follow Gram-stain steps and interpretation and describe cytoplasm, genome, ribosomes, inclusions and spores. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -771,6 +1055,10 @@
         [
           "Give an example or function related to Mordant.",
           "Iodine forming a complex with crystal violet inside the cell."
+        ],
+        [
+          "What does excess alcohol do to a Gram-positive result?",
+          "It extracts the crystal violet–iodine complex so cells look pink like Gram-negative."
         ]
       ],
       "keywords": "gram stain crystal violet iodine mordant safranin nucleoid plasmid supercoiling 70S ribosome inclusions endospore صبغة جرام Gram Stain, Cytoplasm, Genome, Ribosomes and Endospores صبغة جرام والسيتوبلازم والجينوم والريبوسومات والأبواغ",
@@ -801,6 +1089,22 @@
         [
           "Nutritional types and growth factors",
           "Major types are photoautotrophs such as cyanobacteria; photoheterotrophs such as some purple and green bacteria; chemoautotrophs/lithotrophs oxidizing H2, NH3, NO2 or H2S and using CO2; and chemoheterotrophs, most bacteria. Growth factors are small organic compounds a cell cannot synthesize: purines and pyrimidines, amino acids and vitamins as coenzymes. E. coli makes its needs, Lactobacillus needs many, and a mutant needing an extra factor is an auxotroph."
+        ],
+        [
+          "Elemental composition and functions",
+          "Of dry weight approximately: carbon 50% for cell material, oxygen 20%, nitrogen 14% for amino and nucleic acids, hydrogen 8%, phosphorus 3% for nucleic acids, phospholipids, LPS and teichoic acids, sulfur 1% for cysteine and methionine, and potassium, magnesium, calcium and iron in small shares as cofactors and components of cytochromes and spores. Trace elements manganese, cobalt, zinc, copper and molybdenum in tiny amounts may arrive as water contaminants. Notice: a small share does not mean unimportant; iron and trace elements are essential enzyme cofactors."
+        ],
+        [
+          "The four nutritional types",
+          "A type combines energy and carbon sources: photoautotrophs use light and CO2 like cyanobacteria; photoheterotrophs light and organic carbon like some purple and green bacteria; chemoautotrophs or lithotrophs oxidise inorganic compounds such as hydrogen, ammonia, nitrite and hydrogen sulfide with CO2; and chemoheterotrophs oxidise organic compounds with organic carbon, being most bacteria. Lithotrophy is almost unique to prokaryotes. Notice: autotroph and heterotroph describe carbon, photo- and chemo- describe energy; do not mix the axes."
+        ],
+        [
+          "Metabolism: respiration and fermentation",
+          "Glycolysis breaks glucose to pyruvate with a small net gain of ATP and NADH. Aerobic respiration passes electrons through a membrane chain to oxygen as final acceptor, yielding far more ATP; anaerobic respiration uses nitrate, sulfate or CO2 as acceptor. Fermentation uses no transport chain and no external acceptor; it reoxidises NADH by converting pyruvate to lactic acid, or ethanol and CO2, or mixed acids, yielding less ATP but working without oxygen. Notice: respiration is more efficient, while fermentation speed may help when sugar is abundant."
+        ],
+        [
+          "Growth factors and auxotrophs",
+          "Growth factors are small organic compounds the cell needs but cannot make: purines and pyrimidines for nucleic acids, amino acids for protein, and vitamins as enzyme cofactor forms such as thiamine, riboflavin, nicotinic and pantothenic acids, biotin and folic acid. E. coli makes them all from a simple carbon source, while Lactobacillus needs many ready-made. A mutant needing a factor the wild type does not is an auxotroph. Notice: a growth factor is not used as carbon or energy source but for a specific function."
         ]
       ],
       "key": [
@@ -809,7 +1113,9 @@
         "Phosphorus: Element of nucleic acids, phospholipids, LPS and teichoic acids",
         "Trace elements: Metal ions needed in tiny amounts as enzyme cofactors",
         "Phototroph: An organism using light as energy source",
-        "Lithotroph: An organism oxidizing inorganic compounds for energy"
+        "Lithotroph: An organism oxidizing inorganic compounds for energy",
+        "Autotroph/heterotroph for carbon; photo-/chemo- for energy",
+        "Fermentation has no transport chain or external acceptor, less ATP, works without oxygen"
       ],
       "table": {
         "headers": [
@@ -832,6 +1138,18 @@
           [
             "Trace elements",
             "Metal ions needed in tiny amounts as enzyme cofactors"
+          ],
+          [
+            "Photoautotroph",
+            "Light plus CO2: cyanobacteria"
+          ],
+          [
+            "Chemoautotroph",
+            "Inorganic oxidation plus CO2"
+          ],
+          [
+            "Chemoheterotroph",
+            "Organic for energy and carbon: most bacteria"
           ]
         ]
       },
@@ -883,12 +1201,26 @@
         [
           "Auxotroph",
           "A mutant needing a growth factor not needed by the wild type"
+        ],
+        [
+          "Glycolysis",
+          "Breaking glucose to pyruvate with a small net ATP gain"
+        ],
+        [
+          "Anaerobic respiration",
+          "Electron transport chain with a non-oxygen final acceptor such as nitrate"
+        ],
+        [
+          "Prototroph",
+          "Wild type making all its growth factors from simple materials"
         ]
       ],
       "mistakes": [
         "A growth factor is not mainly a carbon or energy source but serves a specific biosynthetic role.",
         "Autotroph/heterotroph describe carbon source; photo/chemo describe energy source.",
-        "Trace elements are essential despite tiny amounts, not unimportant."
+        "Trace elements are essential despite tiny amounts, not unimportant.",
+        "A growth factor is not energy or carbon food.",
+        "Fermentation is not respiration without oxygen; it has no electron transport chain."
       ],
       "summary": "Link elemental cell composition to requirements and classify nutritional types, growth factors and vitamins. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -899,6 +1231,10 @@
         [
           "Give an example or function related to Nitrogen.",
           "Element of amino acids, nucleic acids, nucleotides and coenzymes."
+        ],
+        [
+          "Why does aerobic respiration yield more ATP than fermentation?",
+          "It uses an electron transport chain with oxygen as final acceptor, oxidising glucose more completely."
         ]
       ],
       "keywords": "nutrition carbon nitrogen phosphorus trace elements phototroph lithotroph autotroph heterotroph growth factors auxotroph تغذية Nutrients, Carbon and Energy Sources and Growth Factors العناصر الغذائية ومصادر الكربون والطاقة وعوامل النمو",
@@ -929,6 +1265,22 @@
         [
           "Differential media and MacConkey",
           "Differential medium distinguishes groups with dyes or indicators changing colour with acid or colony type. MacConkey agar is both selective and differential: bile salts inhibit Gram-positive bacteria, and it contains 1% lactose and an indicator turning red below pH 6.8. Lactose fermenters such as E. coli produce acid and red or pink colonies, while non-fermenting Salmonella forms colourless colonies, aiding isolation from faeces. E. coli O157 is a pathogenic lactose fermenter naturally inhabiting cattle gut."
+        ],
+        [
+          "Defined and complex media with examples",
+          "A synthetic or chemically defined medium has all components pure and known, such as salts and sucrose for Bacillus megaterium; it is expensive and specialised, perhaps supporting only one or two species, and helps isolate nitrogen fixers by omitting a nitrogen source. A complex medium contains meat or yeast extract and peptone of unknown exact composition rich in growth factors, such as nutrient agar, nutrient broth and malt agar. Notice: defined means known composition, not rich; complex means rich, not known."
+        ],
+        [
+          "Selection mechanisms",
+          "A selective medium permits some species and blocks others by mechanisms: omitting an element only the target can do without, adding an inhibitor such as bile salts and crystal violet against Gram-positive cells in MacConkey, high salt in mannitol salt agar for staphylococci, an antibiotic, or acidic pH favouring fungi over most bacteria. Enrichment is a selective liquid step before plating on solid medium. Notice: selection reduces competitors but alone does not guarantee the identity of what grows."
+        ],
+        [
+          "Differential mechanisms and MacConkey complete",
+          "A differential medium distinguishes by a colour indicator or substrate: MacConkey contains 1% lactose, a pH indicator and bile salts; lactose fermenters such as E. coli produce acid, dropping pH below 6.8 and turning colonies pink-red, while non-fermenters such as Salmonella stay colourless. Yet E. coli O157 ferments lactose, is pathogenic, and lives in cattle gut not humans. Notice: pink on MacConkey means a Gram-negative lactose fermenter, not necessarily harmless."
+        ],
+        [
+          "Enriched and transport media and sterilising media",
+          "Enriched media such as blood and chocolate agar add blood or X and V factors for fastidious bacteria such as Haemophilus, and transport media preserve a specimen without overgrowth until the laboratory. Media are usually sterilised by autoclave at 121°C under steam pressure for about 15 minutes, while heat-sensitive components such as vitamins, antibiotics and urea are membrane-filtered at 0.22 micrometres and added after cooling. Notice: sterilising medium before inoculation is essential, and aseptic technique prevents contamination afterwards."
         ]
       ],
       "key": [
@@ -937,7 +1289,9 @@
         "Aseptic technique: Procedures preventing contamination of medium and culture by unintended microbes",
         "Buffer: A substance holding medium pH steady during growth",
         "Synthetic medium: Chemically defined medium of pure substances of known composition and amount",
-        "Complex medium: Medium with ingredients of unknown exact composition such as yeast extract and peptone"
+        "Complex medium: Medium with ingredients of unknown exact composition such as yeast extract and peptone",
+        "MacConkey is selective by bile salts and differential by lactose and indicator together",
+        "Autoclave 121°C about 15 minutes; heat-sensitive components are 0.22 micrometre filtered"
       ],
       "table": {
         "headers": [
@@ -960,6 +1314,18 @@
           [
             "Buffer",
             "A substance holding medium pH steady during growth"
+          ],
+          [
+            "Chemically defined",
+            "Pure known components, specialised and expensive"
+          ],
+          [
+            "Complex",
+            "Rich extracts and peptone of unknown exactness"
+          ],
+          [
+            "Selective plus differential",
+            "MacConkey: bile, lactose and indicator"
           ]
         ]
       },
@@ -1011,12 +1377,26 @@
         [
           "Non-lactose fermenter",
           "Bacterium not fermenting lactose, forming colourless colonies on MacConkey"
+        ],
+        [
+          "Enriched medium",
+          "Medium with blood or factors added for fastidious growth"
+        ],
+        [
+          "Transport medium",
+          "Medium preserving a specimen without overgrowth until examination"
+        ],
+        [
+          "Fastidious",
+          "Bacteria needing special growth factors such as X and V"
         ]
       ],
       "mistakes": [
         "MacConkey is both selective and differential, not only one type.",
         "Synthetic medium is known in composition; complex medium has some undefined ingredients.",
-        "A colourless colony on MacConkey does not mean no growth."
+        "A colourless colony on MacConkey does not mean no growth.",
+        "Pink on MacConkey does not mean harmless; O157 ferments and is pathogenic.",
+        "Defined medium is not the richest; it is the known-composition one."
       ],
       "summary": "State culture-medium requirements, compare medium types and explain MacConkey agar selection and differentiation. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1027,6 +1407,10 @@
         [
           "Give an example or function related to Culture.",
           "Microbes growing in or on a culture medium."
+        ],
+        [
+          "How is a heat-labile medium component sterilised?",
+          "Membrane-filter it at 0.22 micrometres and add aseptically after the medium cools."
         ]
       ],
       "keywords": "culture media synthetic complex selective differential MacConkey lactose bile salts buffer aseptic أوساط غذائية ماكونكي Culture Media: Synthetic, Complex, Selective and Differential الأوساط الغذائية: الصناعية والمعقدة والانتقائية والتفريقية",
@@ -1057,6 +1441,22 @@
         [
           "Choosing the format",
           "Liquid or solid choice depends on aim: large cell mass, controlled conditions and sequential sampling suit liquid, whereas isolating species, describing colonies and starting a pure culture suit solid. Semisolid medium is intermediate and used for motility testing because motile bacteria spread through it and non-motile stay at inoculation point. Format alone does not make a medium selective or differential; composition determines that."
+        ],
+        [
+          "Liquid versus solid: choose by goal",
+          "Liquid broth grows large mass quickly and eases mixing and aeration in industrial fermenters, sterile filtered air, nutrient addition and sampling, but cannot separate cells of a mixture or give isolated colonies. Solid medium physically separates cells into isolated colonies for pure-culture isolation, description and counting, but sampling is harder and surface limits aerobes. Semisolid medium tests motility and preserves some cultures. Notice: ask the goal first: mass, isolation, counting or motility."
+        ],
+        [
+          "Agar: thermal hysteresis",
+          "Agar is a polysaccharide from marine algae; few microbes degrade it so it stays solid, melts near 95°C and remains liquid until setting near 40–50°C, so it pours into plates, slants or deeps and incubates at 37°C without melting. Agar itself is not a main food; nutrients are the medium's other components. Notice: the melting–setting gap, hysteresis, makes it practical: poured warm and incubated warm without liquefying."
+        ],
+        [
+          "Pure culture and isolation",
+          "A pure culture contains one species only, achieved by streaking that progressively dilutes cells over four quadrants with loop sterilisation between them until colonies separate, or by spreading serial dilutions, then transferring an isolated colony to fresh medium and re-streaking to confirm uniform colony form, colour, shine and elevation. Plates incubate inverted so condensation does not drip onto colonies. Notice: one colony may arise from a chain or cluster, so counts are colony-forming units (CFU), not necessarily single cells."
+        ],
+        [
+          "Sterilisation, disinfection and aseptic technique",
+          "Sterilisation kills all life including spores: pressurised steam autoclave at 121°C for about 15 minutes for media and instruments, longer dry heat for glass and metal, filtration for sensitive liquids, and irradiation for some materials. Disinfection reduces pathogens on surfaces without guaranteeing spore killing, and an antiseptic is used on living skin. Aseptic technique flames the loop red-hot, flames the tube mouth and never sets the cap on the bench. Notice: boiling alone does not sterilise; many spores survive it."
         ]
       ],
       "key": [
@@ -1065,7 +1465,9 @@
         "Mixed culture: A culture containing more than one microbial species",
         "Pure culture: A culture containing only one microbial species",
         "Isolated colony: A separate colony on solid medium that can be picked for isolation",
-        "Agar: Marine-algal polysaccharide used as a medium solidifying agent"
+        "Agar: Marine-algal polysaccharide used as a medium solidifying agent",
+        "Agar melts near 95°C and sets at 40–50°C: practical thermal hysteresis",
+        "Sterilisation kills spores too; disinfection does not guarantee it and boiling does not sterilise"
       ],
       "table": {
         "headers": [
@@ -1088,6 +1490,18 @@
           [
             "Pure culture",
             "A culture containing only one microbial species"
+          ],
+          [
+            "Liquid",
+            "Mass, mixing and aeration, no isolation"
+          ],
+          [
+            "Solid",
+            "Isolated colonies, isolation and counting"
+          ],
+          [
+            "Semisolid",
+            "Motility testing"
           ]
         ]
       },
@@ -1139,12 +1553,26 @@
         [
           "Petri dish",
           "A flat vessel into which solid medium is poured to isolate colonies"
+        ],
+        [
+          "Hysteresis",
+          "Difference between agar melting and setting temperatures"
+        ],
+        [
+          "Sterilization",
+          "Killing all life including spores"
+        ],
+        [
+          "Antiseptic",
+          "Microbe-reducing substance used on living tissue"
         ]
       ],
       "mistakes": [
         "Broth gives cell mass but does not isolate colonies.",
         "Agar is mainly a solidifier, not a main nutrient for most bacteria.",
-        "Uniform colonies support purity but are not absolute proof alone."
+        "Uniform colonies support purity but are not absolute proof alone.",
+        "Agar is a solidifying agent, not a main food.",
+        "A colony-forming unit may start from a chain of cells, not one cell."
       ],
       "summary": "Compare liquid and solid media and explain agar properties and obtaining a pure culture. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1155,6 +1583,10 @@
         [
           "Give an example or function related to Fermenter.",
           "A large liquid-culture vessel that can be stirred and aerated under control."
+        ],
+        [
+          "Why does an agar plate not melt at 37°C incubation though poured liquid?",
+          "It sets at 40–50°C and melts only near 95°C."
         ]
       ],
       "keywords": "liquid media broth solid media agar pure culture isolated colony slant deep semisolid وسط سائل صلب آجار Liquid and Solid Media, Agar and Pure Culture الأوساط السائلة والصلبة والآجار والمزرعة النقية",
@@ -1185,6 +1617,22 @@
         [
           "Measuring growth",
           "Direct count counts cells microscopically, while serial dilution and plating count viable colony-forming units able to grow, preferably on a plate with 30–300 colonies. Turbidity by spectrophotometer rapidly measures absorbance or percent transmittance and is related by a standard curve to microbial number. Example generation time: time to absorbance 0.4 minus time to absorbance 0.2 equals 90−60=30 minutes."
+        ],
+        [
+          "Physiology of the four phases",
+          "In lag phase numbers do not rise but cells enlarge and make enzymes and ribosomes for the new medium; it lengthens after transfer from rich to poor medium or from an old culture. In log phase division is constant at maximum rate with uniform metabolically active cells, usually most antibiotic-sensitive. In stationary phase growth equals death as nutrients exhaust, wastes accumulate and pH shifts, and spores may form. In death phase death exceeds growth. Notice: stationary does not mean metabolism stops; cells are alive and competing."
+        ],
+        [
+          "Generation time and its calculation",
+          "Generation time is the doubling time in log phase: from the absorbance curve, time from 0.2 to 0.4 in the example is 90−60=30 minutes. Arithmetically, generations n equals log of final over initial number divided by log 2, and generation time equals total time over n. One cell with a 20-minute generation time gives after 6 hours 2 to the power 18, about 262 thousand cells theoretically. Notice: the calculation assumes continuous log phase without death or nutrient exhaustion."
+        ],
+        [
+          "Viable versus total measurement",
+          "Plate counting after serial dilution counts living colony-forming units (CFU), valid between 30 and 300 colonies, but is slow and needs a medium that grows the species. Turbidity by spectrophotometer is fast and measures total mass living and dead, tied to a standard curve for a species and conditions, and saturates at high density needing dilution. Direct microscopic counting is fast but usually cannot distinguish living from dead. Notice: constant turbidity in death phase does not mean constant living cells."
+        ],
+        [
+          "Continuous culture and biofilm growth",
+          "A batch culture in a closed tube passes through the four phases, while continuous culture in a chemostat adds fresh medium and removes culture at a constant rate, holding cells in controlled log phase for industrial growth and physiology studies. On surfaces bacteria grow in a biofilm with a polysaccharide matrix protecting them from disinfectants, antibiotics and phagocytosis, physiologically unlike floating cells. Notice: a tube curve does not describe a biofilm on a catheter or tooth."
         ]
       ],
       "key": [
@@ -1193,7 +1641,9 @@
         "Log phase: Exponential division at maximum constant rate with regular doubling",
         "Stationary phase: Division rate equals death rate and cell number stabilises",
         "Death phase: Rapid uniform death in which dead cells exceed live cells",
-        "Generation time: Time needed for bacterial number to double"
+        "Generation time: Time needed for bacterial number to double",
+        "Generation time comes from doubling absorbance or number in log phase only",
+        "Plate count is viable CFU; turbidity is total living plus dead mass"
       ],
       "table": {
         "headers": [
@@ -1216,6 +1666,18 @@
           [
             "Stationary phase",
             "Division rate equals death rate and cell number stabilises"
+          ],
+          [
+            "Lag",
+            "No number rise, enzyme building"
+          ],
+          [
+            "Log",
+            "Maximum constant division"
+          ],
+          [
+            "Stationary",
+            "Growth equals death"
           ]
         ]
       },
@@ -1267,12 +1729,26 @@
         [
           "Percent transmittance",
           "Percentage of light passing through suspension, falling as turbidity rises"
+        ],
+        [
+          "Chemostat",
+          "Continuous culture holding cells in controlled log phase"
+        ],
+        [
+          "Biofilm",
+          "Surface bacterial community inside a protective matrix"
+        ],
+        [
+          "Batch culture",
+          "Closed culture passing through the four growth phases"
         ]
       ],
       "mistakes": [
         "Lag phase is not inactivity; metabolism and synthesis are active.",
         "Turbidity reflects live plus dead; plate count reflects those able to grow.",
-        "Stationary phase does not mean all division stops, but division equals death."
+        "Stationary phase does not mean all division stops, but division equals death.",
+        "Turbidity measures living and dead together, not living alone.",
+        "Generation time is not calculated from lag or stationary phase."
       ],
       "summary": "Interpret growth-curve phases, calculate generation time and compare counting and turbidity methods. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1283,6 +1759,10 @@
         [
           "Give an example or function related to Lag phase.",
           "Metabolic adaptation and cell enlargement without much number increase."
+        ],
+        [
+          "A cell with 30-minute generation time: how many after 3 log hours?",
+          "Six generations: 2 to the power 6 = 64 cells theoretically."
         ]
       ],
       "keywords": "growth curve lag log stationary death generation time turbidity optical density serial dilution CFU منحنى نمو Bacterial Growth Curve and Measuring Growth منحنى النمو وقياس النمو البكتيري",
@@ -1313,6 +1793,22 @@
         [
           "pH, temperature and oxygen",
           "Bacterial growth is affected by pH, temperature and oxygen. Psychrophiles have optimum 10–15°C, psychrotrophs 15–30°C, mesophiles 30–40°C including most associated with warm-blooded animals, and thermophiles 50–85°C. Obligate aerobes need oxygen as final electron acceptor, obligate anaerobes are poisoned by it, facultative anaerobes switch between respiration and fermentation, and aerotolerant anaerobes only ferment but are insensitive to oxygen presence."
+        ],
+        [
+          "Exoenzymes, endoenzymes and regulation",
+          "Exoenzymes are secreted to digest polymers that cannot cross the membrane, such as starch, cellulose, protein and fats, into small absorbable units, working as integrated teams like the three cellulases. Endoenzymes act inside the cell in metabolism. Enzyme production may be induced by its substrate, repressed when its product is abundant, and glucose represses enzymes for other sugars by catabolite repression. Notice: the cell does not make all its enzymes always; regulation saves energy."
+        ],
+        [
+          "Enzyme kinetics and inhibition",
+          "Reaction rate rises with substrate concentration until active sites saturate and it plateaus at a maximum; each enzyme has optimal pH and temperature outside which protein denaturation loses activity. A competitive inhibitor resembles substrate and competes for the active site, overcome by more substrate; a non-competitive inhibitor binds elsewhere, distorting the active site, not overcome by substrate. Many antibiotics are specific bacterial enzyme inhibitors. Notice: competitive inhibition is reversible by substrate; non-competitive is not."
+        ],
+        [
+          "Physical growth factors and control",
+          "Temperature: psychrophiles optimal 10–15°C, psychrotrophs grow cold but prefer moderate, mesophiles 30–40°C being most associated with warm-blooded animals, and thermophiles 50–85°C. Oxygen: obligate aerobes need it as final acceptor, obligate anaerobes are poisoned by it lacking peroxide-removing enzymes, facultative anaerobes switch respiration and fermentation, and aerotolerant anaerobes only ferment unharmed by oxygen. Most bacteria prefer near-neutral pH. Notice: aerotolerant is not facultative; it does not respire with oxygen."
+        ],
+        [
+          "Antibiotics: mechanisms, resistance and chemical control",
+          "Antibiotic mechanisms: wall (penicillins, vancomycin), membrane (polymyxin), protein 30S (aminoglycosides, tetracyclines) and 50S (macrolides, chloramphenicol), nucleic acids (fluoroquinolones, rifampin), and folate (sulfonamides, trimethoprim). Resistance: beta-lactamase destroying drug, target modification such as PBP2a in MRSA, efflux pumps, porin loss and enzymatic modification, with genes transferred by plasmids. Disinfectants include alcohol, chlorine, phenols and aldehydes by concentration and contact time. Notice: bactericidal differs from bacteriostatic, and concentration with time decide chemical control."
         ]
       ],
       "key": [
@@ -1321,7 +1817,9 @@
         "Enzyme specificity: Enzyme action mainly on a specific substrate or reaction",
         "Active site: Enzyme region binding substrate where catalysis occurs",
         "Active-site inhibition: A substrate-like inhibitor binding the active site and blocking substrate",
-        "Non-active-site inhibition: An inhibitor binding elsewhere and distorting the active site"
+        "Non-active-site inhibition: An inhibitor binding elsewhere and distorting the active site",
+        "Competitive inhibition is overcome by substrate; non-competitive is not",
+        "Antibiotic resistance: drug destruction, target change, efflux and porin loss, plasmid-transferred"
       ],
       "table": {
         "headers": [
@@ -1344,6 +1842,18 @@
           [
             "Active site",
             "Enzyme region binding substrate where catalysis occurs"
+          ],
+          [
+            "Wall",
+            "Penicillins and vancomycin"
+          ],
+          [
+            "Protein 30S/50S",
+            "Aminoglycosides and macrolides"
+          ],
+          [
+            "Folate",
+            "Sulfonamides and trimethoprim"
           ]
         ]
       },
@@ -1395,12 +1905,26 @@
         [
           "Facultative anaerobe",
           "Switches between aerobic respiration and fermentation or anaerobic respiration by oxygen"
+        ],
+        [
+          "Catabolite repression",
+          "Glucose repressing enzymes for using other sugars"
+        ],
+        [
+          "Efflux pump",
+          "Protein expelling antibiotic, lowering its internal concentration"
+        ],
+        [
+          "Bactericidal/Bacteriostatic",
+          "Killing bacteria versus stopping growth without necessarily killing"
         ]
       ],
       "mistakes": [
         "Aerotolerant anaerobes do not use oxygen but are not poisoned by it like obligate anaerobes.",
         "Temperature optimum is not minimum or maximum growth temperature.",
-        "One cellulase-team enzyme alone does not efficiently degrade cellulose."
+        "One cellulase-team enzyme alone does not efficiently degrade cellulose.",
+        "Aerotolerant anaerobes only ferment and do not respire oxygen like facultative ones.",
+        "More substrate does not overcome non-competitive inhibition."
       ],
       "summary": "Explain enzyme teams degrading polymers, enzyme properties and inhibition, and pH, temperature and oxygen effects. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1411,6 +1935,10 @@
         [
           "Give an example or function related to Biological catalyst.",
           "An enzyme speeding a reaction without being used up or permanently changed."
+        ],
+        [
+          "How does MRSA resist penicillins?",
+          "By modified PBP2a with low penicillin affinity, so wall building continues."
         ]
       ],
       "keywords": "enzymes cellulases active site inhibition psychrophile mesophile thermophile obligate aerobe anaerobe facultative إنزيمات أكسجين Nutrition Mechanism, Enzymes and Growth-Control Factors آلية التغذية والإنزيمات وعوامل التحكم في النمو",
@@ -1441,6 +1969,22 @@
         [
           "Urogenital flora",
           "The urogenital tract is normally sterile except vagina and distal 1 cm of urethra. Lactobacillus predominates in the vagina and lowers pH to about 4–5, optimal for lactobacilli and inhibitory to many other bacteria. Loss of protection by antibiotics can allow Candida yeast infection. The urethra may contain skin microorganisms such as staphylococci, streptococci and diphtheroids."
+        ],
+        [
+          "Resident, transient and flora benefits",
+          "Resident flora settle and multiply at their site; transient flora arrive from the environment and stay briefly without a niche. Benefits: colonisation resistance by competing with pathogens for food and sites and producing acids and bacteriocins, synthesising vitamin K and some B vitamins, and digesting fibres and compounds in the colon. Flora are not fixed; they change with age, diet, antibiotics and disease. Notice: bacteria at a normal site do not mean infection; number, site and symptoms decide."
+        ],
+        [
+          "Body sites compared",
+          "Dry skin is dominated by Staphylococcus epidermidis and propionibacteria, moist skin has more Corynebacterium and some Gram-negative bacteria. Mouth and nasopharynx are streptococcus-dominated with anaerobes and Neisseria, and healthy people may carry Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae as a reservoir infecting others. The colon is densest: 10 to the power 9 to 10 to the power 11 bacteria per gram, 95–99.9% anaerobes such as Bacteroides, Bifidobacterium and Clostridium. Notice: colon density is incomparable with dry skin; each site has its environment."
+        ],
+        [
+          "Flora imbalance and antibiotics",
+          "A broad-spectrum antibiotic kills protective flora causing dysbiosis: Clostridioides difficile multiplies producing toxins causing pseudomembranous colitis, and Candida multiplies in vagina or mouth after acid-producing Lactobacillus loss. Hence antibiotics are not given for viral infection or without need. Flora usually recover after the cause stops, and probiotics do not replace treating established infection. Notice: antibiotic harm here is indirect: removing competitors, not creating the pathogen."
+        ],
+        [
+          "Opportunists and sterile sites",
+          "An opportunistic pathogen from flora causes disease on reaching a sterile site or with weak immunity, wounds or catheters: S. epidermidis on valves and catheters, and E. coli from gut to urinary tract. Blood, cerebrospinal fluid, joint fluids and deep tissues are normally sterile, so bacteria there mean infection until sample contamination is proven. The urinary tract is sterile except vagina and the distal centimetre of urethra. Notice: judge an isolate by its site; flora in faeces are normal, in blood dangerous."
         ]
       ],
       "key": [
@@ -1449,7 +1993,9 @@
         "Dry-skin flora: Predominated by Staphylococcus epidermidis and Propionibacterium",
         "Oral flora: Predominated by streptococci with anaerobes and Neisseria",
         "Reservoir of infection: A healthy carrier of a potential pathogen who may transmit it to others",
-        "Colon bacterial density: About 10^9 to 10^11 bacteria per gram of material"
+        "Colon bacterial density: About 10^9 to 10^11 bacteria per gram of material",
+        "Colonisation resistance: competition, acids and bacteriocins from resident flora",
+        "Antibiotic dysbiosis opens the door to C. difficile and Candida"
       ],
       "table": {
         "headers": [
@@ -1472,6 +2018,18 @@
           [
             "Oral flora",
             "Predominated by streptococci with anaerobes and Neisseria"
+          ],
+          [
+            "Colon",
+            "10^9–10^11 per gram, mostly anaerobes"
+          ],
+          [
+            "Dry skin",
+            "S. epidermidis and propionibacteria"
+          ],
+          [
+            "Blood and cerebrospinal fluid",
+            "Normally sterile"
           ]
         ]
       },
@@ -1523,12 +2081,26 @@
         [
           "Diphtheroids",
           "Diphtheria-like bacteria in skin and urethral flora"
+        ],
+        [
+          "Dysbiosis",
+          "Disturbed balance of normal flora in amount and type"
+        ],
+        [
+          "Colonisation resistance",
+          "Resident flora preventing new pathogens settling"
+        ],
+        [
+          "Transient flora",
+          "Environmental microbes staying briefly without settling"
         ]
       ],
       "mistakes": [
         "Normal flora is neither sterile nor all harmful; balance and site are decisive.",
         "Carrying a potential pathogen does not necessarily mean the carrier is ill.",
-        "Antibiotics can harm by disturbing flora despite benefit against a target infection."
+        "Antibiotics can harm by disturbing flora despite benefit against a target infection.",
+        "Flora at their normal site are not infection.",
+        "A pharyngeal pathogen carrier may be healthy yet infect others."
       ],
       "summary": "Describe normal flora at body sites, protective roles and when it becomes opportunistic. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1539,6 +2111,10 @@
         [
           "Give an example or function related to Opportunistic pathogen.",
           "An organism causing disease when host weakens, balance shifts or site changes."
+        ],
+        [
+          "Why does a broad-spectrum antibiotic cause pseudomembranous colitis?",
+          "It kills competing flora so C. difficile multiplies and produces toxins."
         ]
       ],
       "keywords": "normal flora skin oral intestinal urogenital Lactobacillus Bacteroides opportunistic فلورا طبيعية Normal Flora of Skin, Mouth, Intestine and Urogenital Tract الفلورا الطبيعية في الجلد والفم والأمعاء والجهاز البولي التناسلي",
@@ -1569,6 +2145,22 @@
         [
           "Non-spore-forming rods",
           "Lactobacillus are regular non-spore-formers fermenting glucose to lactic acid, important in dairy production and acidic vaginal flora and generally harmless. Listeria is a non-spore-forming rod; L. monocytogenes causes food poisoning, septicaemia and meningitis especially in newborns, pregnant women, elderly and immunocompromised people. Corynebacterium are irregular facultative anaerobes, usually harmless saprophytes except toxin-producing C. diphtheriae causing diphtheria. Mycobacterium has a waxy acid-alcohol-fast wall, including tuberculosis M. tuberculosis and leprosy M. leprae."
+        ],
+        [
+          "Laboratory distinction of Gram-positive cocci",
+          "Catalase separates catalase-positive Staphylococcus from catalase-negative Streptococcus: oxygen bubbles on adding hydrogen peroxide. Coagulase distinguishes positive S. aureus from others such as S. epidermidis, and mannitol salt agar is selective by salt and differential by mannitol fermentation yellowing around S. aureus. Micrococcus forms tetrads, is catalase-positive and glucose-oxidising, with pigmented M. luteus yellow and M. roseus pink. Notice: clusters alone do not mean S. aureus; coagulase usually decides."
+        ],
+        [
+          "Streptococci: haemolysis, Lancefield and diseases",
+          "Haemolysis on blood agar: beta complete and clear, alpha partial and greenish, gamma none. Lancefield grouping by wall carbohydrate: A is S. pyogenes with pharyngitis, scarlet fever, rheumatic fever and glomerulonephritis; B is S. agalactiae with neonatal meningitis and pneumonia; many D were reclassified Enterococcus such as E. faecalis. Viridans group and S. mutans inhabit mouth and dental caries, and encapsulated S. pneumoniae causes pneumonia and meningitis. Notice: alpha and beta describe haemolysis, not species names."
+        ],
+        [
+          "Spore-forming rods and their diseases",
+          "Bacillus is aerobic: B. anthracis causes anthrax, cutaneous in most human cases (95%), inhalational rarely and gastrointestinal very rarely, from animal products and spores, its cells square-ended in chains; motile B. cereus causes food poisoning with vomiting and diarrhoeal toxins in fried rice, cereals and milk. Clostridium is anaerobic: C. perfringens gas gangrene and enterotoxin, C. tetani tetanus, C. botulinum botulism with a potent neurotoxin. Notice: oxygen separates the genera: Bacillus aerobic, Clostridium mostly obligate anaerobes."
+        ],
+        [
+          "Non-spore-formers and corrections",
+          "Lactobacillus ferments glucose to lactic acid, not to lactose as may wrongly appear, lowering vaginal pH to 4–5 and excluding pathogens, and is usually intrinsically vancomycin-resistant. Foodborne Listeria monocytogenes endangers pregnant women, newborns and the immunocompromised with septicaemia and meningitis. Corynebacterium diphtheriae toxin causes diphtheria, treated with antitoxin plus penicillin. Mycobacterium has a waxy acid-fast wall: M. tuberculosis tuberculosis and M. leprae leprosy. Notice: rod regularity, spores and acid-fastness key its classification before disease name."
         ]
       ],
       "key": [
@@ -1577,7 +2169,9 @@
         "Coagulase: Character distinguishing positive S. aureus from negative S. epidermidis",
         "Lancefield groups: Classification of beta streptococci by cell-wall carbohydrate antigens",
         "Beta-haemolysis: Complete red-cell lysis around a colony on blood agar",
-        "Anthrax: Disease of B. anthracis, mostly cutaneous in humans"
+        "Anthrax: Disease of B. anthracis, mostly cutaneous in humans",
+        "Catalase separates staphylococci from streptococci; coagulase identifies S. aureus",
+        "Lactobacillus makes lactic acid not lactose, usually intrinsically vancomycin-resistant"
       ],
       "table": {
         "headers": [
@@ -1600,6 +2194,18 @@
           [
             "Lancefield groups",
             "Classification of beta streptococci by cell-wall carbohydrate antigens"
+          ],
+          [
+            "Staphylococcus",
+            "Clusters, catalase-positive"
+          ],
+          [
+            "Streptococcus",
+            "Chains, catalase-negative"
+          ],
+          [
+            "Bacillus / Clostridium",
+            "Aerobic / anaerobic spore-formers"
           ]
         ]
       },
@@ -1651,12 +2257,26 @@
         [
           "Acid-fast",
           "Bacteria with waxy wall retaining stain despite acid-alcohol, like mycobacteria"
+        ],
+        [
+          "Rheumatic fever",
+          "Immune complication after group A streptococcal infection"
+        ],
+        [
+          "Neonatal meningitis",
+          "Serious newborn infection associated with group B streptococci"
+        ],
+        [
+          "Intrinsic resistance",
+          "Inherent species resistance, not plasmid-acquired"
         ]
       ],
       "mistakes": [
         "Lactobacillus produces lactic acid, not lactose.",
         "Bacillus is mainly aerobic and Clostridium anaerobic; both form spores.",
-        "A genus name does not mean all species are pathogens; many Bacillus and Corynebacterium are harmless."
+        "A genus name does not mean all species are pathogens; many Bacillus and Corynebacterium are harmless.",
+        "Lactic acid is the Lactobacillus product, not lactose.",
+        "Alpha or beta haemolysis is a description, not species identification alone."
       ],
       "summary": "Distinguish important medical Gram-positive genera by arrangement, spores and characteristic diseases. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1667,6 +2287,10 @@
         [
           "Give an example or function related to Catalase.",
           "Enzyme splitting hydrogen peroxide into water and oxygen."
+        ],
+        [
+          "Clustered cocci, catalase-positive, coagulase-negative: likely genus and type?",
+          "Staphylococcus other than aureus, often S. epidermidis."
         ]
       ],
       "keywords": "Micrococcus Staphylococcus Streptococcus Lancefield Bacillus Clostridium Lactobacillus Listeria Corynebacterium Mycobacterium موجبة الجرام Medical Gram-Positive Cocci and Rods المكورات والعصيات موجبة الجرام الطبية",
@@ -1697,6 +2321,22 @@
         [
           "Other genera",
           "Moraxella are short rods or coccobacilli, oxidase- and catalase-positive and asaccharolytic; M. catarrhalis infects respiratory system, middle ear, eye, central nervous system and joints. Bordetella are small strict-aerobe coccobacilli; B. pertussis causes whooping cough. Legionella are intracellular parasites. Acinetobacter are oxidase-negative, non-motile and in pairs. Haemophilus like blood agar for X factor, hemin, and V factor, NAD or NADP; H. influenzae does not cause flu but childhood meningitis and more, H. aegyptius conjunctivitis and H. ducreyi painful genital ulcers."
+        ],
+        [
+          "Neisseria and Enterobacteriaceae by their keys",
+          "Neisseria are Gram-negative diplococci, aerobic, non-motile and oxidase-positive, living on mucous membranes needing moisture and body temperature: N. gonorrhoeae gonorrhoea and N. meningitidis meningitis. Enterobacteriaceae are Gram-negative rods, oxidase-negative, glucose-fermenting and nitrate-reducing, distinguished by biochemical tests and often lactose fermentation. Notice: oxidase-negative with glucose fermentation keys enterics; oxidase-positive points to Pseudomonas, Neisseria or Vibrio."
+        ],
+        [
+          "Enteric genera and diseases without generalisation",
+          "E. coli is gut flora and the leading urinary infection cause, while pathogenic strains cause traveller's diarrhoea, neonatal meningitis and O157 bloody diarrhoea; its LPS endotoxin alone does not explain all virulence, and claiming antibiotics always cause shock is a generalisation not barring treatment of serious infection. Shigella causes shigellosis diarrhoea and fever; Salmonella food poisoning and human-only intracellular S. typhi typhoid; capsulated Klebsiella pneumoniae hospital pneumonia and urinary infection; swarming Proteus urinary infection; Yersinia pestis plague. Notice: lactose non-fermenters are likelier pathogens, not an absolute rule."
+        ],
+        [
+          "Pseudomonas and curved rods: oxygen correction",
+          "Pseudomonas aeruginosa are motile oxidase-positive rods using glucose oxidatively not fermentatively, opportunistic in burns, lung and urinary tract and resistant to many antibiotics by envelope and pumps. Vibrio cholerae is curved with one polar flagellum and is a facultative anaerobe, not an obligate aerobe as may appear, causing watery-diarrhoea cholera. Campylobacter jejuni is microaerophilic with bloody diarrhoea, and Helicobacter pylori microaerophilic with stomach ulcers. Notice: curved shape, polar flagellum and low oxygen key this group."
+        ],
+        [
+          "Other fastidious and opportunistic genera",
+          "Haemophilus needs X factor haemin and V factor NAD or NADP from blood: H. influenzae childhood meningitis and epiglottitis, its name not meaning viral influenza; H. ducreyi painful genital ulcers. Bordetella pertussis is a strict aerobe causing whooping cough. Legionella is intracellular in macrophages from contaminated water causing pneumonia. Acinetobacter are non-motile oxidase-negative coccobacilli, hospital opportunists with wide resistance. Moraxella catarrhalis diplococci cause ear and respiratory infection. Notice: X and V factors are the Haemophilus nutritional fingerprint."
         ]
       ],
       "key": [
@@ -1705,7 +2345,9 @@
         "Typhoid fever: Disease of S. typhi, carried only by humans",
         "Swarming colonies: Spreading growth characteristic of highly motile Proteus on non-inhibitory medium",
         "Plague: Bubonic, septicaemic and pneumonic disease of Yersinia pestis",
-        "Oxidative glucose use: Pseudomonas trait versus enteric glucose fermentation"
+        "Oxidative glucose use: Pseudomonas trait versus enteric glucose fermentation",
+        "Enterics: oxidase-negative, glucose-fermenting, nitrate-reducing",
+        "Vibrio is facultatively anaerobic; Haemophilus needs X and V factors"
       ],
       "table": {
         "headers": [
@@ -1728,6 +2370,18 @@
           [
             "Swarming colonies",
             "Spreading growth characteristic of highly motile Proteus on non-inhibitory medium"
+          ],
+          [
+            "Neisseria",
+            "Oxidase-positive diplococci"
+          ],
+          [
+            "Enterobacteriaceae",
+            "Oxidase-negative glucose-fermenting rods"
+          ],
+          [
+            "Pseudomonas",
+            "Oxidase-positive glucose oxidiser"
           ]
         ]
       },
@@ -1779,12 +2433,26 @@
         [
           "V factor",
           "NAD or NADP many Haemophilus need"
+        ],
+        [
+          "Oxidase",
+          "Respiratory-chain enzyme detected by colour reagent, distinguishing genera"
+        ],
+        [
+          "X and V factors",
+          "Haemin and NAD required by Haemophilus from blood"
+        ],
+        [
+          "Intracellular",
+          "Living and multiplying inside host cells, as Legionella"
         ]
       ],
       "mistakes": [
         "Haemophilus influenzae does not cause influenza despite its name.",
         "E. coli is normal flora and pathogenic strains are dangerous; species alone does not settle virulence.",
-        "Enterobacteriaceae are oxidase-negative glucose fermenters; Pseudomonas is oxidative."
+        "Enterobacteriaceae are oxidase-negative glucose fermenters; Pseudomonas is oxidative.",
+        "H. influenzae does not cause viral influenza.",
+        "Lactose non-fermenters are not necessarily pathogenic nor fermenters necessarily safe."
       ],
       "summary": "Distinguish Neisseria, Enterobacteriaceae, Pseudomonas, curved rods and other Gram-negative genera by traits and diseases. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1795,6 +2463,10 @@
         [
           "Give an example or function related to Shigellosis.",
           "Diarrhoea with fever caused by Shigella."
+        ],
+        [
+          "Gram-negative oxidase-positive glucose-oxidising rod, burn opportunist: what is it?",
+          "Usually Pseudomonas aeruginosa."
         ]
       ],
       "keywords": "Neisseria Enterobacteriaceae E coli Shigella Salmonella Klebsiella Proteus Yersinia Pseudomonas Vibrio Campylobacter Helicobacter Haemophilus سالبة الجرام Medical Gram-Negative Cocci and Rods المكورات والعصيات سالبة الجرام الطبية",
@@ -1825,6 +2497,22 @@
         [
           "Firmicutes",
           "Firmicutes is the largest grouping, about 2,475 species in 255 genera, with 40% of species in few successful genera such as Lactobacillus, Mycoplasma, Bacillus, Clostridium and Streptomyces. They are generally described Gram-positive versus Gram-negative Proteobacteria, with wall-less Mycoplasma a structural exception. They divide by GC ratio into low GC: spore-forming, non-spore-forming and wall-less; and high GC: actinomycetes, mycobacteria and propionic-acid bacteria. GC ratio is (G+C)/(G+C+A+T)×100."
+        ],
+        [
+          "Basis of modern classification and book limits",
+          "The book's sixteen phyla from Bergey's first edition are a historical classification with old species and genus counts; modern classification uses 16S rRNA gene sequence and whole genomes, so many phylum names and boundaries changed and multiplied. Firmicutes became Bacillota and Proteobacteria Pseudomonadota in modern naming, but book names are usually what examinations require. Notice: learn the book name and know it is historical; do not present its counts as current known-species statistics."
+        ],
+        [
+          "Small extremophile phyla 1–4",
+          "Aquificae are hyperthermophilic chemolithotrophs: Aquifex optimum 85°C tolerating 95°C, oxidising hydrogen sulfide and thiosulfate with low oxygen tolerance. Xenobacteria include Thermus aquaticus, source of Taq polymerase for PCR, and Deinococcus radiodurans tolerating about 30,000 gray radiation. Chrysiogenetes has one studied species using arsenite as energy source in contaminated sediments and gold mines. Thermomicrobia lipids are diols not glycerol, and Chloroflexus is phototrophic with bacteriochlorophyll a yet grows dark chemoorganotrophically. Notice: extremity here is both environmental and energetic."
+        ],
+        [
+          "Cyanobacteria and Chlorobia phototrophically",
+          "Cyanobacteria are photoautotrophs with chlorophyll a and blue phycocyanin or red phycoerythrin releasing oxygen like plants yet are bacteria not true algae, living in soil, rocks, waters and dormant desert, some fixing nitrogen in heterocysts and symbiosing in lichens with fungi; genera Nostoc, Anabaena and Stigonema. Chlorobia are obligately anaerobic phototrophic green sulfur bacteria with bacteriochlorophyll a and c, d or e, in consortia of 12–20 cells around one non-phototrophic cell. Notice: oxygen release separates cyanobacteria from anaerobic Chlorobia."
+        ],
+        [
+          "Large Proteobacteria and Firmicutes",
+          "Proteobacteria are all Gram-negative and diverse: purple phototrophs, nitrifiers, sulfur and iron oxidisers, methanotrophs, acetic acid bacteria, free-living nitrogen fixers, enterics, bioluminescent bacteria and rickettsias, divided modernly into alpha to epsilon classes. Firmicutes are the book's largest phylum, mostly Gram-positive low or high GC: Bacillus, Clostridium, Lactobacillus and Streptomyces, but Mycoplasma within them has no wall so does not stain Gram-positive despite relatedness. Notice: the Firmicutes Gram-positive generalisation is broken by wall-less Mycoplasma."
         ]
       ],
       "key": [
@@ -1833,7 +2521,9 @@
         "Deinococcus radiodurans: Bacterium surviving about 30,000 Gy ionising radiation",
         "Arsenite: Toxic arsenic compound Chrysiogenetes uses as energy source",
         "Chlorophyll a: Cyanobacterial photosynthetic pigment linked to oxygen release",
-        "Phycocyanin: Blue accessory pigment in cyanobacteria"
+        "Phycocyanin: Blue accessory pigment in cyanobacteria",
+        "Book classification is historical Bergey; modern uses 16S rRNA and genomes",
+        "Wall-less Mycoplasma breaks the Firmicutes Gram-positive generalisation"
       ],
       "table": {
         "headers": [
@@ -1856,6 +2546,18 @@
           [
             "Arsenite",
             "Toxic arsenic compound Chrysiogenetes uses as energy source"
+          ],
+          [
+            "Aquifex",
+            "Hyperthermophile oxidising sulfur"
+          ],
+          [
+            "Thermus aquaticus",
+            "Taq enzyme for PCR"
+          ],
+          [
+            "Cyanobacteria",
+            "Oxygen-releasing phototroph with chlorophyll a"
           ]
         ]
       },
@@ -1907,12 +2609,26 @@
         [
           "Mycoplasma",
           "Wall-less genus within low-GC Firmicutes"
+        ],
+        [
+          "16S rRNA gene",
+          "Ribosomal gene used for bacterial classification and relatedness"
+        ],
+        [
+          "Heterocyst",
+          "Specialised cyanobacterial cell fixing nitrogen"
+        ],
+        [
+          "Bacteriochlorophyll",
+          "Bacterial photosynthetic pigment in purple and green bacteria"
         ]
       ],
       "mistakes": [
         "Cyanobacteria are bacteria, not algae, despite the common name.",
         "Proteobacteria are all Gram-negative but not metabolically uniform.",
-        "Mycoplasma lacks a wall, so it is not a typical Gram-positive wall."
+        "Mycoplasma lacks a wall, so it is not a typical Gram-positive wall.",
+        "Cyanobacteria are bacteria, not true algae despite blue-green algae name.",
+        "Book phylum species counts are old, not current statistics."
       ],
       "summary": "Compare the first eight phyla by habitats, metabolism and characteristic genera. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -1923,6 +2639,10 @@
         [
           "Give an example or function related to Taq polymerase.",
           "Thermus aquaticus enzyme central to PCR."
+        ],
+        [
+          "Why does Mycoplasma not stain Gram-positive despite Firmicutes relatedness?",
+          "It has no peptidoglycan wall to trap the stain complex."
         ]
       ],
       "keywords": "Aquificae Xenobacteria Chrysiogenetes Thermomicrobia Cyanobacteria Chlorobia Proteobacteria Firmicutes GC ratio شعب بكتيرية Bacterial Phyla from Aquificae to Firmicutes الشعب البكتيرية من Aquificae إلى Firmicutes",
@@ -1953,6 +2673,22 @@
         [
           "Fusobacteria and Verrucomicrobia",
           "Fusobacteria is a small phylum mostly filamentous Fusobacterium, secondary colonists on dental plaque after Streptomyces forms it, thickening and reinforcing bacterial attack on teeth. Verrucomicrobia is recently described with few species such as Verrucomicrobium spinosum, isolated from fresh water, soil and human faeces; its name comes from wart-like morphology, not causing warts, and it is thought abundant and important in soil with sister phyla Chlamydiae and Lentisphaerae."
+        ],
+        [
+          "Planctomyces and Chlamydia life cycle",
+          "Planctomycetes are mostly aquatic aerobic chemoorganotrophs with a stalk for surface attachment such as Planctomyces and Pirellula, and filamentous gliding Isophaera. Chlamydia are obligate intracellular parasites with a two-stage cycle: an infectious dormant elementary body enters the cell, becomes a reticulate body multiplying inside a vacuole, then returns to elementary bodies released. C. trachomatis causes trachoma blindness and urethritis, C. pneumoniae respiratory disease, C. psittaci bird psittacosis. Notice: the elementary body infects without multiplying; the reticulate body multiplies without usually infecting."
+        ],
+        [
+          "Spirochetes movement and diseases",
+          "Spirochetes are Gram-negative, long, slender and tightly coiled; up to 100 periplasmic endoflagella at each end rotate the body to penetrate viscous media and tissues, some extremely thin such as Spirochaeta plicatilis 0.25 millimetres long and 0.00075 millimetres wide. Medical genera: Treponema pallidum syphilis, Borrelia relapsing fever and Lyme disease, Leptospira leptospirosis from animal urine and water. Notice: corkscrew movement uses internal flagella, not external ones, and explains tissue penetration."
+        ],
+        [
+          "Fibrobacteres and Bacteroides in digestion",
+          "Fibrobacteres' sole genus Fibrobacter is a major rumen bacterium degrading plant cellulose in ruminants, separated from Bacteroides in 1988. Bacteroides are obligate anaerobe commensals in animal and human gut at 10 to the power 10 to 10 to the power 11 cells per gram faeces, digesting complex polysaccharides and producing short-chain fatty acids, with some species opportunistic in abdominal abscesses after gut leakage. The phylum includes physiologically diverse aerobes and anaerobes. Notice: Bacteroides are useful colon flora and pathogenic outside it."
+        ],
+        [
+          "Final phyla and name limits",
+          "Flavobacterium are mostly aquatic and in food plants, with F. meningosepticum linked to neonatal meningitis. Sphingobacteria include gliding Cytophaga contacting and aerobically digesting cellulose strands, and fish pathogens C. columnaris columnaris disease and C. psychrophila cold-water disease. Fusobacteria are filamentous secondary colonists of dental plaque after Streptomyces, thickening it. Verrucomicrobia have few described species in fresh water, soil and human faeces, wart-like in form without causing warts. Notice: book phylum names are historical and modern boundaries shift."
         ]
       ],
       "key": [
@@ -1961,7 +2697,9 @@
         "Stalk: Attachment structure to substrates in aquatic Planctomycetaceae",
         "Spirochetes: Long slender coiled Gram-negative bacteria moving by end flagella",
         "Fibrobacter: Rumen genus degrading plant cellulose in ruminants",
-        "Bacteroides: Anaerobic commensal genus among commonest large-intestine bacteria"
+        "Bacteroides: Anaerobic commensal genus among commonest large-intestine bacteria",
+        "Chlamydia: infectious elementary body, multiplying reticulate body in a vacuole",
+        "Spirochete endoflagella rotate the body corkscrew-like through viscous media"
       ],
       "table": {
         "headers": [
@@ -1984,6 +2722,18 @@
           [
             "Spirochetes",
             "Long slender coiled Gram-negative bacteria moving by end flagella"
+          ],
+          [
+            "Planctomyces",
+            "Aquatic attachment stalk"
+          ],
+          [
+            "Spirochetes",
+            "Endoflagella and corkscrew movement"
+          ],
+          [
+            "Bacteroides",
+            "Dense colon anaerobes"
           ]
         ]
       },
@@ -2035,12 +2785,26 @@
         [
           "Wart-like morphology",
           "Reason for Verrucomicrobia name, not causing warts"
+        ],
+        [
+          "Elementary body",
+          "Infectious dormant extracellular Chlamydia stage"
+        ],
+        [
+          "Reticulate body",
+          "Multiplying Chlamydia stage inside a cell vacuole"
+        ],
+        [
+          "Gliding",
+          "Surface movement without external flagella, as Cytophaga"
         ]
       ],
       "mistakes": [
         "Verrucomicrobia is named for shape, not for causing warts.",
         "Chlamydia are obligate parasites; Planctomycetaceae are free-living aquatic stalked bacteria.",
-        "Abundant intestinal Bacteroides is usually normal, not infection."
+        "Abundant intestinal Bacteroides is usually normal, not infection.",
+        "Verrucomicrobia are wart-like in form and do not cause warts.",
+        "The Chlamydia elementary body infects and does not multiply outside a cell."
       ],
       "summary": "Compare phyla nine to sixteen by habitats, genera and ecological and medical roles. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -2051,6 +2815,10 @@
         [
           "Give an example or function related to Trachoma.",
           "Eye disease caused by C. trachomatis and a leading blindness cause."
+        ],
+        [
+          "Which Chlamydia stage infects and which multiplies?",
+          "Elementary infects; reticulate multiplies inside the cell."
         ]
       ],
       "keywords": "Planctomyces Chlamydia Spirochetes Fibrobacteres Bacteroides Flavobacterium Sphingobacteria Fusobacteria Verrucomicrobia شعب Bacterial Phyla from Planctomyces to Verrucomicrobia الشعب البكتيرية من Planctomyces إلى Verrucomicrobia",
@@ -2081,6 +2849,22 @@
         [
           "Biochemical tests",
           "Sugar fermentation test: medium with one carbohydrate, non-fermentable nitrogen sources, pH indicator and inverted Durham tube collecting gas; acid turns red or purple to yellow below pH 7. Starch hydrolysis: Bacillus subtilis amylase-positive and E. coli negative; iodine blues starch and a clear zone appears around hydrolyser. Catalase splits H2O2 to water and oxygen bubbles; E. coli positive and Streptococcus negative. Indole: tryptophanase hydrolyses tryptophan and Kovac reagent gives red in upper layer. Citrate: Simmons citrate with citrate sole carbon and ammonia sole nitrogen; positive blue above pH 7.6 like Enterobacter, negative green like E. coli."
+        ],
+        [
+          "Microscope: magnification, resolution and oil",
+          "Total magnification is eyepiece times objective, and resolving power is the smallest distance between two points seen separately: human eye about 100 micrometres and a good light microscope about 200 nanometres. Immersion oil has refractive index near glass, preventing light refraction and loss between slide and 100x lens, increasing brightness and resolution. Notice: greater magnification without better resolution is empty magnification; oil improves resolution, not merely size."
+        ],
+        [
+          "Preparing medium and pure isolation without contamination",
+          "Medium is weighed, dissolved, pH-adjusted and autoclaved; a heat-sensitive component is filtered and added after cooling near 50°C before setting. Streaking uses four quadrants with a loop flamed red-hot and cooled before touching culture, tube mouths flamed on opening and closing, and plates incubated inverted 48 hours in the book experiment before examining isolated colonies. Loop sterilisation between quadrants progressively dilutes numbers. Notice: a hot loop kills the sample and damages medium; cool it on a sterile edge first."
+        ],
+        [
+          "Staining and measurement with calculations",
+          "A thin smear air-dries and is gently heat-fixed without excess distorting cells; simple stain methylene blue one minute, and Gram crystal violet, iodine, 95% alcohol about 10 seconds and safranin 30 seconds in the book experiment. Turbidity at 520–700 nanometres with uninoculated medium blank, and OD equals 2 minus log percent transmittance. Plate count: tenfold dilutions 1 ml into 9 ml saline, plate 0.1 ml, count 30–300, concentration equals colonies divided by plated volume times dilution. Notice: forgetting the 0.1 ml volume is a tenfold calculation error."
+        ],
+        [
+          "Biochemical tests with controls",
+          "Sugar fermentation: one sugar, phenol red indicator and Durham tube for gas; yellow means acid and Durham gas, incubated 37°C for 24–48 hours. Starch hydrolysis: iodine blue with starch and a clear zone around degraders such as Bacillus subtilis, negative control E. coli. Catalase: peroxide bubbles with positive E. coli and negative streptococci. Indole: tryptophanase splits tryptophan and Kovac reagent gives a red upper layer. Simmons citrate: growth and blue above pH 7.6 positive as Enterobacter, negative E. coli green. Notice: any test without positive and negative controls is weakly interpretable."
         ]
       ],
       "key": [
@@ -2089,7 +2873,9 @@
         "Streak plate: Progressive cell dilution across regions to obtain isolated colonies",
         "Bacterial film/smear: A layer of cells strongly adhering to a slide for staining and examination",
         "Simple stain: One stain such as methylene blue showing cell shape and arrangement",
-        "Durham tube: A small inverted tube collecting gas in fermentation test"
+        "Durham tube: A small inverted tube collecting gas in fermentation test",
+        "Immersion oil improves resolution by preventing light loss, not magnification alone",
+        "Plate count: colonies over plated volume times dilution, counting 30–300 only"
       ],
       "table": {
         "headers": [
@@ -2112,6 +2898,18 @@
           [
             "Bacterial film/smear",
             "A layer of cells strongly adhering to a slide for staining and examination"
+          ],
+          [
+            "Starch plus iodine",
+            "Blue, clear around degraders"
+          ],
+          [
+            "Catalase positive",
+            "Oxygen bubbles from peroxide"
+          ],
+          [
+            "Citrate positive",
+            "Growth and blue above pH 7.6"
           ]
         ]
       },
@@ -2163,12 +2961,26 @@
         [
           "Standard plate count",
           "Valid count at 30–300 colonies allowing for dilution factor"
+        ],
+        [
+          "Empty magnification",
+          "Enlarging an image without improving detail resolution"
+        ],
+        [
+          "Control",
+          "Known positive or negative sample for interpreting a test"
+        ],
+        [
+          "Blank",
+          "Uninoculated medium used to zero the turbidity instrument"
         ]
       ],
       "mistakes": [
         "Flaming and cooling the loop between streak regions are essential for dilution and not killing sample.",
         "A plate over 300 colonies is crowded and gives no reliable standard count.",
-        "Yellow fermentation indicator means acid; gas is read in Durham tube, not by colour."
+        "Yellow fermentation indicator means acid; gas is read in Durham tube, not by colour.",
+        "Boiling or brief flaming does not sterilise medium like an autoclave.",
+        "Plate counts outside 30–300 are usually statistically invalid."
       ],
       "summary": "Perform and understand microscopy, media preparation, pure culture, staining, growth measurement and fermentation/enzyme tests. Review the terms and table, then solve the lesson questions.",
       "quick": [
@@ -2179,6 +2991,10 @@
         [
           "Give an example or function related to Immersion oil.",
           "Oil with high refractive index passing more light to microscope lens."
+        ],
+        [
+          "80 colonies from 0.1 ml of 10^-6 dilution: concentration?",
+          "80 divided by 0.1 times 10^-6 equals 8×10^8 CFU/ml."
         ]
       ],
       "keywords": "microscopy immersion oil streak plate pure culture simple stain gram stain turbidimetry plate count fermentation catalase indole citrate عملي مجهر Practical Experiments: Microscopy, Media, Isolation, Staining, Measurement and Biochemical Tests التجارب العملية: المجهر والأوساط والعزل والصبغ والقياس والاختبارات الكيميائية",
@@ -8375,6 +9191,536 @@
       "tag": "course",
       "type": "short-answer",
       "difficulty": "easy"
+    },
+    {
+      "id": "bac-q409",
+      "lessonId": "intro-shapes",
+      "topic": "Nature, Shapes, Arrangements and Colonies of Bacteria",
+      "question": "A giant bacterial cell almost visible to the naked eye but without a membrane-bound nucleus is best classified as:",
+      "choices": [
+        "A prokaryote despite its size",
+        "A eukaryote because of its size",
+        "A unicellular fungus",
+        "A large virus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Internal organisation decides, not size; lacking nucleus and membranous organelles makes it a prokaryote.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q410",
+      "lessonId": "intro-shapes",
+      "topic": "Nature, Shapes, Arrangements and Colonies of Bacteria",
+      "question": "True or false: A shiny mucoid colony usually signals abundant capsule or polysaccharide.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "True: Mucoid consistency comes from abundant capsule or polysaccharide around cells.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q411",
+      "lessonId": "reproduction-importance",
+      "topic": "Bacterial Reproduction, Genetic Recombination and Economic Importance",
+      "question": "A conjugation donor with the F plasmid integrated into its chromosome, transferring chromosomal genes, is called:",
+      "choices": [
+        "A competent cell",
+        "An Hfr strain",
+        "A specialised phage",
+        "An auxotroph"
+      ],
+      "correctIndex": 1,
+      "explanation": "F integration into the chromosome defines an Hfr high-frequency recombination strain.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q412",
+      "lessonId": "reproduction-importance",
+      "topic": "Bacterial Reproduction, Genetic Recombination and Economic Importance",
+      "question": "Complete: Transfer of genes beside the phage integration site in the donor chromosome is called ...... transduction.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "specialised",
+      "explanation": "Specialised transduction carries genes beside the phage integration site; generalised carries a random fragment.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q413",
+      "lessonId": "flagella-pili",
+      "topic": "Flagella, Pili, Motility and Taxis",
+      "question": "In peritrichous bacteria, reversing motor rotation usually causes:",
+      "choices": [
+        "Faster straight swimming",
+        "Capsule formation",
+        "Flagellar bundle dispersal and cell tumbling",
+        "Immediate division"
+      ],
+      "correctIndex": 2,
+      "explanation": "Counterclockwise rotation bundles flagella for a run; reversal disperses them into a tumble.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q414",
+      "lessonId": "flagella-pili",
+      "topic": "Flagella, Pili, Motility and Taxis",
+      "question": "True or false: Short numerous common pili function mainly in adhesion and colonisation, not swimming.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "True: Common pili adhere and colonise; swimming belongs to flagella.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q415",
+      "lessonId": "capsule-membrane",
+      "topic": "Cell Envelope, Capsule and Plasma Membrane",
+      "question": "The protein exception to polysaccharide capsules occurs in:",
+      "choices": [
+        "Streptococcus pneumoniae",
+        "Escherichia coli",
+        "Neisseria meningitidis",
+        "Bacillus anthracis"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Bacillus anthracis capsule is protein poly-D-glutamic acid.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q416",
+      "lessonId": "capsule-membrane",
+      "topic": "Cell Envelope, Capsule and Plasma Membrane",
+      "question": "Complete: Glucose entry with phosphorylation during crossing is called ...... translocation.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "group",
+      "explanation": "Group translocation chemically modifies the substance during entry, such as glucose phosphorylation.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q417",
+      "lessonId": "cell-wall-gram",
+      "topic": "Cell Wall, Gram-Positive and Gram-Negative Walls and Components",
+      "question": "A narrow-spectrum penicillin fails against a Gram-negative bacterium despite its PBPs. The strongest explanation:",
+      "choices": [
+        "Outer membrane hinders access and beta-lactamase may destroy it",
+        "It has no peptidoglycan at all",
+        "PBPs work only in Gram-positive cells",
+        "Capsule always abolishes the target"
+      ],
+      "correctIndex": 0,
+      "explanation": "The target exists in both groups; access through outer membrane and porins and beta-lactamase resistance differ.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q418",
+      "lessonId": "cell-wall-gram",
+      "topic": "Cell Wall, Gram-Positive and Gram-Negative Walls and Components",
+      "question": "True or false: The 20–40% wall figure is an approximate mass share in some bacteria, not a fixed thickness ratio.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "True: It is an approximate mass share in some bacteria, not a thickness ratio nor constant.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q419",
+      "lessonId": "gram-stain-genome",
+      "topic": "Gram Stain, Cytoplasm, Genome, Ribosomes and Endospores",
+      "question": "An old Gram-positive culture looked pink after prolonged alcohol. The likeliest cause:",
+      "choices": [
+        "Excess safranin mordant",
+        "Over-decolorising extracted the crystal violet–iodine complex",
+        "Iodine coloured it pink",
+        "It genetically became Gram-negative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Excess decoloriser extracts the complex even from Gram-positive cells, and old cultures stain variably.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q420",
+      "lessonId": "gram-stain-genome",
+      "topic": "Gram Stain, Cytoplasm, Genome, Ribosomes and Endospores",
+      "question": "Complete: A plasmid carrying antibiotic-resistance genes and transferring by conjugation is an ...... plasmid.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "R",
+      "explanation": "The R plasmid carries antibiotic resistance and transfers between cells by conjugation.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q421",
+      "lessonId": "nutrition-growth-factors",
+      "topic": "Nutrients, Carbon and Energy Sources and Growth Factors",
+      "question": "A bacterium oxidising ammonia for energy and using CO2 as sole carbon source is:",
+      "choices": [
+        "Photoautotrophic",
+        "Photoheterotrophic",
+        "Chemoautotrophic lithotrophic",
+        "Chemoheterotrophic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inorganic oxidation for energy with CO2 carbon means chemoautotrophic or lithoautotrophic.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q422",
+      "lessonId": "nutrition-growth-factors",
+      "topic": "Nutrients, Carbon and Energy Sources and Growth Factors",
+      "question": "True or false: Fermentation has no electron transport chain and no external final acceptor.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "explanation": "True: Fermentation has no transport chain or external acceptor; it reoxidises NADH with organic products.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q423",
+      "lessonId": "culture-media-types",
+      "topic": "Culture Media: Synthetic, Complex, Selective and Differential",
+      "question": "Pink colonies on MacConkey precisely mean:",
+      "choices": [
+        "Necessarily harmless",
+        "Gram-positive lactose fermenters",
+        "Gram-negative non-fermenters",
+        "Gram-negative lactose fermenters"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bile salts block Gram-positive cells and lactose-fermentation acid lowers pH reddening the indicator; O157 ferments yet is pathogenic.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q424",
+      "lessonId": "culture-media-types",
+      "topic": "Culture Media: Synthetic, Complex, Selective and Differential",
+      "question": "Complete: A heat-sensitive medium component is sterilised by membrane filtration at ...... micrometres.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "0.22",
+      "explanation": "A 0.22 micrometre filter retains bacteria and sterilises heat-sensitive liquids.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q425",
+      "lessonId": "liquid-solid-agar",
+      "topic": "Liquid and Solid Media, Agar and Pure Culture",
+      "question": "Why an agar plate does not melt at 37°C incubation though poured liquid at 50°C:",
+      "choices": [
+        "Thermal hysteresis: sets 40–50°C, melts near 95°C",
+        "Agar food solidifies by bacteria",
+        "Incubation heat only dries it",
+        "Water evaporates so it sets"
+      ],
+      "correctIndex": 0,
+      "explanation": "The setting–melting temperature gap is the hysteresis making agar practical.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q426",
+      "lessonId": "liquid-solid-agar",
+      "topic": "Liquid and Solid Media, Agar and Pure Culture",
+      "question": "True or false: Boiling ten minutes sterilises culture medium by killing all spores.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "False: Many spores survive boiling; sterilisation needs autoclave 121°C about 15 minutes.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q427",
+      "lessonId": "growth-curve-measuring",
+      "topic": "Bacterial Growth Curve and Measuring Growth",
+      "question": "A cell with 20-minute generation time stays logarithmic for 4 hours. Theoretical number:",
+      "choices": [
+        "144 cells",
+        "4096 cells",
+        "1024 cells",
+        "262144 cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Twelve generations in 240 minutes: 2 to the power 12 equals 4096 cells theoretically.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q428",
+      "lessonId": "growth-curve-measuring",
+      "topic": "Bacterial Growth Curve and Measuring Growth",
+      "question": "Complete: Turbidity measures total living and ...... mass, while plate counting counts living colony-formers.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "dead",
+      "explanation": "Turbidity is total living plus dead mass; plate count is viable colony-forming units.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q429",
+      "lessonId": "enzymes-growth-control",
+      "topic": "Nutrition Mechanism, Enzymes and Growth-Control Factors",
+      "question": "An enzyme inhibitor whose effect is not overcome by more substrate is most likely:",
+      "choices": [
+        "Competitive at the active site",
+        "An enzyme inducer",
+        "Non-competitive binding elsewhere",
+        "A growth factor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Non-competitive inhibition distorts the active site from elsewhere, so substrate does not overcome it.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q430",
+      "lessonId": "enzymes-growth-control",
+      "topic": "Nutrition Mechanism, Enzymes and Growth-Control Factors",
+      "question": "The main mechanism of MRSA penicillin resistance is:",
+      "choices": [
+        "Complete wall loss",
+        "Absent ribosomes",
+        "Protein capsule",
+        "Modified PBP2a with low penicillin affinity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modified PBP2a keeps cross-linking peptidoglycan despite penicillins.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q431",
+      "lessonId": "normal-flora",
+      "topic": "Normal Flora of Skin, Mouth, Intestine and Urogenital Tract",
+      "question": "Pseudomembranous colitis after a broad-spectrum antibiotic is best explained by:",
+      "choices": [
+        "Killing competing flora so C. difficile multiplied and produced toxins",
+        "Antibiotic creating new bacteria",
+        "Flora turning into viruses",
+        "Colon oxygen deficiency"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dysbiosis removes competitors so C. difficile multiplies and produces toxins.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q432",
+      "lessonId": "normal-flora",
+      "topic": "Normal Flora of Skin, Mouth, Intestine and Urogenital Tract",
+      "question": "True or false: Isolating Staphylococcus epidermidis from blood is always normal flora because it is skin flora.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "False: Blood is normally sterile; the isolate may be catheter or valve infection or sample contamination needing resolution.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q433",
+      "lessonId": "medical-gram-positive",
+      "topic": "Medical Gram-Positive Cocci and Rods",
+      "question": "Clustered cocci, catalase-positive, coagulase-positive, fermenting mannitol yellowing medium. Most likely:",
+      "choices": [
+        "Streptococcus pyogenes",
+        "Staphylococcus aureus",
+        "Micrococcus luteus",
+        "Enterococcus faecalis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clusters, catalase, coagulase and mannitol fermentation fingerprint S. aureus.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q434",
+      "lessonId": "medical-gram-positive",
+      "topic": "Medical Gram-Positive Cocci and Rods",
+      "question": "Complete: Lactobacillus ferments glucose to ...... acid, not lactose.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "lactic",
+      "explanation": "The Lactobacillus product is lactic acid lowering vaginal pH.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q435",
+      "lessonId": "medical-gram-negative",
+      "topic": "Medical Gram-Negative Cocci and Rods",
+      "question": "Gram-negative oxidase-positive rod using glucose oxidatively, opportunistic in burns. Most likely:",
+      "choices": [
+        "Escherichia coli",
+        "Shigella",
+        "Pseudomonas aeruginosa",
+        "Klebsiella pneumoniae"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oxidase-positive oxidative glucose use and burn opportunism fingerprint Pseudomonas aeruginosa.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q436",
+      "lessonId": "medical-gram-negative",
+      "topic": "Medical Gram-Negative Cocci and Rods",
+      "question": "True or false: Vibrio cholerae is an obligate aerobe unable to grow without oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "False: Vibrio is facultatively anaerobic, growing with or without oxygen.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q437",
+      "lessonId": "phyla-1-8",
+      "topic": "Bacterial Phyla from Aquificae to Firmicutes",
+      "question": "Why Mycoplasma does not stain Gram-positive despite Firmicutes relatedness:",
+      "choices": [
+        "It has no DNA",
+        "Its capsule is protein",
+        "Its ribosomes are 80S",
+        "No peptidoglycan wall to trap the stain complex"
+      ],
+      "correctIndex": 3,
+      "explanation": "Without a wall there is no peptidoglycan trapping the crystal violet–iodine complex.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q438",
+      "lessonId": "phyla-1-8",
+      "topic": "Bacterial Phyla from Aquificae to Firmicutes",
+      "question": "Complete: Taq polymerase used in PCR comes from ...... aquaticus bacteria.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "Thermus",
+      "explanation": "Thermophilic Thermus aquaticus is the source of heat-stable Taq enzyme.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q439",
+      "lessonId": "phyla-9-16",
+      "topic": "Bacterial Phyla from Planctomyces to Verrucomicrobia",
+      "question": "The infectious dormant Chlamydia stage entering the cell is called:",
+      "choices": [
+        "Elementary body",
+        "Reticulate body",
+        "Conidia",
+        "Gonidia"
+      ],
+      "correctIndex": 0,
+      "explanation": "The elementary body is infectious and dormant, becoming a multiplying reticulate body inside the cell.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q440",
+      "lessonId": "phyla-9-16",
+      "topic": "Bacterial Phyla from Planctomyces to Verrucomicrobia",
+      "question": "True or false: Verrucomicrobia cause human warts because their name derives from wart.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "False: They are wart-like in form only and do not cause warts.",
+      "tag": "course",
+      "type": "true-false",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q441",
+      "lessonId": "practical-lab",
+      "topic": "Practical Experiments: Microscopy, Media, Isolation, Staining, Measurement and Biochemical Tests",
+      "question": "A plate has 80 colonies from plating 0.1 ml of a 10^-6 dilution. Original concentration:",
+      "choices": [
+        "8×10^6 units/ml",
+        "8×10^8 units/ml",
+        "8×10^7 units/ml",
+        "8×10^9 units/ml"
+      ],
+      "correctIndex": 1,
+      "explanation": "80 divided by 0.1 times 10^-6 equals 8×10^8 colony-forming units per ml.",
+      "tag": "course",
+      "type": "mcq",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bac-q442",
+      "lessonId": "practical-lab",
+      "topic": "Practical Experiments: Microscopy, Media, Isolation, Staining, Measurement and Biochemical Tests",
+      "question": "Complete: The smallest distance between two points seen separately by a microscope is called ...... power.",
+      "choices": [],
+      "correctIndex": null,
+      "answer": "resolving",
+      "explanation": "Resolving power is about 200 nanometres for a good light microscope.",
+      "tag": "course",
+      "type": "completion",
+      "difficulty": "hard"
     }
   ],
   "flashcards": [

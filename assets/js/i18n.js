@@ -457,7 +457,7 @@ window.SCIENCAWY_I18N = {
   "الكيمياء الفيزيائية": "Physical Chemistry",
   "الكيمياء العضوية الأليفاتية": "Aliphatic Organic Chemistry",
   "السموم الميكروبية": "Microbial Toxins",
-  "17 درسًا · 408 سؤالًا · 102 بطاقة": "17 lessons · 408 questions · 102 cards",
+  "17 درسًا · 442 سؤالًا · 102 بطاقة": "17 lessons · 442 questions · 102 cards",
   "14 درسًا · 336 سؤالًا · 84 بطاقة": "14 lessons · 336 questions · 84 cards",
   "22 درسًا · 484 سؤالًا · 132 بطاقة": "22 lessons · 484 questions · 132 cards",
   "22 درسًا": "22 lessons",
