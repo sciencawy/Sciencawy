@@ -583,18 +583,26 @@
 })();
 
 /* زر «أضفها للوحتي» جنب كل مقرر في الرئيسية وصفحة المقررات:
-   بيخلي المادة هي اللي تظهر في لوحة الطالب، ولو مضافة يبان «في لوحتي». */
+   بيضيف المادة لمواد لوحة الطالب من غير ما يشيل اللي قبلها،
+   ولو مضافة يبان «في لوحتي». */
 (function () {
   var S = window.Sciencawy;
   if (!S) return;
-  function dashboardSlug() {
+  function dashboardSlugs() {
     try {
-      var v = JSON.parse(localStorage.getItem("sciencawy_dashboard_course") || "null");
-      return v && v.slug ? v.slug : null;
-    } catch (e) { return null; }
+      var v = JSON.parse(localStorage.getItem("sciencawy_dashboard_courses") || "null");
+      if (v && Array.isArray(v.slugs)) return v.slugs;
+      // ترحيل الاختيار القديم (مادة واحدة) لقائمة المواد
+      var old = JSON.parse(localStorage.getItem("sciencawy_dashboard_course") || "null");
+      return old && old.slug ? [old.slug] : [];
+    } catch (e) { return []; }
+  }
+  function saveDashboardSlugs(slugs) {
+    try { localStorage.setItem("sciencawy_dashboard_courses",
+      JSON.stringify({ slugs: slugs, at: Date.now() })); } catch (e) {}
   }
   function label(btn) {
-    var added = dashboardSlug() === btn.dataset.addDashboard;
+    var added = dashboardSlugs().indexOf(btn.dataset.addDashboard) !== -1;
     btn.classList.toggle("is-added", added);
     btn.setAttribute("aria-pressed", added ? "true" : "false");
     btn.textContent = added ? S.t("✓ في لوحتي", "✓ On my dashboard")
@@ -639,9 +647,10 @@
     var btn = event.target.closest("[data-add-dashboard]");
     if (!btn) return;
     var slug = btn.dataset.addDashboard;
-    if (dashboardSlug() === slug) { location.href = "progress.html?slug=" + slug; return; }
-    try { localStorage.setItem("sciencawy_dashboard_course",
-      JSON.stringify({ slug: slug, at: Date.now() })); } catch (e) {}
+    var slugs = dashboardSlugs();
+    if (slugs.indexOf(slug) !== -1) { location.href = "progress.html?slug=" + slug; return; }
+    slugs.push(slug);
+    saveDashboardSlugs(slugs);
     document.querySelectorAll("[data-add-dashboard]").forEach(label);
   });
   decorate();

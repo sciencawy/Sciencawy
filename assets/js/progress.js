@@ -82,7 +82,7 @@
   var courseData = {};   // slug -> بيانات المقرر بلغة الواجهة الحالية
   var attempts = {};     // "slug:qid" -> {wrong:[idx], solved:bool, revealed:bool, q:نسخة السؤال}
   var loaded = false;
-  var selectedSlug = null; // مادة واحدة بس في اللوحة: اللي أضافها الطالب بزر «أضفها للوحتي»
+  var selectedSlugs = []; // المواد المضافة للوحة بزر «أضفها للوحتي» (أكتر من مادة عادي)
   var openSections = {};    // أقسام اللوحة المقفولة اللي فتحها الطالب، بتفضل مفتوحة مع إعادة الرسم
 
   function readJson(key, fallback) {
@@ -111,30 +111,37 @@
   }
 
   function validSlug(slug) { return COURSES.indexOf(slug) !== -1 ? slug : null; }
-  function storedSlug(key) {
-    var v = readJson(key, null);
-    return validSlug(typeof v === "string" ? v : v && v.slug);
+  function storedSlugs() {
+    var v = readJson("sciencawy_dashboard_courses", null);
+    if (v && Array.isArray(v.slugs)) {
+      return v.slugs.filter(function (slug, i) {
+        return validSlug(slug) && v.slugs.indexOf(slug) === i;
+      });
+    }
+    // ترحيل الاختيار القديم (مادة واحدة) لقائمة المواد
+    var old = readJson("sciencawy_dashboard_course", null);
+    var slug = old && validSlug(old.slug);
+    return slug ? [slug] : [];
   }
-  function initialSlug() {
-    var fromUrl = validSlug(new URLSearchParams(location.search).get("slug"));
-    if (fromUrl) return fromUrl;
-    var dash = readJson("sciencawy_dashboard_course", null);
-    if (dash) return validSlug(dash.slug); // مضافة صراحة، أو متشالة صراحة (slug فاضي)
-    return storedSlug("sciencawy_last_lesson") || storedSlug("sciencawy_last_course") ||
-      validSlug((readJson("sciencawy_plan", null) || {}).slug);
+  function saveSlugs() {
+    try { localStorage.setItem("sciencawy_dashboard_courses",
+      JSON.stringify({ slugs: selectedSlugs, at: Date.now() })); } catch (e) {}
   }
   function pickerHtml() {
-    return '<div class="field" style="max-width:420px;margin:14px 0"><label for="dashboard-course">' +
-      S.t("المادة اللي في لوحتك", "Course on your dashboard") + '</label>' +
-      '<select id="dashboard-course" data-dashboard-course>' +
+    var rest = COURSES.filter(function (slug) { return selectedSlugs.indexOf(slug) === -1; });
+    if (!rest.length) return "";
+    return '<div class="field" style="max-width:520px;margin:14px 0"><label for="dashboard-course">' +
+      S.t("ضيف مادة للوحتك", "Add a course to your dashboard") + '</label>' +
+      '<div class="dash-add-row"><select id="dashboard-course" data-dashboard-course>' +
       '<option value="">' + S.t("اختار مادة…", "Choose a course…") + "</option>" +
-      COURSES.map(function (slug) {
-        return '<option value="' + slug + '"' + (slug === selectedSlug ? " selected" : "") + ">" +
-          S.escapeHtml(courseTitle(slug)) + "</option>";
+      rest.map(function (slug) {
+        return '<option value="' + slug + '">' + S.escapeHtml(courseTitle(slug)) + "</option>";
       }).join("") + "</select>" +
+      '<button type="button" class="btn btn-primary" data-add-course>' +
+      S.t("＋ أضفها للوحتي", "＋ Add to my dashboard") + "</button></div>" +
       '<p class="form-status">' + S.t(
-        "اللوحة بتعرض المادة دي بس. بدّلها من هنا، أو دوس «أضفها للوحتي» جنب أي مقرر بره.",
-        "The dashboard shows only this course. Switch it here, or tap Add to my dashboard next to any course.") +
+        "تقدر تضيف أكتر من مادة، واللوحة بتعرض المواد المضافة بس. أو دوس «أضفها للوحتي» جنب أي مقرر بره.",
+        "You can add more than one course; the dashboard shows only the added ones. Or tap Add to my dashboard next to any course.") +
       "</p></div>";
   }
   function toolsHtml(slug) {
@@ -188,14 +195,14 @@
     return lesson ? lesson.title : "";
   }
 
-  function countersHtml(part) {
+  function countersHtml(slug, part) {
     var doneLessons = readJson("sciencawy_done_lessons", []);
     if (!Array.isArray(doneLessons)) doneLessons = [];
     var plan = readJson("sciencawy_plan", null);
     var examAttempts = normalizeAttempts(readJson("sciencawy_exam_attempts", []));
     var cards = [];
 
-    [selectedSlug].forEach(function (slug) {
+    [slug].forEach(function (slug) {
       var data = courseData[slug];
       var lessons = (data && data.lessons) || [];
       var doneCount = lessons.filter(function (l) { return doneLessons.indexOf(l.id) !== -1; }).length;
@@ -218,11 +225,11 @@
 
     // آخر محاولات الامتحان
     var attemptsBody;
-    if (!examAttempts.some(function (a) { return a.slug === selectedSlug; })) {
+    if (!examAttempts.some(function (a) { return a.slug === slug; })) {
       attemptsBody = "<p>" + S.t("لسه ما عملتش امتحان تجريبي على الجهاز ده.",
         "You have not taken a mock exam on this device yet.") + "</p>";
     } else {
-      attemptsBody = examAttempts.filter(function (a) { return a.slug === selectedSlug; })
+      attemptsBody = examAttempts.filter(function (a) { return a.slug === slug; })
         .slice(0, 5).map(function (a) {
         var score = a.score != null && a.total != null ? a.score + "/" + a.total
           : a.percent != null ? a.percent + "٪" : "—";
@@ -236,12 +243,12 @@
     cards.push('<article class="card"><h3>' + S.t("آخر محاولات الامتحان", "Latest mock exam attempts") +
       "</h3>" + attemptsBody +
       '<div class="hero-actions" style="margin-top:10px">' +
-      '<a class="btn btn-secondary" href="exam.html?slug=' + selectedSlug + '">' +
+      '<a class="btn btn-secondary" href="exam.html?slug=' + slug + '">' +
       S.t("امتحان تجريبي في المادة دي", "Mock exam in this course") + "</a></div></article>");
 
     // تقدم خطة المذاكرة إن وجدت
     var planBody;
-    if (plan && plan.slug === selectedSlug && courseData[plan.slug]) {
+    if (plan && plan.slug === slug && courseData[plan.slug]) {
       var total = planTaskTotal(courseData[plan.slug], plan.examDate);
       var doneMap = (plan.done && typeof plan.done === "object") ? plan.done : {};
       var doneCount = Object.keys(doneMap).filter(function (id) {
@@ -335,11 +342,11 @@
       "<h3>" + S.escapeHtml(q.question || "") + "</h3>" + body + "</article>";
   }
 
-  function mistakesHtml() {
+  function mistakesHtml(slug) {
     var html = "<p>" + S.t(
       "كل سؤال غلطت فيه محفوظ هنا ويرجع لك على فترات متباعدة. يتشال بس لما تحلّه صح ٣ مرات متباعدة، ولو غلطت تاني العداد يرجع صفر.",
       "Every missed question is saved here and returns at spaced intervals. It is removed only after three spaced correct answers; another miss resets the counter.") + "</p>";
-    [selectedSlug].forEach(function (slug) {
+    [slug].forEach(function (slug) {
       var list = S.mistakes.list(slug).slice();
       // اللي اتصلح في الجلسة دي يفضل ظاهر بنتيجة صح بدل ما يختفي فجأة.
       Object.keys(attempts).forEach(function (key) {
@@ -371,8 +378,8 @@
     return html;
   }
 
-  function favoritesHtml() {
-    var list = (S.favorites ? S.favorites.all() : []).filter(function (f) { return f.slug === selectedSlug; });
+  function favoritesHtml(slug) {
+    var list = (S.favorites ? S.favorites.all() : []).filter(function (f) { return f.slug === slug; });
     var kindLabel = { lesson: S.t("درس", "Lesson"), question: S.t("سؤال", "Question"),
                       flashcard: S.t("بطاقة", "Flashcard") };
     var html = "";
@@ -393,9 +400,22 @@
     }).join("");
   }
 
-  function dashboardHtml() {
-    var slug = selectedSlug;
+  function dashboardHeaderHtml() {
     var profile = S.studentProfile ? S.studentProfile() : null;
+    var html = '<section class="card" style="margin-bottom:18px"><h2 style="margin-top:0">' +
+      S.t("لوحة الطالب", "Student dashboard") + "</h2>";
+    if (profile && (profile.name_ar || profile.academic_year)) {
+      html += '<p class="form-status">' + S.escapeHtml([profile.name_ar, profile.academic_year,
+        profile.department_other || profile.department].filter(Boolean).join(" • ")) + "</p>";
+    }
+    html += '<p class="form-status">' + S.t(
+      "موادك المضافة: " + selectedSlugs.length + ". كل مادة قسم مقفول، دوس عليها عشان تفتحها.",
+      "Your added courses: " + selectedSlugs.length + ". Each course is a closed section — tap it to open.") + "</p>" +
+      pickerHtml() + "</section>";
+    return html;
+  }
+
+  function courseSectionHtml(slug) {
     var doneLessons = readJson("sciencawy_done_lessons", []);
     if (!Array.isArray(doneLessons)) doneLessons = [];
     var lessons = (courseData[slug] && courseData[slug].lessons) || [];
@@ -406,14 +426,23 @@
     var mistakes = S.mistakes.list(slug);
     var due = mistakes.filter(function (m) { return !m.due || m.due <= Date.now(); }).length;
     var last = readJson("sciencawy_last_lesson", null);
-    var html = '<section class="card" style="margin-bottom:24px"><h2 style="margin-top:0">' +
-      S.t("لوحة الطالب", "Student dashboard") + "</h2>";
-    if (profile && (profile.name_ar || profile.academic_year)) {
-      html += '<p class="form-status">' + S.escapeHtml([profile.name_ar, profile.academic_year,
-        profile.department_other || profile.department].filter(Boolean).join(" • ")) + "</p>";
+    var favCount = (S.favorites ? S.favorites.all() : [])
+      .filter(function (f) { return f.slug === slug; }).length;
+    function section(id, titleAr, titleEn, body) {
+      var key = slug + ":" + id;
+      return '<details class="card dash-section" data-dash-section="' + key + '"' +
+        (openSections[key] ? " open" : "") + '><summary><span>' + S.t(titleAr, titleEn) +
+        '</span><span class="dash-chevron" aria-hidden="true">▾</span></summary>' +
+        '<div class="dash-section-body">' + body + "</div></details>";
     }
-    html += pickerHtml() +
-      "<h3>" + S.escapeHtml(courseTitle(slug)) + "</h3>" +
+    var html = '<details class="card dash-course" data-dash-section="' + slug + ':course"' +
+      (openSections[slug + ":course"] ? " open" : "") + '>' +
+      '<summary><span>' + S.escapeHtml(courseTitle(slug)) +
+      ' <span class="dash-course-meta">' + S.t(
+        done + " من " + lessons.length + " درسًا (" + pct + "٪)",
+        done + " of " + lessons.length + " lessons (" + pct + "%)") + "</span></span>" +
+      '<span class="dash-chevron" aria-hidden="true">▾</span></summary>' +
+      '<div class="dash-course-body">' +
       '<p class="form-status">' + S.t(
         "تقدمك في المادة: " + done + " من " + lessons.length + " درسًا (" + pct + "٪) • أخطاء محتاجة مراجعة دلوقتي: " + due + " من " + mistakes.length,
         "Your progress in this course: " + done + " of " + lessons.length + " lessons (" + pct + "%) • Mistakes due now: " + due + " of " + mistakes.length) + "</p>" +
@@ -425,11 +454,20 @@
         slug + (last.lessonId ? "#lesson-" + S.escapeHtml(last.lessonId) : "") + '">' +
         S.t("كمّل من آخر درس", "Continue where you left off") + "</a></div>";
     }
-    html += '<div class="hero-actions" style="margin-top:12px">' +
-      '<button type="button" class="btn btn-secondary" data-open-section="mistakes">' + S.t("راجع أخطاء المادة", "Review this course's mistakes") + "</button>" +
-      '<a class="btn btn-secondary" href="courses.html">' + S.t("اختار مادة تانية من بره", "Pick another course") + "</a>" +
-      '<button type="button" class="btn btn-secondary remove-dashboard-btn" data-remove-dashboard>' +
-      S.t("إزالة المادة من اللوحة", "Remove this course from my dashboard") + "</button></div></section>";
+    html += '<div class="hero-actions" style="margin:12px 0">' +
+      '<button type="button" class="btn btn-secondary" data-open-section="' + slug + ':mistakes">' +
+      S.t("راجع أخطاء المادة", "Review this course's mistakes") + "</button>" +
+      '<button type="button" class="btn btn-secondary remove-dashboard-btn" data-remove-dashboard="' + slug + '">' +
+      S.t("إزالة المادة من اللوحة", "Remove this course from my dashboard") + "</button></div>" +
+      section("tools", "أدوات المادة", "Course tools", toolsHtml(slug)) +
+      section("lessons", "دروس المادة", "Course lessons", lessonsHtml(slug)) +
+      section("progress", "تقدمي ومحاولات الامتحان", "My progress & exam attempts", countersHtml(slug, "progress")) +
+      section("plan", "خطة المذاكرة", "Study plan", countersHtml(slug, "plan")) +
+      section("favorites", "مفضلتي (" + favCount + ")", "My favorites (" + favCount + ")",
+        favoritesHtml(slug)) +
+      section("mistakes", "أخطائي (" + S.mistakes.count(slug) + ")",
+        "My mistakes (" + S.mistakes.count(slug) + ")", mistakesHtml(slug)) +
+      "</div></details>";
     return html;
   }
 
@@ -439,12 +477,12 @@
     var title = document.querySelector("[data-hero-title]");
     var sub = document.querySelector("[data-hero-sub]");
     if (eyebrow) eyebrow.textContent = S.t("لوحة الطالب", "Student dashboard");
-    if (title) title.textContent = selectedSlug
-      ? S.t("لوحتك في " + courseTitle(selectedSlug), "Your dashboard for " + courseTitle(selectedSlug))
-      : S.t("لوحتك: اختار مادة واحدة", "Your dashboard: pick one course");
+    if (title) title.textContent = selectedSlugs.length
+      ? S.t("لوحتك: " + selectedSlugs.length + " مادة", "Your dashboard: " + selectedSlugs.length + " course(s)")
+      : S.t("لوحتك: اختار موادك", "Your dashboard: pick your courses");
     if (sub) sub.textContent = S.t(
-      "مادة واحدة بس: تقدمها ودروسها وأدواتها وأخطاؤك فيها، من غير زحمة كل المواد.",
-      "One course only: its progress, lessons, tools and your mistakes in it — without every course at once.");
+      "المواد اللي أضفتها بس: تقدم كل واحدة ودروسها وأدواتها وأخطاؤك فيها، كل مادة قسم مقفول يتفتح بالضغط.",
+      "Only the courses you added: each one's progress, lessons, tools and your mistakes, as a closed section you tap to open.");
   }
 
   function render() {
@@ -454,30 +492,18 @@
         "</h2><p>" + S.t("لو ما ظهرش، حدّث الصفحة.", "If it does not appear, refresh the page.") + "</p></div>";
       return;
     }
-    if (!selectedSlug) {
+    if (!selectedSlugs.length) {
       wrap.innerHTML = '<section class="card"><h2 style="margin-top:0">' +
-        S.t("اختار المادة اللي هتظهر في لوحتك", "Choose the course for your dashboard") + "</h2>" +
+        S.t("اختار المواد اللي هتظهر في لوحتك", "Choose the courses for your dashboard") + "</h2>" +
+        "<p>" + S.t("لسه ما أضفتش أي مادة. اختار مادة أو أكتر وهتظهر هنا.",
+          "You have not added any course yet. Pick one or more and they will show here.") + "</p>" +
         pickerHtml() +
         '<div class="hero-actions"><a class="btn btn-primary" href="courses.html">' +
         S.t("شوف المقررات واختار", "Browse courses and pick") + "</a></div></section>";
       return;
     }
-    function section(id, titleAr, titleEn, body) {
-      return '<details class="card dash-section" data-dash-section="' + id + '"' +
-        (openSections[id] ? " open" : "") + '><summary><span>' + S.t(titleAr, titleEn) +
-        '</span><span class="dash-chevron" aria-hidden="true">▾</span></summary>' +
-        '<div class="dash-section-body">' + body + "</div></details>";
-    }
-    var favCount = (S.favorites ? S.favorites.all() : [])
-      .filter(function (f) { return f.slug === selectedSlug; }).length;
-    wrap.innerHTML = dashboardHtml() +
-      section("tools", "أدوات المادة", "Course tools", toolsHtml(selectedSlug)) +
-      section("lessons", "دروس المادة", "Course lessons", lessonsHtml(selectedSlug)) +
-      section("progress", "تقدمي ومحاولات الامتحان", "My progress & exam attempts", countersHtml("progress")) +
-      section("plan", "خطة المذاكرة", "Study plan", countersHtml("plan")) +
-      section("favorites", "مفضلتي (" + favCount + ")", "My favorites (" + favCount + ")", favoritesHtml()) +
-      section("mistakes", "أخطائي (" + S.mistakes.count(selectedSlug) + ")",
-        "My mistakes (" + S.mistakes.count(selectedSlug) + ")", mistakesHtml());
+    wrap.innerHTML = dashboardHeaderHtml() +
+      selectedSlugs.map(courseSectionHtml).join("");
   }
 
   function findStored(slug, qid) {
@@ -487,34 +513,39 @@
     return attempt ? attempt.q : null;
   }
 
-  wrap.addEventListener("change", function (event) {
-    var picker = event.target.closest("[data-dashboard-course]");
-    if (!picker || !validSlug(picker.value)) return;
-    selectedSlug = picker.value;
-    try { localStorage.setItem("sciencawy_dashboard_course",
-      JSON.stringify({ slug: selectedSlug, at: Date.now() })); } catch (e) {}
-    try { history.replaceState(null, "", "progress.html?slug=" + selectedSlug); } catch (e) {}
-    load();
-  });
-
   wrap.addEventListener("toggle", function (event) {
     var sec = event.target.closest && event.target.closest("[data-dash-section]");
     if (sec) openSections[sec.dataset.dashSection] = sec.open;
   }, true);
 
   wrap.addEventListener("click", function (event) {
+    var addBtn = event.target.closest("[data-add-course]");
+    if (addBtn) {
+      var picker = wrap.querySelector("[data-dashboard-course]");
+      var slugToAdd = picker && validSlug(picker.value);
+      if (slugToAdd && selectedSlugs.indexOf(slugToAdd) === -1) {
+        selectedSlugs.push(slugToAdd);
+        saveSlugs();
+        openSections[slugToAdd + ":course"] = true;
+        load();
+      }
+      return;
+    }
     var removeBtn = event.target.closest("[data-remove-dashboard]");
     if (removeBtn) {
-      try { localStorage.setItem("sciencawy_dashboard_course",
-        JSON.stringify({ slug: null, removed: true, at: Date.now() })); } catch (e) {}
-      selectedSlug = null; openSections = {};
-      try { history.replaceState(null, "", "progress.html"); } catch (e) {}
+      var slugToRemove = removeBtn.dataset.removeDashboard;
+      selectedSlugs = selectedSlugs.filter(function (slug) { return slug !== slugToRemove; });
+      saveSlugs();
+      Object.keys(openSections).forEach(function (key) {
+        if (key.indexOf(slugToRemove + ":") === 0) delete openSections[key];
+      });
       render();
       return;
     }
     var openBtn = event.target.closest("[data-open-section]");
     if (openBtn) {
       openSections[openBtn.dataset.openSection] = true;
+      openSections[openBtn.dataset.openSection.split(":")[0] + ":course"] = true;
       render();
       var sec = wrap.querySelector('[data-dash-section="' + openBtn.dataset.openSection + '"]');
       if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -590,15 +621,20 @@
 
   function load() {
     loaded = false;
-    if (!selectedSlug) selectedSlug = initialSlug();
+    selectedSlugs = storedSlugs();
+    var fromUrl = validSlug(new URLSearchParams(location.search).get("slug"));
+    if (fromUrl && selectedSlugs.indexOf(fromUrl) !== -1) {
+      openSections[fromUrl + ":course"] = true;
+    }
     render();
     S.loadCourseRegistry().then(function (courses) {
       registry = courses || [];
     }).catch(function () {}).then(function () {
-      if (!selectedSlug) return null;
-      return S.loadLocalCourse(selectedSlug).then(function (data) {
-        courseData[selectedSlug] = data;
-      }).catch(function () { courseData[selectedSlug] = null; });
+      return Promise.all(selectedSlugs.map(function (slug) {
+        return S.loadLocalCourse(slug).then(function (data) {
+          courseData[slug] = data;
+        }).catch(function () { courseData[slug] = null; });
+      }));
     }).then(function () {
       loaded = true;
       render();

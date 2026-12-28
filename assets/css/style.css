@@ -1663,6 +1663,18 @@ label{font-weight:700}
 .dash-chevron{flex:0 0 auto;color:var(--brand);transition:transform .18s ease}
 .dash-section[open] .dash-chevron{transform:rotate(180deg)}
 .dash-section-body{padding:4px 20px 20px;border-top:1px solid var(--border)}
+/* كل مادة مضافة قسم مقفول في اللوحة، وجواه أقسامها المقفولة */
+.dash-course{margin-bottom:16px;padding:0;overflow:hidden}
+.dash-course>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:18px 20px;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.dash-course>summary::-webkit-details-marker{display:none}
+.dash-course>summary:hover{background:var(--brand-soft)}
+.dash-course[open] .dash-chevron{transform:rotate(180deg)}
+.dash-course-meta{display:block;margin-top:2px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.dash-course-body{padding:6px 20px 8px;border-top:1px solid var(--border)}
+.dash-course-body .dash-section{box-shadow:none}
+.dash-add-row{display:flex;gap:8px;align-items:stretch}
+.dash-add-row select{flex:1;min-width:0}
+.dash-add-row .btn{flex:0 0 auto;white-space:nowrap}
 @media(max-width:760px){
   .course-row-wrap{gap:6px}
   .add-dashboard-btn{padding:6px 10px;font-size:.8rem}
@@ -1670,4 +1682,7 @@ label{font-weight:700}
   .course-card-actions .btn{flex:1;width:auto}
   .dash-section>summary{padding:14px 16px;font-size:1rem}
   .dash-section-body{padding:4px 16px 16px}
+  .dash-course>summary{padding:15px 16px;font-size:1.05rem}
+  .dash-course-body{padding:6px 14px 6px}
+  .dash-add-row{flex-direction:column}
 }
