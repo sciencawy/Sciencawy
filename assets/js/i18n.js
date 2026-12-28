@@ -409,6 +409,10 @@ window.SCIENCAWY_I18N = {
   "23 درسًا · 935 سؤالًا · 138 بطاقة": "23 lessons · 935 questions · 138 cards",
   "18 درسًا · 664 سؤالًا · 72 بطاقة": "18 lessons · 664 questions · 72 cards",
   "17 درسًا · 563 سؤالًا · 102 بطاقة": "17 lessons · 563 questions · 102 cards",
+  "17 درسًا · 629 سؤالًا · 102 بطاقة": "17 lessons · 629 questions · 102 cards",
+  "629 سؤالًا": "629 questions",
+  "17 درسًا و629 سؤالًا و102 بطاقة مراجعة، مع صور تعليمية من المادة وأسئلة امتحانات سابقة.":
+    "17 lessons, 629 questions and 102 review flashcards, with educational figures from the material and past exam questions.",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
   "درسًا": "lessons",

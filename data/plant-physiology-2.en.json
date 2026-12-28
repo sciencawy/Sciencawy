@@ -5,9 +5,9 @@
   "subtitle": "Organized review content",
   "status": "published",
   "access": "Open to students",
-  "description": "Original simplified review summaries based on the course material, with educational figures from the material, questions, flashcards and an assistant answering from the lessons with sources.",
+  "description": "Full detailed original review lessons based on the course material, with educational figures from the material, questions, flashcards and an assistant answering from the lessons with sources.",
   "notice": "Content is original review summaries based on the course material, not a copy of the material file. No grade or specific exam-question promises.",
-  "coverage": "Covers the plant cell, solutions, water relations, mineral nutrition, enzymes, photosynthesis, respiration and tissue culture in the second-year biology material, in focused review form."
+  "coverage": "Covers the plant cell, solutions, water relations, mineral nutrition, enzymes, photosynthesis, respiration and tissue culture in the second-year biology material, in full detailed review form."
  },
  "lessons": [
   {
@@ -33,6 +33,26 @@
     [
      "Types of glycosidic bonds by the linking atom",
      "What are the types of glycosidic bonds? Glycosidic bonds are classified by the linking atom into four types: 1) O-glycosidic, between two sugars as in starch and cellulose. 2) N-glycosidic, between sugar and nitrogenous base in nucleotides. 3) S-glycosidic, in thioglycosides such as glucosinolates. 4) C-glycosidic, in pseudonucleosides such as pseudouridine. Alpha and beta are the configuration of the bond, not its type by atom: cellulose bonds are beta (β-1,4) between glucose units, starch bonds are alpha."
+    ],
+    [
+     "Wall chemistry and wall growth",
+     "The primary wall is a network of cellulose microfibrils (glucose chains joined by beta-1,4 bonds) embedded in a matrix of hemicellulose, pectin and structural proteins, so it is strong yet extensible. During elongation, expansin proteins loosen the bonds between microfibrils in an acidic medium (auxin-driven acid growth); the fibrils slide apart, turgor widens the cell, and new wall is deposited from inside. After elongation stops, a secondary wall may be laid down in layers (S1, S2, S3), richer in cellulose and impregnated with lignin in conducting and supporting cells, with suberin in cork and endodermal cells, or with cutin and wax on the leaf epidermis. Note: lignin, suberin and cutin are secondary modifications that reduce water permeability, the opposite of the permeable primary wall."
+    ],
+    [
+     "Membrane fluidity and fatty acids",
+     "The plasma membrane is a phospholipid bilayer: a hydrophilic phosphate head and two hydrophobic fatty-acid tails (14-24 carbons), usually one saturated and one unsaturated. Cis double bonds bend the tail, preventing tight packing and increasing fluidity; plant membranes are therefore rich in unsaturated acids: oleic (one double bond), linoleic (two) and linolenic (three). Cold decreases fluidity and heat increases it, and since plants cannot regulate body temperature they compensate by changing unsaturation. The key exception: plastid membranes are rich in glycosylglycerides (a galactose head, no phosphate), not phospholipids. Note: the fluid-mosaic model means lipids and proteins move laterally within the membrane plane, not that the membrane flows like a liquid."
+    ],
+    [
+     "Membrane proteins: integral and peripheral",
+     "Membrane proteins are globular and divide into integral proteins, embedded in and usually spanning the bilayer, and peripheral proteins, bound to the polar surface by ionic or hydrogen bonds. Ion channels, pumps and signal-transduction receptors are always integral, because their work requires crossing the membrane. Peripheral proteins link the membrane to the cytoskeleton or act as surface enzymes, and can be stripped off by high-salt solutions or agents breaking hydrogen bonds without dissolving the membrane itself - a practical test distinguishing the two kinds. Example: the H+-ATPase proton pump is an integral protein expelling protons with ATP, generating a voltage across the membrane. Note: every channel is an integral protein, but not every integral protein is a channel; it may be a carrier, pump or receptor."
+    ],
+    [
+     "Wall versus membrane, plant versus animal cell",
+     "The wall is permeable to water, ions and small molecules and does not control passage, whereas the plasma membrane is selectively permeable and is the real gatekeeper; the wall gives shape, protection and resistance to turgor, the membrane regulates entry, exit and signals. The plant cell differs from the animal cell by its wall, plastids and large central vacuole, while the animal cell has no wall and usually a clear centrosome. Exceptions worth knowing: bryophytes lack lignified walls and rise only a few centimetres above ground; living meristematic and parenchyma cells keep only a primary wall; vessels and tracheids die after depositing their lignified secondary wall and work as empty tubes. Note: a wall does not mean a dead cell; life is judged by the membrane-bound protoplast, not the wall."
+    ],
+    [
+     "Applied examples: wood, cork and epidermis",
+     "Compare three cells: a xylem vessel with thick lignified secondary wall, dead and empty, conducting water and resisting negative tension without collapsing; a cork cell with suberin-impregnated wall, dead and air-filled, insulating and preventing water loss; a leaf epidermal cell, living, primary wall covered by waxy cuticle reducing cuticular transpiration. The wall additive determines function: lignin for strength and conduction, suberin for insulation and blocking, cutin and wax for reducing loss. On wounding, protective cork layers form; as fruit grows the primary wall extends by expansin. Common error: treating cuticle as a cell membrane; it is a layer outside the wall on the epidermal surface. Note: always ask the wall material and whether the cell is alive, and you know its function."
     ]
    ],
    "key": [
@@ -41,7 +61,9 @@
     "Middle lamella: Pectin layer cementing neighbouring cells together",
     "Lignin: Material giving the secondary wall rigidity and toughness",
     "Plasma membrane (plasmalemma): Selectively permeable membrane separating cytoplasm from the environment",
-    "Glycosidic bond types by linking atom: O, N, S and C; alpha/beta are configuration, not type"
+    "Glycosidic bond types by linking atom: O, N, S and C; alpha/beta are configuration, not type",
+    "Expansin: a protein loosening wall bonds in acid medium, allowing elongation",
+    "Peripheral protein: a surface protein removable by high salt without dissolving the membrane"
    ],
    "table": {
     "headers": [
@@ -64,6 +86,14 @@
      [
       "Lignin",
       "Material giving the secondary wall rigidity and toughness"
+     ],
+     [
+      "Expansin",
+      "Protein loosening wall bonds in acid medium, allowing elongation"
+     ],
+     [
+      "Peripheral protein",
+      "Protein on the membrane surface, removed by high-salt solution"
      ]
     ]
    },
@@ -103,13 +133,23 @@
     [
      "Glycosidic bond",
      "Types by linking atom: O-glycosidic, N-glycosidic, S-glycosidic and C-glycosidic"
+    ],
+    [
+     "Expansin",
+     "Protein loosening primary-wall bonds in acid, allowing cell elongation"
+    ],
+    [
+     "Suberin",
+     "Waxy wall material in cork and endodermis blocking water passage"
     ]
    ],
    "mistakes": [
     "The primary wall is not essentially lignified; lignin characterises the secondary wall.",
     "The wall is permeable; selective control of passage is mainly the plasma membrane's job.",
     "Phospholipid heads face water outward and tails inward, not the reverse.",
-    "Alpha and beta are the configuration of a glycosidic bond, not its type; types by linking atom are O, N, S and C."
+    "Alpha and beta are the configuration of a glycosidic bond, not its type; types by linking atom are O, N, S and C.",
+    "Plastid membranes are not mainly phospholipid; they are rich in glycosylglycerides with galactose heads.",
+    "Fluidity rises with fatty-acid unsaturation and cis bends, not with saturation and tight packing."
    ],
    "summary": "Distinguish the cell-wall layers and plasma-membrane structure and link them to protection, selective permeability and transport. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -120,6 +160,10 @@
     [
      "Give an example or function related to Secondary wall.",
      "Thicker, stronger wall deposited after enlargement and strengthened by lignin."
+    ],
+    [
+     "Why are unsaturated fatty acids abundant in plant membranes?",
+     "Cis bends prevent tail packing and keep the membrane fluid despite temperature change, and plants cannot regulate body temperature."
     ]
    ],
    "keywords": "plant cell wall primary secondary middle lamella lignin plasma membrane phospholipid integral protein plasmodesmata جدار خلوي غشاء بلازمي The Plant Cell: Cell Wall and Plasma Membrane glycosidic bond types O-glycosidic N-glycosidic S-glycosidic C-glycosidic أنواع الروابط الجليكوسيدية",
@@ -161,6 +205,26 @@
     [
      "Vacuole, microbodies and cytoskeleton",
      "The central vacuole occupies 80–90% of a mature cell, bounded by the tonoplast, containing cell sap of water, salts, sugars, acids and enzymes; it stores substances and generates turgor pressure supporting the cell and driving elongation. Peroxisomes remove toxic hydrogen peroxide with catalase: 2H2O2 → 2H2O + O2; glyoxysomes in oily seeds convert fats to sugars for growth. The cytoskeleton is a protein network: microtubules of tubulin about 25 nm across and microfilaments of actin about 7 nm; it supports shape, moves organelles and takes part in division."
+    ],
+    [
+     "The nucleus, its pores and chromatin",
+     "A double envelope surrounds the nucleus, with a perinuclear space between its membranes; where the membranes join are the nuclear pores, occupying about 8% of the envelope area and controlling passage of RNA and proteins between nucleus and cytoplasm. Inside lie the nucleoplasm, the nucleolus making ribosomal RNA and assembling ribosome subunits, and chromatin - DNA bound to histone proteins - which condenses into chromosomes during division. The nucleus stores genetic information and controls protein synthesis, but does not itself make protein; translation occurs on cytoplasmic ribosomes. Note: cytoplasmic ribosomes are 80S, whereas mitochondrial and plastid ribosomes are 70S like bacteria, evidence of their symbiotic origin."
+    ],
+    [
+     "Endoplasmic reticulum and Golgi apparatus",
+     "The endoplasmic reticulum is an internal membrane network continuous with the nuclear envelope: rough ER carries ribosomes and makes and folds secretory and membrane proteins; smooth ER has no ribosomes and makes lipids and detoxifies some substances. Products travel in vesicles to the Golgi apparatus, stacks of flattened sacs (dictyosomes) with a receiving cis face near the ER and an exporting trans face near the plasma membrane; there proteins are modified with sugars, packaged and secreted, and non-cellulose wall polysaccharides such as pectin and hemicellulose are also made. Note: the working direction is always ER, then Golgi, then secretory vesicles; reversing it is a common error."
+    ],
+    [
+     "Plastids: types and conversions",
+     "Plastids are plant-specific organelles arising from undifferentiated proplastids and changing with light and function: chloroplasts for photosynthesis, with thylakoid membranes stacked into grana within the stroma; chromoplasts carrying carotenoids in fruits and flowers; leucoplasts, colourless, in tissues not exposed to light, including amyloplasts storing starch in tubers and seeds. Conversion is possible: a chloroplast in a tomato fruit becomes a chromoplast on ripening, and a leucoplast greens when exposed to light. Mitochondria and plastids have circular DNA, 70S ribosomes and divide by fission. Note: colour alone does not define function; the colourless amyloplast is an active starch store."
+    ],
+    [
+     "Vacuole, peroxisomes and cytoskeleton in detail",
+     "The central vacuole of a mature cell occupies 80-90% of its volume, bounded by the tonoplast; it stores water, ions, pigments and wastes, and its filling provides the turgor pressure supporting non-lignified tissues. Peroxisomes contain oxidising enzymes, produce hydrogen peroxide and break it down with catalase; glyoxysomes in oily seeds convert fats to sugars during germination. The cytoskeleton is a three-dimensional protein network: actin microfilaments for cytoplasmic streaming and organelle movement, tubulin microtubules guiding cellulose deposition and separating chromosomes, and intermediate filaments for support. Note: cytoplasmic streaming distributes materials within the cell but is not transport between cells; that is by plasmodesmata, phloem and xylem."
+    ],
+    [
+     "Organelle integration in leaf and root cells",
+     "A leaf mesophyll cell is rich in chloroplasts, mitochondria and a large vacuole, making food by day and respiring always; a root-tip meristem cell has small vacuoles, dense cytoplasm, many ribosomes and mitochondria for division, and no chloroplasts underground; a potato tuber cell is packed with starch amyloplasts. Specialisation shows in organelle number and type, not different DNA; all carry nearly the same genome and differ in switched-on genes. A secretory protein shows integration: gene in nucleus, RNA out through pores, translation on rough-ER ribosomes, modification in Golgi, vesicle to membrane or wall. Note: no organelle works alone; the cell is an integrated production line."
     ]
    ],
    "key": [
@@ -168,7 +232,9 @@
     "Ribosome: RNA–protein organelle that synthesises proteins",
     "Rough ER: Membrane network with ribosomes making secretory proteins",
     "Golgi apparatus: Stacks that modify, package and secrete proteins",
-    "Cristae: Inner mitochondrial membrane folds bearing the electron transport chain"
+    "Cristae: Inner mitochondrial membrane folds bearing the electron transport chain",
+    "Nuclear pores: envelope openings, about 8% of its area, regulating passage",
+    "Amyloplast: a colourless plastid storing starch in tubers and seeds"
    ],
    "table": {
     "headers": [
@@ -191,6 +257,14 @@
      [
       "Golgi apparatus",
       "Stacks that modify, package and secrete proteins"
+     ],
+     [
+      "Nuclear pores",
+      "Envelope openings, about 8% of its area, regulating RNA and protein passage"
+     ],
+     [
+      "Amyloplast",
+      "Colourless plastid storing starch"
      ]
     ]
    },
@@ -226,12 +300,22 @@
     [
      "Amyloplast",
      "Colourless plastid that stores starch"
+    ],
+    [
+     "Dictyosome",
+     "A stack of flattened Golgi sacs with cis receiving and trans exporting faces"
+    ],
+    [
+     "Glyoxysome",
+     "Organelle of oily seeds converting fats to sugars at germination"
     ]
    ],
    "mistakes": [
     "Chromoplasts colour, leucoplasts store; only chloroplasts photosynthesise.",
     "Cytoplasmic ribosomes are 80S; mitochondrial and plastid ribosomes are 70S.",
-    "The vacuole is not empty; its sap generates turgor and stores substances."
+    "The vacuole is not empty; its sap generates turgor and stores substances.",
+    "The nucleus does not make protein; it makes RNA and controls, translation is on cytoplasmic ribosomes.",
+    "Plastid and mitochondrial ribosomes are 70S, not 80S like cytoplasmic ones."
    ],
    "summary": "Link each organelle to its structure and function: nucleus, ribosomes, endoplasmic reticulum, Golgi, mitochondria, plastids, vacuole and cytoskeleton. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -242,6 +326,10 @@
     [
      "Give an example or function related to Ribosome.",
      "RNA–protein organelle that synthesises proteins."
+    ],
+    [
+     "What evidences the symbiotic origin of mitochondria and plastids?",
+     "Their own circular DNA, 70S ribosomes like bacteria, division by fission, and a double membrane."
     ]
    ],
    "keywords": "nucleus nucleolus ribosome endoplasmic reticulum golgi mitochondria cristae chloroplast grana vacuole tonoplast cytoskeleton عضيات نواة ميتوكوندريا Plant Cell Organelles and Their Functions",
@@ -283,6 +371,26 @@
     [
      "Protoplasm and emulsions",
      "Protoplasm in the living cell is a complex colloidal system: large proteins and enzymes dispersed over a huge surface allow many reactions in a small space without high temperature, shifting between sol and gel states. An emulsion is one immiscible liquid dispersed in another, oil in water or water in oil, stabilised by an emulsifying agent such as casein in milk; living cell membranes have some water-in-oil emulsion properties. Colloid viscosity exceeds that of the pure solvent, and colloidal albumin diffuses far more slowly than true sucrose solution."
+    ],
+    [
+     "Ways of expressing concentration",
+     "Concentration is expressed in several ways: molarity (moles of solute per litre of solution), percentage (usually grams per 100 ml), and parts per million, ppm, for very dilute solutions such as micronutrients in a culture medium. The choice follows the purpose: molarity for osmotic calculations, because osmotic pressure depends on particle number not mass, and ppm for trace elements. A saturated solution holds the maximum that dissolves at a given temperature; a supersaturated one temporarily holds more and precipitates on disturbance. Solubility of most salts rises with temperature, while gas solubility falls, which is why warm water holds less dissolved oxygen. Note: two solutions of equal percentage can differ completely in osmotic pressure if their solutes differ in molar mass."
+    ],
+    [
+     "Lyophilic and lyophobic colloids, and their preparation",
+     "Colloids divide by particle affinity for the medium: lyophilic (solvent-loving), such as starch, gelatin and protein in water, relatively stable, not easily precipitated and redispersible after drying; and lyophobic (solvent-hating), such as metal colloids, metal sulphides, sulphur and phosphorus, less stable and flocculated by adding electrolyte. Colloids are prepared by dispersion, breaking bulk material into colloidal particles (grinding, electric arc), or condensation, aggregating small molecules up to colloidal size (chemical reaction or solvent change). Protoplasm itself is a hydrophilic colloidal system. Note: lyophilic stability comes from the water layer around particles, lyophobic stability mainly from their electric charge."
+    ],
+    [
+     "Colloid properties: Tyndall, Brownian motion, charge, flocculation",
+     "The best-known colloid properties: the Tyndall effect (1869), scattering of a light beam by the particles so its path is visible, absent in true solutions; Brownian movement (Brown, 1827), random jiggling from collisions with medium molecules, preventing settling; and electric charge - particles of one system carry charge of one sign, repel each other and stay dispersed, surrounded by an electric double layer. Destroying that layer with electrolyte causes flocculation and precipitation, the basis of water purification with alum. Colloids do not pass dialysis membranes while true-solution ions do, and are separated this way. Note: Tyndall proves colloidal particles exist but does not identify them chemically."
+    ],
+    [
+     "Emulsions, protoplasm as a colloid, and system comparison",
+     "An emulsion mixes two immiscible liquids such as oil and water: on shaking one disperses as droplets in the other, but it is unstable and separates quickly unless an emulsifier such as soap or protein coats the droplets. Oil-in-water is like milk; water-in-oil like butter. Protoplasm is not a true solution despite its dissolved substances; its proteins and nucleic acids are colloidal particles, so it shows colloidal behaviour such as heat coagulation and viscosity change. Quick comparison: true solution particles under 1 nm, transparent, never settling, passing membranes; colloid 1-1000 nm, scattering light, not settling under gravity, held by dialysis; suspension over 1000 nm, settling and retained by filter paper. Note: oil in water is an emulsion, not a suspension; a suspension is solid in liquid."
+    ],
+    [
+     "Worked examples: classifying kitchen and laboratory systems",
+     "Classify: dissolved sugar in water is a true solution, transparent, not scattering light; milk is an oil-in-water emulsion stabilised by casein protein, scattering light so it looks white; cooked starch is a hydrophilic colloid gelling on cooling; sand in water is a suspension, settling and retained by filtration; fog is a colloid of water droplets in air, smoke solid particles in air. Quick test for any system: settles on standing? Suspension. Scatters a light beam? Colloid or emulsion. Passes a dialysis membrane? True solution. Drinking-water purification with alum flocculates suspended colloids so they precipitate. Note: milk's whiteness comes from light scattering by droplets, not a white pigment."
     ]
    ],
    "key": [
@@ -290,7 +398,9 @@
     "Suspension: Heterogeneous mixture with particles over 1000 nm that settles",
     "Colloid: System with 1–1000 nm particles, between true solution and suspension",
     "Tyndall effect: Scattering of light by colloidal particles",
-    "Brownian movement: Erratic motion of colloidal particles from molecular bombardment"
+    "Brownian movement: Erratic motion of colloidal particles from molecular bombardment",
+    "Lyophilic colloid: particles love the medium, so it is stable, like starch and gelatin",
+    "Flocculation: precipitation of colloidal particles when their electric double layer is destroyed"
    ],
    "table": {
     "headers": [
@@ -313,6 +423,14 @@
      [
       "Tyndall effect",
       "Scattering of light by colloidal particles"
+     ],
+     [
+      "Lyophilic colloid",
+      "Particles love the medium, relatively stable, like starch"
+     ],
+     [
+      "Flocculation",
+      "Colloid precipitation by destroying the electric double layer"
      ]
     ]
    },
@@ -348,12 +466,22 @@
     [
      "Emulsion",
      "Dispersion of one immiscible liquid in another"
+    ],
+    [
+     "Lyophobic colloid",
+     "Unstable colloid such as metals, flocculated by electrolyte"
+    ],
+    [
+     "Emulsifier",
+     "Substance coating emulsion droplets and preventing separation, like soap"
     ]
    ],
    "mistakes": [
     "Colloidal particle size is in nanometres, not micrometres; roughly 1–1000 nm.",
     "A colloid is actually heterogeneous despite its homogeneous appearance.",
-    "A colloid passes ordinary filter paper; a suspension does not."
+    "A colloid passes ordinary filter paper; a suspension does not.",
+    "Oil shaken in water is an emulsion, not a suspension; a suspension is solid particles in liquid.",
+    "Gas solubility falls as temperature rises, opposite to most salts."
    ],
    "summary": "Compare true solutions, colloids and suspensions by particle size and properties, and understand protoplasm as a colloidal system and emulsions. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -364,6 +492,10 @@
     [
      "Give an example or function related to Suspension.",
      "Heterogeneous mixture with particles over 1000 nm that settles."
+    ],
+    [
+     "How do you separate dissolved salt from a starch colloid?",
+     "By dialysis: salt ions pass the semipermeable membrane while starch colloidal particles are retained."
     ]
    ],
    "keywords": "true solution colloid suspension tyndall brownian lyophilic lyophobic emulsion protoplasm محلول غروي معلق تندال Solutions: True Solutions, Colloids and Suspensions",
@@ -398,6 +530,26 @@
     [
      "Diffusion",
      "Diffusion is net movement of molecules or ions from higher concentration (higher diffusion pressure) to lower, by their kinetic energy, without necessarily a membrane and without ATP consumption. Each substance diffuses independently in its own direction. Rate rises with temperature, pressure and concentration gradient, and falls with particle size, density of the diffusing substance and medium viscosity; order: gas faster than liquid faster than solid. Diffusion pressure gradient is directly proportional to concentration difference and inversely to distance. It matters for gas exchange in photosynthesis and respiration, water-vapour loss in transpiration, scent spread attracting pollinators, early salt absorption, food translocation in phloem, and gas exchange over submerged plants."
+    ],
+    [
+     "Water potential and its components",
+     "Water potential (Ψ) measures the free energy of water and its tendency to move; water always moves from higher (less negative) to lower (more negative) potential. Its components: solute or osmotic potential Ψs, always negative and falling as solute concentration rises; pressure potential Ψp, positive in a turgid cell from turgor and negative in transpiring xylem under tension; matric potential Ψm, negative in dry seeds and soil from adsorption on surfaces; and gravitational potential Ψg, important in tall trees. Pure water has potential zero at atmospheric pressure; a sugar solution is negative. Example: a turgid cell with Ψs=-0.8 and Ψp=+0.5 has total -0.3 MPa. Note: direction is decided by total potential, not solute concentration alone; water can leave a weaker solution under large negative pressure."
+    ],
+    [
+     "Thermal properties of water and their importance",
+     "Water has high specific heat, absorbing much heat with little temperature change and buffering plant tissues; high latent heat of vaporisation, so evaporating one gram in transpiration cools the leaf effectively; and it is an excellent solvent for polar substances and ions because of its polarity and hydrogen bonds, carrying nutrients and metabolites. Water expands on freezing, so ice floats and insulates below, but freezing inside cells forms crystals tearing membranes, so cold-hardy plants raise solute concentration. Its relatively low viscosity eases flow in xylem. Note: transpiration does cool the leaf, but its main role is moving water and nutrients; cooling is a side effect, not the sole purpose."
+    ],
+    [
+     "Imbibition: materials, factors and pressure",
+     "Imbibition is adsorption of water on solid colloidal particles without forming a solution; a water-potential gradient arises between the material surface and the water, so uptake continues to saturation. Imbibing capacity ranks: proteins highest, then starch, then cellulose, because their polar hydrophilic groups are more numerous. Imbibition is affected by temperature (usually increasing it), solute concentration of the water taken up (less in salty water), external pressure opposing swelling, and pH: protein imbibition is lowest at the isoelectric point and increases toward acidity or alkalinity as charges repel. Imbibition pressure can burst germinating seed coats and lift weights. Note: a dry seed takes its first water by imbibition before any osmotic uptake, because its matric potential is strongly negative."
+    ],
+    [
+     "Diffusion, its law and factors",
+     "Diffusion is movement of molecules from higher to lower concentration by their kinetic energy until equilibrium; it is passive transport needing no ATP. Fick's law describes it: rate is proportional to surface area and concentration gradient (diffusion pressure difference) and inversely proportional to distance; so diffusion works over short cellular distances but is far too slow over metres to raise water in a tree alone. Speed rises with temperature, small molecule size, low medium viscosity and steep gradient; gases diffuse faster than liquids and solutes. Gas diffusion through stomata: CO2 enters while water vapour and oxygen leave, each down its own gradient. Note: at equilibrium molecules do not stop; movement equalises both ways so net movement is zero."
+    ],
+    [
+     "Worked example: water direction between cells and a germinating seed",
+     "Cell A at -0.4 and cell B at -0.7 MPa side by side: water moves from A to B until potentials equalise, regardless of each solute concentration alone. A dry seed's matric potential may reach -100 MPa or lower, pulling water even from nearly dry soil by imbibition, swelling and bursting the coat as the embryo starts growing on stored food before any photosynthesis. Protein-rich legume seeds swell more than starchy rice, by imbibition ranking. Soaking seeds before sowing speeds germination by starting imbibition early. Note: a seed's first water is physical imbibition needing no living embryo; germination itself needs a living embryo."
     ]
    ],
    "key": [
@@ -405,7 +557,9 @@
     "Cohesion: Attraction of water molecules to each other by hydrogen bonds",
     "Adhesion: Attraction of water to polar surfaces such as cell walls",
     "Imbibition: Absorption of water by solid particles without forming a solution",
-    "Imbibition pressure: Maximum pressure developed when a confined imbibant takes up water"
+    "Imbibition pressure: Maximum pressure developed when a confined imbibant takes up water",
+    "Water potential: free energy of water; it moves from higher to lower",
+    "Isoelectric point: pH where protein net charge is zero and its imbibition is lowest"
    ],
    "table": {
     "headers": [
@@ -428,6 +582,14 @@
      [
       "Imbibition",
       "Absorption of water by solid particles without forming a solution"
+     ],
+     [
+      "Water potential (Ψ)",
+      "Sum of solute, pressure, matric and gravitational potentials"
+     ],
+     [
+      "Isoelectric point",
+      "pH where protein charge vanishes and water imbibition falls"
      ]
     ]
    },
@@ -463,12 +625,22 @@
     [
      "Heat of hydration",
      "Heat released when water is adsorbed on an imbibant surface"
+    ],
+    [
+     "Matric potential",
+     "Negative potential from water adsorption on seed and soil surfaces"
+    ],
+    [
+     "Fick's law",
+     "Diffusion rate proportional to area and gradient, inverse to distance"
     ]
    ],
    "mistakes": [
     "Imbibition is not dissolving; the solid swells and forms no solution.",
     "Diffusion needs no membrane or ATP and net movement stops at equal concentration, though molecules still move.",
-    "Protein imbibes more strongly than starch; cellulose is weakest."
+    "Protein imbibes more strongly than starch; cellulose is weakest.",
+    "Protein imbibition is lowest, not highest, in neutral medium, rising toward acidity and alkalinity.",
+    "Diffusion does not stop at equilibrium; movements equalise so net movement is zero."
    ],
    "summary": "Explain water's functions and polar properties, imbibition and its factors, and diffusion, its factors and significance. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -479,6 +651,10 @@
     [
      "Give an example or function related to Cohesion.",
      "Attraction of water molecules to each other by hydrogen bonds."
+    ],
+    [
+     "A cell has Ψs=-0.9 and Ψp=+0.4; what is its water potential and where does water move in pure water?",
+     "Its potential is -0.5 MPa; pure water is zero, higher, so water enters until turgor rises and potentials equalise."
     ]
    ],
    "keywords": "water dipolar cohesion adhesion imbibition diffusion pressure gradient turgor تشرب انتشار تماسك Properties of Water, Imbibition and Diffusion",
@@ -520,6 +696,26 @@
     [
      "Passive and active transport",
      "Passive transport moves with the concentration gradient without energy: simple diffusion through the lipid bilayer for lipid-soluble substances and gases, facilitated diffusion through channels and carrier proteins without ATP but selective and saturable, and osmosis for water. Primary active transport moves against the gradient and directly consumes ATP through pump proteins, such as the H+-ATPase proton pump expelling protons and building an electrochemical gradient. Secondary active transport uses that ready-made ion gradient without directly consuming ATP: symport, two substances in the same direction, and antiport, two in opposite directions, such as H+ entering down its gradient while Na+ is expelled. Uniport is transport of one substance; it describes the number of substances, not the energy type, and may be passive by facilitated diffusion with the gradient or active by a pump against the gradient. Ion uptake from poor soil into a rich root is active, whereas water entry by osmosis is always passive."
+    ],
+    [
+     "Calculating osmotic pressure and its uses",
+     "Osmotic pressure of a dilute solution follows van't Hoff's equation: π = CRT, where C is molar concentration, R the gas constant and T absolute temperature; pressure rises with concentration, temperature and particle number, so table salt gives two particles (Na+ and Cl-) and nearly twice the pressure of sugar at the same molarity. With this equation the solute potential of cell sap is estimated from the incipient-plasmolysis concentration. Osmosis underlies root water uptake, cell turgor, stomatal opening and sensitive-plant leaf movement; its danger is saline soil, where water direction reverses and the plant wilts despite moist soil (physiological drought). Note: osmosis is wholly passive, without ATP; calling it energy-requiring confuses it with active transport."
+    ],
+    [
+     "Stages of plasmolysis, deplasmolysis and wilting",
+     "In a hypertonic solution water leaves gradually: first the cell loses turgor and turgor pressure falls to zero at limiting plasmolysis, where the protoplast begins separating from the wall, then incipient, then evident plasmolysis with the protoplast shrunk into a ball away from the wall. Returning the cell to water or hypotonic solution lets water back in; the protoplast swells and reapplies to the wall (deplasmolysis) as long as the cell is alive and its membrane intact; long severe plasmolysis may kill it. Wilting at plant level is loss of turgor in many cells together, temporary and relieved by watering or night, or permanent if roots cannot compensate. Note: in plasmolysis the wall stays and only the protoplast shrinks; an animal cell without a wall shrinks entirely."
+    ],
+    [
+     "Water channels, aquaporins and carriers",
+     "Water crosses the membrane slowly through the lipid layer and rapidly through specialised protein channels, aquaporins, whose opening the cell regulates with need and drought. Solutes cross through selective ion channels (for potassium and calcium, for example) opening and closing with electrical, chemical or mechanical signals, or through carriers that bind the substance and change shape to move it, slower than channels but more selective and saturable at high concentration. Facilitated diffusion through channels and carriers is passive, down the gradient and without ATP, despite needing protein. Note: a carrier protein does not mean active transport; the criterion is direction relative to the gradient and energy use."
+    ],
+    [
+     "Primary and secondary active transport compared with passive",
+     "Primary active transport consumes ATP directly, like the plasma-membrane H+-ATPase proton pump expelling H+ and building an electrochemical gradient. Secondary transport spends that ready gradient without direct ATP: symport moves two substances together, such as H+ entering with sugar or nitrate; antiport exchanges two in opposite directions, such as H+ entering for Na+ expelled; uniport moves one substance through a carrier. Comparison: passive is down-gradient without ATP and may need a channel; primary active is against the gradient with ATP; secondary is against the carried substance's gradient but driven by another ion's gradient. Endocytosis and exocytosis are vesicular transport of large molecules needing energy. Note: the sodium-potassium pump is mainly animal; the plant's main pump is the proton pump."
+    ],
+    [
+     "Field and kitchen examples: salt, sugar and food preservation",
+     "Sprinkling salt on cucumber or sugar on fruit draws cell water out osmotically, wilting tissue and releasing liquid; preserving food in concentrated salt or sugar prevents microbial growth by plasmolysing their water out. Excess fertiliser in dry soil raises soil-solution concentration and burns roots osmotically (fertiliser burn), treated by heavy watering to dilute. A red blood cell in distilled water bursts for lack of a wall; a plant cell fills without bursting, protected by its wall. Medical isotonic solution prevents cell-volume change. Note: the same osmosis principle explains preservation, fertiliser burn and salt wilting; direction is always by water potential."
     ]
    ],
    "key": [
@@ -527,7 +723,9 @@
     "Osmotic pressure: Maximum pressure developed in a solution separated from its solvent by a semipermeable membrane",
     "Plasmolysis: Shrinkage of the protoplast from the wall in a hypertonic solution",
     "Turgor pressure: Pressure of the turgid protoplast against the cell wall",
-    "Hypertonic solution: Solution with higher osmotic pressure than cell sap, drawing water out"
+    "Hypertonic solution: Solution with higher osmotic pressure than cell sap, drawing water out",
+    "Aquaporin: specialised protein channel for rapid water passage across the membrane",
+    "Limiting plasmolysis: moment turgor pressure reaches zero and protoplast separation begins"
    ],
    "table": {
     "headers": [
@@ -550,6 +748,14 @@
      [
       "Turgor pressure",
       "Pressure of the turgid protoplast against the cell wall"
+     ],
+     [
+      "Aquaporin",
+      "Protein channel for rapid water passage across the membrane"
+     ],
+     [
+      "Limiting plasmolysis",
+      "Zero turgor pressure, protoplast beginning to leave the wall"
      ]
     ]
    },
@@ -585,12 +791,22 @@
     [
      "Antiport",
      "Secondary active transport of two substances in opposite directions using a ready-made ion gradient, without directly consuming ATP"
+    ],
+    [
+     "Facilitated diffusion",
+     "Passive down-gradient passage through a channel or carrier without ATP"
+    ],
+    [
+     "Physiological drought",
+     "Inability to absorb available water because of soil salinity"
     ]
    ],
    "mistakes": [
     "Osmosis is passive and needs no ATP; any claim it needs energy is wrong.",
     "Water moves from hypotonic to hypertonic, opposite to the solute-concentration direction.",
-    "Plasmolysis occurs only in living cells; a dead cell does not plasmolyse."
+    "Plasmolysis occurs only in living cells; a dead cell does not plasmolyse.",
+    "Osmosis and facilitated diffusion are passive without ATP, even though the second needs a carrier protein.",
+    "In plasmolysis the protoplast shrinks and the wall stays; the whole cell does not shrink."
    ],
    "summary": "Explain osmosis, osmotic pressure, plasmolysis and turgor, and distinguish passive from active transport and their types. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -601,6 +817,10 @@
     [
      "Give an example or function related to Osmotic pressure.",
      "Maximum pressure developed in a solution separated from its solvent by a semipermeable membrane."
+    ],
+    [
+     "Why does a plant wilt in moist saline soil?",
+     "Saline soil water potential is lower than root-cell potential, so water leaves or stops entering - physiological drought despite abundant water."
     ]
    ],
    "keywords": "osmosis plasmolysis turgor hypertonic hypotonic isotonic passive active transport facilitated antiport symport أسموزية بلزمة نقل نشط Osmosis, Plasmolysis and Membrane Transport Types",
@@ -642,6 +862,26 @@
     [
      "Ascent of water: cohesion and tension",
      "Water rises in xylem from root to treetop by cohesion–tension theory: evaporation from transpiring leaves generates tension pulling a continuous water column in xylem vessels, hydrogen bonds cohere water molecules so the column does not break, and adhesion to vessel walls helps. Water moves from higher water potential in root to lower in stem and leaf; leaf air spaces are near saturation while outside air has a much lower water potential. Capillarity alone cannot supply tall trees, and root pressure from active ion uptake and osmotic water entry helps short plants and drives guttation, but does not explain ascent to treetops."
+    ],
+    [
+     "Soil water and root absorption zones",
+     "Not all soil water is available: gravitational water drains quickly, capillary water between soil particles is the main available supply, and water tightly bound to particles (hygroscopic) cannot be pulled by roots. Field capacity is the maximum water soil holds after gravitational drainage, permanent wilting point the limit where the plant cannot recover, and the difference is available water. Absorption is most active in the root-hair zone near the tip, where cells are young, walls thin and hairs multiply surface; older corked or woody regions absorb weakly. Root hairs are short-lived and renewed as the tip grows. Note: overwatering expels soil air, suffocating roots and reducing absorption despite abundant water, because root respiration needs oxygen."
+    ],
+    [
+     "The three pathways across the root and the Casparian strip",
+     "Water moves from epidermis to vascular cylinder by three overlapping pathways: apoplast through walls and intercellular spaces without crossing membranes, fastest and largest in the cortex; symplast through cytoplasm and plasmodesmata; and transmembrane, crossing successive membranes. At the endodermis the suberin-impregnated Casparian strip stops the apoplast, forcing water and salts across the selectively permeable endodermal membrane, so the plant controls what enters its vascular cylinder and prevents salt leakage back. Passage cells in the endodermis, without secondary thickening, ease crossing. Note: the Casparian strip does not block water absolutely; it forces it through a living regulated membrane."
+    ],
+    [
+     "Root pressure, guttation and their limits",
+     "When transpiration is low (night, high humidity) and soil moist, ions actively absorbed into the xylem draw water osmotically, creating positive root pressure of a few atmospheres, appearing as guttation at leaf tips and pushing water a few metres in herbaceous plants. It cannot raise water tens of metres in trees nor work during strong transpiration, when negative tension rules. Guttation droplets exit through hydathodes at vein endings and carry dissolved salts leaving white spots after evaporation. Note: guttation evidences root pressure, transpiration evidences tension; the two operate under opposite conditions, not in competition."
+    ],
+    [
+     "Ascent theories, cavitation and embolism",
+     "Ascent was once explained by vital theories (living-cell pumping), capillarity (narrow-tube property) and root pressure, all unable to explain tens of metres, speed, and continuity through dead vessels. The accepted cohesion-tension theory (Dixon and Joly): transpiration generates tension in the leaf transmitted through a continuous water column held by hydrogen-bond cohesion and adhesion to vessel walls, pulling water from root to top like a rope. The danger of severe tension is cavitation, an air bubble blocking the vessel (embolism); plants limit it with bordered pits isolating bubbles, many parallel vessels, and root pressure at night. Note: in tall trees water is mainly pulled from above by transpiration, not pushed from below."
+    ],
+    [
+     "Applied example: transplanted seedling wilting despite watering",
+     "On transplanting, a seedling's fine root hairs tear, absorption surface suddenly falls while leaves transpire as usual, so it wilts despite moist soil until new hairs form; hence transplanted seedlings are leaf-pruned, shaded and watered. A tall tree on a hot dry day: xylem tension may reach -2 MPa or more, cavitation risk rising, so stomata close at midday. Aerial roots in mangroves absorb oxygen because swamp soil is air-poor. Mycorrhizal fungi expand absorption surface, especially for phosphorus, in exchange for plant sugars. Note: post-transplant wilting is an absorption problem, not necessarily a soil-water problem."
     ]
    ],
    "key": [
@@ -649,7 +889,9 @@
     "Apoplast: Water pathway through cell walls and intercellular spaces without membranes",
     "Symplast: Water pathway through cytoplasm and plasmodesmata",
     "Casparian strip: Endodermal band blocking the apoplast and forcing membrane crossing",
-    "Passive absorption: Water uptake by transpiration pull without root metabolic energy"
+    "Passive absorption: Water uptake by transpiration pull without root metabolic energy",
+    "Field capacity: maximum water soil holds after gravitational drainage",
+    "Cavitation: air bubble forming in a xylem vessel under severe tension, blocking it"
    ],
    "table": {
     "headers": [
@@ -672,6 +914,14 @@
      [
       "Casparian strip",
       "Endodermal band blocking the apoplast and forcing membrane crossing"
+     ],
+     [
+      "Field capacity",
+      "Maximum soil water after gravitational water drains"
+     ],
+     [
+      "Cavitation",
+      "Air bubble in a vessel under tension blocking water flow"
      ]
     ]
    },
@@ -707,12 +957,22 @@
     [
      "Mycorrhiza",
      "Fungal root symbiosis extending absorption, especially of phosphorus"
+    ],
+    [
+     "Permanent wilting point",
+     "Soil moisture limit where the plant cannot recover turgor"
+    ],
+    [
+     "Hydathode",
+     "Structure at a leaf vein ending releasing guttation droplets"
     ]
    ],
    "mistakes": [
     "Most water is absorbed passively by transpiration pull; active absorption is a small share, about 4%.",
     "The apoplast does not reach xylem directly; the Casparian strip forces membrane crossing in the endodermis.",
-    "Root pressure does not explain water ascent to tall treetops."
+    "Root pressure does not explain water ascent to tall treetops.",
+    "Root pressure does not raise water in tall trees; transpiration pull and cohesion do.",
+    "The Casparian strip does not block water absolutely; it forces it through a living membrane."
    ],
    "summary": "Trace water from soil to root hair through apoplast and symplast pathways into xylem, and explain active and passive absorption and cohesion–tension theory. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -723,6 +983,10 @@
     [
      "Give an example or function related to Apoplast.",
      "Water pathway through cell walls and intercellular spaces without membranes."
+    ],
+    [
+     "Why does root absorption fall in waterlogged soil?",
+     "Excess water expels soil air, starving root respiration and active ion uptake, so water entry weakens despite abundance."
     ]
    ],
    "keywords": "root hair apoplast symplast casparian strip active passive absorption cohesion tension root pressure امتصاص الماء صعود الخشب Water Absorption and Ascent in the Plant",
@@ -764,6 +1028,26 @@
     [
      "Guttation and comparisons",
      "Guttation is exudation of xylem-sap drops at leaf tips and margins through hydathodes, at night or before sunrise when transpiration is low, stomata closed and soil moisture high, root pressure forcing water out; the fluid contains sugars, salts and potassium, leaving white residue on drying, and is not dew condensed from air. Transpiration is vapour from guard-cell-regulated stomata mostly by day and cools the plant; guttation is liquid from unregulated hydathodes at night by root pressure. Evaporation is physical from any wet surface without cellular control, whereas transpiration is a physiological process partly regulated by stomata. Hydathodes sit at vein endings and do not close; ordinary stomata lie on the leaf surface and open and close."
+    ],
+    [
+     "Transpiration types, proportions and factors",
+     "Stomatal transpiration dominates (usually over 90% of loss) through leaf stomata; cuticular loss through the cuticle is a small share, larger in thin leaves; lenticular loss through woody-stem lenticels is tiny. External factors raising rate: light (opening stomata), temperature, wind removing humid air around the leaf, and low air humidity; high humidity, raised CO2 and low soil water reduce it. Internal factors: stomatal number and distribution, cuticle thickness, leaf area, and root-to-shoot ratio. About 97-99.5% of absorbed water is lost in transpiration, the small remainder used in metabolism and building. Note: strong wind may close stomata by drying the leaf, reducing transpiration despite removing humidity."
+    ],
+    [
+     "Stoma structure, distribution and density",
+     "A stoma is a pore between two kidney-shaped guard cells in dicots (dumbbell-shaped in grasses) containing chloroplasts unlike epidermal cells, their inner wall next to the pore thicker than the outer, so their movement on filling opens the pore. Subsidiary cells surround and support them, exchanging ions. Stomatal density is about 30-400 per mm2, usually more on the lower surface in dicots, sheltered from direct sun, similar on both surfaces in grasses, and on the upper surface in floating aquatic plants. Below the pore is a substomatal chamber connected to intercellular spaces. Note: guard cells are almost the only epidermal cells with chloroplasts, the key to recognising them microscopically."
+    ],
+    [
+     "Opening and closing mechanisms and ABA",
+     "Two historically complementary explanations: Steward's starch-sugar interconversion, guard-cell starch turning to sugar by day, raising osmotic pressure and drawing water in; and the modern proton-potassium pump: blue light activates the H+-ATPase, protons are expelled, K+ enters from neighbouring cells and combines with malate as potassium malate, guard-cell water potential falls, water enters, they swell and the pore opens. Closing reverses this: K+ and water leave. Abscisic acid, ABA, under drought closes stomata rapidly by outward ion movement, and raised internal CO2 also closes them. Note: opening and closing are turgor movements of two guard cells, not muscles or permanent growth."
+    ],
+    [
+     "Adaptations reducing loss; guttation and evaporation compared",
+     "Drought plants reduce loss with thick cuticle, wax, dense hairs, sunken stomata, small or rolled leaves and water-storing succulent tissues; CAM plants open stomata only at night, fixing CO2 as organic acid, and close by day. Comparison: transpiration is vapour loss from a living plant through regulated stomata, cooling and pulling water; evaporation is physical loss from any wet surface without regulation; guttation is liquid exit by root pressure through hydathodes at night or dawn, not vapour nor through stomata. Fully closed stomata stop transpiration but also stop CO2 entry and photosynthesis, a constant balance. Note: morning droplets on leaf tips are usually guttation, whereas dew is air vapour condensing on a cold surface."
+    ],
+    [
+     "Cobalt chloride paper experiment and its interpretation",
+     "Dry blue cobalt chloride paper turns pink absorbing water vapour; fixing it on both leaf surfaces shows the lower surface in dicots transpires faster, with more stomata, colouring its paper first. But the experiment compares rates, not absolute quantity precisely, and the leaf must be isolated from air humidity with glass slides and sealed edges. Transpiration is measured more accurately by potometer, tracking an air bubble in a capillary tube connected to a shoot cut under water. A plant's transpiration on a sunny day may reach litres, over 90% stomatal. Note: paper colouring speed is relative evidence of stomatal density, not its exact number."
     ]
    ],
    "key": [
@@ -771,7 +1055,9 @@
     "Guard cell: Kidney-shaped cell guarding the stoma and controlling opening by turgor",
     "Subsidiary cells: Epidermal cells surrounding and supporting guard cells",
     "Proton–potassium pump theory: Stomatal opening by K+ entry, potassium malate formation and water entry",
-    "Guttation: Exudation of liquid drops at leaf tips by root pressure"
+    "Guttation: Exudation of liquid drops at leaf tips by root pressure",
+    "Abscisic acid (ABA): drought hormone closing stomata rapidly",
+    "CAM plants: open stomata at night and close them by day to save water"
    ],
    "table": {
     "headers": [
@@ -794,6 +1080,14 @@
      [
       "Proton–potassium pump theory",
       "Stomatal opening by K+ entry, potassium malate formation and water entry"
+     ],
+     [
+      "Abscisic acid (ABA)",
+      "Hormone closing stomata under drought"
+     ],
+     [
+      "CAM plants",
+      "Stomata open at night, close by day, saving water"
      ]
     ]
    },
@@ -829,12 +1123,22 @@
     [
      "Lenticels",
      "Bark openings through which water vapour is lost"
+    ],
+    [
+     "Substomatal chamber",
+     "Air space below the stoma connected to intercellular spaces"
+    ],
+    [
+     "Lenticel",
+     "Opening in woody stem for slight water loss and gas exchange"
     ]
    ],
    "mistakes": [
     "Stomatal transpiration is about 95% of the total, not cuticular.",
     "Guttation is liquid by root pressure at night, neither dew nor transpiration.",
-    "Increasing root–shoot ratio increases transpiration rate, not decreases it."
+    "Increasing root–shoot ratio increases transpiration rate, not decreases it.",
+    "Guttation is liquid from hydathodes by root pressure, not vapour from stomata like transpiration.",
+    "Closing stomata saves water but also stops CO2 entry and photosynthesis."
    ],
    "summary": "Distinguish transpiration types and factors, stoma structure and opening/closing mechanisms, and compare transpiration, guttation and evaporation. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -845,6 +1149,10 @@
     [
      "Give an example or function related to Guard cell.",
      "Kidney-shaped cell guarding the stoma and controlling opening by turgor."
+    ],
+    [
+     "Order the steps of stomatal opening by the proton-potassium pump.",
+     "Blue light activates the H+ pump, protons leave, K+ enters forming potassium malate, guard-cell water potential falls, water enters and they swell, opening the pore."
     ]
    ],
    "keywords": "transpiration stomata guard cells potassium pump starch sugar guttation hydathode wilting نتح ثغور إدماع Transpiration, Stomata and Guttation",
@@ -886,6 +1194,26 @@
     [
      "Calcium, magnesium and sulfur",
      "Calcium Ca++ is in calcium pectate of the middle lamella and wall, maintains membrane integrity and permeability, cell division and tip growth, activates enzymes, neutralises organic acids, and is essential for peanut seed formation. Deficiency is rare in the field and shows on young leaves and tips: distortion, hooking, death of the growing point and blossom-end rot, because calcium is immobile. Magnesium Mg++ is the centre of the chlorophyll molecule, a cofactor for enzymes including phosphate transfer, stabilises ribosomes and nucleic acids and aids sugar movement. Deficiency: interveinal chlorosis on old leaves with veins staying green, yellow striping in maize. Sulfur is absorbed as sulfate SO4--, in sulfur amino acids cysteine and methionine, proteins, B vitamins, coenzyme A, nodule and chlorophyll formation. Deficiency resembles nitrogen deficiency but shows on young leaves first: uniform yellowing, stunting, delayed maturity and thin hard stems."
+    ],
+    [
+     "Essential-element criteria and their number",
+     "Presence in plant ash does not make an element essential; ash contains about 40 elements, many incidental from soil. Arnon and Stout's criteria: absence prevents completing the life cycle, its role is direct and irreplaceable by another element, and it enters an essential compound or reaction. Essential elements number 17: nine macronutrients (carbon, hydrogen, oxygen from air and water; nitrogen, phosphorus, potassium, calcium, magnesium, sulphur from soil) and eight micronutrients (iron, manganese, boron, zinc, copper, molybdenum, chlorine, nickel). Beneficial elements such as sodium and silicon help particular species without being generally essential. Note: macro and micro describe quantity needed, not importance; lacking a micronutrient kills as surely as a macronutrient."
+    ],
+    [
+     "Nitrogen: uptake, reduction and deficiency",
+     "Plants absorb nitrogen as nitrate NO3- or ammonium NH4+; nitrate is reduced inside the plant to ammonium by nitrate reductase (needing molybdenum) then nitrite reductase, then built into amino acids, proteins, nucleic acids, chlorophyll and all enzymes, which are proteins. Deficiency: general yellowing starting on old leaves because it is mobile and redistributed to young ones, with stunting; excess gives lush soft vegetative growth, late flowering and disease susceptibility. Legumes obtain nitrogen from root-nodule bacteria fixing air nitrogen with nitrogenase, needing molybdenum and iron. Note: the plant does not absorb air nitrogen directly; fixation is microbial or industrial."
+    ],
+    [
+     "Phosphorus and potassium: roles and symptoms",
+     "Phosphorus is absorbed as orthophosphate (H2PO4- and HPO42-) and enters ATP, nucleic acids, membrane phospholipids and sugar phosphorylation; deficiency stunts growth, colours old leaves dark blue-green or purple (anthocyanin accumulation) and delays maturity; it is mobile. Potassium is absorbed as K+ and enters no stable organic compounds; it acts as osmotic regulator, stomatal opener, activator of many enzymes, sugar transporter and strengthener against drought and disease; deficiency scorches old-leaf margins, yellows between veins and weakens stems; it is very mobile. Note: potassium is a functional ionic element, not structural; being free as an ion explains its mobility and old-leaf symptoms first."
+    ],
+    [
+     "Calcium, magnesium, sulphur and element mobility",
+     "Calcium Ca2+ builds the middle lamella (calcium pectate), stabilises membranes and is needed for cell division and tip growth; immobile, so deficiency shows on tips and young leaves: tip death and blossom-end rot in fruits. Magnesium Mg2+ is the centre of the chlorophyll molecule and activates phosphate-transfer enzymes; mobile, so deficiency yellows old leaves between veins while veins stay green. Sulphur is absorbed as sulphate SO42- and enters amino acids (cysteine, methionine), proteins and vitamins; deficiency yellows young leaves, resembling nitrogen deficiency but starting young. Diagnostic rule: mobile elements show deficiency on old leaves, immobile on young leaves and tips. Note: old-leaf interveinal yellowing with green veins is magnesium; uniform general yellowing is nitrogen."
+    ],
+    [
+     "Practical diagnosis from symptom position and form",
+     "Walk through three questions: symptoms on old or young leaves? General yellowing or between veins? Margin scorch or tip death? Old and general yellowing: nitrogen. Old with green veins between: magnesium. Old with margin scorch: potassium. Old, purple colour and stunting: phosphorus. Young with dead tips and fruit blossom-end rot: calcium. Young with general yellowing: usually sulphur. But multiple deficiency symptoms can resemble disease, salinity or unsuitable pH, so visual diagnosis is a start confirmed by soil or tissue analysis. Note: treating deficiency without confirmation may cause toxicity or hide the real cause."
     ]
    ],
    "key": [
@@ -893,7 +1221,9 @@
     "Macronutrients: Essential elements required in large amounts",
     "Mobile elements: Elements moving from old to young leaves, deficiency showing on old leaves first",
     "Immobile elements: Elements not readily moved, deficiency showing on young leaves and tips first",
-    "Nitrogen: Element of proteins and chlorophyll, absorbed as nitrate and ammonium"
+    "Nitrogen: Element of proteins and chlorophyll, absorbed as nitrate and ammonium",
+    "Arnon's criteria: absence prevents completing the life cycle and the role is irreplaceable",
+    "Potassium: osmotic regulator and stomatal opener entering no stable organic compounds"
    ],
    "table": {
     "headers": [
@@ -916,6 +1246,14 @@
      [
       "Immobile elements",
       "Elements not readily moved, deficiency showing on young leaves and tips first"
+     ],
+     [
+      "Arnon and Stout criteria",
+      "Absence prevents completing the life cycle; role irreplaceable"
+     ],
+     [
+      "Potassium",
+      "Osmotic regulator and stomatal opener, a free ion not an organic compound"
      ]
     ]
    },
@@ -951,12 +1289,22 @@
     [
      "Interveinal chlorosis",
      "Yellowing of leaf tissue with veins staying green"
+    ],
+    [
+     "Nitrate reduction",
+     "Converting nitrate inside the plant to ammonium by an enzyme needing molybdenum"
+    ],
+    [
+     "Beneficial element",
+     "Element helping particular species without being generally essential, like silicon"
     ]
    ],
    "mistakes": [
     "Mobile-element deficiency shows on old leaves; immobile on young leaves.",
     "Potassium builds no stable organic compounds despite its enzymatic and regulatory importance.",
-    "Carbon, hydrogen and oxygen are not soil mineral elements; they come from water and carbon dioxide."
+    "Carbon, hydrogen and oxygen are not soil mineral elements; they come from water and carbon dioxide.",
+    "Macro and micro mean quantity needed, not importance; micronutrient lack is as fatal.",
+    "Plants do not fix air nitrogen themselves; fixation is bacterial or industrial."
    ],
    "summary": "Define an essential element, distinguish macro- from micronutrients, and give functions and deficiency symptoms of nitrogen, phosphorus, potassium, calcium, magnesium and sulfur. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -967,6 +1315,10 @@
     [
      "Give an example or function related to Macronutrients.",
      "Essential elements required in large amounts."
+    ],
+    [
+     "Interveinal yellowing of old leaves with green veins - which element is likely lacking?",
+     "Magnesium, mobile and at the chlorophyll centre, withdrawn from old to young leaves, yellowing between veins first."
     ]
    ],
    "keywords": "essential elements macronutrients nitrogen phosphorus potassium calcium magnesium sulfur mobile immobile تغذية معدنية عناصر كبرى Mineral Nutrition: Essential and Macronutrients",
@@ -1001,6 +1353,26 @@
     [
      "Ion uptake and its selectivity",
      "Plants absorb ions from very dilute soil solution over a huge root surface and translocate them to where they serve vital functions. Uptake is selective: certain ions accumulate inside the root above soil concentration against the gradient, needing ATP, respiration and membrane carrier proteins, and is affected by oxygen lack, temperature and inhibitors. Similar ions compete for carriers (ion antagonism), such as potassium with sodium, and charge balance is kept by H+ and HCO3- exchange. Excess of one element can cause deficiency of another: excess potassium or calcium hinders magnesium uptake, excess phosphorus hinders zinc. Fertilisers replace deficiency but excess poisons and salinises soil."
+    ],
+    [
+     "Boron, copper and chlorine in detail",
+     "Boron is absorbed as boric acid and borate, needed for meristem tip growth, pollen germination and tube growth, sugar transport and cell-wall formation; deficiency kills tips, gives black heart in beet, hollow heart in peanut and hollow stem in cauliflower and broccoli, with a narrow range between deficiency and toxicity. Copper builds oxidising enzymes (plastocyanin in photosynthesis, oxidases); deficiency distorts and whitens young leaves, necroses tips and kills shoot ends. Chlorine is needed for water splitting in photosystem II and osmotic regulation; deficiency is rare given its spread, showing young-leaf yellowing and wilting, and it reduces take-all disease in wheat. Note: boron, copper and chlorine symptoms are swapped wrongly in student summaries; link each symptom to its element as here."
+    ],
+    [
+     "Iron and manganese: roles and symptoms",
+     "Iron is absorbed as Fe2+ and Fe3+, enters cytochromes, ferredoxin and electron-transfer enzymes, and is needed to form chlorophyll though not part of its structure; immobile, so deficiency severely yellows young leaves between veins with green veins, then whitens them, common in calcareous alkaline soil where it precipitates. Manganese Mn2+ is part of the water-splitting complex of photosystem II, activates enzymes and activates IAA oxidase; deficiency yellows young leaves between veins and gives grey speck in oats. Iron and manganese compete: excess of one can cause deficiency of the other. Note: young-leaf interveinal yellowing is iron, old-leaf is magnesium; leaf position distinguishes."
+    ],
+    [
+     "Molybdenum, zinc and nickel",
+     "Molybdenum is absorbed as molybdate MoO42-, part of nitrate reductase and nitrogenase, so legumes fixing nitrogen need it most; deficiency resembles nitrogen deficiency (yellowing, stunting) and gives whiptail in cauliflower from distorted leaves. Zinc builds enzymes and is needed to make tryptophan, the auxin precursor; deficiency shortens internodes, rosettes small narrow leaves and yellows between veins, worsening with excess soil phosphorus. Nickel is the most recently recognised essential element, part of urease breaking down urea; deficiency is rare. Note: molybdenum deficiency looks like nitrogen deficiency because nitrate is not reduced and nitrogen not fixed without it."
+    ],
+    [
+     "Toxicity, interactions, soil pH and ion uptake",
+     "Micronutrients are toxic slightly above need, especially boron, copper and manganese; the range between deficiency and toxicity is narrow. Elements interact: excess phosphorus inhibits zinc uptake, iron and manganese compete, excess calcium reduces magnesium and potassium uptake (ion antagonism). Soil pH governs availability: in alkalinity iron, manganese and zinc precipitate and become deficient despite presence; in strong acidity aluminium and manganese dissolve to toxicity and molybdenum falls. Ion uptake is selective and mostly active through membrane carriers driven by the proton gradient, not proportional to soil concentration. Note: an element's presence in soil does not mean availability; chemical form and pH decide."
+    ],
+    [
+     "Calcareous soil and legume example: induced, not true, deficiency",
+     "A plant in calcareous alkaline soil yellows young leaves between veins despite ordinary iron fertiliser, because iron precipitated insoluble; treatment is chelated iron staying soluble, lowering pH, or foliar spray. Weak yellow legumes may lack molybdenum, not nitrogen; nitrogen fertiliser hides symptoms temporarily without fixing their fixation. Maize with small rosetted leaves after heavy phosphorus fertilising: phosphorus-induced zinc deficiency. The rule: ask about pH and element interactions before adding more. Note: induced deficiency is treated by removing the cause, not doubling the apparently lacking element."
     ]
    ],
    "key": [
@@ -1008,7 +1380,9 @@
     "Boron: Element for tip growth, pollen germination and sugar transport",
     "Iron: Element of cytochromes and chlorophyll formation; deficiency is young-leaf interveinal chlorosis",
     "Molybdenum: Element of nitrate reductase and nitrogenase enzymes",
-    "Zinc: Element for tryptophan and auxin synthesis; deficiency stunts and rosettes"
+    "Zinc: Element for tryptophan and auxin synthesis; deficiency stunts and rosettes",
+    "Iron: needed to form chlorophyll without entering its structure; deficiency yellows young leaves",
+    "Nickel: part of urease, the most recently recognised essential element"
    ],
    "table": {
     "headers": [
@@ -1031,6 +1405,14 @@
      [
       "Molybdenum",
       "Element of nitrate reductase and nitrogenase enzymes"
+     ],
+     [
+      "Iron",
+      "Needed for chlorophyll formation; deficiency yellows young leaves between veins"
+     ],
+     [
+      "Nickel",
+      "Part of the enzyme urease"
      ]
     ]
    },
@@ -1066,12 +1448,22 @@
     [
      "Ion antagonism",
      "Competition of similar ions for membrane carriers"
+    ],
+    [
+     "Ion antagonism",
+     "Excess of one ion reducing uptake of another, like calcium with magnesium"
+    ],
+    [
+     "Whiptail",
+     "Cauliflower leaf distortion from molybdenum deficiency"
     ]
    ],
    "mistakes": [
     "Iron deficiency shows on young leaves, magnesium on old, both interveinal chlorosis.",
     "Iron is needed to form chlorophyll but is not part of it; magnesium is its centre.",
-    "Micronutrients are tiny in amount, not importance; their absence stops growth."
+    "Micronutrients are tiny in amount, not importance; their absence stops growth.",
+    "Iron is not in chlorophyll structure; magnesium is its centre, iron is needed to form it.",
+    "Boron, copper and chlorine symptoms do not swap: black heart boron, young whitening copper, wilting yellowing chlorine."
    ],
    "summary": "Give functions and deficiency symptoms of boron, copper, chlorine, iron, manganese, molybdenum and zinc, and the mechanism of active ion uptake. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1082,6 +1474,10 @@
     [
      "Give an example or function related to Boron.",
      "Element for tip growth, pollen germination and sugar transport."
+    ],
+    [
+     "Why is iron deficient in calcareous soil despite its presence?",
+     "Soil alkalinity precipitates iron in insoluble forms roots cannot absorb; the problem is availability, not presence."
     ]
    ],
    "keywords": "micronutrients boron copper chlorine iron manganese molybdenum zinc selective uptake عناصر صغرى نقص Micronutrients, Deficiency Symptoms and Ion Uptake",
@@ -1116,6 +1512,26 @@
     [
      "Enzyme specificity",
      "Enzymes are highly specific for substrates, in four types: absolute specificity for one substrate and reaction like urease for urea; group specificity for a functional-group type in varied substrates; linkage specificity for a chemical-bond type regardless of the rest of the molecule; stereochemical specificity for a particular optical or geometric isomer, such as L- but not D-amino acids. Specificity is explained by active-site shape and its charge and chemical-group distribution. Excess sodium Na+ is toxic to most plant cells and competes with potassium K+, which activates many enzymes and is kept high in the cytoplasm; selective channels, carriers and H+-driven antiporters maintain a high K+/Na+ ratio, expelling or compartmenting Na+."
+    ],
+    [
+     "Discovery, naming and nature of enzymes",
+     "The first enzyme (diastase) was isolated in 1833 by Payen and Persoz; today over 2,000 enzymes are known. Enzymes are mostly proteins of the 20 natural amino acids, molecular mass from about 10,000 to 2,000,000, the exception being ribozymes, catalytic RNA. Enzymes are usually named by adding -ase to substrate or reaction (amylase hydrolyses starch, lipase fats), some keeping historical names like pepsin and trypsin. An enzyme speeds a reaction, is not consumed, does not change its direction or free energy, works in tiny amounts and is recovered unchanged. Note: an enzyme is a biological catalyst, not only a protein, because ribozymes exist."
+    ],
+    [
+     "Active site, activation energy and transition state",
+     "Each enzyme has an active site, a three-dimensional pocket where substrate binds by many weak bonds; some enzymes also have an allosteric site regulating activity. Reactions need activation energy to reach the unstable transition state; the enzyme lowers it by stabilising the transition state and bringing reactants together correctly oriented, raising speed millions of times without heating. Fischer's lock-and-key model assumes a rigid matching site; Koshland's induced-fit model sees the site moulding around substrate on binding, and is more accurate. Note: the enzyme supplies no energy and does not make a non-spontaneous reaction spontaneous; it only speeds reaching equilibrium."
+    ],
+    [
+     "Types of enzyme specificity with examples",
+     "Specificity has degrees: absolute for one substrate, like urease for urea; group specificity for similar bonds, like lipase for ester bonds in different fats; bond specificity, like proteases for peptide bonds; and stereospecificity distinguishing optical isomers, like sugar enzymes distinguishing D from L or alpha from beta forms. This specificity comes from active-site shape and charge distribution. Plant example: nitrate reductase reduces nitrate but not sulphate despite their similarity. Losing shape by heat or extreme pH (denaturation) loses specificity and activity together. Note: specificity is high, not always absolute; some enzymes accept related substrates at different rates."
+    ],
+    [
+     "Cofactors: coenzymes, prosthetic groups and ions",
+     "Many enzymes cannot work as protein alone: holoenzyme = apoenzyme (protein) + cofactor. The cofactor is either an organic coenzyme binding loosely and leaving after reaction carrying chemical groups (NAD+ carries hydrogen, coenzyme A carries acetyl), a prosthetic group bound firmly and permanently like FAD and haem in cytochromes, or an activating metal ion like magnesium with phosphate-transfer enzymes and zinc, iron, copper in oxidising enzymes. Vitamins are precursors of many coenzymes. ATP is not a coenzyme but a substrate and phosphate donor. Note: coenzyme versus prosthetic group differs in binding strength and departure after reaction."
+    ],
+    [
+     "Examples from seed germination and digestion",
+     "A germinating barley seed secretes amylase from the aleurone layer, stimulated by embryo gibberellin, hydrolysing endosperm starch to maltose and glucose feeding the embryo; the basis of malting. Oily seeds use lipase hydrolysing fats, legumes proteases hydrolysing storage proteins to amino acids. Each enzyme is specific to its substrate, works at suitable temperature and pH, and stops when denatured by boiling the seed, which then cannot germinate. Extracellular enzymes digest food then products are absorbed; intracellular ones run metabolism. Note: the hormone, then enzyme, then soluble food sequence is integrated regulation, not a lone enzyme."
     ]
    ],
    "key": [
@@ -1123,7 +1539,9 @@
     "Holoenzyme: Complete active enzyme: apoenzyme plus cofactor",
     "Apoenzyme: Protein part of the complete enzyme",
     "Cofactor: Non-protein component required for enzyme activity",
-    "Coenzyme: Organic cofactor loosely bound, leaving after reaction, such as NAD"
+    "Coenzyme: Organic cofactor loosely bound, leaving after reaction, such as NAD",
+    "Ribozyme: catalytic RNA, the exception to enzymes being protein",
+    "Induced fit: the active site moulding around substrate on binding"
    ],
    "table": {
     "headers": [
@@ -1146,6 +1564,14 @@
      [
       "Cofactor",
       "Non-protein component required for enzyme activity"
+     ],
+     [
+      "Ribozyme",
+      "Catalytic RNA, exception to protein enzymes"
+     ],
+     [
+      "Induced fit",
+      "Active site moulding around substrate on binding"
      ]
     ]
    },
@@ -1181,12 +1607,22 @@
     [
      "Activation energy",
      "Energy needed to start a reaction, lowered by the enzyme"
+    ],
+    [
+     "Activation energy",
+     "Energy needed to reach the transition state, lowered by the enzyme"
+    ],
+    [
+     "Prosthetic group",
+     "Firmly permanently bound cofactor like haem and FAD"
     ]
    ],
    "mistakes": [
     "The enzyme lowers activation energy but does not change equilibrium or supply energy.",
     "A coenzyme leaves after reaction; a prosthetic group stays tightly bound.",
-    "Not all enzymes are proteins; ribozymes are catalytic RNA, but they are the exception."
+    "Not all enzymes are proteins; ribozymes are catalytic RNA, but they are the exception.",
+    "ATP is a substrate and phosphate donor, not a coenzyme.",
+    "The enzyme does not change reaction free energy or direction; it speeds equilibrium by lowering activation energy."
    ],
    "summary": "Define enzymes and their apoenzyme–cofactor structure, types of specificity, activation-energy lowering, and lock-and-key and induced-fit models. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1197,6 +1633,10 @@
     [
      "Give an example or function related to Holoenzyme.",
      "Complete active enzyme: apoenzyme plus cofactor."
+    ],
+    [
+     "Compare lock-and-key with induced fit.",
+     "Lock-and-key: a rigid site matching the substrate; induced fit: a flexible site moulding around it on binding, more accurate and explaining specificity and catalysis together."
     ]
    ],
    "keywords": "enzyme holoenzyme apoenzyme cofactor coenzyme prosthetic active site activation energy lock key specificity إنزيم عامل مساعد Enzymes: Nature, Specificity and Mechanism",
@@ -1231,6 +1671,26 @@
     [
      "Enzyme inhibition",
      "Specific inhibition: a competitive inhibitor resembles the substrate structurally and competes for the active site, overcome by raising substrate concentration, like malonate competing with succinate for succinic dehydrogenase. A non-competitive inhibitor binds elsewhere, changing the whole enzyme and active-site shape so substrate cannot bind, not overcome by more substrate. An uncompetitive inhibitor binds only the enzyme–substrate complex, not free enzyme. Feedback inhibition: the end product of a pathway inhibits its first enzyme, stopping synthesis when enough, an economical cell regulation. Extreme temperature or pH and excess substrate can also reduce activity, but they are not specific inhibitor types."
+    ],
+    [
+     "The six classes with plant examples",
+     "Enzymes classify into six classes by reaction: oxidoreductases transfer electrons and hydrogen (dehydrogenases, cytochrome oxidase); transferases transfer a functional group other than hydrogen (kinases transfer phosphate from ATP, transaminases transfer an amino group without ATP); hydrolases break bonds adding water (amylase, lipase, protease); lyases break bonds without water or oxidation (aldolase, fumarase converting malate to fumarate and water); isomerases rearrange the molecule (glucose-6-phosphate isomerase); ligases join two molecules consuming ATP (glutamine synthetase). A synthase catalyses building without direct nucleoside-triphosphate hydrolysis. Note: kinase is a transferase needing ATP, transaminase one not needing it; class is by reaction, not energy."
+    ],
+    [
+     "Temperature, pH and substrate curves",
+     "Activity rises with temperature to an optimum then falls steeply by denaturation; the optimum differs by enzyme and organism (hot-climate plant enzymes higher). With pH the curve is bell-shaped around an optimum (many near 7.3-7.4 in the book, some acidic like pepsin); extreme deviation denatures the active site. With substrate concentration rate rises then plateaus at saturation when all active sites are occupied; the Michaelis constant Km is substrate concentration at half maximum rate, an inverse affinity measure. Raising enzyme concentration raises rate linearly while substrate is plentiful. Note: high temperature does not merely slow the enzyme temporarily; denaturation is usually irreversible."
+    ],
+    [
+     "Reversible inhibition in its three kinds",
+     "A competitive inhibitor resembles the substrate and competes for the active site; excess substrate removes its effect (malonate competing with succinate for succinate dehydrogenase). A non-competitive inhibitor binds elsewhere, changing enzyme shape; excess substrate does not remove it. An uncompetitive inhibitor binds only the enzyme-substrate complex. Irreversible inhibition is permanent covalent binding destroying the enzyme: poisons like cyanide inhibiting cytochrome oxidase, heavy metals, and nerve gases inhibiting acetylcholinesterase. Inhibition by excess substrate or end product is regulation, not necessarily poisoning. Note: the favourite exam question - which inhibitor is removed by excess substrate? Competitive alone."
+    ],
+    [
+     "Regulating enzymes in the cell: feedback and allostery",
+     "Cell enzymes do not work uncontrolled: in feedback inhibition the pathway's end product inhibits its first enzyme, stopping production at sufficiency and saving energy and materials. Allosteric regulation binds an activator or inhibitor at a site other than the active site, changing shape and activity; many multi-subunit enzymes show subunit cooperation. Some enzymes are made inactive (zymogens) and activated when needed, like seed digestive enzymes. High end-product concentration slows the reaction by reversal or inhibition. Note: feedback inhibition is economical cell regulation, not a fault; without it resources waste on surplus."
+    ],
+    [
+     "Herbicide poison example and plant-enzyme inhibition",
+     "Many herbicides are specific enzyme inhibitors: glyphosate inhibits an enzyme in the plant aromatic amino-acid pathway (EPSP synthase), starving the plant of proteins; this pathway does not exist in humans. Other herbicides inhibit photosynthesis or fat-synthesis enzymes. Specificity makes the herbicide lethal to plants relatively without harming animals, but weed resistance evolves by mutations changing the enzyme binding site. In the laboratory, malonate competitively inhibits succinate dehydrogenase and excess succinate removes its effect, a classic experiment. Note: knowing inhibition type predicts whether excess substrate can remove it."
     ]
    ],
    "key": [
@@ -1238,7 +1698,9 @@
     "Transferases: Enzymes transferring a functional group other than hydrogen between substrates",
     "Hydrolases: Enzymes breaking bonds by adding water",
     "Ligases: Enzymes joining two molecules using ATP",
-    "Competitive inhibitor: Inhibitor resembling substrate, competing for the active site, overcome by more substrate"
+    "Competitive inhibitor: Inhibitor resembling substrate, competing for the active site, overcome by more substrate",
+    "Michaelis constant (Km): substrate concentration at half maximum rate, inverse affinity",
+    "Feedback inhibition: the end product inhibits the first enzyme of its pathway"
    ],
    "table": {
     "headers": [
@@ -1261,6 +1723,14 @@
      [
       "Ligases",
       "Enzymes joining two molecules using ATP"
+     ],
+     [
+      "Michaelis constant (Km)",
+      "Substrate concentration at half maximum rate"
+     ],
+     [
+      "Feedback inhibition",
+      "End product inhibits the pathway's first enzyme"
      ]
     ]
    },
@@ -1296,12 +1766,22 @@
     [
      "Denaturation",
      "Loss of protein shape and activity by extreme temperature or pH"
+    ],
+    [
+     "Uncompetitive inhibitor",
+     "Binds only the enzyme-substrate complex"
+    ],
+    [
+     "Zymogen",
+     "Enzyme made inactive and activated when needed"
     ]
    ],
    "mistakes": [
     "Ligases join molecules with ATP; hydrolases break by adding water — do not confuse them.",
     "More substrate overcomes competitive inhibition, not non-competitive.",
-    "Isomerases rearrange atoms within a molecule; transferases move a group between molecules."
+    "Isomerases rearrange atoms within a molecule; transferases move a group between molecules.",
+    "Excess substrate removes competitive inhibition only, not non-competitive or uncompetitive.",
+    "Transaminase is a transferase not needing ATP; only kinase among transferases transfers ATP phosphate."
    ],
    "summary": "Distinguish the six enzyme classes with examples, temperature, pH and concentration factors, and competitive, non-competitive and feedback inhibition. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1312,6 +1792,10 @@
     [
      "Give an example or function related to Transferases.",
      "Enzymes transferring a functional group other than hydrogen between substrates."
+    ],
+    [
+     "One enzyme has small Km, another large, for the same substrate; which has higher affinity?",
+     "The small-Km enzyme, reaching half maximum rate at lower substrate concentration, so its affinity is higher."
     ]
    ],
    "keywords": "oxidoreductase transferase hydrolase lyase isomerase ligase competitive noncompetitive feedback inhibition optimum تصنيف إنزيمات تثبيط Enzyme Classification, Activity Factors and Inhibition",
@@ -1353,6 +1837,26 @@
     [
      "Cyclic and non-cyclic",
      "Non-cyclic photophosphorylation: both photosystems, water splitting and oxygen release, products ATP, NADPH and O2, in higher plants in grana. Cyclic: PSI only, P700 electrons return to it through ferredoxin and cytochromes in a loop, no water splitting, oxygen or NADPH, product ATP only, in stroma lamellae, topping up ATP needed for the Calvin cycle, which requires 18 ATP against 12 NADPH. By the course's traditional counting per electron cycle, cyclic yields about 2 ATP and non-cyclic about 4 ATP with NADPH, but the exact number follows how many electron pairs are counted; the examinable constant is the product types, not the number alone."
+    ],
+    [
+     "Pigments, absorption and action spectra",
+     "Chloroplast pigments: chlorophyll a the main pigment (blue-green), chlorophyll b accessory (yellow-green), and carotenoids (orange carotene, yellow xanthophyll) absorbing blue and green and protecting against photo-oxidation. The absorption spectrum shows wavelengths a pigment absorbs: chlorophyll peaks in blue-violet and red, weakly absorbing green, which is reflected so leaves look green. The action spectrum shows each wavelength's efficiency in photosynthesis and roughly matches absorption with accessory-pigment contribution. Photosynthetically active radiation is about 400-700 nm. Energy funnels from accessory pigments to the reaction centre. Note: leaves are green because they reflect green, not because they absorb it most."
+    ],
+    [
+     "The photosynthetic electron chain step by step",
+     "In photosystem II, P680, light excites an electron replaced from water splitting by a complex needing manganese, calcium and chlorine: 2H2O gives O2, 4H+ and 4 electrons, protons accumulating in the thylakoid lumen. The electron passes through plastoquinone (also carrying protons from stroma), cytochrome b6f complex, then copper plastocyanin to photosystem I, P700, where it is excited again and passes via ferredoxin to NADP+ reductase in the stroma, forming NADPH. This is the Z-scheme. Released oxygen comes from water, not CO2, proven by isotopes. Note: working order is photosystem II then I, though naming follows discovery order."
+    ],
+    [
+     "Proton gradient and ATP making in the chloroplast",
+     "Protons accumulate in the thylakoid lumen from two sources: water splitting, and cytochrome b6f pumping protons from stroma during electron transport, while NADPH formation consumes stromal protons, building an electrochemical gradient across the thylakoid membrane (lumen acidic, stroma alkaline). Protons return through ATP synthase (CF0 channel, CF1 catalytic head in stroma), rotating it to make ATP from ADP and phosphate - the same chemiosmosis as mitochondria with different direction and source. Uncouplers stop ATP without stopping electron transport. Note: photosynthetic ATP is made in the stroma where Calvin cycle consumes it, not in the lumen."
+    ],
+    [
+     "Cyclic versus non-cyclic: when each occurs",
+     "Non-cyclic uses both photosystems, producing ATP, NADPH and oxygen from water splitting; it is the basis. Cyclic uses photosystem I alone: the P700 electron returns via ferredoxin, plastoquinone and b6f complex to P700 in a circle, producing ATP only, no NADPH, oxygen or water splitting. The cell needs cyclic because the Calvin cycle consumes relatively more ATP than NADPH (3 to 2 per CO2), compensating the deficit. Exam comparison: cyclic PSI only and ATP only; non-cyclic two systems and three products. ATP counts in course accounting are approximate, following electron pairs; product types are the fixed point. Note: cyclic produces no oxygen because water is never split in it."
+    ],
+    [
+     "Oxygen-release experiment with an aquatic plant",
+     "An aquatic plant like Elodea under a funnel in sunlit water releases oxygen bubbles collected in a tube; rate rises adding bicarbonate as CO2 source and with strong light to saturation, stopping in darkness or on boiling the plant. Collected gas relights a glowing splint. The experiment proves oxygen release needing light and living plant, but its water source was proven by oxygen-18 isotope experiments in water versus CO2. Bubble rate is a relative, not precise, measure as some oxygen dissolves and bubble size varies. Note: fewer bubbles at midday may mean stomatal closure or CO2 shortage, not plant death."
     ]
    ],
    "key": [
@@ -1360,7 +1864,9 @@
     "Photosystem II (P680): System splitting water, releasing oxygen, absorbing 680 nm",
     "Photosystem I (P700): System absorbing 700 nm and reducing NADP+ to NADPH",
     "Photolysis: Light-driven splitting of water into protons, electrons and oxygen",
-    "Photophosphorylation: Making ATP from ADP and phosphate using light energy"
+    "Photophosphorylation: Making ATP from ADP and phosphate using light energy",
+    "Action spectrum: efficiency of each wavelength in photosynthesis",
+    "Plastocyanin: copper electron carrier between b6f complex and photosystem I"
    ],
    "table": {
     "headers": [
@@ -1383,6 +1889,14 @@
      [
       "Photolysis",
       "Light-driven splitting of water into protons, electrons and oxygen"
+     ],
+     [
+      "Action spectrum",
+      "Efficiency of wavelengths in photosynthesis"
+     ],
+     [
+      "Plastocyanin",
+      "Copper electron carrier to photosystem I"
      ]
     ]
    },
@@ -1418,12 +1932,21 @@
     [
      "Thylakoid",
      "Membrane sac in the chloroplast bearing light reactions"
+    ],
+    [
+     "Accessory pigments",
+     "Chlorophyll b and carotenoids absorbing and transferring energy to the reaction centre"
+    ],
+    [
+     "Cytochrome b6f complex",
+     "Electron and proton carrier between the two photosystems"
     ]
    ],
    "mistakes": [
     "Released oxygen comes from water splitting, not carbon dioxide.",
     "Cyclic is PSI only and ATP only; non-cyclic uses both systems and makes ATP, NADPH and oxygen.",
-    "PSII acts before PSI in the path despite its historical numbering."
+    "PSII acts before PSI in the path despite its historical numbering.",
+    "Working order is photosystem II then I; naming follows discovery, not operation."
    ],
    "summary": "Explain the photosynthesis equation, chloroplast structure, pigments, the two photosystems, and cyclic and non-cyclic photophosphorylation and their products. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1434,6 +1957,10 @@
     [
      "Give an example or function related to Photosystem II (P680).",
      "System splitting water, releasing oxygen, absorbing 680 nm."
+    ],
+    [
+     "Why does the cell need cyclic photophosphorylation despite the non-cyclic?",
+     "The Calvin cycle consumes ATP in higher proportion than NADPH, so cyclic makes extra ATP alone without NADPH to cover the deficit."
     ]
    ],
    "keywords": "photosynthesis chlorophyll photosystem P680 P700 photolysis photophosphorylation cyclic noncyclic Z scheme بناء ضوئي فسفرة ضوئية Photosynthesis: Light Reactions and Photophosphorylation",
@@ -1475,6 +2002,26 @@
     [
      "Factors and comparison with respiration",
      "Photosynthesis rate is set by the least available limiting factor: light intensity raises rate to saturation, CO2 concentration around 400 ppm in air raises rate to a limit, optimum temperature for enzymes, water since drought closes stomata blocking CO2 entry, and chlorophyll and elements such as nitrogen, magnesium and iron. Photosynthesis is anabolism storing energy in glucose from CO2 and water in chloroplasts with light; respiration is catabolism releasing glucose energy to CO2, water and ATP in mitochondria and cytoplasm without light; their equations look opposite but pathways and enzymes differ, respiration occurring day and night in all living cells, photosynthesis in green cells by day."
+    ],
+    [
+     "Calvin cycle enzymes stage by stage",
+     "Three stages in the stroma: fixation, rubisco joining CO2 to five-carbon RuBP forming an unstable six-carbon compound splitting into two three-carbon 3-PGA, the first stable product. Reduction: phosphoglycerate kinase phosphorylates 3-PGA with ATP, then glyceraldehyde-3-phosphate dehydrogenase reduces it with NADPH to G3P. Regeneration: most G3P is rearranged by enzymes including fructose-1,6-bisphosphatase and phosphoribulokinase, which phosphorylates ribulose-5-phosphate with ATP to restore RuBP. Rubisco is the cycle's slowest enzyme and Earth's most abundant protein. Note: the rubisco step itself uses neither ATP nor NADPH; consumption is in reduction and regeneration."
+    ],
+    [
+     "Cycle accounting, G3P fate and food transport",
+     "Per 3 CO2: 6 G3P form, one exits net for sugar building and five regenerate 3 RuBP, costing 9 ATP and 6 NADPH; per 6 CO2, 18 ATP and 12 NADPH build glucose, as in the book equation. Exported G3P becomes storage starch in the stroma, or leaves to the cytoplasm making sucrose transported in phloem from source (mature leaf) to sink (root, fruit, growing tip) by pressure flow. Starch stores by day and breaks to sucrose at night. Note: the cycle's direct product is three-carbon G3P, not six-carbon glucose; glucose forms later from two molecules."
+    ],
+    [
+     "Limiting factors and compensation point",
+     "Photosynthesis rate is limited by the least available factor (Blackman's limiting-factor law): weak light limits despite abundant CO2, low CO2 limits despite strong light, low temperature slows Calvin enzymes, high temperature closes stomata and raises photorespiration. The light compensation point is light intensity where photosynthesis equals respiration, no net growth; CO2 compensation point the concentration where fixation equals release. Shade plants have low compensation points. Water shortage closes stomata, lowering internal CO2 before enzymes are directly affected. Note: increasing a non-limiting factor does not raise rate; find the limiting factor first."
+    ],
+    [
+     "Photorespiration, C4, CAM and respiration compared",
+     "Rubisco sometimes binds oxygen instead of CO2, especially at high temperature and low CO2, starting photorespiration, wasting energy and releasing CO2 without making ATP - the C3 defect. C4 plants (maize, sugarcane) first fix CO2 by PEP carboxylase in mesophyll cells into a four-carbon compound, then release it in bundle-sheath cells where rubisco sits, concentrating CO2 and preventing photorespiration. CAM plants separate in time: night fixation, day release. Photosynthesis versus respiration: photosynthesis stores energy in chloroplasts by day; respiration releases it in mitochondria day and night in every living cell. Note: C4 is spatial separation and CAM temporal separation of the same CO2-concentrating idea."
+    ],
+    [
+     "C3 versus C4 plant example on a hot dry day",
+     "Wheat C3 and maize C4 in high temperature, strong light and limited water: wheat partly closes stomata, internal CO2 falls and photorespiration rises, slowing growth; maize, concentrating CO2 in bundle sheath, continues efficiently with less-open stomata, higher water saving and productivity in heat. In mild humid weather efficiencies may converge because CO2 concentration costs extra ATP in C4. Rice, wheat and potato are C3; maize, sugarcane and millet C4; cactus and pineapple CAM. Note: C4 is not absolutely better; its advantage is conditional on heat, strong light and water shortage."
     ]
    ],
    "key": [
@@ -1482,7 +2029,9 @@
     "Rubisco: First Calvin-cycle enzyme fixing CO2 onto RuBP",
     "RuBP: Ribulose-1,5-bisphosphate, five-carbon CO2 acceptor",
     "3-PGA: 3-phosphoglycerate, first stable three-carbon product",
-    "G3P: Glyceraldehyde-3-phosphate, three-carbon sugar from reduction"
+    "G3P: Glyceraldehyde-3-phosphate, three-carbon sugar from reduction",
+    "Light compensation point: light where photosynthesis equals respiration",
+    "PEP carboxylase: first-fixation enzyme in C4 plants, not binding oxygen"
    ],
    "table": {
     "headers": [
@@ -1505,6 +2054,14 @@
      [
       "3-PGA",
       "3-phosphoglycerate, first stable three-carbon product"
+     ],
+     [
+      "Light compensation point",
+      "Light intensity where photosynthesis equals respiration"
+     ],
+     [
+      "PEP carboxylase",
+      "First-fixation enzyme in C4, does not bind oxygen"
      ]
     ]
    },
@@ -1540,12 +2097,22 @@
     [
      "Photorespiration",
      "Rubisco binding oxygen instead of CO2, wasting carbon and energy"
+    ],
+    [
+     "Photorespiration",
+     "Rubisco binding oxygen, wasting energy and releasing CO2"
+    ],
+    [
+     "Pressure flow",
+     "Sucrose transport in phloem from source to sink by pressure gradient"
     ]
    ],
    "mistakes": [
     "Light-independent reactions do not run in darkness in practice; they need ATP and NADPH from light.",
     "The first CO2 acceptor is five-carbon RuBP; first stable product is three-carbon 3-PGA.",
-    "Per CO2 the cycle needs 3 ATP and 2 NADPH; per glucose 18 and 12."
+    "Per CO2 the cycle needs 3 ATP and 2 NADPH; per glucose 18 and 12.",
+    "The Calvin cycle's direct product is three-carbon G3P, not glucose directly.",
+    "Respiration occurs day and night in every living cell, not only at night opposite photosynthesis."
    ],
    "summary": "Trace the three Calvin-cycle stages and its inputs and outputs, and light, carbon dioxide and temperature factors limiting rate. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1556,6 +2123,10 @@
     [
      "Give an example or function related to Rubisco.",
      "First Calvin-cycle enzyme fixing CO2 onto RuBP."
+    ],
+    [
+     "What does fixing 3 CO2 in the Calvin cycle cost and yield net?",
+     "9 ATP and 6 NADPH, net yield one G3P of six formed, the other five regenerating RuBP."
     ]
    ],
    "keywords": "calvin cycle rubisco RuBP 3-PGA G3P carbon fixation limiting factor photorespiration دورة كالفن روبيسكو The Calvin Cycle and Photosynthesis Factors",
@@ -1590,6 +2161,26 @@
     [
      "Pyruvate fate and fermentation",
      "With oxygen pyruvate enters mitochondria for oxidative decarboxylation and Krebs cycle. Without it, it ferments to regenerate NAD+ needed to continue glycolysis: alcoholic fermentation in yeast and submerged plants — pyruvate → acetaldehyde + CO2 by pyruvate decarboxylase, then acetaldehyde + NADH → ethanol + NAD+ by alcohol dehydrogenase. Lactic fermentation in muscle and some bacteria — pyruvate + NADH → lactate + NAD+ by lactate dehydrogenase, without CO2. Fermentation nets only 2 ATP per glucose, and ethanol or lactate accumulation is toxic, so aerobic respiration is far more efficient. A nucleotide is nitrogenous base + pentose sugar + phosphate; a nucleoside is base + sugar without phosphate; adenosine is a nucleoside, ATP a nucleotide."
+    ],
+    [
+     "Glycolysis steps and its regulated enzymes",
+     "Glycolysis in the cytoplasm has ten steps: investment first, hexokinase phosphorylating glucose with ATP to glucose-6-phosphate, trapping it in the cell, then isomerase, then phosphofructokinase PFK phosphorylating with a second ATP to fructose-1,6-bisphosphate, the main regulated step. The six-carbon splits into two three-carbon molecules, oxidation by glyceraldehyde-3-phosphate dehydrogenase produces NADH, substrate-level phosphorylation produces ATP, ending with pyruvate kinase producing pyruvate and ATP. Yield per glucose: 4 ATP gross, net 2 after investment, 2 NADH and 2 pyruvate. Note: glycolysis needs neither oxygen nor mitochondria, so it works in every living cell."
+    ],
+    [
+     "PFK regulation and ATP energy",
+     "PFK is allosterically regulated: abundant ATP and citrate, signs of energy satiety, inhibit it; AMP and ADP, signs of need, activate it, tuning glycolysis speed to cell demand. Hydrolysis of ATP's terminal phosphate bond releases about 30.5 kJ/mol under standard conditions, coupled to energy-absorbing processes. ATP is a short-lived energy currency made and spent constantly, not stored in quantity; long-term storage is starch and fat. Substrate-level phosphorylation transfers phosphate directly from a high-energy compound to ADP without an electron chain. Note: high ATP slows glycolysis, not speeds it; the cell does not make what it does not need."
+    ],
+    [
+     "Pyruvate fate: oxidation or fermentation kinds",
+     "With oxygen, pyruvate enters mitochondria for complete oxidation. Without it, fermentation regenerates the NAD+ glycolysis needs to continue: alcoholic fermentation in yeast and some flooded plant tissues, pyruvate decarboxylase removing CO2 to acetaldehyde, then alcohol dehydrogenase reducing it with NADH to ethanol; lactic fermentation reducing pyruvate directly to lactate by lactate dehydrogenase, without CO2. Net in both is only 2 ATP per glucose. Ethanol accumulating in flooded roots is toxic, so rice tolerates flooding with aerenchyma carrying oxygen to roots. Note: fermentation's main purpose is NAD+ regeneration; the little energy is a side effect."
+    ],
+    [
+     "Respiratory quotient RQ and anaerobic respiration in plants",
+     "Respiratory quotient RQ is volume of CO2 released over O2 absorbed: for carbohydrate it equals 1, for fats below 1 (about 0.7) because they are hydrogen-richer needing more oxygen, for organic acids above 1. In alcoholic fermentation CO2 releases without O2 uptake, so RQ is theoretically very large. Germinating oily seeds have low RQ; ripening fruits change RQ with substrate. Pasteur effect: oxygen inhibits fermentation and reduces glucose consumption because aerobic respiration is more efficient. Note: RQ diagnoses respiratory food type, not its rate; rate is measured by gas-exchange speed."
+    ],
+    [
+     "Muscle, flooded seed and bread yeast example",
+     "Bread yeast in warm dough ferments sugar alcoholically, dough rising with trapped CO2 and ethanol evaporating in the oven. A flooded rice seed relies on temporary fermentation until oxygen reaches it through aerenchyma; prolonged flooding without oxygen kills it by ethanol accumulation and store exhaustion. Human muscle in intense effort ferments lactically temporarily. The common thread: NAD+ regeneration without oxygen and net 2 ATP. Adding sugar to dough speeds fermentation to a limit; excess salt slows yeast osmotically. Note: bread CO2 is from alcoholic fermentation, yoghurt acidity from bacterial lactic fermentation."
     ]
    ],
    "key": [
@@ -1597,7 +2188,9 @@
     "Fermentation: Incomplete oxidation without oxygen netting 2 ATP",
     "Glycolysis: Glucose oxidation in cytoplasm to two pyruvates",
     "Pyruvate: Three-carbon product of glycolysis",
-    "Substrate-level phosphorylation: ATP made by direct phosphate transfer from substrate to ADP"
+    "Substrate-level phosphorylation: ATP made by direct phosphate transfer from substrate to ADP",
+    "Phosphofructokinase (PFK): regulated glycolysis enzyme, inhibited by ATP, activated by AMP",
+    "Respiratory quotient (RQ): CO2 released over O2 absorbed; 1 for carbohydrate"
    ],
    "table": {
     "headers": [
@@ -1620,6 +2213,14 @@
      [
       "Pyruvate",
       "Three-carbon product of glycolysis"
+     ],
+     [
+      "Phosphofructokinase (PFK)",
+      "Regulated glycolysis enzyme, inhibited by ATP"
+     ],
+     [
+      "Respiratory quotient (RQ)",
+      "CO2 released divided by O2 absorbed"
      ]
     ]
    },
@@ -1655,12 +2256,22 @@
     [
      "ATP",
      "Adenosine triphosphate, the cell energy currency"
+    ],
+    [
+     "Pasteur effect",
+     "Oxygen inhibiting fermentation and reducing glucose consumption"
+    ],
+    [
+     "Aerenchyma",
+     "Tissue with air spaces carrying oxygen to flooded-plant roots"
     ]
    ],
    "mistakes": [
     "Direct glycolysis net is 2 ATP, not 4; four is gross before subtracting investment.",
     "Glycolysis is in cytoplasm, not mitochondria, and occurs without oxygen too.",
-    "Fermentation's main purpose is regenerating NAD+ to continue glycolysis, not large energy yield."
+    "Fermentation's main purpose is regenerating NAD+ to continue glycolysis, not large energy yield.",
+    "Lactic fermentation releases no CO2; only alcoholic removes CO2 from pyruvate.",
+    "High ATP inhibits PFK and slows glycolysis, not speeds it."
    ],
    "summary": "Distinguish aerobic and anaerobic respiration, trace glycolysis and its net products, and pyruvate fate in alcoholic and lactic fermentation. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1671,6 +2282,10 @@
     [
      "Give an example or function related to Fermentation.",
      "Incomplete oxidation without oxygen netting 2 ATP."
+    ],
+    [
+     "A germinating oily seed has RQ 0.7; what do you conclude?",
+     "Its respiratory food is mainly fat, hydrogen-richer and needing more oxygen relative to CO2 released, so RQ falls below 1."
     ]
    ],
    "keywords": "respiration aerobic anaerobic glycolysis pyruvate fermentation ethanol lactate ATP nucleotide تنفس جليكوليز تخمر Cellular Respiration, Glycolysis and Fermentation",
@@ -1712,6 +2327,26 @@
     [
      "Total ATP accounting",
      "By the course's traditional counting NADH = 3 ATP and FADH2 = 2 ATP: glycolysis net 2 ATP + 2 NADH = 8, decarboxylation 2 NADH = 6, Krebs per glucose 6 NADH, 2 FADH2 and 2 ATP = 24, total maximum 38 ATP per glucose — the number expected in the course exam. By modern counting NADH is about 2.5 and FADH2 about 1.5 ATP, total 30–32 ATP depending on the cytosolic NADH shuttle; some lectures state 36–38. Respiration factors: oxygen, optimum temperature, water, substrate, and high CO2 inhibiting. Respiratory quotient RQ is CO2 released over O2 absorbed: 1 for carbohydrate, under 1 for fats, over 1 for organic acids."
+    ],
+    [
+     "Krebs cycle step by step and its yield",
+     "Two-carbon acetyl-CoA enters by joining four-carbon oxaloacetate via citrate synthase, forming six-carbon citrate, then aconitase to isocitrate, then oxidative decarboxylation twice (isocitrate dehydrogenase and alpha-ketoglutarate dehydrogenase) releasing CO2 twice, producing NADH twice and reaching a four-carbon compound, then succinyl-CoA synthetase producing GTP equivalent to ATP, succinate dehydrogenase producing FADH2, fumarase adding water, and malate dehydrogenase producing a third NADH and restoring oxaloacetate. Yield per turn per acetyl: 3 NADH, FADH2, GTP and 2 CO2; doubled per glucose. Note: the cycle consumes no oxygen directly but stops without it as NADH accumulates."
+    ],
+    [
+     "Electron-transport complexes and their inhibitors",
+     "Electrons pass from NADH to complex I, from FADH2 to complex II (succinate dehydrogenase itself), then ubiquinone Q, complex III, cytochrome c, then complex IV (cytochrome oxidase) to oxygen, the final acceptor, forming water. Complexes I, III and IV pump protons to the intermembrane space. Famous inhibitors: rotenone blocks complex I, antimycin A complex III, cyanide and carbon monoxide complex IV, oligomycin blocks ATP synthase stopping the chain by gradient build-up, and uncouplers like DNP leak protons wasting energy as heat. Note: cyanide kills by preventing electrons reaching oxygen, not by preventing oxygen entering lungs."
+    ],
+    [
+     "Chemiosmosis and traditional versus modern ATP accounting",
+     "Mitchell's chemiosmotic theory: the proton gradient across the inner mitochondrial membrane is the energy intermediate, its return through ATP synthase making ATP. Traditional book accounting: NADH gives 3 ATP and FADH2 gives 2, totalling 38 per glucose (8 glycolysis counting cytoplasmic NADH, 6 from pyruvate decarboxylation, 24 from Krebs and chain). Modern accounting with P/O ratios about 2.5 and 1.5 gives 30-32, the difference being cytoplasmic NADH transport cost and shuttle type. In exams write the course 38, mentioning modern if asked. Note: do not mix traditional 38 with modern 30-32 in one calculation."
+    ],
+    [
+     "Alternative pathways: pentose phosphate and cyanide-resistant respiration",
+     "The pentose phosphate pathway in cytoplasm is a partial alternative oxidising glucose-6-phosphate, producing NADPH for building (fats, nucleic acids) and ribose-5-phosphate for nucleotides, without direct ATP, active in growing tissues and oily seeds. Many plants have an alternative oxidase (AOX) in mitochondria passing electrons from Q to oxygen bypassing complexes III and IV, so cyanide does not inhibit it and energy releases as heat; flowers of some plants (lotus, arum) heat this way attracting pollinators and vaporising scent. Note: cyanide-resistant respiration yields less ATP because it bypasses two proton pumps."
+    ],
+    [
+     "Full worked calculation for one glucose",
+     "Traditionally: glycolysis net 2 ATP and 2 cytoplasmic NADH giving 6 by glycerol-phosphate shuttle or 4, totalling 8 or 6; decarboxylating two pyruvates gives 2 mitochondrial NADH = 6; two Krebs turns give 6 NADH = 18, 2 FADH2 = 4, and 2 GTP = 2; total 38 or 36 by shuttle. Modernly: 30-32. Oxygen consumed is 6 molecules and CO2 released 6. Any chain inhibitor stops nearly all yield, leaving only glycolysis and fermentation net 2. Note: the 36 versus 38 difference is the cytoplasmic NADH shuttle, not the Krebs cycle itself."
     ]
    ],
    "key": [
@@ -1719,7 +2354,9 @@
     "Oxaloacetate: Four-carbon first acceptor of acetyl-CoA in Krebs cycle",
     "Citrate: Six-carbon first product of Krebs cycle",
     "Oxidative decarboxylation: Pyruvate conversion to acetyl-CoA with CO2 and NADH",
-    "Electron transport chain: Membrane complexes passing NADH and FADH2 electrons to oxygen"
+    "Electron transport chain: Membrane complexes passing NADH and FADH2 electrons to oxygen",
+    "Chemiosmosis: proton gradient as energy intermediate making ATP, Mitchell",
+    "Alternative oxidase (AOX): cyanide-resistant pathway releasing energy as heat in flowers"
    ],
    "table": {
     "headers": [
@@ -1742,6 +2379,14 @@
      [
       "Oxidative decarboxylation",
       "Pyruvate conversion to acetyl-CoA with CO2 and NADH"
+     ],
+     [
+      "Chemiosmosis",
+      "Proton gradient across membrane making ATP returning through synthase"
+     ],
+     [
+      "Alternative oxidase (AOX)",
+      "Cyanide-resistant electron pathway releasing heat"
      ]
     ]
    },
@@ -1777,12 +2422,22 @@
     [
      "Respiratory quotient",
      "Ratio of CO2 released to O2 absorbed"
+    ],
+    [
+     "P/O ratio",
+     "ATP per oxygen atom reduced, modern 2.5 for NADH"
+    ],
+    [
+     "Pentose phosphate pathway",
+     "Alternative pathway producing NADPH and ribose for building, no direct ATP"
     ]
    ],
    "mistakes": [
     "First Krebs acceptor is oxaloacetate; first product is citrate — do not confuse them.",
     "The key reduced Krebs product is NADH, not the consumed NAD+.",
-    "38 ATP is the course traditional maximum; modern is 30–32 — state the counting when answering."
+    "38 ATP is the course traditional maximum; modern is 30–32 — state the counting when answering.",
+    "Krebs cycle consumes no oxygen directly, but stops without it as NADH accumulates.",
+    "38 ATP is traditional and 30-32 modern accounting; do not mix them in one calculation."
    ],
    "summary": "Trace oxidative decarboxylation, Krebs cycle and its products, electron transport and oxidative phosphorylation, and total ATP by course and modern counting. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1793,6 +2448,10 @@
     [
      "Give an example or function related to Oxaloacetate.",
      "Four-carbon first acceptor of acetyl-CoA in Krebs cycle."
+    ],
+    [
+     "What happens if oligomycin is added to active mitochondria?",
+     "It blocks ATP synthase, the proton gradient builds up, and electron transport and oxygen consumption stop in turn despite intact complexes."
     ]
    ],
    "keywords": "krebs cycle citric acid oxaloacetate acetyl CoA electron transport oxidative phosphorylation ATP 38 دورة كربس سلسلة نقل الإلكترون Krebs Cycle, Electron Transport and ATP Accounting",
@@ -1834,6 +2493,26 @@
     [
      "Growth hormones and ratios",
      "Growth regulators fall in five classes: auxins, cytokinins, gibberellins, abscisic acid and ethylene. Natural auxin IAA is unstable in medium; stable analogues are used — 2,4-D very effective for callus, NAA and IBA for rooting; auxin promotes cell division, elongation and root formation and does not inhibit root growth at suitable concentrations. Cytokinins such as kinetin and BAP or 6-BA promote cell division and shoot formation. The relative auxin:cytokinin ratio decides fate: relatively high auxin favours rooting, relatively high cytokinin favours shooting, and a balanced ratio favours callus; exact concentrations vary with species and medium. Gibberellin GA3 elongates stems and breaks seed dormancy and does not mainly induce callus shooting. Abscisic acid ABA inhibits division and promotes somatic embryos and dormancy. Ethylene gas ripens fruit and may accumulate in culture vessels hindering growth, needing ventilation. Hormones are usually dissolved in a little KOH, NaOH or alcohol before adding to medium."
+    ],
+    [
+     "History of tissue culture and totipotency",
+     "The idea began with Haberlandt in 1902, who tried culturing single plant cells and predicted their totipotency, realised practically with sterile media and discovery of auxins and cytokinins in the mid-twentieth century. Totipotency is every living cell holding the plant's complete genetic material, so theoretically able to rebuild a whole plant, but practically response differs by cell type, age and hormonal state; meristematic and young cells are abler than specialised dead ones like vessels. Culture proceeds under sterile controlled temperature, light and medium. Note: totipotency is genetic potential, not success guarantee; medium, hormones and sterility are conditions of realisation."
+    ],
+    [
+     "MS medium and its components in detail",
+     "The famous Murashige and Skoog MS medium contains: macronutrients at high concentrations (nitrogen, phosphorus, potassium, calcium, magnesium, sulphur, each at least 0.1% of plant dry weight), micronutrients (chelated iron, manganese, zinc, boron, copper, molybdenum, sometimes nickel and aluminium in formulations), vitamins chiefly thiamine B1, nicotinic acid and pyridoxine, a fixed carbon source usually 2-3% sucrose because cultured tissues photosynthesise weakly, agar 0.6-0.8% for solid medium or none for liquid, and pH about 5.7 before autoclave sterilisation. Note: sucrose in medium is energy food, not mere sweetening; without it non-autotrophic tissues starve."
+    ],
+    [
+     "The five growth-hormone groups and medium examples",
+     "Growth regulators form five groups: auxins, natural IAA unstable in medium so stable analogues are used, 2,4-D commonest for callus induction and NAA and IBA for rooting; cytokinins such as kinetin, BAP, zeatin and 2iP stimulating cell division and lateral shoots and breaking apical dominance; gibberellins, chiefly GA3, for internode elongation and seed germination; abscisic acid ABA, dormancy and stomatal-closing hormone, rarely used; ethylene, fruit-ripening and senescence gas, accumulating in closed culture vessels and sometimes harming. Note: IAA is the natural auxin, but 2,4-D is the medium choice for its stability, not because it is natural."
+    ],
+    [
+     "Auxin-to-cytokinin ratio, plant growth and movements",
+     "Skoog and Miller's rule: relatively high auxin to cytokinin induces roots, relatively high cytokinin induces shoots, approximate balance keeps undifferentiated callus; exact concentrations differ by species and medium, no absolute numbers. The same hormones govern the whole plant: auxin elongation, apical dominance and photo- and geotropism (growth movement toward a stimulus), cytokinin division and delayed senescence, gibberellin elongation and flowering, ABA dormancy and drought tolerance, ethylene ripening and abscission. Nastic movements like sensitive-plant leaf closing are rapid turgor movements, not growth. Note: tropism is slow directed growth; nastic movement is rapid reversible turgor change."
+    ],
+    [
+     "Example of choosing medium for two different goals",
+     "Goal of multiplying potato shoots: MS medium with relatively high cytokinin and low auxin, plant branches, then shoots move to rooting medium with auxin. Goal of callus for salinity-tolerance selection: medium with 2,4-D auxin and graded salt; tolerant cells survive then regenerate plants. Same explant and same basal medium, hormones direct fate. Excess sucrose raises medium osmolarity and may hinder water uptake. Activated charcoal is sometimes added to absorb toxic phenolic compounds wounded tissues secrete. Note: changing hormone alone can flip outcome from roots to shoots to callus."
     ]
    ],
    "key": [
@@ -1841,7 +2520,9 @@
     "Explant: Mother-plant piece starting the culture",
     "Totipotency: Living cell ability to grow into a whole plant because it contains the complete genetic material",
     "Callus: Mass of undifferentiated dividing cells in culture",
-    "Auxin: Hormone promoting division, elongation and rooting, such as 2,4-D and IAA"
+    "Auxin: Hormone promoting division, elongation and rooting, such as 2,4-D and IAA",
+    "MS medium (Murashige and Skoog): most famous tissue-culture medium, pH about 5.7",
+    "Tropism: directed growth toward a stimulus like light and gravity, by auxin"
    ],
    "table": {
     "headers": [
@@ -1864,6 +2545,14 @@
      [
       "Callus",
       "Mass of undifferentiated dividing cells in culture"
+     ],
+     [
+      "MS medium",
+      "Most famous tissue-culture medium, pH about 5.7, sucrose 2-3%"
+     ],
+     [
+      "Tropism",
+      "Directed growth toward a stimulus like light and gravity"
      ]
     ]
    },
@@ -1899,12 +2588,22 @@
     [
      "Dedifferentiation",
      "Specialised cell returning to division and callus formation"
+    ],
+    [
+     "Haberlandt",
+     "Father of tissue culture, predicted totipotency in 1902"
+    ],
+    [
+     "Nastic movement",
+     "Rapid non-directional turgor movement like sensitive-plant closing"
     ]
    ],
    "mistakes": [
     "The explant need not be leaf; it may be tip, node, root or embryo.",
     "High auxin ratio for rooting, low for shoots, equal for callus.",
-    "Potassium is a medium macronutrient, not micro, and sucrose usually does not exceed 3–4%."
+    "Potassium is a medium macronutrient, not micro, and sucrose usually does not exceed 3–4%.",
+    "2,4-D is a stable synthetic auxin analogue; the natural one is IAA - do not reverse.",
+    "Hormone ratios are relative, differing by species and medium, not fixed absolute numbers."
    ],
    "summary": "Define tissue culture and cell totipotency, medium components, growth hormones and auxin–cytokinin ratios. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1915,6 +2614,10 @@
     [
      "Give an example or function related to Explant.",
      "Mother-plant piece starting the culture."
+    ],
+    [
+     "A medium has relatively high cytokinin and low auxin; what is expected?",
+     "Induction of lateral vegetative shoots more than roots, by Skoog and Miller's rule, exact concentration differing by species."
     ]
    ],
    "keywords": "tissue culture explant totipotency callus auxin cytokinin agar medium micropropagation زراعة أنسجة كالوس أوكسين Plant Tissue Culture: Concept, Medium and Hormones",
@@ -1949,6 +2652,26 @@
     [
      "Advantages, disadvantages and cell cycle",
      "Advantages: rapid mass multiplication year-round from small pieces, plants true to type, disease-free, far less space and energy than field, new varieties and mutant selection, propagating the conventionally impossible. Disadvantages: laboratory cost, expertise and strict sterility, contamination losing cultures, somaclonal variation possibly changing traits, difficult hardening of some species, ethylene accumulation. Cell cycle: G1 growth, S DNA replication, G2 growth and synthesis of division enzymes, then M division; the statement that G2 cells grow and make division enzymes is true. Explant source affects callus formation and speed, so it is false that it does not affect it. Dry sterilisation by dry heat for glass and metal tools, wet by autoclave for media, filtration for heat-sensitive solutions such as hormones and vitamins."
+    ],
+    [
+     "Practical steps, sterilisation and growth room",
+     "Steps in order: prepare medium and autoclave-sterilise it (121°C, about 15 pounds pressure, 15-20 minutes), select a healthy mother plant and surface-sterilise the explant with 70% alcohol then sodium hypochlorite, washing three times in sterile distilled water, inoculate in a sterile laminar-airflow cabinet, move to a growth room at 15-20°C in the book with artificial light 3000-5000 lux and a photoperiod, subculture periodically to fresh medium, separate and root shoots, then transfer to greenhouse for hardening. Bacterial or fungal contamination is the commonest failure cause. Note: surface sterilisation kills surface contaminants, not inside tissue; a healthy mother plant is a condition."
+    ],
+    [
+     "Culture types by explant",
+     "Meristem-tip culture produces virus-free plants because the tip grows faster than virus spread and lacks conducting vessels for it; anther and pollen culture produces haploid plants whose chromosomes are doubled with colchicine, becoming genetically uniform for breeding; embryo culture rescues hybrid embryos that cannot grow in seed; protoplast culture (wall-less cells) fuses two species' cells into a somatic hybrid; cell-suspension culture in liquid medium produces secondary compounds like drugs and pigments; callus and somatic-embryo culture for propagation. Note: virus-free does not mean virus-resistant; it may be reinfected in the field."
+    ],
+    [
+     "Applications: propagation, breeding and genetic transformation",
+     "Micropropagation produces thousands of genetically identical plants from one mother in small space and short time, without seasonality or disease, basis of ornamental, banana and potato industries. Breeding benefits from haploids, somaclonal variation (genetic changes appearing in callus possibly giving new traits), and selecting cells tolerant to salinity or herbicide in medium then regenerating plants. Genetic transformation requires: delivering the gene to a cell nucleus, the cell staying alive, easy identification of transformed cells by a marker gene, and the cell dividing into a whole plant. Coated somatic embryos make synthetic seeds. Note: somaclonal variation is a breeding advantage and a clonal-propagation defect."
+    ],
+    [
+     "Advantages, disadvantages, hardening and area figures",
+     "Advantages: rapid identical disease-free propagation, tiny area (plants needing 25,000 m2 traditionally may be produced in about 10 m2 in the laboratory in the book example), year-round production, genetic-resource conservation, and compound production. Disadvantages: laboratory and trained-labour cost, contamination, unwanted somaclonal variation, and hardening difficulty in some species. Hardening is a necessary gradient: laboratory plants have thin cuticle, weak roots, high-humidity habit and ready sucrose, so they move gradually to lower humidity, stronger light and soil until depending on their own photosynthesis. Note: culture success is measured not by shoot number in the tube but survival percentage after hardening in the field."
+    ],
+    [
+     "Example of commercial virus-free potato production",
+     "Virus-infected potato produces small degenerating tubers generation after generation because the tuber carries virus. Solution: excise and culture a meristem tip, test resulting plants for virus, micropropagate healthy ones, produce laboratory microtubers then certified seed potato for field. Laboratory cost is repaid by higher productivity and clean seed. Same logic for disease-free banana and sugarcane. But growing clean plants does not remove need to control insect vectors in the field. Note: micropropagation preserves both genetic trait and disease freedom if started from a tested healthy mother."
     ]
    ],
    "key": [
@@ -1956,7 +2679,9 @@
     "Hardening: Gradual acclimatisation of rooted plants from laboratory to field",
     "Subculture: Periodic transfer of culture to fresh medium for multiplication",
     "Anther culture: Culture producing haploid plants",
-    "Embryo rescue: Culturing a hybrid embryo unable to grow in the seed"
+    "Embryo rescue: Culturing a hybrid embryo unable to grow in the seed",
+    "Micropropagation: producing thousands of identical plants from one mother in the laboratory",
+    "Somaclonal variation: genetic changes appearing in callus cells"
    ],
    "table": {
     "headers": [
@@ -1979,6 +2704,14 @@
      [
       "Anther culture",
       "Culture producing haploid plants"
+     ],
+     [
+      "Micropropagation",
+      "Thousands of identical plants from one mother plant in the laboratory"
+     ],
+     [
+      "Somaclonal variation",
+      "Genetic changes in callus, breeding advantage and propagation defect"
      ]
     ]
    },
@@ -2014,12 +2747,22 @@
     [
      "Sodium hypochlorite",
      "Surface disinfectant for explants after 70% alcohol"
+    ],
+    [
+     "Colchicine",
+     "Substance doubling chromosomes, converting haploid to uniform"
+    ],
+    [
+     "Synthetic seeds",
+     "Coated somatic embryos sown like seeds"
     ]
    ],
    "mistakes": [
     "Meristem culture yields virus-free plants, not necessarily genetically virus-resistant ones.",
     "Surface sterilisation is 70% alcohol then hypochlorite, not 50% alcohol alone.",
-    "Explant source affects callus formation, and preferred light is 3000–5000 lux."
+    "Explant source affects callus formation, and preferred light is 3000–5000 lux.",
+    "A virus-free plant is not virus-resistant; it may be reinfected in the field.",
+    "Hardening is not a formality; without gradation delicate laboratory plants die in the field."
    ],
    "summary": "Order propagation, sterilisation and hardening steps, culture types, applications from virus-free plants to haploids and somatic embryos, and advantages and disadvantages. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2030,6 +2773,10 @@
     [
      "Give an example or function related to Hardening.",
      "Gradual acclimatisation of rooted plants from laboratory to field."
+    ],
+    [
+     "Why does meristem-tip culture produce virus-free plants?",
+     "Because the meristem tip divides rapidly and lacks conducting vessels for virus spread, so virus usually has not reached it when excised and cultured."
     ]
    ],
    "keywords": "meristem culture virus free hardening subculture anther haploid embryo rescue somatic embryo sterilization زراعة أنسجة تعقيم أقلمة Tissue Culture Steps, Applications and Advantages",
@@ -11215,6 +11962,552 @@
    "type": "short-answer",
    "difficulty": "hard",
    "source": "2025-2026 makeup p.2 (tissue culture)"
+  },
+  {
+   "id": "pp-q477",
+   "lessonId": "cell-wall-membrane",
+   "topic": "The Plant Cell: Cell Wall and Plasma Membrane",
+   "question": "A dead xylem vessel has a thick lignified wall; a cork cell wall is suberin-impregnated. What is the main functional difference?",
+   "choices": [
+    "The vessel conducts water and resists tension; cork insulates and blocks water loss",
+    "The vessel insulates and blocks water; cork conducts water to leaves",
+    "Both mainly conduct water by transpiration",
+    "Both are living and absorb salts actively"
+   ],
+   "correctIndex": 0,
+   "explanation": "Lignin strengthens the vessel wall for conduction and tension resistance; suberin in cork blocks water and insulates.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q478",
+   "lessonId": "cell-wall-membrane",
+   "topic": "The Plant Cell: Cell Wall and Plasma Membrane",
+   "question": "Why do unsaturated fatty acids increase plasma-membrane fluidity?",
+   "choices": [
+    "They are heavier and move slower",
+    "Cis bonds bend tails, preventing tight packing",
+    "They carry extra phosphate",
+    "They turn the membrane into one layer"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cis bends prevent tight tail packing, keeping the membrane more fluid, especially in cold.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q479",
+   "lessonId": "organelles",
+   "topic": "Plant Cell Organelles and Their Functions",
+   "question": "A secretory protein will be built, modified and secreted. What is the correct organelle order?",
+   "choices": [
+    "Golgi, then rough ER, then nucleus",
+    "Nucleus makes the protein, then vacuole stores it",
+    "Rough-ER ribosome, then Golgi, then secretory vesicle",
+    "Mitochondrion, then plastid, then Golgi"
+   ],
+   "correctIndex": 2,
+   "explanation": "Translation on rough-ER ribosomes, modification and packaging in Golgi, then secretory vesicles.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q480",
+   "lessonId": "organelles",
+   "topic": "Plant Cell Organelles and Their Functions",
+   "question": "True or false: plastid and mitochondrial ribosomes are 80S like cytoplasmic ribosomes.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: plastid and mitochondrial ribosomes are 70S like bacteria; cytoplasmic ones are 80S.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q481",
+   "lessonId": "solutions-colloids",
+   "topic": "Solutions: True Solutions, Colloids and Suspensions",
+   "question": "A system scatters a light beam, does not settle on standing, and does not pass a dialysis membrane. What is it?",
+   "choices": [
+    "True solution",
+    "Suspension",
+    "Oil emulsion only",
+    "Colloidal solution"
+   ],
+   "correctIndex": 3,
+   "explanation": "Light scattering, no settling and dialysis retention are colloid properties.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q482",
+   "lessonId": "solutions-colloids",
+   "topic": "Solutions: True Solutions, Colloids and Suspensions",
+   "question": "Complete: precipitation of colloidal particles when their electric double layer is destroyed by electrolyte is called ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Flocculation",
+   "explanation": "Flocculation is colloid precipitation by destroying the electric double layer, the basis of alum water purification.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q483",
+   "lessonId": "water-imbibition-diffusion",
+   "topic": "Properties of Water, Imbibition and Diffusion",
+   "question": "A cell with solute potential -0.9 and pressure +0.4 MPa is placed in pure water. What happens?",
+   "choices": [
+    "Water enters because its total potential -0.5 is below pure water zero",
+    "No movement because pressure balances solute",
+    "Water leaves because its potential is positive",
+    "The cell bursts for lack of a wall"
+   ],
+   "correctIndex": 0,
+   "explanation": "Total potential -0.5 is below pure-water zero, so water enters and turgor rises to equilibrium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q484",
+   "lessonId": "water-imbibition-diffusion",
+   "topic": "Properties of Water, Imbibition and Diffusion",
+   "question": "True or false: protein imbibition of water is maximal at the isoelectric point.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: protein imbibition is lowest at the isoelectric point and rises toward acidity or alkalinity.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q485",
+   "lessonId": "osmosis-transport",
+   "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
+   "question": "A plant wilts in moist saline soil despite abundant water. Best explanation?",
+   "choices": [
+    "Transpiration stopped completely",
+    "Soil water potential is lower than root potential so water does not enter: physiological drought",
+    "Stomata absorbed salt and closed permanently",
+    "The root needs ATP for osmosis and ran out"
+   ],
+   "correctIndex": 1,
+   "explanation": "Soil salinity lowers its water potential below the root's, stopping entry - physiological drought; osmosis needs no ATP.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q486",
+   "lessonId": "osmosis-transport",
+   "topic": "Osmosis, Plasmolysis and Membrane Transport Types",
+   "question": "Which description of antiport is correct?",
+   "choices": [
+    "Two substances together one way with direct ATP",
+    "Water diffusion through aquaporin",
+    "Secondary transport of two substances oppositely, driven by an ion gradient without direct ATP",
+    "Vesicle expelling a large substance"
+   ],
+   "correctIndex": 2,
+   "explanation": "Antiport is opposite-direction exchange driven by a ready gradient, like H+ in for Na+ out, without direct ATP.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q487",
+   "lessonId": "water-absorption-ascent",
+   "topic": "Water Absorption and Ascent in the Plant",
+   "question": "A transplanted seedling wilts despite soil watering, then recovers after days. Most likely cause?",
+   "choices": [
+    "Death of all stem cells",
+    "Casparian strip closed permanently",
+    "Root pressure rose too high",
+    "Root hairs tore, absorption fell until they regenerated"
+   ],
+   "correctIndex": 3,
+   "explanation": "Transplanting tears root hairs, absorption surface falls while transpiration continues; recovery follows new hairs.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q488",
+   "lessonId": "water-absorption-ascent",
+   "topic": "Water Absorption and Ascent in the Plant",
+   "question": "Complete: formation of an air bubble blocking a xylem vessel under severe tension is called ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Cavitation (embolism)",
+   "explanation": "Cavitation is an air bubble forming in a vessel under transpiration tension, blocking water flow.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q489",
+   "lessonId": "transpiration-stomata",
+   "topic": "Transpiration, Stomata and Guttation",
+   "question": "Order stomatal opening: 1 water enters guard cells 2 protons leave 3 potassium enters, malate forms 4 blue light activates pump",
+   "choices": [
+    "4, then 2, then 3, then 1",
+    "1, then 3, then 2, then 4",
+    "2, then 4, then 1, then 3",
+    "3, then 1, then 4, then 2"
+   ],
+   "correctIndex": 0,
+   "explanation": "Blue light activates the proton pump, protons leave, potassium enters and malate forms, then water enters and guard cells swell.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q490",
+   "lessonId": "transpiration-stomata",
+   "topic": "Transpiration, Stomata and Guttation",
+   "question": "True or false: guttation droplets exit as vapour from stomata by transpiration.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: guttation is liquid exiting hydathodes by root pressure, not vapour from stomata.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q491",
+   "lessonId": "mineral-macro",
+   "topic": "Mineral Nutrition: Essential and Macronutrients",
+   "question": "Interveinal yellowing of old leaves with green veins, young leaves healthy. Likely lacking element?",
+   "choices": [
+    "Calcium",
+    "Magnesium",
+    "Iron",
+    "Boron"
+   ],
+   "correctIndex": 1,
+   "explanation": "Magnesium is mobile and the chlorophyll centre, withdrawn from old to young leaves, yellowing old leaves between veins.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q492",
+   "lessonId": "mineral-macro",
+   "topic": "Mineral Nutrition: Essential and Macronutrients",
+   "question": "Which element acts as osmotic regulator and stomatal opener without entering stable organic compounds?",
+   "choices": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Sulphur"
+   ],
+   "correctIndex": 2,
+   "explanation": "Potassium is a free ion, osmotic regulator, enzyme activator and stomatal opener, entering no stable organic compounds.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q493",
+   "lessonId": "mineral-micro",
+   "topic": "Micronutrients, Deficiency Symptoms and Ion Uptake",
+   "question": "Severe interveinal yellowing of young leaves in calcareous alkaline soil despite soil iron. Explanation?",
+   "choices": [
+    "Iron entered chlorophyll structure and increased",
+    "Excess molybdenum blocked iron",
+    "Iron is mobile and withdrawn to old leaves",
+    "Soil alkalinity precipitated iron insoluble, reducing availability"
+   ],
+   "correctIndex": 3,
+   "explanation": "In alkaline soil iron precipitates insoluble, availability falls despite presence; iron is immobile so symptoms are young.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q494",
+   "lessonId": "mineral-micro",
+   "topic": "Micronutrients, Deficiency Symptoms and Ion Uptake",
+   "question": "Complete: element part of nitrate reductase and nitrogenase, whose deficiency resembles nitrogen deficiency, is ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Molybdenum",
+   "explanation": "Molybdenum is part of nitrate reductase and nitrogenase; its absence blocks nitrogen use.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q495",
+   "lessonId": "enzymes-basics",
+   "topic": "Enzymes: Nature, Specificity and Mechanism",
+   "question": "Which statement about enzymes is correct?",
+   "choices": [
+    "Lowers activation energy by stabilising transition state, not consumed",
+    "Changes reaction direction and free energy",
+    "Raises activation energy, speeding reaction",
+    "Always supplies reaction with ATP"
+   ],
+   "correctIndex": 0,
+   "explanation": "Enzymes lower activation energy by stabilising the transition state, are not consumed, and do not change free energy or direction.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q496",
+   "lessonId": "enzymes-basics",
+   "topic": "Enzymes: Nature, Specificity and Mechanism",
+   "question": "True or false: all enzymes are proteins, and ATP is a common coenzyme.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: ribozymes are catalytic RNA, and ATP is a substrate and phosphate donor, not a coenzyme.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q497",
+   "lessonId": "enzymes-classes-inhibition",
+   "topic": "Enzyme Classification, Activity Factors and Inhibition",
+   "question": "An inhibitor stopped an enzyme; adding substrate restored activity. Inhibition type?",
+   "choices": [
+    "Non-competitive",
+    "Competitive",
+    "Uncompetitive",
+    "Irreversible covalent"
+   ],
+   "correctIndex": 1,
+   "explanation": "Restoration by excess substrate is the mark of competitive inhibition alone.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q498",
+   "lessonId": "enzymes-classes-inhibition",
+   "topic": "Enzyme Classification, Activity Factors and Inhibition",
+   "question": "An enzyme has very small Km compared with another for the same substrate. Meaning?",
+   "choices": [
+    "Its maximum rate is zero",
+    "Its substrate affinity is lower",
+    "Its substrate affinity is higher",
+    "It is unaffected by temperature"
+   ],
+   "correctIndex": 2,
+   "explanation": "Small Km means half maximum rate at lower substrate concentration, so affinity is higher.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q499",
+   "lessonId": "photosynthesis-light",
+   "topic": "Photosynthesis: Light Reactions and Photophosphorylation",
+   "question": "Where does oxygen released in photosynthesis come from?",
+   "choices": [
+    "From carbon dioxide",
+    "From soil nitrate",
+    "From glucose breakdown",
+    "From water splitting in photosystem II"
+   ],
+   "correctIndex": 3,
+   "explanation": "Oxygen comes from water splitting by the photosystem II complex, proven by isotopes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q500",
+   "lessonId": "photosynthesis-light",
+   "topic": "Photosynthesis: Light Reactions and Photophosphorylation",
+   "question": "Complete: photophosphorylation using photosystem I alone, producing ATP only without oxygen, is called ......",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Cyclic photophosphorylation",
+   "explanation": "Cyclic uses PSI alone and produces ATP only, no NADPH or oxygen.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q501",
+   "lessonId": "calvin-cycle",
+   "topic": "The Calvin Cycle and Photosynthesis Factors",
+   "question": "Fixing 3 CO2 in the Calvin cycle costs and yields net?",
+   "choices": [
+    "9 ATP, 6 NADPH and one G3P molecule",
+    "18 ATP, 12 NADPH and glucose",
+    "3 ATP, 3 NADPH and 3 G3P",
+    "9 ATP only and 6 G3P net"
+   ],
+   "correctIndex": 0,
+   "explanation": "Per 3 CO2 cost is 9 ATP and 6 NADPH, net yield one G3P of six.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q502",
+   "lessonId": "calvin-cycle",
+   "topic": "The Calvin Cycle and Photosynthesis Factors",
+   "question": "Why do C4 plants outperform C3 in severe heat and strong light?",
+   "choices": [
+    "They never respire",
+    "They concentrate CO2 at rubisco, preventing photorespiration",
+    "Their stomata are always open at night",
+    "They need no ATP"
+   ],
+   "correctIndex": 1,
+   "explanation": "C4 concentrates CO2 in bundle-sheath cells at rubisco, preventing oxygen binding and photorespiration.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q503",
+   "lessonId": "glycolysis-fermentation",
+   "topic": "Cellular Respiration, Glycolysis and Fermentation",
+   "question": "The main purpose of fermentation without oxygen is?",
+   "choices": [
+    "Making oxygen for the cell",
+    "Building glucose from pyruvate",
+    "Regenerating NAD+ to continue glycolysis",
+    "Producing 38 ATP"
+   ],
+   "correctIndex": 2,
+   "explanation": "Fermentation regenerates NAD+ by reducing pyruvate or its derivative; net energy is only 2 ATP.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q504",
+   "lessonId": "glycolysis-fermentation",
+   "topic": "Cellular Respiration, Glycolysis and Fermentation",
+   "question": "True or false: lactic fermentation releases CO2 as a main product like alcoholic fermentation.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: lactic reduces pyruvate to lactate without CO2; only alcoholic removes CO2.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q505",
+   "lessonId": "krebs-etc",
+   "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
+   "question": "Cyanide is added to active mitochondria. What happens?",
+   "choices": [
+    "ATP making increases",
+    "Proton gradient is uncoupled like DNP",
+    "Cytoplasmic glycolysis is directly inhibited",
+    "Complex IV is inhibited, chain stops despite oxygen"
+   ],
+   "correctIndex": 3,
+   "explanation": "Cyanide inhibits cytochrome oxidase complex IV, preventing electrons reaching oxygen.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q506",
+   "lessonId": "krebs-etc",
+   "topic": "Krebs Cycle, Electron Transport and ATP Accounting",
+   "question": "Complete: yield of one Krebs turn per acetyl-CoA is 3 NADH, ......, GTP and 2 CO2.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "One FADH2",
+   "explanation": "Each Krebs turn produces 3 NADH, one FADH2, GTP and 2 CO2.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q507",
+   "lessonId": "tissue-culture-basics",
+   "topic": "Plant Tissue Culture: Concept, Medium and Hormones",
+   "question": "Culture medium with relatively high cytokinin and low auxin. Expected outcome mainly?",
+   "choices": [
+    "Lateral vegetative shoots",
+    "Roots only",
+    "Dead callus",
+    "Sexual seeds"
+   ],
+   "correctIndex": 0,
+   "explanation": "By Skoog and Miller's rule relatively high cytokinin induces shoots; high auxin induces roots.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q508",
+   "lessonId": "tissue-culture-basics",
+   "topic": "Plant Tissue Culture: Concept, Medium and Hormones",
+   "question": "Why is 2,4-D used in medium more than IAA though IAA is natural?",
+   "choices": [
+    "It is a stronger cytokinin",
+    "It is a stable auxin analogue not rapidly degraded in medium",
+    "It is a carbon source",
+    "It sterilises the medium"
+   ],
+   "correctIndex": 1,
+   "explanation": "2,4-D is a stable synthetic auxin analogue, while natural IAA is unstable in medium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q509",
+   "lessonId": "tissue-culture-applications",
+   "topic": "Tissue Culture Steps, Applications and Advantages",
+   "question": "Why does meristem-tip culture usually produce virus-free plants?",
+   "choices": [
+    "Virus dies in agar",
+    "The plant becomes genetically resistant",
+    "The tip divides rapidly without conducting vessels for virus spread, so virus has not reached it",
+    "The medium contains an antiviral"
+   ],
+   "correctIndex": 2,
+   "explanation": "The meristem tip grows rapidly without conducting vessels, so virus usually has not reached it at excision.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "pp-q510",
+   "lessonId": "tissue-culture-applications",
+   "topic": "Tissue Culture Steps, Applications and Advantages",
+   "question": "True or false: a virus-free plant is resistant and cannot be infected in the field.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: virus-free means currently uninfected; it can be reinfected by field vectors.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
   }
  ],
  "flashcards": [
