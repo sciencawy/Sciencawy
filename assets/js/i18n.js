@@ -408,7 +408,7 @@ window.SCIENCAWY_I18N = {
   "الفقاريات 2": "Vertebrates 2",
   "23 درسًا · 889 سؤالًا · 138 بطاقة": "23 lessons · 889 questions · 138 cards",
   "18 درسًا · 664 سؤالًا · 72 بطاقة": "18 lessons · 664 questions · 72 cards",
-  "17 درسًا · 529 سؤالًا · 102 بطاقة": "17 lessons · 529 questions · 102 cards",
+  "17 درسًا · 563 سؤالًا · 102 بطاقة": "17 lessons · 563 questions · 102 cards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
   "درسًا": "lessons",
@@ -433,11 +433,11 @@ window.SCIENCAWY_I18N = {
     "Sciencawy's eleven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و664 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 664 questions and 72 review flashcards, with past exam questions and extra practice questions.",
-  "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
-    "17 lessons, 529 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
+  "17 درسًا و563 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
+    "17 lessons, 563 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
   "72 بطاقة": "72 cards",
   "17 درسًا": "17 lessons",
-  "529 سؤالًا": "529 questions",
+  "563 سؤالًا": "563 questions",
   "102 بطاقة": "102 cards",
   "23 درسًا و889 سؤالًا و138 بطاقة مراجعة، من الحلقيات والمفصليات للرخويات وشوكيات الجلد، مع صور تعليمية من المادة.":
     "23 lessons, 889 questions and 138 review flashcards, from annelids and arthropods to molluscs and echinoderms, with educational figures from the material.",
