@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://fqvfufrmwgcmlmnxjmyf.supabase.co https://sciencawy-api.sciencaawy.workers.dev; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إدارة المقررات | ساينساوي</title>
-<meta name="description" content="رفع مادة مقرر جديد إلى ساينساوي لمعالجتها ومراجعتها قبل النشر.">
+<title>بيانات الطلاب | ساينساوي</title>
+<meta name="description" content="بيانات الطلاب المسجلين في ساينساوي، للإدارة فقط.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css?v=20261228i">
 <link rel="canonical" href="https://sciencawy.github.io/Sciencawy/admin.html">
@@ -18,18 +18,18 @@
 <link rel="apple-touch-icon" href="assets/icon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ساينساوي">
-<meta property="og:title" content="إدارة المقررات | ساينساوي">
-<meta property="og:description" content="رفع مادة مقرر جديد إلى ساينساوي لمعالجتها ومراجعتها قبل النشر.">
+<meta property="og:title" content="بيانات الطلاب | ساينساوي">
+<meta property="og:description" content="بيانات الطلاب المسجلين في ساينساوي، للإدارة فقط.">
 <meta property="og:url" content="https://sciencawy.github.io/Sciencawy/admin.html">
 <meta property="og:image" content="https://sciencawy.github.io/Sciencawy/assets/icon.svg">
 <meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="إدارة المقررات | ساينساوي">
-<meta name="twitter:description" content="رفع مادة مقرر جديد إلى ساينساوي لمعالجتها ومراجعتها قبل النشر.">
+<meta name="twitter:title" content="بيانات الطلاب | ساينساوي">
+<meta name="twitter:description" content="بيانات الطلاب المسجلين في ساينساوي، للإدارة فقط.">
 <meta name="twitter:image" content="https://sciencawy.github.io/Sciencawy/assets/icon.svg">
 <link rel="preconnect" href="https://fqvfufrmwgcmlmnxjmyf.supabase.co" crossorigin>
 <link rel="preconnect" href="https://sciencawy-api.sciencaawy.workers.dev" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "ساينساوي", "url": "https://sciencawy.github.io/Sciencawy/admin.html", "inLanguage": ["ar", "en"], "description": "رفع مادة مقرر جديد إلى ساينساوي لمعالجتها ومراجعتها قبل النشر."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "ساينساوي", "url": "https://sciencawy.github.io/Sciencawy/admin.html", "inLanguage": ["ar", "en"], "description": "بيانات الطلاب المسجلين في ساينساوي، للإدارة فقط."}</script>
 <script src="assets/js/config.js?v=20261228a"></script>
 <script src="assets/js/guard.js?v=20261228m"></script>
 </head>
@@ -44,31 +44,12 @@
 </div></header>
 <main id="main">
 <section class="page-hero"><div class="container">
-<span class="eyebrow">إدارة المقررات</span>
-<h1>رفع مادة مقرر</h1>
-<p>الصفحة دي لإدخال مادة مقرر جديد: ملفات PDF أو صور أو نصوص. المادة بتتعالج وتتقسم وتتفهرس، وبعدين تتراجع قبل أي نشر للطلاب.</p>
+<span class="eyebrow">الإدارة</span>
+<h1>بيانات الطلاب</h1>
+<p>الصفحة دي لإدارة ساينساوي فقط، وبتظهر للإيميلين الإداريين بعد تسجيل الدخول بجوجل.</p>
 </div></section>
 <section class="section" style="padding-top:20px"><div class="container">
-<div class="notice" data-service-notice hidden></div>
-<div data-admin-dash style="margin-bottom:28px"></div>
-<form class="feedback-form" id="ingest-form">
-<div class="field"><label for="admin-key">مفتاح الإدارة</label>
-<input id="admin-key" name="admin_key" type="password" autocomplete="off" required>
-<p class="form-note">المفتاح بيتبعت لخدمة الإدخال بس، ومش بيتحفظ في المتصفح.</p></div>
-<div class="field"><label for="course-title">اسم المقرر</label>
-<input id="course-title" name="course_title" type="text" required></div>
-<div class="field"><label for="course-slug">معرّف المقرر بالإنجليزية (slug)</label>
-<input id="course-slug" name="course_slug" type="text" dir="ltr" placeholder="molecular-biology" required></div>
-<div class="field"><label for="lesson-title">اسم الدرس أو الجزء (اختياري)</label>
-<input id="lesson-title" name="lesson_title" type="text"></div>
-<div class="field"><label for="files">ملفات المادة</label>
-<input id="files" name="files" type="file" multiple accept=".pdf,.txt,.md,.png,.jpg,.jpeg,.webp" required>
-<p class="form-note">PDF أو صور أو نصوص. الصفحات الممسوحة ضوئيًا بتتقرأ بـOCR عند الحاجة.</p></div>
-<label class="checkline"><input type="checkbox" name="rights" required> المادة دي من حقي أستخدمها، أو معايا إذن صاحبها، أو هي ملخصات أصلية من إعدادنا.</label>
-<div class="hero-actions"><button class="btn btn-primary" type="submit">ارفع وعالج المادة</button></div>
-<p class="form-status" id="ingest-status" role="status" aria-live="polite"></p>
-<pre class="result-box" id="ingest-result" hidden></pre>
-</form>
+<div data-admin-students></div>
 </div></section>
 </main>
 <footer class="site-footer"><div class="container footer-compact">
@@ -78,8 +59,8 @@
 <span class="footer-copy">© <span data-year></span> ساينساوي</span>
 </div></footer>
 <script defer src="assets/js/config.js?v=20261228a"></script>
-<script defer src="assets/js/i18n.js?v=20261228i"></script>
-<script defer src="assets/js/app.js?v=20261228o"></script>
+<script defer src="assets/js/i18n.js?v=20261228r"></script>
+<script defer src="assets/js/app.js?v=20261228r"></script>
 <script defer src="assets/js/features.js?v=20261228i"></script>
-<script defer src="assets/js/admin.js?v=20261228j"></script>
+<script defer src="assets/js/admin.js?v=20261228r"></script>
 </body></html>

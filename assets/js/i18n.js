@@ -340,7 +340,6 @@ window.SCIENCAWY_I18N = {
   "رفع مادة مقرر": "Upload course material",
   "الصفحة دي لإدخال مادة مقرر جديد: ملفات PDF أو صور أو نصوص. المادة بتتعالج وتتقسم وتتفهرس، وبعدين تتراجع قبل أي نشر للطلاب.":
     "This page is for entering new course material: PDF files, images or text. The material is processed, split and indexed, then reviewed before any publishing to students.",
-  "مفتاح الإدارة": "Admin key",
   "المفتاح بيتبعت لخدمة الإدخال بس، ومش بيتحفظ في المتصفح.":
     "The key is sent only to the ingestion service and is not stored in the browser.",
   "اسم المقرر": "Course name",

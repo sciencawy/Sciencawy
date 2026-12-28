@@ -335,7 +335,7 @@
 
   function finish() {
     if (editingOther) {
-      window.location.replace("admin.html");
+      window.location.replace("courses.html");
       return;
     }
     window.location.replace(returnTo || "courses.html");

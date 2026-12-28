@@ -43,7 +43,7 @@
     }
     var local = G.cachedProfile ? G.cachedProfile(user.id) : null;
     if (G.isProfileComplete && G.isProfileComplete(local)) {
-      window.location.replace(returnTo || (G.isAdminEmail && G.isAdminEmail(user.email) ? "admin.html" : "courses.html"));
+      window.location.replace(returnTo || "courses.html");
       return;
     }
     if (!user.id || !S.supabaseReady) {
@@ -64,7 +64,7 @@
         var remote = r.ok && Array.isArray(rows) ? rows[0] : null;
         if (remote && G.isProfileComplete && G.isProfileComplete(remote)) {
           if (G.writeProfileCache) G.writeProfileCache(user.id, remote, true);
-          window.location.replace(returnTo || (G.isAdminEmail && G.isAdminEmail(user.email) ? "admin.html" : "courses.html"));
+          window.location.replace(returnTo || "courses.html");
           return;
         }
         if (remote && G.writeProfileCache) G.writeProfileCache(user.id, remote, true);
