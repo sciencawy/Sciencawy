@@ -405,6 +405,9 @@
     var session = window.Sciencawy.session();
     var loggedIn = Boolean(session && session.access_token);
     btn.textContent = loggedIn ? t("لوحة الطالب", "Student Dashboard") : t("دخول", "Login");
+    // زر تسجيل الدخول بجوجل للزائر بس، يتشال من عند المسجل في كل مكان
+    document.querySelectorAll(".courses-login-cta, .hero-google, a.btn-google[href='login.html']")
+      .forEach(function (el) { el.style.display = loggedIn ? "none" : ""; });
     btn.href = loggedIn ? "progress.html" : "login.html";
     var page = location.pathname.split("/").pop() || "index.html";
     if ((loggedIn && page === "progress.html") || (!loggedIn && page === "login.html"))
