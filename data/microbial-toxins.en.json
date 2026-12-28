@@ -33,6 +33,26 @@
     [
      "Why study toxins?",
      "Toxins matter beyond causing disease: toxin research can combat microbial virulence, help develop novel anticancer drugs and other medicines, and provide tools for neurobiology and cellular biology. Some bacterial toxins are even used in the treatment of tumours."
+    ],
+    [
+     "Unpacking the definition word by word",
+     "The book's definition of a toxin contains three key elements that must occur together: a soluble substance, one that alters the normal metabolism of host cells, and one that produces deleterious effects. Solubility means the toxin travels in body fluids or the surrounding medium and reaches cells that never touched the microbe itself, which is why damage can appear far from the site of colonisation. Altering metabolism means the toxin does not merely wound tissue mechanically; it interferes with the cell's internal working — stopping protein synthesis, raising a second messenger such as cAMP, or blocking neurotransmitter release. Harm is the final outcome separating a toxin from an ordinary metabolic product. In an exam, never define a toxin as merely 'a poisonous substance': state solubility, altered metabolism and harm together, because each element distinguishes it."
+    ],
+    [
+     "Two ways of promoting disease: direct damage and immune disablement",
+     "Microbial toxins promote infection and disease by two complementary routes that usually act together. The first is directly damaging host tissues: lysing cell membranes, killing epithelial cells, paralysing muscles, or driving water and salts out of the intestine. The second is disabling the immune system: inhibiting phagocytosis, degrading antibodies, or conversely over-activating immunity as superantigens do, so the response itself causes the damage. Understanding both routes explains why killing the microbe alone is sometimes not enough — preformed toxin may keep acting after its producer dies — and why symptoms can be far worse than the number of microbes present would suggest."
+    ],
+    [
+     "Why the bacterial species and its cell structure matter",
+     "The type of toxin released depends on the species of invading bacterium, and its cellular structure influences what kinds of toxins it produces. The clearest example: Gram-negative bacteria carry lipopolysaccharide (LPS) in their outer membrane as a structural endotoxin, while many famous protein exotoxins are produced by Gram-positive bacteria such as clostridia and staphylococci. This is a general rule, not an absolute law, because some Gram-negative bacteria produce powerful protein exotoxins such as cholera toxin and Shiga toxin. So for any toxin ask two questions: who produces it, and what is its structure and route out of the cell? Together these determine its behaviour, target and how immunity neutralises it."
+    ],
+    [
+     "A toxin as research tool and potential medicine, not only an enemy",
+     "Studying toxins matters beyond understanding disease. Knowing a toxin's mechanism precisely opens the way to combating microbial virulence by disabling the toxin without killing the bacterium, developing novel anticancer drugs and other medicines, and using toxins as precise tools in neurobiology and cell biology because they target one specific molecule, such as a sodium channel or a vesicle-fusion protein. Some bacterial toxins are already used in tumour treatment, and botulinum toxin in calculated doses treats muscle spasms. The unifying idea: a toxin's potency and extreme specificity are exactly what make it dangerous at a natural dose and a drug or tool at a controlled dose with a defined target."
+    ],
+    [
+     "Map of the whole course from this lesson",
+     "This lesson is the key to the whole course: the three producer groups are the book's three doors. Bacterial toxins occupy the first half: virulence factors, exo- and endotoxins, membrane-damaging toxins, A+B structure, mechanisms and toxoids, then detailed examples diphtheria, clostridia and enzymatic toxins. Mycotoxins occupy the middle: aflatoxin, fumonisin, ochratoxin, citrinin, ergot, patulin, zearalenone, effects and control. Algal toxins close it: sources, saxitoxin, five marine syndromes and freshwater toxins. Every door answers the same questions in different order: who produces it? What structure? How does it reach its target? What mechanism step by step? What disease and numbers? How is it prevented or neutralised? Study every toxin with these six questions and the many details become one network; note that the most potent natural toxin on page one, botulinum, returns as an example in many doors because it combines potency, specificity and medical use."
     ]
    ],
    "key": [
@@ -41,7 +61,9 @@
     "Three groups: bacterial, algal (phycotoxins), fungal (mycotoxins)",
     "Botulinum neurotoxins are among the most potent natural toxins",
     "Entry: contaminated food/water, mucous membranes, airborne bacteria",
-    "Toxin research aids anti-virulence work, drugs, neurobiology and cell biology"
+    "Toxin research aids anti-virulence work, drugs, neurobiology and cell biology",
+    "The definition is threefold: soluble + alters metabolism + harmful",
+    "A toxin may keep acting after its producer microbe dies"
    ],
    "table": {
     "headers": [
@@ -64,6 +86,11 @@
       "Mycotoxins",
       "Fungi",
       "Not bacterial despite the similar name"
+     ],
+     [
+      "Bacterial exo-/endotoxin",
+      "Bacteria",
+      "Also classified by secretion, structure, target and mechanism"
      ]
     ]
    },
@@ -99,12 +126,17 @@
     [
      "Host",
      "The organism colonised by bacteria and affected by their toxins"
+    ],
+    [
+     "Toxinosis",
+     "Disease caused by the toxin alone without necessarily a live infection"
     ]
    ],
    "mistakes": [
     "Mycotoxins come from fungi and phycotoxins from algae, not from bacteria.",
     "Toxins are not only harmful; they are research tools and potential drug sources.",
-    "Bacterial entry is not only via food; mucous membranes and air are routes too."
+    "Bacterial entry is not only via food; mucous membranes and air are routes too.",
+    "Do not define a toxin as just 'a poisonous substance'; state solubility, altered metabolism and harm."
    ],
    "summary": "Microbial toxins are soluble products of bacteria, algae and fungi that damage tissues and disable immunity, and studying them serves anti-virulence work, drug development and understanding nerves and cells.",
    "quick": [
@@ -115,6 +147,10 @@
     [
      "Name two routes of bacterial entry into a host.",
      "Consuming contaminated food or water, and entry through mucous membranes by direct contact or inhaling airborne bacteria."
+    ],
+    [
+     "Why can disease continue after the bacteria die?",
+     "Because soluble preformed toxin may keep acting in host tissues after its producer dies — toxinosis."
     ]
    ],
    "keywords": [
@@ -154,6 +190,26 @@
     [
      "Avoiding host defence",
      "To evade immunity, bacteria may degrade antibodies, resist the lytic effect of complement, inactivate phagocytic cells, and resist lysosomal enzymes that would otherwise digest and kill them inside the phagocyte."
+    ],
+    [
+     "The sequence of pathogenesis: from arrival to damage",
+     "Pathogenicity is a complex process of sequential events, and virulence factors are the tools used at each step. The logical order: the bacterium reaches a host surface, adheres and colonises so it is not swept away by fluids or mucus, penetrates the surface or enters cells and spreads, avoids or disrupts host defences so it is not eliminated, and finally damage occurs through toxins, enzymes and inflammation. If an early step such as adhesion fails, infection may never be established however potent the toxins. That is why the book orders the three groups as colonisation, then penetration and invasion, then avoiding defence — a chronological and functional order at once."
+    ],
+    [
+     "Colonisation factors in detail: adhesion, persistence and competition",
+     "Fimbriae and pili are surface structures that adhere to mucosal surfaces of host cells, anchoring the bacterium in place. Non-fimbrial adhesins achieve the same binding with other surface molecules. Motility helps the bacterium reach suitable mucosal surfaces instead of arriving by chance. Producing bacteriocins — substances that kill competing bacteria — and antibiotic resistance help it compete with resident microbes and persist in the niche. Secretory IgA protease cleaves secretory IgA, the antibody that would trap bacteria in mucin and prevent attachment, so it is a colonisation factor because it removes an obstacle to adhesion, not because it penetrates tissue."
+    ],
+    [
+     "Penetration factors: extracellular enzymes and forced uptake",
+     "Extracellular enzymes such as lipase and neuraminidase break down components of the cell surface and intercellular material, opening a path inward. The cleverer mechanism is inducing actin rearrangement in the host cell: the bacterium triggers the cell to remodel its cytoskeleton so that a normally non-phagocytic cell engulfs it — forced phagocytosis the cell does not usually perform — after which the bacterium moves within and between host cells, spreading cell to cell partly shielded from antibodies. Note the contrast: enzymes demolish barriers from outside, while actin rearrangement makes the host cell itself take the bacterium in. Pore-forming toxins are mentioned here because perforating the membrane facilitates penetration and cell injury."
+    ],
+    [
+     "Avoiding defence: four immune-escape tricks",
+     "After entry the bacterium faces a multi-layered defence, with a counter-trick for each layer. Degrading antibodies neutralises the recognition-and-tagging weapon. Resistance to the lytic effect — such as complement acting on the membrane — prevents the bacterium being lysed in blood and fluids. Inactivating phagocytic cells disables the cellular defence line that would engulf and digest it. Resistance to lysosomal enzymes means that even if engulfed, the bacterium survives inside the phagocyte instead of being digested and killed, and may even multiply there. These factors usually do not cause damage themselves, but they buy the bacterium the time and numbers needed for its toxins and enzymes to do so."
+    ],
+    [
+     "Worked example: a bacterium from mucosal surface to surviving phagocytosis",
+     "Imagine a bacterium reaching a mucosal surface: motility brought it close, fimbriae and adhesins anchored it, IgA protease prevented mucin trapping, bacteriocins displaced competitors — colonisation complete. Then extracellular enzymes dismantled barriers and actin rearrangement made a non-phagocytic cell engulf it, moving within and between cells — penetration complete. Then it degraded antibodies, resisted lytic effect, inactivated phagocytes and resisted lysosomes — defence evaded. Only then do its toxins produce visible damage. For any factor asked about, first locate its stage in this story; classification is not memorising lists but each tool's place in the infection sequence, a common error being to put IgA protease under penetration because it is an enzyme, while its function is removing an adhesion obstacle in colonisation."
     ]
    ],
    "key": [
@@ -162,7 +218,9 @@
     "Fimbriae, adhesins and motility aid colonisation",
     "IgA protease prevents trapping in mucin",
     "Actin rearrangement forces non-phagocytic cells to engulf bacteria",
-    "Degrading antibodies and resisting lysosomes evade immunity"
+    "Degrading antibodies and resisting lysosomes evade immunity",
+    "The group order is chronological: colonise, penetrate, evade defence",
+    "Defence-avoidance factors buy time and numbers for damage"
    ],
    "table": {
     "headers": [
@@ -185,6 +243,11 @@
       "Evading defence",
       "Antibody degradation, resistance to lysis and lysosomes",
       "Escape immunity and phagocytosis"
+     ],
+     [
+      "Competition",
+      "Bacteriocins, antibiotic resistance",
+      "Displacing resident microbes and persisting"
      ]
     ]
    },
@@ -220,12 +283,17 @@
     [
      "Phagocytic cell",
      "An immune cell that engulfs microbes and digests them with lysosomal enzymes"
+    ],
+    [
+     "Bacteriocin",
+     "A substance a bacterium produces to kill competing bacteria"
     ]
    ],
    "mistakes": [
     "Pathogenicity is the ability and virulence factors are the tools; do not confuse them.",
     "IgA protease is a colonisation factor because it prevents mucin trapping, not a penetration factor.",
-    "Forced engulfment happens in non-phagocytic cells after actin rearrangement."
+    "Forced engulfment happens in non-phagocytic cells after actin rearrangement.",
+    "Antibiotic resistance is a persistence/competition factor in colonisation, not itself a toxin."
    ],
    "summary": "A successful pathogen colonises and adheres to the host surface, penetrates cells and spreads, and meanwhile evades antibodies, phagocytes and lytic enzymes.",
    "quick": [
@@ -236,6 +304,10 @@
     [
      "How does a bacterium enter a non-phagocytic cell?",
      "It induces actin rearrangement so the cell is forced to engulf it, then moves within and between cells."
+    ],
+    [
+     "How can a bacterium survive being engulfed by a phagocyte?",
+     "By resisting lysosomal enzymes so it is not digested, or by inactivating the phagocyte itself."
     ]
    ],
    "keywords": [
@@ -275,6 +347,26 @@
     [
      "Inflammation, sepsis and toxinosis",
      "The response to endotoxin can involve severe inflammation; inflammation is usually beneficial to the infected host, but if the reaction is severe enough it can lead to sepsis. Toxinosis is pathogenesis caused by the bacterial toxin alone, not necessarily involving bacterial infection, as when bacteria have died after producing toxin that is then ingested."
+    ],
+    [
+     "Five classification bases for one toxin",
+     "A single toxin is described on five bases at once, and confusing them causes many errors. Secretion: exotoxin actively secreted or endotoxin remaining part of the cell. Structure: protein, lipopolysaccharide or other. Cellular or tissue target: nerve, intestine, red cells, phagocytes. Mechanism of action: ADP-ribosylation, membrane pore, lipid hydrolysis, blocked transmitter release. Major biological effect: paralysis, diarrhoea, fever, haemolysis. Cholera toxin, for example, is an exotoxin by secretion, a protein by structure, enteric by target, ADP-ribosylating by mechanism and diarrhoea-causing by effect. State which basis you mean and most confusion disappears."
+    ],
+    [
+     "Exotoxin step by step: synthesis, secretion, travel, distant action",
+     "Exotoxins are proteins manufactured during bacterial metabolism and actively secreted into the surrounding medium instead of staying inside the cell. Once secreted they dissolve in body fluids and circulate in blood to sites distant from the synthesising bacteria, where they bind their target and symptoms develop — which is why bacteria may be confined to the throat or a small wound while damage occurs in the heart or spinal cord. Not all act at a distance, though; some work locally at the colonisation site and aid invasion, like tissue-degrading enzymes. Botulinum toxin is the extreme of potency: among the most lethal toxins known, a minute amount suffices for severe systemic effect."
+    ],
+    [
+     "Endotoxin step by step: a structure released by lysis",
+     "Endotoxin is not a product secreted in order to harm, but a structural part of the cell envelope: lipopolysaccharide (LPS) or lipooligosaccharide (LOS) in the outer membrane of Gram-negative bacteria. It stays cell-associated and is usually active only when cells lyse through effective host defences or certain antibiotics, although soluble endotoxin may also be released from growing bacteria. Symptoms may therefore flare temporarily when bacteria are killed in large numbers at once, releasing LPS. Its signs are general and not tissue-specific — raised body temperature, weakness, aches and general malaise — because its target is the immune-inflammatory system, not one tissue receptor."
+    ],
+    [
+     "Useful inflammation turning septic, and toxinosis",
+     "The body's response to endotoxin involves inflammation, which is in principle beneficial to the host because it brings defensive cells to the infection site. Danger begins when the response is severe and uncontrolled, generalises through the body and leads to sepsis with circulatory disturbance and organ damage. The difference between useful inflammation and lethal sepsis is one of degree and spread, not of kind. Toxinosis, by contrast, is pathogenesis caused by the bacterial toxin alone without necessarily involving live infection: the bacteria died after producing toxin and the preformed toxin was ingested with food, as in foodborne botulism. Prevention and treatment then target the toxin and its food source, not a spreading infection."
+    ],
+    [
+     "Applied comparison: two patients with fever and diarrhoea",
+     "A patient with high fever, weakness, body aches and general malaise after Gram-negative infection favours LPS endotoxin: general non-specific signs and an inflammatory response that may generalise to sepsis. A patient with profuse watery diarrhoea without prominent fever after ingesting cholera bacteria favours a protein exotoxin specific to intestinal cells raising cAMP. A patient with flaccid paralysis after home-canned food without fever favours ingested preformed exotoxin, toxinosis. Pattern diagnosis starts with two questions: are signs tissue-specific or general? Is there spreading live infection or preformed toxin? With them you separate exo- from endotoxin and toxinosis from infection before memorising any comparison table."
     ]
    ],
    "key": [
@@ -283,7 +375,9 @@
     "Endotoxins are LPS/LOS in the Gram-negative outer membrane",
     "Endotoxins are released mainly on cell lysis",
     "Inflammation is beneficial in principle; severity can cause sepsis",
-    "Toxinosis is disease from toxin alone without live infection"
+    "Toxinosis is disease from toxin alone without live infection",
+    "One toxin, five bases: secretion, structure, target, mechanism, effect",
+    "Killing Gram-negatives en masse can release LPS and flare inflammation"
    ],
    "table": {
     "headers": [
@@ -311,6 +405,11 @@
       "Typical signs",
       "Specific symptoms by target",
       "Fever, weakness, aches, malaise"
+     ],
+     [
+      "Route out",
+      "Active secretion during metabolism",
+      "Released mainly on cell lysis"
      ]
     ]
    },
@@ -346,12 +445,17 @@
     [
      "Lysis",
      "Disintegration of the bacterium releasing components including endotoxin"
+    ],
+    [
+     "Sepsis",
+     "A severe systemic inflammatory response to infection threatening organs and circulation"
     ]
    ],
    "mistakes": [
     "Not all exotoxins come from Gram-positive bacteria; some Gram-negative species produce them.",
     "Endotoxin is not actively secreted like exotoxin; it is released mainly on lysis.",
-    "Inflammation is not always harmful; danger lies in a response severe enough for sepsis."
+    "Inflammation is not always harmful; danger lies in a response severe enough for sepsis.",
+    "Endotoxin signs are general, like fever and malaise, not tissue-specific like many exotoxins."
    ],
    "summary": "Exotoxins are secreted proteins that travel to their target, endotoxins are LPS bound to the Gram-negative membrane and released on lysis to provoke inflammation that may reach sepsis, while toxinosis occurs even without live bacteria.",
    "quick": [
@@ -362,6 +466,10 @@
     [
      "How does toxinosis differ from infection?",
      "Infection involves live bacteria; toxinosis is caused by preformed toxin alone even if the producer has died."
+    ],
+    [
+     "When is endotoxin mainly released?",
+     "When the Gram-negative cell lyses through host defences or certain antibiotics."
     ]
    ],
    "keywords": [
@@ -412,6 +520,26 @@
     [
      "Non-membrane-damaging toxins",
      "These enzymes do not lyse the membrane directly but open the way for spread: hyaluronidase breaks down hyaluronic acid, the substance cementing human cells together, allowing spread through tissue and causing cellulitis; fibrinolysin converts plasminogen to the fibrinolytic enzyme plasmin; excess lipase lets bacteria penetrate fatty tissue with abscess formation; and collagenase degrades collagen, the fibrous protein of tendons and connective tissue."
+    ],
+    [
+     "The logic of lysis: breaking membrane integrity",
+     "Membrane-damaging toxins are cytolytic because they destroy the integrity of the host cell's plasma membrane, so the cell loses its selective barrier and lyses. They usually act on a wide range of cell types because their target is a general membrane component — lipids, cholesterol or common membrane proteins — not a rare receptor unique to one tissue. They are divided by mechanism of action, not by producing bacterium: haemolysins lyse red blood cells, phospholipase attacks membrane phospholipids, lecithinase breaks down lecithin, and pore-forming toxins insert a transmembrane channel. The end result is the same, cell death, but the route differs, and that difference is what exams ask about."
+    ],
+    [
+     "Haemolysins, phospholipase and lecithinase in detail",
+     "Haemolysins lyse red blood cells, leading to anaemia; there are many different types differing in structure and source, but their net action is the same — breaking the red cell and releasing haemoglobin. Phospholipase is an enzyme that attacks any cell with phospholipids in its membrane — practically every cell — causing widespread lysis not confined to blood. Lecithinase is a specialised form breaking down lecithin (phosphatidylcholine) in the plasma membrane so the cell lyses; it is active on red blood cells, and alpha toxin of Clostridium perfringens is its most famous example, responsible for gas-gangrene toxaemia. Note the gradation: haemolysin names the result on red cells, phospholipase the enzymatic activity, lecithinase the precise substrate."
+    ],
+    [
+     "Pore-forming toxins: a channel that ruins selectivity",
+     "Pore-forming toxins do not digest the membrane; they insert into it forming a transmembrane pore, disrupting the selective influx and efflux of ions and water across the plasma membrane, so the cell swells or loses ionic balance and dies. Book examples include RTX toxins from Gram-negative bacteria, streptolysin O from Streptococcus pyogenes, and Staphylococcus aureus alpha toxin. Many such toxins first bind a membrane component such as cholesterol, then their subunits assemble into a perforating ring. The essential contrast with lytic enzymes: a pore is physical structural damage to the barrier, while phospholipase chemically cuts the membrane molecules themselves."
+    ],
+    [
+     "Non-membrane-damaging enzymes: opening the road, not killing the cell",
+     "Non-membrane-damaging enzymes do not lyse the cell membrane directly; they dismantle what lies around and between cells, opening the road for bacterial spread. Hyaluronidase breaks down hyaluronic acid, the substance cementing human cells together, allowing bacteria to spread through tissue causing cellulitis. Fibrinolysin converts plasminogen to the fibrin-dissolving enzyme plasmin, melting clots the body would use to wall off infection. Excess lipase lets bacteria penetrate fatty tissue with consequent abscess formation. Collagenase degrades collagen, the fibrous protein of tendons and connective tissue — an important correction: hair and nails are based on keratin, not collagen, despite some summaries. These are spread-and-invasion enzymes; their harm is indirect, by enabling the bacteria to expand."
+    ],
+    [
+     "Choosing the enzyme from the disease picture",
+     "Rapidly spreading cellulitis favours hyaluronidase loosening hyaluronic-acid cement. An abscess in fatty tissue favours lipase penetrating fat. Spread despite a clot that should wall off infection favours fibrinolysin converting plasminogen to plasmin. Necrosis extending in connective tissue and tendons favours collagenase. Anaemia with red-cell lysis favours haemolysin or lecithinase. Widespread cell death with no single tissue target favours phospholipase or a pore toxin. Enzymes are thus read from their tissue effect, not their name; note non-membrane-damaging enzymes are more dangerous by spread than direct killing, while damaging ones kill the cell itself. Favourite exam questions give the picture and ask the enzyme, so practise the reverse direction from disease to mechanism."
     ]
    ],
    "key": [
@@ -420,7 +548,9 @@
     "Phospholipase and lecithinase attack membrane lipids",
     "Pore-forming toxins disrupt ion movement across the membrane",
     "Hyaluronidase dissolves the cement between cells, aiding spread",
-    "Fibrinolysin, lipase and collagenase open up tissues"
+    "Fibrinolysin, lipase and collagenase open up tissues",
+    "Membrane-damaging toxins are broad-range because their target is a general membrane component",
+    "Non-damaging enzymes dismantle intercellular material so bacteria spread"
    ],
    "table": {
     "headers": [
@@ -458,6 +588,11 @@
       "Lipase/collagenase",
       "Fatty tissue/collagen",
       "Abscesses/connective-tissue breakdown"
+     ],
+     [
+      "RTX toxin / streptolysin O",
+      "Membrane (often cholesterol)",
+      "Pore and ion imbalance"
      ]
     ]
    },
@@ -493,12 +628,17 @@
     [
      "Collagenase",
      "An enzyme degrading collagen in connective tissue"
+    ],
+    [
+     "Cellulitis",
+     "Bacterial spread in subcutaneous tissue facilitated by hyaluronidase"
     ]
    ],
    "mistakes": [
     "Hyaluronidase does not lyse the cell membrane; it dissolves the material cementing cells.",
     "Lecithinase attacks membrane lipids; it is not a pore-forming toxin.",
-    "Collagen is the protein of connective tissue and tendons; hair and nails are mainly keratin."
+    "Collagen is the protein of connective tissue and tendons; hair and nails are mainly keratin.",
+    "Fibrinolysin does not dissolve fibrin itself; it converts plasminogen to plasmin, which does."
    ],
    "summary": "Membrane-damaging toxins kill cells by lysing or perforating the membrane, while non-damaging enzymes dissolve hyaluronic acid, fibrin, fat and collagen around cells so bacteria spread and abscesses form.",
    "quick": [
@@ -509,6 +649,10 @@
     [
      "How do pore-forming toxins kill a cell?",
      "They insert a transmembrane pore that disrupts selective ion influx and efflux."
+    ],
+    [
+     "How does a membrane pore differ from phospholipase?",
+     "A pore is a structural channel ruining ion selectivity; phospholipase chemically cuts membrane phospholipids."
     ]
    ],
    "keywords": [
@@ -548,6 +692,26 @@
     [
      "Attachment and entry",
      "Toxins enter target cells by at least two mechanisms. In direct entry, the B subunit binds a specific receptor and induces a membrane pore through which A passes into the cytoplasm. In receptor-mediated endocytosis, the whole A+B toxin is internalised in a membrane vesicle, the endosome; H+ entry lowers internal pH, separating the subunits, B helps release A into the cytoplasm and is recycled to the cell surface. Some toxins, such as diphtheria toxin, use both routes. Cholera toxin uses ganglioside GM1 as receptor, tetanus toxin GT1 and/or GD1b."
+    ],
+    [
+     "Protein properties: solubility, precipitation, sensitivity and exceptions",
+     "Protein toxins are soluble in water, respond to reactions characteristic of proteins, and are precipitated by ammonium sulphate, zinc chloride and alcohol as proteins generally are — properties historically used to purify them. Many are heat-sensitive, destroyed at about 60°C, the book noting 95% of molecules destroyed at 56°C, and by acid reaction at pH 5.5. But watch the exceptions that overturn the rule in exams: some toxins are heat-stable, like staphylococcal enterotoxins surviving moderate cooking, while botulinum toxin is destroyed by boiling. Never generalise heat sensitivity to every toxin; ask about each by name. Sensitivity to heat, acid and proteolytic enzymes is one face of the resemblance between toxins and enzymes."
+    ],
+    [
+     "Antibodies, immunisation and the minimum lethal dose",
+     "A very small dose of toxin stimulates body cells to produce specific antibodies or antitoxins that neutralise the toxin in definite proportions — a known amount of antitoxin neutralises a known amount of toxin — which is the basis of antitoxin therapy and toxoid immunisation. Animals are therefore immunised against toxin-producing bacteria by injecting non-lethal doses or attenuated toxins. Toxin potency is measured by the minimum lethal dose (M.L.D): the smallest definite dose that kills an animal of definite weight in a definite time, varying from toxin to toxin and animal to animal, so an M.L.D figure means nothing without the animal, its weight, the time and the route."
+    ],
+    [
+     "Tissue specificity: neurotoxin, haemotoxin, enterotoxin",
+     "The most important character of toxins is specificity for a certain tissue, from which their descriptive names come. Clostridium tetani toxin affects nerve tissue and is called a neurotoxin; one affecting red blood cells is a haemotoxin; diphtheria toxin produces degenerative changes in heart muscle and affects vascular centres; botulism toxin paralyses muscles supplied by the cranial nerves first. Specificity comes from the B subunit binding a defined receptor on particular cells, not from the enzymatic A subunit, which could act in any cell it reached. Two toxins with identical enzymatic activity can thus cause completely different diseases because B carries a different delivery address."
+    ],
+    [
+     "A+B, Ehrlich and the two entry mechanisms step by step",
+     "Ehrlich divided the toxin molecule functionally into a toxophore responsible for producing disease and a haptophore responsible for combining with tissue, corresponding to the modern A+B structure: A is the enzymatic component, B binds a specific receptor and transfers the enzyme across the membrane. The enzymatic component is not fully active until released from the native toxin; isolated A is enzymatically active in a test tube but without B cannot bind or enter a cell, so it does not kill it. B receptors are glycoproteins or gangliosides on the cell surface — a correction: not G-proteins as some copies wrongly state — cholera toxin using ganglioside GM1 and tetanus toxin GT1 and/or GD1b. Entry has two mechanisms: direct entry, where B binds and forms a pore through which A crosses to the cytoplasm; and receptor-mediated endocytosis, where A+B is taken into an endosome, H+ ions enter lowering pH so the subunits separate, B releases A to the cytoplasm and remains in the endosome to be recycled to the cell surface. Diphtheria toxin uses both. Toxins also resemble enzymes in catalytic action and specificity on a substrate that may be tissue cells, organs or body fluid, one molecule acting repeatedly without being consumed."
+    ],
+    [
+     "Why is A+B a successful evolutionary design?",
+     "Dividing labour between A and B solves two contradictory problems: the lethal enzyme must not act randomly in any cell, and it must cross a membrane proteins do not normally cross. B solves the first with a specific receptor address; direct entry or endocytosis solves the second by carrying A across the membrane or in an endosome. Separating activation from binding adds safety for the producing bacterium, so its toxin does not kill it before secretion. Hence the structure recurs in diphtheria, cholera, Shiga, tetanus and botulinum toxins despite completely different A targets: one delivery chassis, different warheads. Comparing two toxins, ask whether they resemble each other in B and address or in A and enzyme; similarity in one does not mean similar disease."
     ]
    ],
    "key": [
@@ -556,7 +720,9 @@
     "Specificity for a tissue is the key character of toxins",
     "M.L.D is the smallest dose killing an animal of set weight in set time",
     "A is enzymatic, B binds and transfers; A alone cannot enter",
-    "Entry is direct through a pore or by endocytosis via an acidic endosome"
+    "Entry is direct through a pore or by endocytosis via an acidic endosome",
+    "Heat sensitivity is a general rule with heat-stable exceptions",
+    "Specificity comes from B's address, not A's enzyme"
    ],
    "table": {
     "headers": [
@@ -584,6 +750,11 @@
       "Receptor-mediated endocytosis",
       "A+B taken up in an endosome",
       "Low pH separates subunits; B is recycled"
+     ],
+     [
+      "GM1 receptor",
+      "Cholera toxin",
+      "Ganglioside on intestinal cells"
      ]
     ]
    },
@@ -619,12 +790,17 @@
     [
      "Ganglioside",
      "Surface molecule serving as receptor for toxins such as cholera and tetanus"
+    ],
+    [
+     "Minimum lethal dose (M.L.D)",
+     "Smallest dose killing an animal of known weight in a set time"
     ]
    ],
    "mistakes": [
     "Isolated A is enzymatically active but without B it cannot bind or enter the cell.",
     "B-subunit receptors are glycoproteins or gangliosides, not G-proteins as sometimes misstated.",
-    "Not all toxins are equally heat-sensitive; some are heat-stable."
+    "Not all toxins are equally heat-sensitive; some are heat-stable.",
+    "An M.L.D figure without animal, weight, time and route is incomplete and incomparable."
    ],
    "summary": "A protein toxin is specific for its target, its potency is the minimum lethal dose, its A+B structure separates enzymatic activity from binding and transfer, and it enters directly through a pore or by endocytosis releasing A from an acidic endosome.",
    "quick": [
@@ -635,6 +811,10 @@
     [
      "What does the fall in endosomal pH achieve?",
      "It separates subunits A and B and helps release A into the cytoplasm while B returns to the surface."
+    ],
+    [
+     "Why does isolated subunit A not kill a cell?",
+     "It is enzymatically active but without B cannot bind the cell receptor or cross its membrane."
     ]
    ],
    "keywords": [
@@ -674,6 +854,22 @@
     [
      "Regulation, immunity and comparison",
      "Synthesis and secretion of protein toxins are controlled by regulatory elements sensitive to environmental signals: diphtheria toxin production is totally repressed by adequate iron and derepressed only when iron is limiting. Pyrogenic exotoxins of Staphylococcus aureus and Streptococcus pyogenes are superantigens eliciting massive immune activation. The body tries to eliminate toxins before harm; inflammation signals bacterial overgrowth with redness, raised tissue temperature, increased capillary permeability and fluid and cell exudate causing oedema. In comparison, exotoxins are highly antigenic proteins, mainly from Gram-positive bacteria, specific and very toxic in small amounts, unstable, convertible to toxoids, with genes on plasmids, phages or the chromosome; endotoxins are lipopolysaccharide from Gram-negative bacteria released on lysis, nonspecific and fever-producing, weaker, stable even at 60°C, not convertible to toxoids, less antigenic though stimulating antibodies, with LPS genes on the original chromosomal DNA."
+    ],
+    [
+     "Cholera step by step: from GM1 to 10–20 litres",
+     "Cholera begins with its exotoxin — a correction: it is an exotoxin, not an endotoxin as stated in one place in the book — binding intestinal epithelial cells via ganglioside GM1, then subunit A entering the cell. There A ADP-ribosylates the regulatory protein Gs, keeping Gs active and over-activating adenylate cyclase, the enzyme that makes cAMP, so cAMP rises about a hundredfold. Normally epithelial cells secrete digestive fluid and bicarbonate in response to small cAMP increases; the huge rise makes them secrete chloride and bicarbonate ions uncontrollably, water follows the ions into the intestinal lumen, and profuse watery 'rice-water' diarrhoea, sometimes fishy-smelling, reaches 10–20 litres a day with vomiting of clear fluid, starting suddenly one to five days after ingesting the bacteria; the victim dies of extreme dehydration unless fluids and electrolytes are replaced. Note: the cell does not die here but is enslaved secretorily, unlike diphtheria toxin which kills the cell by stopping its protein."
+    ],
+    [
+     "Diphtheria, tetanus and botulism: three contrasting mechanisms",
+     "Diphtheria toxin inactivates elongation factor EF-2, stopping protein synthesis so the cell dies; the bacterium remains localised in the throat while secreted toxin is absorbed into blood, damaging mucosal cells and forming a pseudomembrane of fibrin, bacteria and inflammatory cells, and may affect the heart with irregular heartbeat, coma and death. Tetanus toxin travels from a deep necrotic anaerobic puncture wound — the bacterium itself does not spread far — to the central nervous system, binds nerve cells, is internalised and transported to the spinal cord, fixes at synapses and interferes with inhibitory transmitter release from inhibitory interneurons, unbalancing excitation and inhibition so uncontrolled rigid contractions occur: spastic paralysis including lockjaw from powerful jaw muscles and backward arching of the back that can crush spinal processes in severe cases. Botulism occurs by ingesting preformed toxin in contaminated food, often inadequately home-canned; the organism itself normally causes no problem if ingested because it cannot compete successfully with normal gut microbes, and its toxin blocks acetylcholine release peripherally causing flaccid paralysis. Contrast: spastic from lost central inhibition, flaccid from lost peripheral excitation."
+    ],
+    [
+     "Classification by site of action, and toxoids in detail",
+     "By site of action there are lethal toxins that kill the animal; invasive toxins acting locally to promote invasion, such as enzymes degrading tissue matrices or fibrin — collagenase, hyaluronidase and streptokinase — and pore-forming toxins inserting pores into eukaryotic membranes; toxins of specific cytotoxic activity such as tetanus and botulinum toxins attacking only neurons; and broad cytotoxic toxins from staphylococci, streptococci and clostridia causing nonspecific death of various cells and necrosis. Names like enterotoxin, neurotoxin, leukocidin and haemolysin indicate target and site of damage. Toxoids are detoxified toxins for artificial immunisation, a term coined by Ehrlich: exotoxins are treated chemically with formalin, iodine, pepsin, ascorbic acid or ketones, or with heat, destroying toxicity without hindering ability to elicit an immune response, the mixture kept at 37°C and pH 6–9 for several weeks. The body produces antitoxins that neutralise toxin when molecules combine, important therapeutically in botulism, tetanus and diphtheria, and diphtheria and tetanus toxoids are part of the DPT vaccine."
+    ],
+    [
+     "Regulation of synthesis, immunity and the full comparison",
+     "Synthesis and secretion of protein toxins are controlled by regulatory elements sensitive to environmental signals, so bacteria produce toxin when needed, not wastefully: diphtheria toxin production is totally repressed by adequate iron in the growth medium and derepressed only under limiting iron, iron being an environmental signal the bacterium reads. Pyrogenic exotoxins of Staphylococcus aureus and Streptococcus pyogenes are superantigens eliciting massive immune activation. The body tries to eliminate toxins before harm, the immune system being the first line of defence though limited by bacterial replication rate; inflammation signals bacterial overgrowth — redness, raised tissue temperature, increased capillary permeability and influx of fluid and cell exudates causing oedema. Final comparison: exotoxins are highly antigenic proteins mainly from Gram-positive bacteria excreted during growth, specific and very toxic in small amounts, unstable, losing toxicity with chemicals and room-temperature storage, convertible to toxoid, their genes plasmid, phage or chromosomal — not plasmid only as the book table says; endotoxins are lipopolysaccharide from Gram-negative bacteria, part of the wall liberated on lysis, non-specific causing general fever, weakly toxic, stable even at 60°C and to chemical treatment and storage, not convertible to toxoid, less antigenic though stimulating antibodies, LPS genes in the original chromosomal DNA."
     ]
    ],
    "key": [
@@ -682,7 +878,9 @@
     "Tetanus toxin blocks inhibition, causing spastic paralysis and lockjaw",
     "Botulism comes from preformed toxin in often home-canned food",
     "A toxoid is detoxified yet still immunising",
-    "Adequate iron represses diphtheria toxin; iron limitation derepresses it"
+    "Adequate iron represses diphtheria toxin; iron limitation derepresses it",
+    "The cholera cell does not die but is enslaved secretorily by a hundredfold cAMP rise",
+    "Exotoxin genes may be plasmid, phage or chromosomal"
    ],
    "table": {
     "headers": [
@@ -725,6 +923,11 @@
       "Gene location",
       "Plasmid, phage or chromosome",
       "Original chromosomal DNA"
+     ],
+     [
+      "Environmental signal",
+      "Iron limitation derepresses diphtheria toxin",
+      "Not applicable in the same way to structural LPS"
      ]
     ]
    },
@@ -760,12 +963,17 @@
     [
      "Iron repression",
      "Shutdown of diphtheria toxin production when iron is adequate"
+    ],
+    [
+     "Superantigen",
+     "A toxin eliciting massive non-specific immune activation"
     ]
    ],
    "mistakes": [
     "Cholera toxin is an exotoxin, not endotoxin, and modifies Gs to over-activate adenylate cyclase.",
     "Tetanus causes spastic paralysis by blocking inhibition, not flaccid paralysis.",
-    "A toxoid loses toxicity but keeps antigenicity; endotoxin cannot be made into a toxoid."
+    "A toxoid loses toxicity but keeps antigenicity; endotoxin cannot be made into a toxoid.",
+    "Cholera toxin modifies Gs, not adenylate cyclase directly; the enzyme is over-activated in consequence."
    ],
    "summary": "Toxins disable cell metabolism or nerve function by specific mechanisms, are tamed as toxoids for immunisation, are regulated by iron and environment, and specific protein exotoxins contrast with general, stable lipopolysaccharide endotoxins.",
    "quick": [
@@ -776,6 +984,10 @@
     [
      "What must a toxoid retain to work as a vaccine?",
      "It must lose toxicity and tissue damage while retaining ability to elicit neutralising antitoxins."
+    ],
+    [
+     "Why does a cholera patient die without intestinal cells dying?",
+     "The toxin makes them secrete water and salts uncontrollably, so death is from extreme dehydration, not intestinal necrosis."
     ]
    ],
    "keywords": [
@@ -821,6 +1033,22 @@
     [
      "Morphology, culture and laboratory diagnosis",
      "The organism is a Gram-positive, non-acid-fast, non-motile bacillus occurring in palisade arrangement, with club-shaped swelling at the ends and irregular staining. It is a thin, slender rod, 3–6 µm × 0.6–0.8 µm, non-sporing, non-capsulated and pleomorphic. Metachromatic granules distinguish it from diphtheroids; they stain dark purple with methylene blue. The bacilli lie in pairs or groups at various angles to each other, like the letters V or L — the so-called Chinese-letter arrangement. Enrichment of media with blood, serum or egg is necessary for good growth; the optimum temperature is 37°C and pH 7.2, and it is aerobic and facultatively anaerobic. In serum broth it produces turbidity and pellicle formation, and the amount and nature of the deposit help identify types of C. diphtheriae. On Loeffler's slope, abundant growth appears after 6–8 hours as small, granular, moist, creamy, glistening colonies with irregular edges. Blood tellurite medium (0.04%) is selective, inhibiting other organisms, and helps differentiate the gravis, mitis and intermedius types: the bacilli reduce tellurite to metallic tellurium, giving gray-to-black colonies. Diphtheria does not occur naturally in animals but can be produced experimentally in cats, dogs, chicks, pigeons, guinea pigs and rabbits; subcutaneous injection of a guinea pig with virulent culture kills it in 1–4 days."
+    ],
+    [
+     "Reading the figure: A, T and B domains in the closed configuration",
+     "The book's figure summarises the whole lesson: domain A in red is the catalytic enzymatic domain, domain B in yellow is the binding domain displaying the receptor for cell attachment, and domain T in blue is the hydrophobic domain responsible for insertion into the endosome membrane to secure release of A. The protein is shown in its 'closed' configuration before changing shape at endosomal acidity, opening so T inserts. Memorise the functional order, not the colours: binding first by B, then crossing by T, then killing by A. Any question about a part is answered from its function: who binds? B. Who crosses the membrane? T within B. Who stops protein synthesis? A."
+    ],
+    [
+     "Entry, activation and potency in numbers",
+     "The toxin is a single polypeptide chain of about 60,000 daltons: A about 21,000 daltons carrying enzymatic activity inactivating EF-2, B about 39,000 daltons for binding and containing the T domain. In vitro the native toxin is produced in a relatively inactive form activatable by the proteolytic enzyme trypsin, and subunit B is required to enable fragment A to reach susceptible cells. Potency is startling in numbers: a labile protein, extremely potent, lethal dose for a 250-gram guinea pig only 0.0001 mg, a single molecule of A inside a cell potentially lethal because as an enzyme it acts catalytically on many EF-2 molecules, and one bacillus able to produce about 5,000 molecules per hour. The first entry step is irreversible binding of the hydrophilic C-terminal portion of fragment B to the cell receptor, then endocytosis or direct entry."
+    ],
+    [
+     "The disease in stages: local then systemic",
+     "The causative agent is toxigenic strains of Corynebacterium diphtheriae, reservoir man, transmission by contact and direct droplet infection, incubation 1–7 days. The clinical picture depends on three factors: site of infection, immunisation state of the host, and whether toxin has escaped into the systemic circulation. Disease is classified by membrane location: tonsillar, pharyngeal, conjunctival or skin, hence respiratory and cutaneous diphtheria in the book's figures. Tonsillar-pharyngeal disease begins with anorexia, malaise and low-grade fever 38.5°C; within 1–2 days a thin grey-white membrane resembling a spider web appears, gradually extending to larynx and trachea, and attempting to remove it is followed by bleeding because it adheres to necrotic tissue, not mere surface secretion. Intense local inflammation is coagulation necrosis with fibrinous exudate, the pseudomembrane being fibrinous exudate with epithelial cells, leukocytes, erythrocytes and bacteria over the necrotic area. Then the remote effect: toxaemia causing acute degenerative changes in various organs, paralysis possibly of soft palate, extraocular, pharyngeal or diaphragm muscles, death from toxaemia, laryngeal stenosis, bronchopneumonia or late myocardial failure. Communicability lasts until virulent bacilli disappear from discharges and lesions; recovery usually two weeks or less, seldom more than four, effective antibiotics terminate shedding, and the rare chronic carrier may shed for six months."
+    ],
+    [
+     "Morphology, culture, iron, toxoid and animals",
+     "The bacterium is Gram-positive, non-acid-fast, non-motile bacilli in palisade arrangement, thin and slender 3–6 × 0.6–0.8 micrometres, club-shaped swelling at one or both ends, irregular staining and pleomorphism, non-sporing and non-capsulated. Metachromatic granules distinguish it from diphtheroids, coloured dark purple with methylene blue, and bacilli arrange in pairs or groups at V or L angles — the Chinese-letter arrangement. Good growth needs enrichment with blood, serum or egg; optimum 37°C and pH 7.2; aerobic and facultative anaerobic; most strains grow well on lipid-free media. Serum broth: turbidity and pellicle, amount and nature of deposit helping identify types. Loeffler's slope: abundant growth after 6–8 hours, small granular moist creamy glistening colonies with irregular edges. Blood tellurite agar 0.04%: selective, inhibiting others and differentiating gravis, mitis and intermedius types; bacilli reduce tellurite to metallic tellurium so colonies are grey to black. Toxin production is influenced by iron concentration: the book gives 0.1 mg iron/ml as optimum for production and 0.5 mg/ml as inhibitory, the fixed principle being that adequate iron represses toxin and limitation derepresses it; osmotic pressure, pH and suitable carbon and nitrogen also matter. Toxoid by prolonged storage at 37°C, incubation 4–6 weeks at 37°C, or 0.2–4% formalin as stated. Diphtheria does not occur naturally in animals but can be produced experimentally in cats, dogs, chicks, pigeons, guinea pigs and rabbits; subcutaneous injection of virulent culture kills a guinea pig in 1–4 days. Taxonomy: genus Corynebacterium, species C. diphtheriae."
     ]
    ],
    "key": [
@@ -829,7 +1057,9 @@
     "Entry is by receptor-mediated endocytosis, and binding of B to its receptor is irreversible.",
     "The bacteria stay local while the toxin spreads: local pseudomembrane, distant systemic toxemia.",
     "The pseudomembrane is fibrinous exudate, epithelial cells, blood cells and bacteria over necrosis; removing it bleeds.",
-    "Diagnosis: metachromatic granules, Chinese-letter arrangement, Loeffler's slope and black tellurite colonies."
+    "Diagnosis: metachromatic granules, Chinese-letter arrangement, Loeffler's slope and black tellurite colonies.",
+    "Functional order: B binds, T crosses, A kills",
+    "The membrane bleeds on removal because it adheres to necrotic tissue"
    ],
    "table": {
     "headers": [
@@ -856,6 +1086,10 @@
      [
       "Loeffler's slope",
       "Abundant growth in 6–8 hours; creamy, glistening colonies with irregular edges"
+     ],
+     [
+      "Metachromatic granules",
+      "Dark purple with methylene blue, distinguishing it from diphtheroids"
      ]
     ]
    },
@@ -891,12 +1125,17 @@
     [
      "Toxoid",
      "Toxin that has lost toxicity but kept antigenicity, prepared with formalin or prolonged storage"
+    ],
+    [
+     "Chinese-letter arrangement",
+     "Bacilli at V or L angles characteristic of C. diphtheriae"
     ]
    ],
    "mistakes": [
     "Subunit B is not enzymatic; it binds and delivers, while the lethal enzymatic activity is in A.",
     "The bacteria themselves usually do not spread in the blood; the toxin spreads and causes the distant damage.",
-    "Black colonies on tellurite come from reduction to metallic tellurium, not from a pigment the bacterium makes."
+    "Black colonies on tellurite come from reduction to metallic tellurium, not from a pigment the bacterium makes.",
+    "Native toxin is activated by proteolysis such as trypsin; do not confuse activation with toxoid detoxification."
    ],
    "summary": "Diphtheria toxin is the A/B prototype: B binds and delivers, A ADP-ribosylates EF-2 from NAD and protein synthesis stops. The bacteria stay local and build the pseudomembrane, while the spreading toxin causes toxemia, paralysis and late myocardial failure. The organism is recognized by metachromatic granules, Chinese-letter arrangement, and growth on Loeffler's and tellurite media.",
    "quick": [
@@ -907,6 +1146,10 @@
     [
      "Why does removing the pseudomembrane cause bleeding?",
      "It is adherent to necrotic tissue beneath and is made of fibrinous exudate, cells, blood cells and bacteria, so tearing it exposes a bleeding surface."
+    ],
+    [
+     "Why is one A molecule lethal to a cell?",
+     "As a catalytic enzyme it ADP-ribosylates many EF-2 molecules in succession, stopping all protein synthesis."
     ]
    ],
    "keywords": [
@@ -952,6 +1195,22 @@
     [
      "Tetanus: occurrence, clinical types and diagnosis",
      "Tetanus is an acute spastic illness induced by the toxins of the tetanus bacillus and results from contamination of a wound by C. tetani; the spores are found in soil, and germination and multiplication occur if factors such as necrotic tissue, calcium salts and lactic acid are present, while infection of the wound with pyogenic organisms increases the risk. Toxin is absorbed from the area of infection and travels via the peripheral nervous system to the motor centers of the spinal cord. The incubation period is days to several weeks depending on the site and nature of the wound, the dose, the toxigenicity of the organism and the immune status of the patient. Clinical types: (1) Tetanus neonatorum — C. tetani gains entrance into the newborn through the contaminated cut surface of the umbilical cord (and may infect the woman during childbirth), producing exotoxin at the site of entry with a high fatality rate. (2) Postabortal and puerperal tetanus — from infection of the genital tract with unsterile instruments and dressings; puerperal tetanus is rare but most dangerous. (3) Splanchnic tetanus — involvement of respiratory muscles with dysphagia. (4) Cephalic tetanus — from head wounds, with unilateral or bilateral contraction of the facial muscles (sardonic smile). Laboratory diagnosis: (1) Microscopic examination of Gram-stained smears from wound material shows Gram-positive bacilli with the typical drumstick appearance. (2) Culture: bits of tissue from the necrotic depth of the wound are inoculated into cooked meat broth and blood agar; addition of polymyxin B, which clostridia resist, makes the medium selective, and heating at 80°C for 10 minutes helps destroy non-sporing organisms. (3) Animal inoculation to demonstrate toxigenicity: the mouse is suitable — 0.2 ml of a 2–4-day cooked meat culture is inoculated into the root of the tail, and a second mouse that received tetanus antitoxin (1000 units) an hour earlier serves as control. Symptoms appear in the test animal in 12–24 hours with stiffness of the tail; rigidity develops in the leg on the inoculated side, then the opposite leg, trunk and forelimb in that order, the animal dies within two days, and ascending tetanus in the animal is diagnostic. Prophylaxis is by immunization: active immunization is usually two 1 ml intramuscular injections of tetanus toxoid at a 6-week interval with a third after 6–12 months, a full course conferring immunity for 10 years, given alone or with diphtheria toxoid and pertussis vaccine (the DTP triple vaccine). Passive immunization is an emergency, once-only procedure with antitetanus serum (ATS), 1800 IU subcutaneously or intramuscularly as early as possible after wounding."
+    ],
+    [
+     "The genus and its exceptions: motility, capsule and three diseases",
+     "Genus Clostridium comprises Gram-positive, anaerobic, spore-forming, spindle-shaped, highly pleomorphic bacilli whose spores are wider than the bacillary body, bulging it. It contains bacteria causing three major human diseases: tetanus, gas gangrene and food poisoning. C. welchii — the old name for C. perfringens — and C. tetani occur normally in human and animal intestine. Clostridia are generally motile with peritrichate flagella; the famous exception is C. perfringens, capsulated and non-motile, while C. botulinum is motile and non-capsulated — a correction to what the book's compressed capsule wording might imply. Pathogenic clostridia form powerful exotoxins that underlie their diseases more than tissue invasion itself in tetanus and botulism."
+    ],
+    [
+     "C. tetani: form, culture and metabolic inability to use oxygen",
+     "C. tetani is widely distributed in soil and in intestine of man and animals: a long thin motile Gram-positive rod 4–8 × 0.4–0.6 micrometres occurring singly, round terminal bulging spores giving drumstick or tennis-racket appearance, non-capsulated. An obligate anaerobe growing only without oxygen, for a metabolic reason: it cannot use oxygen as final hydrogen acceptor, lacking cytochrome and cytochrome oxidase, and cannot break down hydrogen peroxide, lacking catalase and peroxidase, so oxygen and its products are toxic to it. Optimum 37°C and pH 7.4, grows in ordinary media, cultures with burnt organic smell. Cooked meat: good growth with turbidity and gas, meat not digested but blackened after prolonged incubation. Nutrient agar: swarming growth as a fine film; increasing agar concentration gives after 2–4 days irregularly round colonies 2–5 mm, translucent, greyish yellow, granular surface, well-defined edges. Blood agar: a haemolysis zone from tetanolysin."
+    ],
+    [
+     "Spores, the three toxins and the corrected mechanism",
+     "Spores withstand boiling 90 minutes and survive in soil for years, vegetative cells withstand 60–70°C for 30 minutes, autoclaving 121°C for 20 minutes kills spores, and iodine 1% aqueous solution and hydrogen peroxide 10 volumes kill them within minutes. Disease is worldwide, all ages, commoner in agricultural regions of developing areas; incubation about 10 days depending on the wound; painful contraction with lockjaw, sardonic smile, abdominal rigidity among first signs, and opisthotonus because back muscles are more powerful, creating the backward arc. Three toxins: tetanolysin, a heat- and oxygen-labile haemolysin active on rabbit and horse red cells and acting as leukotoxin; tetanospasmin, the spasmogenic neurotoxin; and a non-spasmogenic peripherally active neurotoxin. Tetanospasmin is oxygen-stable, inactivated at 66°C in 5 minutes, crystallised, horse most susceptible, birds and reptiles highly resistant, convertible to toxoid with low formaldehyde, produced in vitro up to 5–10% of bacterial weight, lethal human dose 2.5 nanogram/kg, a good antigen neutralised by antitoxin. Two corrections: its molecular weight is about 150,000 daltons, not 67,000 as in the book, and its mechanism is not inhibiting acetylcholine synthesis and liberation as stated, but a zinc protease cleaving synaptobrevin in inhibitory interneurons, preventing release of inhibitory transmitters such as glycine, unbalancing excitation and inhibition of motor neurons causing generalised spasms, hyper-reflexia and seizures. Once bound it is internalised by receptor-mediated endocytosis and transported axonally to the spinal cord."
+    ],
+    [
+     "Occurrence, types, diagnosis and prophylaxis in numbers",
+     "Tetanus is an acute spastic illness from wound contamination with soil spores; germination and multiplication need necrotic tissue, calcium salts and lactic acid, and pyogenic wound infection increases risk by lowering oxygen further. Toxin is absorbed and travels via peripheral nerves to spinal motor centres; incubation days to several weeks depending on wound site and nature, dose, toxigenicity and immune status. Types: neonatorum through the contaminated cut umbilical cord, possibly infecting the woman in childbirth, high fatality; postabortal and puerperal from unsterile instruments and dressings, puerperal rare but most dangerous; splanchnic involving respiratory muscles with dysphagia; cephalic from head wounds with unilateral or bilateral facial contraction. Diagnosis: Gram smear with drumstick bacilli; culture of tissue bits from necrotic wound depth in cooked meat broth and blood agar with polymyxin B making it selective since clostridia resist it, heating 80°C for 10 minutes destroying non-sporing organisms; and mouse inoculation, 0.2 ml of 2–4-day cooked-meat culture into the tail root, a second mouse given 1000 units antitoxin an hour earlier as control, symptoms in 12–24 hours with tail stiffness spreading to the inoculated leg, opposite leg, trunk and forelimb in that order, death within two days, ascending tetanus being diagnostic. Prophylaxis: active, two 1 ml toxoid injections intramuscularly six weeks apart and a third after 6–12 months, ten years' immunity, alone or in DTP; passive emergency once only, antitetanus serum 1800 IU subcutaneously or intramuscularly as early as possible after wounding."
     ]
    ],
    "key": [
@@ -960,7 +1219,9 @@
     "Spores withstand boiling 90 minutes and survive years in soil; autoclaving 121°C/20 min kills them.",
     "Tetanolysin is a heat- and oxygen-labile hemolysin; tetanospasmin is an oxygen-stable, heat-labile neurotoxin.",
     "Tetanospasmin travels axonally to the spinal cord and blocks inhibitory transmitters such as glycine, causing rigid spasm.",
-    "Types: neonatal, postabortal/puerperal, splanchnic and cephalic; diagnosis by smear, culture and mouse inoculation."
+    "Types: neonatal, postabortal/puerperal, splanchnic and cephalic; diagnosis by smear, culture and mouse inoculation.",
+    "C. tetani's oxygen inability stems from lacking cytochrome, catalase and peroxidase",
+    "Tetanospasmin is about 150 kDa and blocks inhibitory transmitter release"
    ],
    "table": {
     "headers": [
@@ -988,6 +1249,11 @@
       "Target",
       "Red cells of animals such as rabbit and horse",
       "Inhibitory interneurons of the spinal cord (blocks glycine release)"
+     ],
+     [
+      "Molecular weight",
+      "—",
+      "About 150,000 daltons (correcting the book figure)"
      ]
     ]
    },
@@ -1023,12 +1289,17 @@
     [
      "Tetanus neonatorum",
      "Entry of the bacillus through the contaminated umbilical cord, with high fatality"
+    ],
+    [
+     "Opisthotonus",
+     "Backward arching because back muscles are stronger in spasm"
     ]
    ],
    "mistakes": [
     "Tetanus is rigid spastic paralysis, not flaccid paralysis; flaccid paralysis is the mark of botulinum toxin.",
     "Tetanospasmin does not excite muscle directly; it removes inhibitory braking in the spinal cord so contractions run unchecked.",
-    "C. perfringens is the non-motile capsulated exception in the genus, while C. tetani is motile and non-capsulated."
+    "C. perfringens is the non-motile capsulated exception in the genus, while C. tetani is motile and non-capsulated.",
+    "Tetanospasmin does not block acetylcholine; it blocks inhibitory transmitters like glycine in the spinal cord."
    ],
    "summary": "C. tetani is an anaerobic drumstick bacillus whose spores are highly resistant in soil. Wound contamination under anaerobic conditions lets it germinate and produce tetanospasmin, which travels axonally to the spinal cord and blocks inhibitory transmitters, causing rigid spasm, while tetanolysin is a secondary hemolysin. Diagnosis is by smear, culture and mouse inoculation; prevention is by toxoid.",
    "quick": [
@@ -1039,6 +1310,10 @@
     [
      "Why does necrotic tissue favor tetanus?",
      "It provides a low-oxygen environment with calcium salts and lactic acid suitable for spore germination, growth of the anaerobe and toxin production."
+    ],
+    [
+     "Why does pus in a wound increase tetanus risk?",
+     "It lowers oxygen further, creating the anaerobic conditions for spore germination and toxin production."
     ]
    ],
    "keywords": [
@@ -1083,6 +1358,22 @@
     [
      "Gas gangrene and its diagnosis",
      "Gas gangrene is an acute, severe, painful condition in which the muscles and subcutaneous tissues become filled with gas and exudate due to infection by C. perfringens, a tissue-destroying (histotoxic) clostridium and the predominant agent causing gas gangrene. The organisms enter a wound contaminated with soil or dust containing spores, as in car accidents or war wounds, where the lower oxygen tension lets spores germinate into vegetative cells; the clostridia multiply and ferment sugars, yielding enough gas to interfere with blood supply and lead to death of tissue, and dead tissue lowers oxygen further, widening the vicious circle. The necrotizing factors act together: collagenase destroys collagen barriers in tissue, hyaluronidases break down intercellular substances so infection spreads and the lesion progresses with necrosis extending over the area of damage, and proteolytic clostridia digest dead tissue, changing its color to dark with a foul odor from the edematous wound. The incubation period is 7 hours to 6 weeks; the disease develops with increasing pain, tenderness and edema of the affected part with systemic signs of toxemia, then profound toxemia and prostration, and death occurs due to circulatory failure. Diagnosis: a Gram-stained smear shows Gram-positive, long and thick bacilli, and Gram-positive bacilli without spores are suggestive of C. perfringens. For culture, material is inoculated on fresh blood agar and cooked meat media, surface culture is incubated aerobically and anaerobically, the anaerobic culture is studied after 48–72 hours, and further identification is by Nagler's reaction, biochemical reactions and animal pathogenicity: injecting 0.1 ml of 24-hour cooked meat broth intramuscularly into the hind limb of a guinea pig kills it in 24–48 hours, autopsy shows swelling of the injected limb with crepitation from gas formation and pink muscle, and the organism can be recovered from heart and spleen."
+    ],
+    [
+     "Identity and comparison with C. tetani in cooked meat",
+     "C. perfringens is normal large-intestine flora of man and animals, in faeces contaminating perineal and buttock skin, producing food poisoning and commonly associated with gas gangrene: Gram-positive bacilli with straight parallel sides and stubby rounded ends, 4–6 × 1 micrometres, singly or in pairs, capsulated and non-motile, spores central or subterminal formed under natural conditions and rarely seen in tissues. Anaerobic, rapidly growing at 37°C, mainly saccharolytic fermenting glucose, lactose and sucrose with gas and acids. Cooked meat: turbid within 24 hours with gas, meat pink without digestion, sour odour — compare C. tetani: meat blackened without digestion, burnt organic smell. Blood agar: large round smooth colonies with a double haemolysis zone, inner complete and outer wider partial. Autoclaving 121°C for 18 minutes destroys spores, resistant to common antiseptics."
+    ],
+    [
+     "Six types, twelve toxins and helper enzymes",
+     "It is differentiated into six types A–F in the book on the basis of toxins produced — modern schemes add type G producing enterotoxin — toxins being antigenic with antitoxic sera used in routine typing. It produces at least twelve distinct toxins plus many enzymes and biologically active soluble substances, the picture varying with kind and quantity of toxins. Alpha toxin, a lecithinase, is lethal and most important, produced by all strains, degrading connective-tissue materials and responsible for gas-gangrene toxaemia. Theta toxin is haemolytic and necrotising, owner of the inner complete haemolysis. Beta, epsilon and iota toxins are lethal and necrotising and define types. Enterotoxin from contaminated warmed meat dishes causes marked hypersecretion of water and electrolytes into the intestinal lumen with diarrhoea, released when the bacterium sporulates in the gut. DNase, hyaluronidase and collagenase destroy cell membranes and collagen; other substances include neuraminidase, haemagglutinin, fibrinolysin, haemolysin and histamine. Note the division of labour: alpha kills and poisons, spreading enzymes open tissue, enterotoxin alone is the foodborne intestinal story."
+    ],
+    [
+     "Nagler and gangrene: test logic and a vicious circle",
+     "Nagler's reaction: culture on 20% human serum or egg yolk produces opalescence because alpha lecithinase splits lipoproteins and liberates lipid depositing around the colony; the reaction is specific and inhibited by alpha antitoxin, so disappearance of opalescence in its presence is the proof, a rapid detection in clinical specimens. Gas gangrene is an acute severe painful condition where muscles and subcutaneous tissues fill with gas and exudate; the bacterium is tissue-destroying, histotoxic, the predominant agent. Soil or dust spores enter a wound such as car-accident or war wounds with low oxygen tension, germinate, multiply and ferment sugars yielding gas that interferes with blood supply so tissue dies, oxygen falls further and the vicious circle widens. Collagenase destroys collagen barriers, hyaluronidase breaks intercellular substances so infection spreads and necrosis extends, proteolytic clostridia digest dead tissue darkening colour with foul odour from the oedematous wound. Incubation seven hours to six weeks, increasing pain, tenderness and oedema with systemic toxaemia, then profound toxaemia, prostration and death from circulatory failure."
+    ],
+    [
+     "Diagnosis: smear, culture and animal",
+     "Gram smear: long thick Gram-positive bacilli, their presence without spores suggesting C. perfringens because it rarely sporulates in tissue. Culture on fresh blood agar and cooked meat, surface culture aerobically and anaerobically, anaerobic studied after 48–72 hours, identification completed by Nagler's reaction, biochemical reactions and animal pathogenicity. Injecting a guinea pig intramuscularly in the hind limb with 0.1 ml of 24-hour cooked-meat broth kills it in 24–48 hours; autopsy shows swollen limb with crepitation from gas, pink muscle, and organism recovered from heart and spleen. Order the evidence: smear suggests, double haemolysis supports, Nagler inhibited by alpha antitoxin proves, animal confirms pathogenicity."
     ]
    ],
    "key": [
@@ -1091,7 +1382,9 @@
     "Theta toxin is hemolytic and necrotizing; beta, epsilon and iota are lethal/necrotizing; enterotoxin causes food-poisoning diarrhea.",
     "Helper enzymes — collagenase, hyaluronidase, DNase, neuraminidase, fibrinolysin — spread infection and destroy tissue.",
     "Nagler's reaction: opalescence on 20% serum/egg-yolk medium from alpha lecithinase, inhibited by alpha antitoxin.",
-    "Gas gangrene: spores in a low-oxygen wound, gas obstructs blood flow, extending necrosis, death by circulatory failure."
+    "Gas gangrene: spores in a low-oxygen wound, gas obstructs blood flow, extending necrosis, death by circulatory failure.",
+    "Modern type G joins the book's six and is linked to enterotoxin",
+    "Alpha kills, spreading enzymes open, enterotoxin is the food story"
    ],
    "table": {
     "headers": [
@@ -1118,6 +1411,10 @@
      [
       "Collagenase and hyaluronidase",
       "Destroy collagen barriers and intercellular substances, spreading lesion and necrosis"
+     ],
+     [
+      "Enterotoxin",
+      "Released on sporulation in the gut, watery diarrhoea after warmed meat"
      ]
     ]
    },
@@ -1153,12 +1450,17 @@
     [
      "Crepitation",
      "Palpable/audible gas in tissues affected by gas gangrene"
+    ],
+    [
+     "Crepitation",
+     "The crackling feel of gas bubbles in gangrenous tissue on palpation"
     ]
    ],
    "mistakes": [
     "C. perfringens is non-motile and capsulated, unlike most clostridia which are motile and non-capsulated.",
     "Nagler opalescence alone does not prove alpha toxin; it must disappear with alpha antitoxin to be specific.",
-    "Gas in gangrene comes from sugar fermentation, and its danger is obstructing blood supply so more tissue dies and the circle widens."
+    "Gas in gangrene comes from sugar fermentation, and its danger is obstructing blood supply so more tissue dies and the circle widens.",
+    "C. perfringens spores are rarely seen in tissue; their absence in a smear supports, not refutes, diagnosis."
    ],
    "summary": "C. perfringens is a capsulated non-motile bacillus typed A–F by its toxins, chiefly alpha lecithinase detected by Nagler's reaction, aided by destructive spreading enzymes such as collagenase and hyaluronidase. In contaminated low-oxygen wounds its spores germinate, ferment and produce gas that obstructs blood flow and kills tissue in gas gangrene that may end in circulatory failure, while its enterotoxin causes food-poisoning diarrhea.",
    "quick": [
@@ -1169,6 +1471,10 @@
     [
      "How does Nagler's reaction prove alpha toxin specifically?",
      "Opalescence on serum or egg-yolk medium comes from alpha lecithinase, and its inhibition by alpha-toxin antitoxin serum makes the reaction specific."
+    ],
+    [
+     "Order C. perfringens diagnostic evidence from suggestion to proof.",
+     "Spore-free smear suggests, double haemolysis supports, Nagler inhibited by alpha antitoxin proves, animal inoculation confirms."
     ]
    ],
    "keywords": [
@@ -1212,6 +1518,22 @@
     [
      "Staphylococcal toxins: TSST-1, enterotoxins, colitis and scalded skin",
      "Toxic shock syndrome toxin (TSST-1) is a superantigen that stimulates the host immune system: it drives T-cell proliferation and generates a massive inflammatory response, and symptoms are the direct result of the overactive immune system, usually beginning with high fever, vomiting and diarrhea, sometimes with sore throat, headache, muscle aches, shock, kidney failure and a red skin rash. Staphylococcal enterotoxins, by contrast, form in food as the microbe grows there; swallowed, they irritate the stomach causing pain, nausea and sickness, survive cooking, and enter the intestine causing diarrhea even if the bacteria that produced them are killed. Enterotoxins are fairly heat-stable and are not destroyed in foods cooked at moderate temperatures after the toxins have formed. Symptoms — severe nausea, vomiting, abdominal pain and diarrhea — begin as early as 2 hours after ingesting the toxin, with no fever and complete recovery generally within a day or two. S. aureus produces several enterotoxins designated A through E with similar symptoms. In persons treated with oral broad-spectrum antibiotics the normal bowel microflora can be greatly reduced, allowing selective overgrowth of antibiotic-resistant S. aureus producing enterotoxin B; enterotoxin B causes direct damage to the intestinal mucosa resulting in staphylococcal colitis, consisting of diarrhea, abdominal cramps and fever. Staphylococcal scalded skin syndrome affects young children under five years or adults with kidney failure; producing strains of S. aureus make an exfoliative toxin so wide areas of skin become denuded with the appearance of scalded skin, and the syndrome may be fatal."
+    ],
+    [
+     "C. botulinum: spores, media, resistance and biochemistry",
+     "C. botulinum spores are widely distributed in soil, animal manure, sea mud and vegetables, causing botulism, a severe form of food poisoning: Gram-positive rods about 5 × 1 micrometres, non-capsulated, motile by peritrichate flagella, subterminal oval bulging spores, singly or in pairs. Strictly anaerobic; six types A–F in the book — seven A–G in modern schemes — differing culturally and identified by immunological differences in toxin production, growing at 20–35°C in neutral or slightly alkaline medium. Cooked meat: abundant growth after 2–4 days, blackening meat and gas. Nutrient agar: single colonies hard to obtain from spreading tendency; after 48 hours irregular 3–8 mm glistening granular butyrous colonies emulsifying easily. Blood agar: haemolytic colonies. Lacoste, egg-yolk and milk agar: all types produce opalescence and pearly layer, all lactose-negative. Spores are highly resistant, surviving several hours at 100°C and withstanding 120°C for 20 minutes as stated, heat resistance diminished at acid pH or high salt. All types ferment glucose and maltose with acid and gas and produce H2S; biochemically proteolytic types A, B and F, saccharolytic non-proteolytic C, D and E. Six types distinguished by antigenically distinct toxins."
+    ],
+    [
+     "Toxin and disease: from gut to descending flaccid paralysis",
+     "The neurotoxin is adsorbed by the gut and carried via blood to bind irreversibly to presynaptic nerve endings of the peripheral nervous system and cranial nerves, blocking acetylcholine release at synapses and neuromuscular junctions so flaccid paralysis occurs. The toxin is a stable crystalline protein, heat-labile, destroyed by boiling 20 minutes, resisting intestinal digestion and absorbed in active form through intestinal mucosa because complexed with protective proteins against digestive proteases. Its target is peripheral nerve endings: across the gut, carried by blood to neuromuscular junctions, binding gangliosides at motor nerve endpoints and taken up, causing presynaptic block of acetylcholine release; interrupted nerve stimulation causes muscle relaxation progressing to respiratory arrest. The organism is non-invasive, pathogenicity due to toxin; botulism follows ingesting preformed toxin in inadequately sterilised canned meat, mushrooms or fish, human disease mainly types A, B and E. Incubation 12–36 hours: vomiting, thirst, constipation, difficulty swallowing, speaking and breathing, possibly coma, delirium and death in 1–7 days from respiratory and cardiac failure, characteristically without accompanying diarrhoea or fever. Symptoms are symmetric descending flaccid paralysis — cranial nerves first, then upper extremities, respiratory muscles and lower extremities — with prominent bulbar palsies: diplopia, dysarthria, dysphonia, dysphagia; patient afebrile, though fever may occur in wound botulism, sensibilities intact and cognition unaffected. Other signs: ventilatory problems, extraocular and eyelid muscle paralysis, dry mouth/throat mucous membranes, dilated fixed pupils, ataxia, hypotension, nystagmus, decreased to absent deep tendon reflexes. Infant botulism: ventilatory difficulty, weakness and hypotonia, poor feeding and weak sucking, weak cry, poor head control, lethargy and somnolence, ocular abnormalities, cardiovascular hypotension and tachycardia."
+    ],
+    [
+     "Diagnosis, treatment and medical uses",
+     "Diagnosis rests on demonstrating bacillus or toxin in food or faeces; early, toxin may be detected in patient blood. Isolating a toxigenic organism from vomit, food or faeces without toxin has no significance alone, because spores are widespread. Active immunisation with toxoid is effective preventively. Antitoxin is useless against toxin already fixed to nervous tissue by the time disease appears, but early potent intravenous trivalent antitoxin against A, B and E with guanidine hydrochloride as adjunct and artificial respiration reduced fatality from 65% to 25% as stated — a race for free toxin before fixation. Medically the toxin in precise doses is useful in strabismus, blepharospasm, hemifacial spasm, dystonic tremors, spasmodic torticollis, vocal muscle spasm, stuttering, spasticity and writer's cramp, because locally paralysing an overactive muscle is itself the treatment."
+    ],
+    [
+     "Staphylococci: TSST-1, enterotoxins, colitis and scalded skin",
+     "Toxic shock syndrome toxin TSST-1 is a superantigen stimulating T-cell proliferation and massive inflammatory response — a correction: not an enterotoxin in the strict sense despite relatedness — symptoms usually beginning with high fever, vomiting and diarrhoea, possibly sore throat, headache, muscle aches, shock, kidney failure and red skin rash. Staphylococcal enterotoxins are another story: microbe grows in food and produces toxin; swallowed, it irritates the stomach causing pain, nausea and sickness and enters intestine causing diarrhoea even if the bacteria are killed, because enterotoxins are fairly heat-stable, not destroyed by moderate cooking after formation. Severe nausea, vomiting, abdominal pain and diarrhoea begin as early as two hours after ingesting toxin, no fever, complete recovery generally within a day or two; types A–E in the book, more now known, with similar symptoms. With oral broad-spectrum antibiotics bowel microflora is greatly reduced, allowing selective overgrowth of resistant S. aureus producing enterotoxin B, which directly damages intestinal mucosa causing staphylococcal colitis with diarrhoea, abdominal cramps and fever — note fever distinguishes it from afebrile enterotoxin food poisoning. Scalded skin syndrome affects children under five or adults with kidney failure: exfoliatin-producing strains cleave desmoglein 1 so wide skin areas become denuded with scalded appearance and it may be fatal."
     ]
    ],
    "key": [
@@ -1220,7 +1542,9 @@
     "The toxin resists gut digestion, is absorbed active, binds presynaptically and blocks acetylcholine, causing descending flaccid paralysis.",
     "Botulism comes from preformed toxin in inadequately sterilized cans; human types A, B and E, incubation 12–36 hours.",
     "Trivalent antitoxin early and intravenously; it cannot unbind fixed toxin, and respiratory support cut fatality from 65% to 25%.",
-    "Staphylococcal: TSST-1 superantigen, heat-stable enterotoxins, enterotoxin B colitis, exfoliatin scalded skin."
+    "Staphylococcal: TSST-1 superantigen, heat-stable enterotoxins, enterotoxin B colitis, exfoliatin scalded skin.",
+    "Botulinum types are seven A–G in modern schemes, human mainly A, B and E",
+    "Fever in staphylococcal colitis distinguishes it from afebrile enterotoxin poisoning"
    ],
    "table": {
     "headers": [
@@ -1248,6 +1572,11 @@
       "Route of arrival",
       "Preformed toxin ingested in food, then blood",
       "Produced in a wound, then retrograde axonal transport"
+     ],
+     [
+      "Biochemical types",
+      "Proteolytic A/B/F, saccharolytic C/D/E",
+      ""
      ]
     ]
    },
@@ -1283,12 +1612,17 @@
     [
      "Scalded skin syndrome",
      "Wide skin separation with scalded appearance from exfoliative toxin, in children under five or kidney failure"
+    ],
+    [
+     "Bulbar palsy",
+     "Weakness of cranial-nerve muscles: vision, speech, voice and swallowing"
     ]
    ],
    "mistakes": [
     "The spore is heat-resistant and the toxin heat-labile; boiling destroys toxin but not spores.",
     "Isolating C. botulinum from food or feces without demonstrating toxin does not by itself prove botulism.",
-    "TSST-1 is not a food-poisoning enterotoxin; it is a superantigen, while enterotoxins A–E are the food toxins."
+    "TSST-1 is not a food-poisoning enterotoxin; it is a superantigen, while enterotoxins A–E are the food toxins.",
+    "TSST-1 is a shock-causing superantigen, not a foodborne enterotoxin in the strict sense."
    ],
    "summary": "C. botulinum spores are environmental and highly resistant, and its toxin preformed in cans resists digestion and blocks acetylcholine peripherally, causing afebrile descending flaccid paralysis — the opposite of central tetanus spasm. Diagnosis is by demonstrating toxin, treatment is early antitoxin plus respiratory support, and the toxin itself is a local drug for muscle spasm. Among staphylococcal toxins, TSST-1 the superantigen differs from heat-stable enterotoxins; enterotoxin B causes colitis after antibiotics and exfoliatin causes scalded skin.",
    "quick": [
@@ -1299,6 +1633,10 @@
     [
      "How do you distinguish botulism from tetanus clinically?",
      "Botulism is descending flaccid paralysis starting with cranial nerves without fever; tetanus is rigid contraction with lockjaw and opisthotonus."
+    ],
+    [
+     "Why does botulinum toxin survive gut digestion?",
+     "It is complexed with proteins protecting it from digestive proteases, so it is absorbed active through the mucosa."
     ]
    ],
    "keywords": [
@@ -1337,6 +1675,22 @@
     [
      "Pore-forming toxins and summary of exotoxin activities",
      "The pore-forming table links toxin, bacterial source, target and disease: perfringolysin O from C. perfringens targets cholesterol in gas gangrene; E. coli hemolysin targets the cell membrane in urinary tract infection; listeriolysin from Listeria monocytogenes targets cholesterol in systemic disease and meningitis; staphylococcal alpha toxin from S. aureus targets the cell membrane in abscesses, its protein subunits assembling into an oligomeric structure forming an ion channel (pore) in the plasma membrane; pneumolysin from Streptococcus pneumoniae targets cholesterol in pneumonia and otitis media; streptolysin O from S. pyogenes targets cholesterol in strep throat; and staphylococcal leukocidin targets the phagocyte membrane in pyogenic infections. E. coli heat-stable toxins ST bind a guanylate cyclase receptor, increasing cyclic GMP (cGMP) and adversely affecting electrolyte flux, promoting secretion of water and electrolytes from intestinal epithelium and diarrhea — compare LT raising cAMP by Gs ribosylation: similar outcome, secretory diarrhea, through different second messengers. The summary lesson: classify a toxin by its activity and target, not by bacterial name alone; one bacterium such as S. aureus makes a pore-forming toxin, a desmoglein-cleaving exfoliatin and superantigens, while one activity such as ADP-ribosylation serves divergent targets and diseases."
+    ],
+    [
+     "The full ADP-ribosylation table: five toxins and targets",
+     "The family logic is transferring ADP-ribose from NAD to a target protein, changing its activity, usually in A/B or A-5B arrangement. Cholera toxin A-5B ADP-ribosylates Gs, the adenylate cyclase regulatory protein, activating it and raising cAMP, promoting fluid and electrolyte secretion from intestinal epithelium and diarrhoea. Diphtheria toxin A/B ADP-ribosylates EF-2, inhibiting protein synthesis and cell death. Pertussis toxin A-5B ADP-ribosylates Gi, blocking inhibition of adenylate cyclase so cAMP rises, affecting hormone activity and reducing phagocytic activity. E. coli heat-labile toxin LT A-5B ADP-ribosylates Gs, similar or identical to cholera toxin. Pseudomonas exotoxin A, A/B, ADP-ribosylates EF-2 analogous to diphtheria toxin, inhibiting protein synthesis and death of susceptible cells. Memorise by target trio: Gs secretory diarrhoea, EF-2 cell death, Gi releasing the cAMP brake. Note A-5B means one A subunit and five B binding subunits, while A/B is two subunits."
+    ],
+    [
+     "RNA cleavage, zinc proteases and exfoliatin",
+     "Shiga toxin A/5B is a glycosidase cleaving a single adenine from 28S rRNA, inactivating the mammalian 60S ribosomal subunit, inhibiting protein synthesis and death of susceptible cells; pathology diarrhoea, haemorrhagic colitis (HC) and/or haemolytic uraemic syndrome (HUS), from Shigella dysenteriae and E. coli O157:H7. Zinc proteases: botulinum toxin A/B cleaves synaptobrevin at motor endings, inhibiting peripheral acetylcholine release and flaccid paralysis; tetanus toxin A/B cleaves it in the central nervous system, inhibiting inhibitory transmitter release and spastic paralysis; anthrax lethal factor LF, A2+B with PA, is a metalloprotease cleaving MAPKK, inducing cytokine release and death of target cells or experimental animals. Staphylococcus aureus exfoliatin B cleaves desmoglein 1, a desmosomal cadherin in epidermis, separating the stratum granulosum between living and superficial dead layers — listed also as a superantigen in the book table though its exfoliating activity is the clinical basis. Compare stopping protein synthesis two ways: EF-2 ribosylation versus rRNA cleavage, both cell death by different mechanism."
+    ],
+    [
+     "Direct cAMP raising and the extracellular activities summary",
+     "Bordetella pertussis adenylate cyclase toxin A/B and anthrax oedema factor EF A1+B are calmodulin-regulated adenylate cyclases making cAMP from ATP in susceptible cells, raising it in phagocytes and inhibiting neutrophil and macrophage phagocytosis; EF also causes haemolysis, leukolysis and ion-permeable pores, leading to oedema and decreased phagocytic responses. Activities summary: anthrax EF cAMP, pores, oedema; pertussis adenylate cyclase local cAMP and pores; staphylococcal alpha subunits assembling an oligomeric ion-channel pore; cholera ADP-ribosylation of G proteins stimulating cyclase and intestinal cAMP; LT similar; E. coli heat-stable ST toxins binding a guanylate cyclase receptor raising cGMP, adversely affecting electrolyte flux and promoting water/electrolyte secretion and diarrhoea — note cGMP, not cAMP; Shiga cleaving 28S rRNA; C. perfringens enterotoxin stimulating cyclase and epithelial cAMP with diarrhoea; C. difficile toxins A/B modifying Rho, small GTP-binding actin regulators, deamidating glutamine 63 to glutamic acid producing dominant active Rho unable to hydrolyse GTP, with cell necrosis and bloody diarrhoea of colitis; botulinum and tetanus zinc proteases; diphtheria and Pseudomonas EF-2 ribosylation; anthrax LF zinc protease, cytokines and cytotoxicity; pertussis G-protein ribosylation blocking cyclase inhibition; exfoliatin intraepidermal separation and superantigen; staphylococcal enterotoxins superantigen activating lymphocytes and macrophages, exact role in emesis unknown; TSST-1 vascular superantigen with inflammation, fever and shock; streptococcal pyrogenic erythrogenic toxin superantigen like TSST with inflammation, fever, shock and possible localised effects."
+    ],
+    [
+     "Pore-forming table: toxin, source, target, disease",
+     "Perfringiolysin O from C. perfringens targets cholesterol, disease gas gangrene. E. coli haemolysin, cell membrane, urinary tract infection. Listeriolysin from Listeria monocytogenes, cholesterol, systemic disease and meningitis. Anthrax EF from Bacillus anthracis, cell membrane, anthrax with oedema. Staphylococcal alpha toxin, membrane, abscesses. Pneumolysin from Streptococcus pneumoniae, cholesterol, pneumonia and otitis media. Streptolysin O from S. pyogenes, cholesterol, strep throat. Staphylococcal leukocidin, phagocyte membrane, pyogenic infections. The pattern: cholesterol-dependent toxins bind cholesterol then perforate; leukocidin is phagocyte-specific, disabling defence itself; EF has dual cyclase and pore activity. Link each toxin to its disease, not only its name — this table is ready-made comparison questions."
     ]
    ],
    "key": [
@@ -1345,7 +1699,9 @@
     "Botulinum and tetanus toxins are zinc proteases cleaving synaptobrevin; site decides peripheral flaccid versus central spastic.",
     "Anthrax LF is a metalloprotease cleaving MAPKK; EF is a calmodulin-regulated adenylate cyclase raising cAMP and causing edema.",
     "Exfoliatin B cleaves desmoglein 1 separating skin; superantigens TSST-1 and erythrogenic toxin cause fever and shock.",
-    "Pores: perfringolysin, listeriolysin, pneumolysin and streptolysin O target cholesterol; staphylococcal alpha forms an ion channel."
+    "Pores: perfringolysin, listeriolysin, pneumolysin and streptolysin O target cholesterol; staphylococcal alpha forms an ion channel.",
+    "A-5B is one A and five B subunits; ST raises cGMP, not cAMP",
+    "Cholesterol-dependent toxins bind cholesterol then perforate"
    ],
    "table": {
     "headers": [
@@ -1383,6 +1739,11 @@
       "Exfoliatin B",
       "Cleaves desmoglein 1",
       "Stratum granulosum separation, scalded skin"
+     ],
+     [
+      "Leukocidin",
+      "Staphylococcal, phagocyte membrane, pyogenic infections",
+      ""
      ]
     ]
    },
@@ -1418,12 +1779,17 @@
     [
      "cAMP and cGMP",
      "Second messengers raised by LT and ST respectively, both ending in secretory diarrhea"
+    ],
+    [
+     "Perfringiolysin O",
+     "Cholesterol-dependent pore toxin of C. perfringens"
     ]
    ],
    "mistakes": [
     "Cholera and pertussis toxins both raise cAMP but by opposite targets: activating Gs versus disabling inhibitory Gi.",
     "Protein synthesis can be stopped two ways here: EF-2 ribosylation (diphtheria) and 28S rRNA cleavage (Shiga).",
-    "Superantigens are not enzymes; their harm comes from immune over-activation, not substrate cleavage."
+    "Superantigens are not enzymes; their harm comes from immune over-activation, not substrate cleavage.",
+    "Heat-stable ST raises cGMP via guanylate cyclase, while heat-labile LT raises cAMP like cholera toxin."
    ],
    "summary": "Exotoxins classify by activity: ADP-ribosylators on Gs, Gi and EF-2; Shiga cleaving rRNA; zinc protease neurotoxins cutting synaptobrevin; direct adenylate cyclases raising cAMP; exfoliatin cleaving desmoglein 1; pore-formers targeting cholesterol or membrane; and non-enzymatic superantigens. Target and site determine the disease more than the activity name alone.",
    "quick": [
@@ -1434,6 +1800,10 @@
     [
      "What is the enzymatic difference between E. coli LT and ST?",
      "LT ribosylates Gs raising cAMP; ST binds a guanylate cyclase receptor raising cGMP; both end in secretory diarrhea."
+    ],
+    [
+     "How do C. difficile toxins disrupt actin?",
+     "They modify Rho by deamidating glutamine 63, leaving it active and unable to hydrolyse GTP, collapsing actin regulation."
     ]
    ],
    "keywords": [
@@ -1472,6 +1842,22 @@
     [
      "Chemical properties",
      "Aflatoxins are crystalline substances soluble in moderately polar solvents such as chloroform, methanol and dimethyl sulfoxide, fluoresce under UV radiation — the basis of the B and G naming and of detection — and dissolve in water only to 10–20 mg/litre, a limited aqueous solubility. They are stable in the absence of light and UV radiation even at temperatures exceeding 100°C, so ordinary cooking does not destroy them; solutions in chloroform or benzene are stable if kept cold or in the dark. The lactone ring makes them susceptible to alkaline hydrolysis, a process using ammonia or hypochlorite as a means for their removal. Link properties to practice: heat stability means prevention in the field and dry storage matters more than treatment after contamination, UV fluorescence is a detection and sorting tool, and alkaline hydrolysis is a chemical removal route where permitted."
+    ],
+    [
+     "Defining mycotoxin and where food is contaminated",
+     "Mycotoxins are fungal secondary metabolites, the name combining Greek mykes for fungi and Latin toxicum for poison. They form in field crops through growth of toxigenic fungi; contaminated commodities include cereals such as corn, wheat, barley and oats susceptible to fungal attack in the field or during storage. Levels in foods depend on drought, insect damage and sub-optimal storage, and many have caused varied sub-acute health problems in livestock and humans. A secondary metabolite is not required for basic fungal growth like cellular proteins but produced under particular conditions, so environment, strain and substrate control it more than mere fungal presence. Visible fungus does not equal toxin presence, and its visible absence does not exclude a stable toxin formed earlier."
+    ],
+    [
+     "The aflatoxin group: B, G, M and where they occur",
+     "Aflatoxins are among the most hepatocarcinogenic known, mutagenic and hepatotoxic agents, bis-furanocoumarin secondary metabolites produced primarily by some strains of Aspergillus flavus and A. parasiticus. Four main aflatoxins B1, B2, G1 and G2: B and G refer to blue and green fluorescent colours under UV on thin-layer chromatography plates, subscripts 1 and 2 to major and minor compounds. M1 and M2 in milk or milk products come from livestock consuming contaminated feed — metabolic products of B1 and B2 in the animal — also detected in urine of animals and humans. Potent liver toxins and carcinogens, B1 most toxic, intensively investigated worldwide especially in warm temperature and humidity. Found in oil seeds such as peanuts, sunflower, cotton seed and yellow corn. In Egypt widely detected in foods with contaminated samples 7–44.5%, oil seeds including peanuts and sunflower most contaminated at 27.5% and 44.5% respectively as stated. Production factors: food moisture, temperature, incubation period, darkness, pH, trace elements and sodium chloride."
+    ],
+    [
+     "Visible signs, fluorescence and regulatory limits",
+     "Yellow-green spore masses may be visible at kernel damage sites or follow an insect feeding path. Heavily damaged kernels under long-wave black light 365 nm may fluoresce bright greenish-yellow (BGYF) due to a kojic acid derivative formed by the aflatoxin-producing organism — note fluorescence is an accompanying indicator, not the toxin itself. Individual corn kernels may contain as high as 400,000 ppb, so a small sample can hide a severe hotspot. Book figures show A. flavus on artificial media with yellow-blue appearance growing on corn ear tip, and contaminated peanut and corn grains. Aflatoxin levels are regulated by the FDA at 20 ppb in food and feed; in milk of lactating animals fed contaminated feed the allowable limit is 0.5 ppb. The difference reflects children's exposure and milk as a daily food."
+    ],
+    [
+     "Production ecology, toxicity and chemical properties",
+     "Grains stored at high moisture above 14% and warm temperatures above 20°C, inadequately dried, can become contaminated; keep them dry, undamaged and insect-free, since insects cause mould hot spots, and initial fungal growth can form enough metabolic moisture for further growth and toxin formation. Production on any substrate varies with fungal strain, temperature, substrate moisture and surrounding relative humidity, aeration and incubation length. Moisture is the most important factor: safe storage with no mould growth at substrate moisture in equilibrium with 70% relative humidity. A. flavus and A. parasiticus produce on pea seeds at 14–25% moisture; production regularly increases from 14% to 40%, strongly decreases 50% to 90%, then sharply at 100%, so 14% is the lower limit and 40% best for B1, B2, G1, G2. A. flavus growth temperatures minimum 6–8°C, optimum 36–38, maximum 44–46, minima and maxima affected by moisture, oxygen and nutrients, maximum higher on natural substrates than synthetic media. Field fungi Alternaria, Fusarium, Cladosporium and Pullularia invade during plant development or after maturation before harvest around 25% moisture; storage fungi, mainly Aspergillus including A. glaucus group, A. candidus, A. ochraceus and A. flavus, do not invade before harvest and require moisture equivalent to 13–18%. On corn, yellow-green appearance on kernels, high temperature and humidity favour infection, the fungus common and increasing in hot dry weather, contamination greater under drought, heat, insect, nematode and fertiliser stress, hybrids differing in levels, and irrigation, insect control and timely fertilisation reducing stress and toxin. Toxicity: animal liver disease, B1 most toxic natural chemical liver carcinogen, susceptibility varying with species, age, dose, exposure length and nutritional status; decreased milk, egg and weight production, immunosuppression, carcinogenicity and mutagenicity, only part of human liver cancer, difficulty breathing, diarrhoea and dry gangrene, reproductively reduced lactation, feed intake and weight gain. Chemically crystalline, soluble in moderately polar chloroform, methanol and dimethylsulphoxide, fluorescing under UV, dissolving in water 10–20 mg/litre, stable without light even above 100°C, chloroform or benzene solutions stable cold and dark, and the lactone ring — correction, not lactose — making them susceptible to alkaline hydrolysis with ammonia or hypochlorite for removal."
     ]
    ],
    "key": [
@@ -1480,7 +1866,9 @@
     "M1 and M2 occur in milk of livestock fed contaminated feed, and are also detected in urine.",
     "Moisture is decisive: 14% minimum, 40% optimum, safe storage at equilibrium with 70% RH; optimum temperature 36–38°C.",
     "Toxicity is hepatic, carcinogenic, mutagenic and immunosuppressive, reducing milk, egg and weight production.",
-    "Crystalline, UV-fluorescent, stable above 100°C without light; the lactone ring hydrolyzes in alkali with ammonia or hypochlorite."
+    "Crystalline, UV-fluorescent, stable above 100°C without light; the lactone ring hydrolyzes in alkali with ammonia or hypochlorite.",
+    "BGYF fluorescence is a kojic-acid-derivative indicator, not the toxin itself",
+    "FDA limits are 20 ppb in food and 0.5 ppb in milk"
    ],
    "table": {
     "headers": [
@@ -1511,6 +1899,11 @@
      [
       "Chemical removal",
       "Alkaline hydrolysis of the lactone ring with ammonia or hypochlorite"
+     ],
+     [
+      "M1 and M2",
+      "Milk and urine",
+      "Animal metabolites of B1 and B2"
      ]
     ]
    },
@@ -1546,12 +1939,17 @@
     [
      "Parts per billion (ppb)",
      "Unit of aflatoxin regulatory limits: 20 in food and feed, 0.5 in milk"
+    ],
+    [
+     "Aflatoxin M1",
+     "B1 metabolite appearing in milk of animals fed contaminated feed"
     ]
    ],
    "mistakes": [
     "Aflatoxin is heat-stable above 100°C; cooking does not remove the risk and dry-storage prevention is essential.",
     "M1 and M2 are not made directly in milk by fungi; they come from livestock consuming contaminated feed.",
-    "Absence of visible mold does not exclude toxin; toxin can form and persist after growth signs disappear."
+    "Absence of visible mold does not exclude toxin; toxin can form and persist after growth signs disappear.",
+    "The lactone ring, not lactose, is the alkaline-hydrolysis site in aflatoxin."
    ],
    "summary": "Mycotoxins are secondary metabolites, the most dangerous being aflatoxins from A. flavus and A. parasiticus in oil seeds and corn; B1 is the most toxic, a liver carcinogen and immunosuppressant, and M1/M2 reach milk through feed. Moisture, warm temperature and poor storage drive production; the toxin is crystalline, UV-fluorescent, heat-stable and alkali-hydrolyzable at its lactone ring, limited to 20 ppb and 0.5 ppb in milk.",
    "quick": [
@@ -1562,6 +1960,10 @@
     [
      "How does aflatoxin reach milk?",
      "Livestock consume contaminated feed and M1 and M2 appear in their milk and milk products, hence the 0.5 ppb milk limit."
+    ],
+    [
+     "Why is the milk limit stricter than the food limit?",
+     "Milk is a daily food for children and receives M1 from the animal's contaminated feed."
     ]
    ],
    "keywords": [
@@ -1615,6 +2017,22 @@
     [
      "Ochratoxin and citrinin: two kidney toxins",
      "Ochratoxin has three forms, A, B and C, produced by Penicillium and Aspergillus species. Form B is the non-chlorinated form of A, and form C is an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine, while A. carbonarius is the main species on vine fruit and releases its toxin during juice making. Ochratoxin A (OTA) is a possible human carcinogen and a nephrotoxin linked to urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus and occurs mainly in stored grains, and also in rice, maize, oats, peanuts, meat products and fruit; other producing fungi enter foods such as cheese, miso, soy sauce, sake and red pigments. Citrinin is nephrotoxic in all species tested: it causes mycotoxic nephropathy in livestock and yellow rice fever in humans, and can cause fatal kidney and liver damage; it reduces glomerular blood flow, induces pro-inflammatory genes such as COX2a, TNF-alpha and IL-1beta, opens the mitochondrial permeability pore and inhibits respiration by interfering with respiratory chain complexes, and it is a powerful antibacterial agent used as a research reagent. The book gives a level of no concern for nephrotoxicity of 0.2 microgram/kg body weight per day."
+    ],
+    [
+     "Fumonisins: group, source and the starburst sign",
+     "Fumonisins are a group of potent mycotoxins produced by Fusarium, chiefly FB1, FB2 and FB3, common contaminants at very low levels in many grains, particularly maize. Fusarium moniliforme — modern name F. verticillioides — is a common corn pathogen found wherever corn is grown, often existing as an endophyte of maize without obvious symptoms. It usually appears white to salmon-coloured and may not be visible on the kernel; its symptom on corn kernels is 'starburst', white streaking of the kernel surface. Most Fusarium toxins are produced by over 50 species infecting developing cereals such as wheat and maize. Dry weather early in the season followed by wet weather during silking and insect infestation increase kernel infection; insects provide an avenue for both Aspergillus and Fusarium, and insect-resistant engineered hybrids may lower fumonisins."
+    ],
+    [
+     "The ceramide mechanism: from enzyme inhibition to precursor build-up",
+     "Fumonisin is a potent inhibitor of mammalian acyl-CoA-dependent ceramide synthase, the enzyme responsible for acylation of sphinganine and sphingosine in sphingolipid synthesis, interfering with sphingolipid metabolism so a variety of upstream compounds accumulate. Most fumonisin toxicity results from altering sphingolipid metabolism, not from general direct cell killing. Sphingolipids are membrane components and cell signals, so their disruption explains the range of organs affected: nerve, liver, kidney and immunity. Memorise the chain: ceramide synthase inhibition, sphinganine and precursor accumulation, sphingolipid disruption, disease pictures differing by animal species. It contrasts with aflatoxin's hepatocarcinogenic mechanism and ochratoxin's renal one — each mycotoxin has a mechanism-and-organ fingerprint."
+    ],
+    [
+     "Toxicity pictures by species, and correcting a mix-up",
+     "Fumonisins affect the nervous system of horses and may cause cancer in rodents; toxicity includes neurotoxicity, liver and kidney toxicity, carcinogenicity and immunosuppression. Feeding experimental animals F. verticillioides cultures produced lesions: equine leukoencephalomalacia (ELEM) and toxic hepatosis in horses, pulmonary oedema (PE) in swine, cirrhosis and nodular hyperplasia of liver in rats, nephrosis and hepatosis in sheep, and association with human oesophageal cancer, with convulsions in some animals and death in a high percentage affected. Correcting a book mix-up: hoof sloughing in cattle and horses, loss of bristles in pigs and feathers in poultry are signs closer to ergot and trichothecenes than fumonisin, trichothecenes being most strongly associated with chronic and fatal toxic effects in animals and humans as the book itself notes, so do not attribute every sign on the page to fumonisin. Exam fingerprint: ELEM in horses, pulmonary oedema in pigs."
+    ],
+    [
+     "Ochratoxin and citrinin: kidneys and embryonic evidence",
+     "Ochratoxin comes in three secondary-metabolite forms A, B and C produced by Penicillium and Aspergillus species: B is the non-chlorinated form of A, C an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine; A. carbonarius is the main species on vine fruit, releasing toxin during juice making. OTA is labelled a carcinogen and nephrotoxin linked to human urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine, a possible human carcinogen causing acute mammalian kidney toxicity, with acute poultry toxicity pictured in the book. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus, occurring mainly in stored grains, and by other fungi used in human foods such as grain, cheese, miso, soy sauce, sake and red pigments; natural occurrence in rice, maize, oats, peanuts, meat products and fruit. Citrinin and patulin cause histological impairment of embryonic kidneys, zebrafish embryos losing renal filtration; citrinin is nephrotoxic, reduced glomerular blood flow contributing to renal dysfunction, inducing pro-inflammatory genes COX2a, TNF-α and IL-1β, with a health-based guidance value for nephrotoxicity of 0.2 microgram/kg body weight per day given database limitations. A nephrotoxin in all species tested, causing mycotoxic nephropathy in livestock and yellow rice fever in humans and fatal kidney and liver damage, suggested as a powerful antibacterial agent and biological research reagent inducing mitochondrial permeability pore opening and inhibiting respiration by interfering with a respiratory-chain complex."
     ]
    ],
    "key": [
@@ -1623,7 +2041,9 @@
     "ELEM in horses, pulmonary oedema in pigs and associated human oesophageal cancer are fumonisin patterns.",
     "Insects open an infection route into maize; insect-resistant hybrids lower fumonisins.",
     "OTA is a possible carcinogen and nephrotoxin in cereals, coffee, dried fruit and red wine.",
-    "Citrinin is a stored-grain nephrotoxin causing livestock nephropathy and yellow rice fever."
+    "Citrinin is a stored-grain nephrotoxin causing livestock nephropathy and yellow rice fever.",
+    "Fumonisin fingerprint: ELEM in horses, pulmonary oedema in pigs",
+    "Ochratoxin B is non-chlorinated and C an ethyl ester of A"
    ],
    "table": {
     "headers": [
@@ -1650,6 +2070,12 @@
       "P. citrinum and others",
       "Stored grains, rice",
       "Kidney (and liver)"
+     ],
+     [
+      "Citrinin",
+      "Kidney",
+      "Yellow rice fever and mycotoxic nephropathy",
+      ""
      ]
     ]
    },
@@ -1685,12 +2111,17 @@
     [
      "Yellow rice fever",
      "Human disease linked to citrinin in contaminated rice"
+    ],
+    [
+     "Equine leukoencephalomalacia (ELEM)",
+     "Fatal horse brain lesion from fumonisin"
     ]
    ],
    "mistakes": [
     "Fumonisin does not attack one organ; it blocks an enzyme in a widespread pathway, so many organs suffer.",
     "F. moniliforme is the old name; the book's current name is F. verticillioides, and no visible mark does not exclude infection.",
-    "OTB is not a wholly different toxin: it is dechlorinated OTA, and OTC is its ethyl ester."
+    "OTB is not a wholly different toxin: it is dechlorinated OTA, and OTC is its ethyl ester.",
+    "Hoof sloughing and feather loss fit ergot/trichothecenes better than fumonisin fingerprint."
    ],
    "summary": "Three mycotoxins with three fingerprints: fumonisin blocks ceramide synthase in maize, while ochratoxin and citrinin target the kidney from grains, stored foods and drinks.",
    "quick": [
@@ -1701,6 +2132,10 @@
     [
      "Which two toxins in this lesson mainly target the kidney?",
      "Ochratoxin A and citrinin."
+    ],
+    [
+     "What is the fumonisin mechanism chain?",
+     "Ceramide synthase inhibition, sphinganine/precursor accumulation, sphingolipid disruption, species-specific disease."
     ]
    ],
    "keywords": [
@@ -1742,6 +2177,22 @@
     [
      "Managing maize spoilage and reducing toxins",
      "A. flavus and F. moniliforme are widespread and favour high temperature; optimum fungal growth and toxin production is 80-100 degrees F with 85% relative humidity (18-20% grain moisture), with no growth below 12-13% grain moisture. Maize management is therefore preventive: recommended crop practices, early planting, irrigation to reduce drought stress, minimising insect damage, early harvest without kernel damage, proper drying and storage at 13% moisture or less, clean storage facilities, and disposing of screenings rather than feeding them to animals. The pages also note zearalenone is an oestrogen causing reproductive problems such as infertility and abortion, especially in swine, leading into the next lesson."
+    ],
+    [
+     "Ergot: fungus, hosts and two poisoning forms",
+     "Ergot fungi are genus Claviceps, most prominent C. purpurea, growing on rye and related plants and producing alkaloids causing ergotism in humans and mammals consuming grain contaminated with its fruiting structure, the ergot sclerotium. The genus includes about 50 known species, mostly tropical; economically significant are C. purpurea on grasses and cereals, C. fusiformis on pearl millet and C. africana on sorghum. C. purpurea most commonly affects rye, also triticale, wheat and barley, rarely oats. Ergot compounds are a toxic alkaloid mixture in sclerotia of Claviceps species, common grass pathogens; ingesting sclerotia from infected cereals, commonly bread from contaminated flour, causes ergotism historically known as Saint Anthony's Fire from burning sensation in victims' limbs, the oldest identified human mycotoxicosis, also called ergotoxicosis and nowadays also from ergoline drugs. Two forms: gangrenous affecting blood supply to extremities, convulsive affecting the central nervous system. Animal symptoms dry gangrene, internal bleeding, vomiting, constipation, diarrhoea and pig fetal abortion; human gastrointestinal stress, convulsions, fetal abortion, extreme burning and cold sensations in fingers, hands and feet, and gangrene of extremities."
+    ],
+    [
+     "Patulin: apple quality, limits and carcinogenicity debate",
+     "Patulin is a mycotoxin produced by a variety of moulds, particularly Aspergillus and Penicillium, commonly found in rotting apples and figs, its amount in apple products generally a measure of apple quality in production. Not a potent toxin; some studies showed genotoxicity which could lead to carcinogenicity, but it has not been shown carcinogenic and was reported to damage the immune system in animals — the debate itself is an exam point: possibly genotoxic, not confirmed carcinogen. Also an antibiotic, suggested for common colds. Destroyed by fermentation, so not found in fermented apple beverages such as cider; several countries instituted restrictions in apple products. WHO in 2004 recommended maximum 50 microgram/kg in all fruit juice, 25 in solid apple products for direct consumption, 10 for children's apple products including apple juice. Natural occurrence in apples, pears and grapes. Toxicity nausea and vomiting, gastrointestinal hyperaemia and ulceration, immunotoxic and neurotoxic, lung, liver and kidney damage, with wide-spectrum antibiotic properties."
+    ],
+    [
+     "Penicillic acid, DON and the three ear rots",
+     "Penicillic acid is produced by many Penicillium and Aspergillus species, particularly the Aspergillus ochraceus group, isolated from commercial maize and beans, peanuts, tree nuts, corn and animal feeds, with hepatotoxicity in experimental animals and malignant transplantable tumours in rats and mice, activity against Gram-negative bacteria such as E. coli and Gram-positive bacteria, and antiviral, antitumour and cytotoxic effects; occurrence on starchy grain corn, rice, wheat and dried beans. Formula C8H10O4, a small lactone mycotoxin, white water-soluble powder pure, hepatocarcinogen in some animal species affecting the heart, mutagenic and cytotoxic inducing single-strand DNA breaks and inhibiting DNA synthesis, irreversibly inactivating GDP-mannose dehydrogenase interrupting the committed step in alginate biosynthesis. Deoxynivalenol (DON, vomitoxin) is produced by Fusarium, most importantly F. graminearum (Gibberella zeae), causing Gibberella or red ear rot and stalk rot on corn and head scab in wheat, a reddish-pink fungus discolouring cob and kernels. It reduces weight gain and suppresses feeding especially in swine; above 10 ppm vomiting and total feed refusal; FDA recommended total feed not exceed 5 ppm for cattle and chickens, 1 ppm for swine, human food below 1 ppm. Red ear rot is favoured by warm wet weather after silking, worse without rotation, after infected wheat, and in reduced tillage. Ear picture: white mouldy Diplodia, green middle Penicillium, bottom red/pink Gibberella which can produce mycotoxins. Fusarium kernels are scattered among healthy or borer/bird-damaged kernels, white to pink/salmon mould, white streaking or star-bursting. Gibberella mould is pink, red or deep red from ear tip toward base, husks adhering tightly with mould between husk and ear, corn residue the main inoculum source, infection via silks, severe with cool wet weather in the first 21 days after silking, DON its most common toxin, swine and monogastrics most sensitive. Diplodia ear rot, Stenocarpella maydis, white to grey mould from ear base toward tip becoming light grey or brown over husks and kernels, bleached straw husks, severe in heavy corn residue and cool wet weather within 21 days after silking, ears most susceptible three weeks after silking as silks die, insect/bird damage predisposing, not known to produce harmful mycotoxins. Its sign is early bleached straw husk with raised black fruiting bodies late season if infection was early; corn its only known host, overwintering on residue, so corn-on-corn and reduced/no-till acres are at greater risk; infection enhanced by dry weather before silking then wet at and just after, insect damage from corn borer, earworm and western bean cutworm allowing entry; damage reduces test weight, yield and nutritional value. Feed with low vomitoxin 1 ppm can cause poor gain and refusal in swine; zearalenone is an oestrogen causing infertility and abortion in livestock, especially swine."
+    ],
+    [
+     "Maize management: from crop practice to 13% storage",
+     "A. flavus and F. moniliforme are widely distributed and favoured by high temperature: 80–100°F and 85% relative humidity, 18–20% grain moisture, optimum for fungal growth and toxin production; no growth below 12–13% grain moisture. To minimise corn mycotoxins: recommended crop production practices, plant early, irrigate to reduce drought stress, minimise insect damage, harvest early, avoid kernel damage during harvest, dry and store properly at 13% moisture or less, keep storage facilities clean, dispose of corn screenings rather than feeding animals. The logic is one chain: less stress, less wounding and less moisture mean less fungus and less toxin, each practice cutting a link in infection or production."
     ]
    ],
    "key": [
@@ -1750,7 +2201,9 @@
     "Patulin occurs in rotting apples, is destroyed by fermentation, limit 50 microgram/kg in juice and 10 for children.",
     "DON (vomitoxin) comes from F. graminearum; above 10 ppm vomiting and feed refusal, swine most sensitive.",
     "Gibberella red rot starts at the ear tip; Diplodia white rot starts at the base with no known harmful mycotoxins.",
-    "No growth of these fungi below 12-13% grain moisture; safe storage at 13% or less."
+    "No growth of these fungi below 12-13% grain moisture; safe storage at 13% or less.",
+    "Ergot is gangrenous for extremities, convulsive for the central nervous system",
+    "Patulin is possibly genotoxic, not a confirmed carcinogen, and destroyed by fermentation"
    ],
    "table": {
     "headers": [
@@ -1783,6 +2236,12 @@
       "Stenocarpella maydis",
       "White mould from ear base",
       "Yield loss, no known toxin"
+     ],
+     [
+      "Penicillic acid",
+      "C8H10O4",
+      "Liver, heart, mutagenicity, DNA breaks",
+      ""
      ]
     ]
    },
@@ -1818,12 +2277,17 @@
     [
      "Diplodia ear rot",
      "White mould from the ear base with no known harmful toxin"
+    ],
+    [
+     "Saint Anthony's Fire",
+     "Historical name for ergotism from burning limbs"
     ]
    ],
    "mistakes": [
     "Patulin is destroyed by fermentation and absent from fermented drinks, not from fresh apple juice, which has maximum limits.",
     "Patulin and penicillic acid being antibiotics does not make them safe in food.",
-    "Diplodia cuts yield without a known toxin; do not confuse it with DON-producing Gibberella."
+    "Diplodia cuts yield without a known toxin; do not confuse it with DON-producing Gibberella.",
+    "Diplodia ear rot is not known to produce harmful mycotoxins, unlike DON-producing Gibberella."
    ],
    "summary": "Rye ergot strikes limbs or brain, rotting-apple patulin is tightly limited, and maize ear rots are read by colour and starting point and managed through moisture, insects and storage.",
    "quick": [
@@ -1834,6 +2298,10 @@
     [
      "White mould starting at the maize ear base: what is it?",
      "Diplodia ear rot from Stenocarpella maydis, with no known harmful toxin."
+    ],
+    [
+     "Contrast Gibberella and Diplodia mould direction on the ear.",
+     "Gibberella pink-red from tip to base; Diplodia white-grey from base to tip."
     ]
    ],
    "keywords": [
@@ -1881,6 +2349,22 @@
     [
      "Prevention and control: three levels",
      "Primary prevention, before fungal infestation and contamination, is most important and effective: fungus-resistant varieties, controlling field infection, scheduling pre-harvest, harvest and post-harvest, lowering seed moisture after harvest and in storage, cold storage where possible, fungicides and preservatives, and controlling stored-grain insects with approved insecticides. Secondary prevention, when early fungal invasion begins: stop growth by re-drying, remove contaminated seeds, inactivate or detoxify mycotoxins, and protect stored products from conditions favouring continued growth. Tertiary prevention, when products are heavily infested and earlier levels are no longer feasible: complete destruction of contaminated products or detoxification to a minimal level, as with peanut oil from poor-grade seeds whose high aflatoxin is removed by absorption and alkalinisation during refining. Pre-harvest: antifungal seed enzymes such as chitinase and beta-1,3-glucanase hydrolyse fungal wall polysaccharides, insufficient fungicide use can increase contamination if infection is not quickly eliminated, and field treatment with non-toxigenic A. flavus and A. parasiticus strains reduces aflatoxin. Post-harvest: drying, often sun-drying, and moisture control, removing broken seeds while noting fruit mycotoxin may remain after rot removal, controlling storage atmosphere by lowering O2 and raising CO2 in covered containers with temperature adjustment, and chemical agents such as organic acids, essential oils, fungicides and gamma radiation. The book's table summarises maize toxins: aflatoxin liver necrosis and tumours, fumonisin ELEM and pig oedema, DON feed refusal and vomiting, trichothecenes necrosis, haemorrhage and oral lesions, ochratoxin pig nephropathy, citrinin kidney damage, cyclopiazonic acid neurotoxin, sterigmatocystin carcinogen and mutagen."
+    ],
+    [
+     "Zearalenone, sterigmatocystin and kojic acid in detail",
+     "Zearalenone is naturally produced by Fusarium roseum and F. moniliforme; oestrogenic effect from its complex structure — terminology correction: a mycoestrogen, not a plant phytoestrogen — the primary toxin causing infertility, abortion or breeding problems, especially swine. It causes reproductive disease in sexually mature sows by inhibiting FSH secretion and release, altering normal oestrus cycle activity: decreased fertility, abnormal cycles, swollen vulvas, vaginitis; reduced milk production and mammary enlargement commonest in cattle and swine; prolonged, skipped or irregular heats; secretion like skim milk, off-white; found in corn, and seven weeks after removing affected corn all heifers were clinically normal. Properties: white crystalline solid, blue-green fluorescence under long-wave UV 360 nm and more intense green, water solubility about 0.002 g/100 ml, slightly soluble in hexane, more in benzene, acetonitrile, methylene chloride, methanol, ethanol and acetone, soluble in aqueous alkali. Trans-zearalenone, a resorcylic acid lactone also called F-2 toxin, is a nonsteroidal oestrogenic mycotoxin from numerous Fusarium species in cereal crops and derived products, implicated in farm-animal mycotoxicosis especially pigs. Sterigmatocystin is produced by A. versicolor, A. nidulans, A. sydowii and P. luteum — correcting book spellings — occurring in green coffee, beans and cheese; A. versicolor isolated from cereals and products, fruits, dried meat and grapefruit juice. Toxicity like aflatoxin B: chronic hepatic tumours in rats, pulmonary tumours in mice, laboratory animals kidney and liver damage and diarrhoea. Kojic acid from koji moulds A. oryzae and A. flavus in dried fruits like figs, antimicrobial against Gram-positive and negative, insecticide, neurological and cardiac toxic, with reproductive infertility in sheep, hyperoestrogenism and carcinogenicity as stated in an overlapping passage."
+    ],
+    [
+     "Acute and chronic mycotoxicoses by body system",
+     "Mycotoxicoses are diseases caused by mycotoxins. Acute ones cause marked disease signs or death at high to moderate concentrations, LD50 differing by mycotoxin type. Pathological studies by system: vascular increased fragility and haemorrhage into tissue; digestive diarrhoea, vomiting and caustic mucosal effects; respiratory distress and bleeding from lungs; nervous tremors, depression and headache; urinary nephrotoxicity; reproductive infertility and cycle changes. Chronic mycotoxicosis caused by aflatoxin and ochratoxin A at LD50 0.1–8 mg/kg as stated, causing reduced weight gains, milk yield and eggs. Note an LD50 alone does not describe chronic carcinogenic risk from small long doses; acute and chronic toxicity are different questions."
+    ],
+    [
+     "Seven biological effects and production factors",
+     "Carcinogenesis: aflatoxins cause cancer at 30 mg/kg as stated; citrinin, penicillic acid and ochratoxins carcinogenic, trichothecenes not. Mutagenicity: aflatoxin chromosomal aberration and DNA breakage. Oestrogenism: uterus and gland enlargement in females, testes reduction in male pigs. Hepatotoxins: aflatoxin B1 liver injury, fatty pale liver. Nephrotoxicity kidney damage. Neurotoxicity tremorgens from ergot. Dermal toxicosis from trichothecenes, local irritation and inflammation. Environmental production factors: high moisture makes substrate susceptible to growth and toxin; increased relative humidity stimulates spore germination and growth, dry suitable for storage; water activity is free water available for fungal growth; temperature, toxigenic fungi widely distributed, A. flavus growing 5–46°C as stated and A. parasiticus at low temperature to 4°C; light not required by fungi, aflatoxin formed in light 50% of dark under same conditions; high oxygen stimulates growth and toxin, high carbon dioxide inhibits. Chemical factors and seed variety: some varieties support growth but not aflatoxin formation due to chemical composition and phenolic resistance compounds; high carbohydrate stimulates toxin, high protein less susceptible; minerals magnesium stimulates as enzyme cofactor, zinc key in aflatoxin formation with 20 necessary enzymes zinc-dependent, cadmium inhibits as heavy metal."
+    ],
+    [
+     "Three-level prevention, corn table, pre- and post-harvest",
+     "Primary prevention before fungal infestation and contamination is most important and effective: fungal-resistant plant varieties, controlling field infection, suitable pre-harvest, harvest and post-harvest scheduling, lowering seed moisture after harvest and in storage, storing at low temperature where possible, fungicides and preservatives, controlling stored-grain insects with approved insecticides. Secondary, if invasion begins early: stop growth by re-drying, remove contaminated seeds, inactivate or detoxify mycotoxins, protect stored products from growth-favouring conditions. Tertiary, once heavily infested and primary/secondary no longer feasible: prevent transfer of fungi and hazardous toxins into food and environment — peanut oil from poor-graded seeds contains very high aflatoxins and oil-soluble toxin must be eliminated by absorption and alkalinisation during refining — complete destruction of contaminated products or detoxification to a minimum. Aflatoxin is the most studied mycotoxin, its prevention most successfully practised, with A. flavus-resistant or tolerant corn and peanut varieties, resistance genotypic per variety, invasion possible pre-harvest, at harvest, post-harvest and storage. Strategies: resistant seed varieties, soil or plant treatment with safe pesticides, drying crops, removing broken seeds, covered storage containers. Pre-harvest: resistant plants with antifungal enzymes chitinase and beta-1,3-glucanase in seeds hydrolysing fungal wall polysaccharides; fungicide application can increase mycotoxin contamination if insufficient to quickly eliminate infection; microbiological field treatment with non-toxigenic A. flavus and A. parasiticus strains reduces aflatoxin by competition. Post-harvest: drying and moisture control, sun-drying commonest; removing broken seeds; in fruits and juices mycotoxin may remain even when fungal rot is removed; atmosphere control with covered containers decreasing oxygen, increasing carbon dioxide and adjusting temperature; chemical agents organic acids, essential oils, fungicides and gamma radiation. Corn mycotoxin table: aflatoxin from A. flavus/parasiticus, liver necrosis and tumours, reduced growth, depressed immunity, carcinogen; fumonisin from F. moniliforme/proliferatum, ELEM and porcine pulmonary oedema; DON from F. graminearum, feed refusal, reduced gain, diarrhoea, vomiting; trichothecenes from F. graminearum/culmorum/poae, alimentary toxic aleukia, necrosis, haemorrhages, oral lesions in broiler chickens; ochratoxins from P. verrucosum/A. ochraceus, porcine nephropathy and poultry symptoms; citrinin from Penicillium/Aspergillus, kidney damage; cyclopiazonic acid from Penicillium/Aspergillus, neurotoxin; sterigmatocystin from Aspergillus and others, carcinogen and mutagen."
     ]
    ],
    "key": [
@@ -1889,7 +2373,9 @@
     "Acute mycotoxicosis causes marked signs or death; chronic reduces weight, milk and eggs.",
     "Trichothecenes are not carcinogenic in the book's classification but are irritant dermal toxins.",
     "Water activity aw is free water; O2 stimulates toxin formation and CO2 inhibits it.",
-    "Primary prevention before contamination matters most; tertiary is destruction or detoxification when heavily infested."
+    "Primary prevention before contamination matters most; tertiary is destruction or detoxification when heavily infested.",
+    "Zearalenone is a mycoestrogen, not a plant phytoestrogen",
+    "Toxin may remain in fruit juice after visible rot is removed"
    ],
    "table": {
     "headers": [
@@ -1912,6 +2398,11 @@
       "Tertiary",
       "Heavy infestation",
       "Complete destruction or detoxification to minimum"
+     ],
+     [
+      "Kojic acid",
+      "A. oryzae and flavus",
+      "Antimicrobial, neurotoxic and cardiotoxic"
      ]
     ]
    },
@@ -1947,12 +2438,17 @@
     [
      "Non-toxigenic strains",
      "Non-producing A. flavus competing in the field and lowering aflatoxin"
+    ],
+    [
+     "Cyclopiazonic acid",
+     "Neurotoxic mycotoxin in the corn toxin table"
     ]
    ],
    "mistakes": [
     "Zearalenone is not a steroid hormone but a fungal molecule mimicking oestrogen.",
     "Removing fruit rot does not guarantee removing its toxin; toxin may remain in the fruit.",
-    "Insufficient fungicide can increase contamination instead of reducing it if infection is not quickly eliminated."
+    "Insufficient fungicide can increase contamination instead of reducing it if infection is not quickly eliminated.",
+    "Insufficient fungicide can increase mycotoxins by stressing fungus without eliminating infection."
    ],
    "summary": "Zearalenone strikes reproduction and sterigmatocystin resembles aflatoxin; mycotoxin effects run from carcinogenesis to skin, and control starts before contamination, not after.",
    "quick": [
@@ -1963,6 +2459,10 @@
     [
      "Which prevention level matters most and why?",
      "Primary prevention before infestation, because it prevents fungal growth and toxin production in the first place."
+    ],
+    [
+     "Why are non-toxigenic Aspergillus strains prevention?",
+     "They compete with toxigenic strains for niche and nutrients, reducing crop aflatoxin."
     ]
    ],
    "keywords": [
@@ -2003,6 +2503,22 @@
     [
      "Scale of the marine problem",
      "Marine algal toxins cause more than 60,000 intoxications per year with about 1.5% mortality; human intoxication comes from seafood consumption and respiratory exposure to aerosolised toxins. They also cause extensive die-offs of fish and shellfish and mortality in seabirds and marine mammals through the food web. Much is known about acute intoxications, little about chronic low-level exposure. Toxins are produced by two groups, dinoflagellates and diatoms, about 2% of known phytoplankton species (60-80 of 3400-4000), reaching humans directly through shellfish or through food-web transfer to higher levels. Most toxins are neurotoxins and all are temperature stable, so cooking does not reduce toxicity in contaminated seafood; the five syndromes follow in the next lesson."
+    ],
+    [
+     "Broad definition, heat stability and food-web accumulation",
+     "Algal toxins are broadly defined as the array of chemicals derived from many species of cyanobacteria (blue-green bacteria), dinoflagellates and diatoms. Toxins of these freshwater and marine organisms often accumulate in fish and shellfish in surrounding waters, causing human and animal poisonings and overt fish kills. Unlike many microbial toxins, algal toxins are generally heat-stable and not altered by cooking, increasing likelihood of human exposure and toxicity — cooking that kills bacteria does not solve an algal toxin. Diarrhetic shellfish toxins (DST) cause diarrhoea; okadaic acid accumulates in bivalves causing diarrheal shellfish poisoning, formula C44H68O13, a C38 fatty-acid derivative. Algae are among the most widely distributed micro-organisms, natural inhabitants of fresh and marine waters worldwide; some produce toxins infecting humans or animals directly, indirectly by eating fish fed on toxic algae, or by drinking contaminated water. Two main groups: toxigenic blue-green algae and toxigenic eukaryotic algae."
+    ],
+    [
+     "Blue-greens: Microcystis, Anabaena and Aphanizomenon",
+     "Blue-green algae occur in running and stagnant water, appearing at the surface due to gas vacuoles giving buoyancy. Their toxins are represented in three freshwater genera. First Microcystis aeruginosa with two toxins: Fast Death Factor (FDF), an acyclic polypeptide endotoxin from laboratory-grown cells in early growth killing mice within 30–60 minutes, and Slow Death Factor (SDF) killing mice within 24–48 hours, associated with bacteria grown with blue-green algae — historical names before microcystins and anatoxins were known by modern names. Second Anabaena flos-aquae, a toxic type more than FDF, an alkaloid killing mice within 2–10 minutes after intraperitoneal injection of purified toxin, called Very Fast Death Factor (VFDF), corresponding in modern terms to anatoxin-a. Third Aphanizomenon, more toxic than the two described and fast-acting, responsible for many livestock and fish deaths, one toxin fraction resembling saxitoxin of Gonyaulax catenella. Speed order is examinable: VFDF minutes, FDF half to one hour, SDF one to two days."
+    ],
+    [
+     "Eukaryotes: Gonyaulax, Gymnodinium and Prymnesium",
+     "Toxigenic eukaryotic species are associated with human shellfish-poisoning cases and grow in marine water. Gonyaulax catenella — modern classification Alexandrium — is the causal agent of paralytic shellfish poisoning, human infection after eating mussels and clams feeding on poisonous algae. Symptoms numbness of lips, tongue and fingers after eating shellfish; legs, arms and neck numb; dizziness, drowsiness and loss of muscular coordination; death from respiratory failure within 2–12 hours. Mechanism: under suitable conditions rapid growth in 1–2 days turns water red or brown; clams and mussels filter water through their bodies concentrating toxin in shellfish people consume as food indirectly. Chemically its toxin is a heat-stable non-protein substance called saxitoxin; amount killing a human unknown in the book, potency measured in mouse units depending on extraction method and purity. Gymnodinium breve — now Karenia brevis — is a coastal dinoflagellate responsible for shellfish poisonous to fish, concentrating in tissues, intestine and muscles. Prymnesium parvum toxins are proteolipids, toxic to fish in different degrees, called ichthyotoxins, some causing respiratory paralysis; an exotoxin secreted into surroundings, causal agent of fish kills, damage to gill-breathing animals and red-cell lysis."
+    ],
+    [
+     "Scale of the marine problem in numbers",
+     "Marine algal toxins are responsible for more than 60,000 intoxications per year with overall mortality about 1.5%; human intoxications from seafood consumption and respiratory exposure to aerosolised toxins. They also cause extensive die-offs of fish and shellfish and mortality in seabirds, marine mammals and animals depending on the marine food web. Much information concerns acute intoxications, little about environmental health effects of chronic low-level exposure. Produced by two algal groups, dinoflagellates and diatoms, about 2% of known phytoplankton species, 60–80 species out of 3400–4000, reaching humans directly via shellfish consumption or food-web transfer to higher trophic levels. Most are neurotoxins and all temperature-stable, so cooking does not ameliorate contaminated seafood toxicity. The book mentions five seafood syndromes then lists three in one place — paralytic, diarrhetic and amnesic — the full five adding neurotoxic and ciguatera as in the next lesson."
     ]
    ],
    "key": [
@@ -2011,7 +2527,9 @@
     "Anabaena VFDF kills mice in 2-10 minutes, FDF in 30-60, SDF in 24-48 hours.",
     "PSP comes from Gonyaulax catenella via shellfish that filtered water and concentrated saxitoxin.",
     "Saxitoxin is non-protein, heat stable, potency in mouse units.",
-    "Over 60,000 marine intoxications yearly, about 1.5% mortality, producers about 2% of phytoplankton."
+    "Over 60,000 marine intoxications yearly, about 1.5% mortality, producers about 2% of phytoplankton.",
+    "Death-factor speeds: VFDF minutes, FDF an hour, SDF two days",
+    "Gonyaulax is now Alexandrium; Gymnodinium breve is Karenia brevis"
    ],
    "table": {
     "headers": [
@@ -2039,6 +2557,11 @@
       "Saxitoxin",
       "Gonyaulax catenella",
       "PSP, respiratory death 2-12 hours"
+     ],
+     [
+      "Okadaic acid",
+      "C44H68O13",
+      "Accumulates in bivalves, diarrhetic shellfish poisoning"
      ]
     ]
    },
@@ -2074,12 +2597,17 @@
     [
      "Okadaic acid",
      "C44H68O13 toxin accumulating in bivalves causing diarrhoea"
+    ],
+    [
+     "Ichthyotoxins",
+     "Prymnesium proteolipid toxins killing fish"
     ]
    ],
    "mistakes": [
     "Red water is a possible sign, not a requirement; danger can exist without clear colour change.",
     "Shellfish concentrate and carry the toxin in PSP; they are not its original producer.",
-    "Speed order is VFDF, then FDF, then SDF, not the reverse."
+    "Speed order is VFDF, then FDF, then SDF, not the reverse.",
+    "Cooking does not inactivate heat-stable algal toxins even if it kills microbes."
    ],
    "summary": "Heat-stable algal toxins from three sources reach humans through water, shellfish, fish and aerosols; VFDF is the fastest factor and PSP by saxitoxin the best-known syndrome.",
    "quick": [
@@ -2090,6 +2618,10 @@
     [
      "Order the death factors fastest to slowest.",
      "VFDF, then FDF, then SDF."
+    ],
+    [
+     "Order the three death factors by speed.",
+     "VFDF in 2–10 minutes, then FDF in 30–60 minutes, then SDF in 24–48 hours."
     ]
    ],
    "keywords": [
@@ -2130,6 +2662,22 @@
     [
      "Toxin classifications and selected mechanisms",
      "Blooms are classified by type, toxin chemical structure, solubility and syndrome. Chemically five classes: amino-acid-like compounds (domoic acid), guanidine derivatives (saxitoxins), cyclic imines (spirolides, gymnodimines and pinnatoxin A), linear and macrocyclic non-nitrogenous polyethers (okadaic acid, pectenotoxins, azaspiracid, prymnesins), and transfused polyethers (brevetoxins, yessotoxins, ciguatoxins). By solubility: hydrophilic (saxitoxins, domoic acid, tetrodotoxin) and lipophilic (okadaic acid, brevetoxins, ciguatoxins). By syndrome five: DSP, PSP, ASP, NSP and ciguatera, the last with tetrodotoxin transmitted by fish not shellfish. A syndrome group may include chemically similar toxins with different action, such as yessotoxins in the diarrhetic group whose main action is neurological, and other toxins fit no precise syndrome, such as tetrodotoxin, palytoxin and Pfiesteria toxins. Whether algae or symbiotic bacteria produce toxins is generally unresolved: Prorocentrum lima produces okadaic acid independently of bacteria, saxitoxins occur in dinoflagellates, freshwater cyanobacteria, macrophytes and bacteria, while tetrodotoxin is proved to be made by symbiotic bacteria. Phycotoxins have antibacterial and antifungal activity that may suppress competitors. Okadaic acid inhibits protein phosphatases, so phosphorylated proteins accumulate, promoting tumours and smooth-muscle contraction causing diarrhoea and abdominal pain; it alters cell morphology, induces apoptosis, modifies ion currents, glucose balance and T3 secretion, and its diarrhoea comes from intestinal epithelial hyperphosphorylation, loss of structure and villi, exposed crypt cells and major water loss."
+    ],
+    [
+     "PSP and NSP: closing a sodium channel versus opening it",
+     "Paralytic shellfish poisoning (PSP) follows eating molluscan shellfish contaminated with heterocyclic guanidines collectively called saxitoxins (STXs), human cases yearly with 15% mortality in one passage and 15–50% in another, about 2000 cases/year, implicated in bird and humpback whale deaths. STX inhibits sodium-channel conductance, blockading neuronal activity mainly peripherally, rapid onset under one hour: tingling and numbness of perioral area and extremities, loss of motor control, drowsiness, incoherence and at high doses respiratory paralysis. Neurotoxic shellfish poisoning (NSP) generally follows shellfish contaminated with brevetoxins (PbTx), nine structurally related ladderlike polycyclic ether toxins binding sodium channels with high affinity, altering voltage sensitivity so channels open when normally closed and inhibiting inactivation, causing persistent activation or prolonged opening. Symptoms nausea, perioral tingling and numbness, loss of motor control and severe muscular ache; not documented fatal in humans. Gymnodinium breve red tides associate with massive fish kills, extreme fish sensitivity possibly from gill cell lysis and direct toxin transfer across gill epithelium; it caused a Florida manatee die-off with persistent red tide, brevetoxin immunoreactivity in manatee lymphoid tissue raising possible immunosuppression, particularly chronic aerosol exposure. Contrast: saxitoxin closes the channel and paralyses; brevetoxin opens it and prevents closing, over-exciting."
+    ],
+    [
+     "Ciguatera, DSP and ASP with mechanisms and numbers",
+     "Ciguatera fish poisoning (CFP) is caused by ladderlike polyether toxins from dinoflagellate Gambierdiscus toxicus producing ciguatoxin precursors biotransformed and bioaccumulated in highest trophic-level carnivorous reef fishes: barracuda, snapper, grouper and jacks notorious for high loads, smaller herbivorous fishes possibly ciguatoxic particularly when viscera eaten. Over 50,000 people annually, no longer tropics-limited due to travel and shipping tropical fish to markets worldwide, outbreaks sporadic and unpredictable, symptoms varying geographically, individually and temporally: early 2–6 hour gastrointestinal nausea, vomiting and diarrhoea, later about 18 hour neurologic sequelae perioral and extremity numbness, temperature-sensation reversal, muscle and joint aches, headache, itching, tachycardia, hypertension, blurred vision and paralysis, rarely fatal, chronic phase weeks, months or years. DSP is milder, rapid about three-hour vomiting and diarrhoea resolving in 2–3 days; DTXs are acidic polyether toxins of at least eight congeners including okadaic acid, DTX-1 and DTX-2 primary, others precursors or shellfish metabolites, inhibitors of serine/threonine protein phosphatases critical in metabolism, ion balance, neurotransmission and cell-cycle signalling; diarrhoea from hyperphosphorylation of proteins including intestinal ion channels, impaired water balance and fluid loss; okadaic-acid-like toxins are tumour promotors raising chronic low-exposure questions for humans and wildlife such as marine turtles. ASP is the only shellfish intoxication caused by a diatom, Pseudo-nitzschia spp., first recorded Prince Edward Island, Canada 1987, about 100 ill and several died from contaminated mussels, agent domoic acid, a water-soluble tricarboxylic amino acid, glutamate analogue and potent glutamate-receptor agonist: gastrointestinal nausea, vomiting, diarrhoea and neurologic dizziness, disorientation, lethargy, seizures and permanent short-term memory loss. Persistent kainate glutamate-receptor activation greatly elevates intracellular calcium through cooperative NMDA and non-NMDA receptor interactions and voltage-dependent calcium channels; calcium neurotoxicity kills neurons, lesions in glutamatergic brain areas, hippocampal CA1 and CA3 learning/memory regions particularly susceptible, memory deficits below structural-damage doses. Domoic acid caused pelican and cormorant mass mortality in Monterey Bay, California 1991 and California sea-lion die-off 1998, anchovy the transfer vector in both."
+    ],
+    [
+     "Producers, harmful blooms, spread and concentrations",
+     "Marine toxins are produced by phytoplankton, phytobenthos and bacteria, also called phycotoxins, secondary metabolites of dinoflagellates and diatoms, pharmacologically active and harmful to aquatic flora and fauna, important for cell physiology and defence against predators. Not dangerous per se, they become hazardous when dinoflagellates and diatoms proliferate under conditions such as eutrophication and toxins accumulate along trophic chains, particularly mollusks and fish — harmful algal blooms (HABs) with great increases in cells and toxin concentrations. Great toxicological role in seafood illness and contaminated aerosol inhalation and massive fish, shellfish and marine vertebrate die-offs; acute intoxications well known toxicologically, chemically and aetiologically, chronic low-level exposure little known. Over 3000 dinoflagellate and diatom species known, only 2%, about 60–80, toxic or harmful, responsible for about 60,000 human intoxications/year, 1.5% fatal, fatalities generally saxitoxins, tetrodotoxin and rarely ciguatera and domoic acid. HAB incidence increased in frequency and geography from awareness, monitoring, surveillance and research enabling faster detailed identification, and human activities: ballast water and shellfish transplantation transferring toxic non-indigenous species, local/regional eutrophication, pollution and climate variation inducing proliferation and toxin concentrations. Blooms classified by kind of bloom, toxin chemical structure, solvent solubility and syndrome induced. No general harmful cell concentration rule; it is species-specific: Alexandrium tamarense PSP toxins detected in shellfish below 10^3 cells/L with no water discoloration, while Gyrodinium aureolum kills fish and benthic animals above 10^7 cells/L with red-tide discoloration — restoring exponents lost in the copy."
+    ],
+    [
+     "Chemical, solubility and syndrome classifications, mechanisms and PSP treatment",
+     "Five chemical classes: amino-acid-like domoic acid and derivatives; purine derivatives saxitoxins; cyclic imines spirolides, gymnodimines and pinnatoxin A; linear and macrocyclic non-nitrogenous polyethers okadaic acid, pectenotoxins, azaspiracid and prymnesins; transfused polyethers brevetoxins, yessotoxins and ciguatoxins. Solubility: hydrophilic saxitoxins, domoic acid and tetrodotoxin; lipophilic okadaic acid, brevetoxins and ciguatoxins. Syndrome is the best-known classification, five: DSP okadaic acid gastrointestinal nausea, diarrhoea, vomiting, abdominal pain, chronic digestive tumours; PSP saxitoxins gastrointestinal and neurological nausea, vomiting, diarrhoea, lip tingling/numbness, gradual severe paralysis, respiratory difficulty, death by respiratory paralysis; ASP domoic acid short-term memory loss with gastrointestinal and neurological symptoms; NSP brevetoxin perioral tingling/numbness, loss of motor control, severe muscular ache and aerosol irritation; ciguatera ciguatoxin, with tetrodotoxin the only fish- rather than shellfish-transmitted toxins, diarrhoea, abdominal pain, nausea, vomiting and many neurological signs, rarely death. A syndrome group may include chemically similar toxins with different action, yessotoxins in diarrhetic group though mainly neurological. Other toxins tetrodotoxin, palytoxin and Pfiesteria toxins fit no precise syndrome. Ideal growth and production conditions studied with no clear scenario; whether phycotoxins are made by algae or symbiotic bacteria: Prorocentrum lima okadaic acid independent of bacteria, saxitoxin studies inconclusive across autotrophic dinoflagellates, freshwater cyanobacteria, macrophytes and bacteria, tetrodotoxin proved produced by symbiotic bacteria in aquatic and terrestrial organisms. Phycotoxins show antibacterial and antifungal activity inhibiting competitors. Okadaic acid inhibits protein phosphatases that dephosphorylate kinase-phosphorylated proteins; phosphorylated-protein accumulation leads to tumour promotion and smooth-muscle contraction causing diarrhoea and abdominal pain, alters morphology, induces apoptosis and cell death, modifies membrane ion currents, glucose balance, glucocorticoid-receptor resorption and T3 secretion; DSP diarrhoea from intestinal epithelial hyperphosphorylation, loss of structure and villi exposing upper crypt cells and important water loss. PSP saxitoxins about 20 molecules, among first marine toxins recognised in human intoxications, first report 1798, symptoms attributed only after 1920, name from mollusk Saxidomus giganteus where first identified, produced by temperate and tropical Alexandrium, Gymnodinium and Pyrodinium. Symptoms and treatment: oldest and most dangerous, high mortality; native Canadians knew it and prohibited mussels from contaminated areas as food taboo; worldwide North and South America, Europe, Africa and Asia, probably undetected elsewhere; characteristic symptoms not confusable with allergy or viral/bacterial pathology, first 5–30 minutes after mussels developing in precise sequence over hours, severity by dose and individual sensitivity, complete recovery in days usually, death by respiratory paralysis in severe cases, no antidote; most efficient symptomatic treatment gastric lavage, activated charcoal or alkaline drinks favouring inactivation and urinary elimination, renal clearance rapid close to 24 hours, forced ventilation counteracting respiratory paralysis."
     ]
    ],
    "key": [
@@ -2138,7 +2686,9 @@
     "DSP okadaic acid inhibits phosphatases causing diarrhoea resolving in 2-3 days.",
     "ASP alone comes from a diatom; domoic acid strikes the memory hippocampus via glutamate receptors.",
     "A harmful bloom needs no red water; harmful concentration is species-specific.",
-    "Hydrophilic: saxitoxin and domoic acid; lipophilic: okadaic acid, brevetoxin, ciguatoxin."
+    "Hydrophilic: saxitoxin and domoic acid; lipophilic: okadaic acid, brevetoxin, ciguatoxin.",
+    "Saxitoxin closes sodium channels; brevetoxin opens them and blocks inactivation",
+    "No PSP antidote; symptomatic treatment, ventilation, 24-hour renal clearance"
    ],
    "table": {
     "headers": [
@@ -2177,6 +2727,12 @@
       "Domoic acid",
       "Shellfish",
       "Short-term memory loss"
+     ],
+     [
+      "Tetrodotoxin",
+      "Symbiotic bacteria",
+      "Hydrophilic, fish-transmitted",
+      ""
      ]
     ]
    },
@@ -2212,12 +2768,17 @@
     [
      "Eutrophication",
      "Nutrient enrichment stimulating harmful blooms"
+    ],
+    [
+     "Palytoxin",
+     "Marine toxin fitting none of the five precise syndromes"
     ]
    ],
    "mistakes": [
     "PSP and NSP both involve sodium channels but oppositely: blockade versus prolonged opening.",
     "Ciguatera is transmitted by fish not shellfish, and ASP alone comes from a diatom not a dinoflagellate.",
-    "No red water does not exclude a low-cell, high-toxin harmful bloom."
+    "No red water does not exclude a low-cell, high-toxin harmful bloom.",
+    "Yessotoxins sit in the diarrhetic group chemically though their main action is neurological."
    ],
    "summary": "Five syndromes with five fingerprints: paralysis, muscle-ache numbness, fish ciguatera, diarrhoea and memory loss, classified chemically, by solubility and by syndrome, ignited by harmful blooms.",
    "quick": [
@@ -2228,6 +2789,10 @@
     [
      "How do PSP and NSP differ at the sodium channel?",
      "PSP inhibits conductance and blocks; NSP opens the channel and prevents inactivation, prolonging activation."
+    ],
+    [
+     "Why does no red water not mean safe shellfish?",
+     "Species like Alexandrium poison shellfish below 10^3 cells/L without discolouring water."
     ]
    ],
    "keywords": [
@@ -2269,6 +2834,22 @@
     [
      "Practical control from the risk factors",
      "Control breaks the bloom and exposure chain: reduce nutrients reaching water from human activities because they fuel proliferation, monitor blooms, shore scums and benthic mats rather than relying on water colour, prevent drinking, swimming, water sports and livestock or pet drinking where scum, mats or dense bloom occur, avoid swallowing water, inhaling its aerosol and skin contact, and remember cell disintegration releases dissolved toxins so danger may persist after the visible bloom fades, clear water may hide benthic mats, and a potentially producing species requires actual toxin testing because strains are mixed. Mechanisms summarise as: microcystins block phosphatases with liver as target, neurotoxins block neuronal signalling, cytotoxin blocks protein and glutathione synthesis."
+    ],
+    [
+     "Freshwater algae versus cyanobacteria: accumulation is the difference",
+     "Algae and cyanobacteria are responsible for toxins in fresh waters; algae are less dangerous because even proliferating intensively in eutrophic fresh waters they rarely accumulate dense surface blooms like blue-green algae, so their toxins do not accumulate to hazardous levels for humans and animals. Planktonic and benthic cyanobacteria can form huge dense concentrated agglomerations near shore taking long to disperse, a risk to humans and mainly animals easily contacting poisoned water. Many blue-green species produce toxins and some authors think it prudent to assume any cyanobacterial population can have toxic potential. Known toxins are neurotoxins anatoxin-a, anatoxin-a(s) and saxitoxin, cytotoxin or cylindrospermopsin, and microcystins or nodularins, with other unidentified toxins likely. Freshwater algal toxicity is considerably lower than cyanobacteria, without effective accumulation and toxin potency several orders lower; Peridinium dinoflagellates are potential ichthyotoxin producers causing fish kills and algicidal effect on Microcystis aeruginosa, toxic freshwater dinoflagellate blooms possibly commoner than reported affecting habitat biota. Toxin production is a defensive strategy against fish-larvae predation; human allergic reactions reported after Uroglena spp. and Gonyostomum semen exposure, no clear toxic episode as stated."
+    ],
+    [
+     "Neurotoxins, cytotoxin and microcystins with full mechanisms",
+     "Neurotoxins block neuronal signal transmission by two mechanisms: anatoxins as acetylcholine mimic (a) or cholinesterase inhibitor (a(s)) causing an organophosphate-like syndrome, saxitoxin blocking sodium channels disrupting sodium balance in nerve cells. Despite high toxicity they only occasionally intoxicate humans, neurotoxicity occurring in livestock and pets drinking polluted water or ingesting scum. Cytotoxin is an alkaloid blocking protein synthesis by binding DNA or RNA, responsible for cytogenetic DNA strand breaks and whole-chromosome loss (aneuploidy), potentially carcinogenic; toxicity associated with significant glutathione loss, depletion causing cell death through inhibition of the final common glutathione-synthesis pathway, predisposing to toxicity. Numerous farm and wild animal poisonings after drinking lakes and ponds with cyanobacterial bloom scum are documented, most in Australia, which also had human drinking-water poisoning episodes escaping death only through skilled intensive hospital care. Microcystins are the most frequent and widespread cyanotoxins, blocking protein phosphatases 1 and 2a causing hepatic toxicity as they use the bile carrier to pass cell membranes. Toxicity is greater intraperitoneally, intranasal exposure also highly toxic relevant to waterskiing. Nodularin toxicity is cumulative: single oral dose no hepatic damage, same dose daily over days hepatic injury. Microcystins are tumour-promoting, increasing hepatic tumours in humans too."
+    ],
+    [
+     "Producers, blooms, exposure and 1878 history",
+     "Freshwater toxins are produced by algae and cyanobacteria (blue-green algae), secondary metabolites of normal metabolism with degrees of toxicity from dermatitis to most dangerous hepatotoxic; algae produce less potent toxins and are rarely responsible for episodes. Toxin-producing algae are small unicellular autotrophs performing photosynthesis; cyanobacteria have intermediate algae-bacteria characteristics: photosynthetic but bacterial cell structure, no cellulose outer wall, no sexual reproduction, no membrane-bound nuclei or specialised organelles, accessory pigment phycocyanin bluish in colour, hence blue-green algae. Bloom formation is eased by stable water column, warm water, high nutrients, high pH, low CO2 and low zooplankton grazing. Algae usually do not bloom while blue-greens produce important blooms, partly explaining toxicity and dangerousness: without environmental accumulation algae do not produce toxin amounts threatening humans, livestock or wildlife, while cyanobacterial blooms accumulate cells and hazardous toxin concentrations. Main exposure is recreational and drinking water, absorption by ingestion, contact and inhalation; human nutrient-increasing activities increase proliferation, and cell proliferation impacts water quality even without evident bloom. Little is known of algal-origin toxins, with Peridinium polonicum toxicity evidence to humans and fish; much more is known of cyanobacteria toxins chemically characterised with producers identified, 46 toxin-producing blue-green species identified and 60% of studied strains containing toxins. First cyanobacterial intoxication evidence dates to 1878 Australian livestock poisoning: stupor and unconsciousness, falling quiet as if asleep unless touched, convulsions, head and neck drawn back by rigid spasm subsiding before death; sheep one to six or eight hours, horses eight to twenty-four, dogs four to five, pigs three or four."
+    ],
+    [
+     "Pelagic and benthic forms, three classes and unknown toxins",
+     "Cyanobacteria include pelagic and benthic species forming two aggregate kinds. Pelagic species float in the water column, vertically migrating with temperature, light and nutrients, intracellular gas vesicles helping buoyancy and desired depth, changing vesicle dimensions and number: positive buoyancy from proteinaceous gas vesicles, reduced buoyancy from polysaccharide accumulation and increased turgor collapsing vesicles, polysaccharides as ballast. Vesicle dimensions adapt to wind and waves slowly to weather, increasing surface cell concentration and floating scums when less windy; wind and waves redisperse scums or accumulate them at shore, slow shore washing or cell disintegration releasing toxins potentially increasing water toxicity. Benthic species grow on mud or rocks forming mats washed to shore and scavenged by dogs, livestock and wildlife causing toxicity; smaller human impact than pelagic because less chance of ingestion, easily seen and avoided. Major human hazard is mats not reaching surface in extremely clear water where light reaches bottom for replication, water perceived safe without floating pollution. Three cyanotoxin classes: microcystins or nodularins, neurotoxins, cytotoxin or cylindrospermopsin. Laboratory studies suggest other unidentified toxins from cell-culture and fish-egg effects not ascribable to known toxins. Most species produce both microcystins and neurotoxins; wild populations are mixtures of toxic and non-toxic strains, so potentially producing species presence does not always coincide with real toxin presence. Mechanism summary: microcystins block protein phosphatases, cytotoxic with liver main target; neurotoxins block neuronal signalling; cytotoxin blocks protein and glutathione synthesis. Practical control inferred: avoid scum, mats and bloom water, reduce nutrients and monitor even without evident bloom, because toxin may exist and cells affect quality."
     ]
    ],
    "key": [
@@ -2277,7 +2858,9 @@
     "Anatoxin-a mimics acetylcholine, a(s) inhibits cholinesterase, saxitoxin blocks sodium.",
     "Cylindrospermopsin blocks protein and glutathione synthesis and breaks DNA.",
     "Blooms are eased by warmth, nutrients, high pH, low CO2 and low grazing.",
-    "A potentially toxic species does not mean toxin is present; strains are mixed and testing is needed."
+    "A potentially toxic species does not mean toxin is present; strains are mixed and testing is needed.",
+    "A potentially toxic species present does not always mean toxin actually present",
+    "Benthic mats in clear water are a hidden hazard appearing safe"
    ],
    "table": {
     "headers": [
@@ -2304,6 +2887,12 @@
       "Cylindrospermopsin",
       "Block protein and glutathione",
       "Many cells and DNA"
+     ],
+     [
+      "Anatoxin-a(s)",
+      "Cholinesterase inhibition",
+      "Organophosphate-like syndrome",
+      ""
      ]
     ]
    },
@@ -2339,12 +2928,17 @@
     [
      "Benthic mats",
      "Cyanobacterial growth on mud and rocks, possibly hidden in clear water"
+    ],
+    [
+     "Phycocyanin",
+     "Bluish accessory pigment characterising cyanobacteria"
     ]
    ],
    "mistakes": [
     "Clear water is not proof of safety; benthic mats may lie below the surface.",
     "A faded visible bloom does not mean toxin is gone; cell disintegration releases it dissolved.",
-    "Microcystin and okadaic acid both inhibit phosphatases but differ in environment and target."
+    "Microcystin and okadaic acid both inhibit phosphatases but differ in environment and target.",
+    "Clear water without floating scum may hide toxic benthic mats."
    ],
    "summary": "Freshwater toxins in three classes: hepatic microcystins, neurotoxic anatoxins and cytotoxin cylindrospermopsin, ignited by nutrient-rich warm blooms and curbed by cutting nutrients and exposure.",
    "quick": [
@@ -2355,6 +2949,10 @@
     [
      "Why is watching water colour not enough for control?",
      "Benthic mats can hide in clear water and dissolved toxin persists after cell disintegration."
+    ],
+    [
+     "How do pelagic cyanobacteria control buoyancy?",
+     "Proteinaceous gas vesicles for floating; polysaccharide ballast and turgor collapsing vesicles for sinking."
     ]
    ],
    "keywords": [
@@ -10653,6 +11251,618 @@
    "tag": "course",
    "type": "short-answer",
    "difficulty": "medium"
+  },
+  {
+   "id": "tox-q541",
+   "lessonId": "intro-classification",
+   "topic": "Introduction and Classification of Microbial Toxins",
+   "question": "Symptoms continue after the toxin-producing bacteria are completely killed. Best explanation?",
+   "choices": [
+    "Soluble preformed toxin is still acting in tissues",
+    "Dead bacteria keep actively secreting toxin",
+    "Toxin became a hereditary gene in host cells",
+    "Antibodies themselves became the toxin"
+   ],
+   "correctIndex": 0,
+   "explanation": "Preformed toxin persisting after its producer dies is toxinosis.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q542",
+   "lessonId": "intro-classification",
+   "topic": "Introduction and Classification of Microbial Toxins",
+   "question": "Which trio completes the book's toxin definition?",
+   "choices": [
+    "Solid, stored, no metabolic effect",
+    "Hereditary, transmitted, neutral to host",
+    "Soluble, alters host-cell metabolism, harmful",
+    "Digestive enzyme, local, always beneficial"
+   ],
+   "correctIndex": 2,
+   "explanation": "The definition combines solubility, altered metabolism and harm.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q543",
+   "lessonId": "virulence-factors",
+   "topic": "Virulence Factors: Colonisation, Penetration and Evading Defence",
+   "question": "Secretory IgA protease is a colonisation factor because it:",
+   "choices": [
+    "Penetrates the cell membrane forming a pore",
+    "Directly lyses red blood cells",
+    "Blocks inhibitory neurotransmitter release",
+    "Prevents bacterial trapping in mucin, aiding adhesion"
+   ],
+   "correctIndex": 3,
+   "explanation": "It cleaves IgA trapping bacteria in mucin, removing an adhesion obstacle.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q544",
+   "lessonId": "virulence-factors",
+   "topic": "Virulence Factors: Colonisation, Penetration and Evading Defence",
+   "question": "A bacterium is engulfed but survives and multiplies inside the phagocyte. Which factor explains this?",
+   "choices": [
+    "Motility toward a mucosal surface",
+    "Resistance to lysosomal enzymes",
+    "Adhesion by surface fimbriae",
+    "Producing a competing bacteriocin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lysosomal resistance prevents digestion after engulfment.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q545",
+   "lessonId": "exo-endotoxins",
+   "topic": "Exotoxins, Endotoxins, Inflammation and Sepsis",
+   "question": "Cholera toxin on five bases — which description is correct?",
+   "choices": [
+    "Exotoxin, protein, enteric, ADP-ribosylating, diarrhoeal",
+    "Endotoxin, lipid, neurotoxic, inhibitory, paralysing",
+    "Exotoxin, LPS, haemotoxic, pore-forming, haemolytic",
+    "Endotoxin, protein, cardiac, RNA-cleaving, necrotising"
+   ],
+   "correctIndex": 0,
+   "explanation": "Exotoxin by secretion, protein, enteric target, ribosylating mechanism, diarrhoea effect.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q546",
+   "lessonId": "exo-endotoxins",
+   "topic": "Exotoxins, Endotoxins, Inflammation and Sepsis",
+   "question": "Fever worsens after Gram-negative bacteria are killed in large numbers. Most likely cause?",
+   "choices": [
+    "Antibody production stopping permanently",
+    "Exotoxin converting to toxoid",
+    "LPS released as cells lyse",
+    "Toxin binding intestinal GM1 receptor"
+   ],
+   "correctIndex": 2,
+   "explanation": "Gram-negative lysis releases endotoxin LPS, flaring inflammation.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q547",
+   "lessonId": "membrane-toxins",
+   "topic": "Membrane-Damaging and Non-Membrane-Damaging Toxins",
+   "question": "Essential difference between a pore-forming toxin and phospholipase?",
+   "choices": [
+    "Pore cuts membrane lipids, phospholipase is a channel",
+    "Both convert plasminogen to plasmin",
+    "No difference, two names for one activity",
+    "Pore is a structural channel, phospholipase chemically cuts lipids"
+   ],
+   "correctIndex": 3,
+   "explanation": "A pore is structural barrier damage; phospholipase cuts membrane molecules.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q548",
+   "lessonId": "membrane-toxins",
+   "topic": "Membrane-Damaging and Non-Membrane-Damaging Toxins",
+   "question": "Fibrinolysin aids spread of infection because it:",
+   "choices": [
+    "Breaks down cementing hyaluronic acid",
+    "Converts plasminogen to fibrin-dissolving plasmin",
+    "Penetrates fatty tissue forming abscesses",
+    "Cleaves desmoglein 1 in epidermis"
+   ],
+   "correctIndex": 1,
+   "explanation": "Resulting plasmin melts fibrin clots walling off infection.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q549",
+   "lessonId": "toxin-nature-ab",
+   "topic": "Nature of Toxins, A+B Structure, Attachment and Entry",
+   "question": "Isolated A is active in a test tube but does not kill a living cell because it:",
+   "choices": [
+    "Cannot bind receptor or cross membrane without B",
+    "Has permanently lost enzymatic activity",
+    "Has become LPS endotoxin",
+    "Needs adequate iron to act"
+   ],
+   "correctIndex": 0,
+   "explanation": "B is the binding and delivery address; A alone cannot enter.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q550",
+   "lessonId": "toxin-nature-ab",
+   "topic": "Nature of Toxins, A+B Structure, Attachment and Entry",
+   "question": "Which toxin-receptor pairing is correct?",
+   "choices": [
+    "Both membrane G-proteins",
+    "Cholera GT1 and tetanus GM1",
+    "Cholera GM1 and tetanus GT1/GD1b",
+    "Diphtheria LPS and cholera cholesterol"
+   ],
+   "correctIndex": 2,
+   "explanation": "Gangliosides, not G-proteins: GM1 cholera, GT1/GD1b tetanus.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q551",
+   "lessonId": "mechanism-toxoids",
+   "topic": "Mechanisms of Action, Toxoids, Regulation and Exo/Endo Comparison",
+   "question": "The intestinal cell in cholera does not die but secretes uncontrollably because toxin:",
+   "choices": [
+    "Cleaves 28S rRNA stopping its protein",
+    "Inhibits phosphatases hyperphosphorylating proteins",
+    "Cleaves synaptobrevin blocking acetylcholine",
+    "Modifies Gs, over-activating adenylate cyclase and raising cAMP"
+   ],
+   "correctIndex": 3,
+   "explanation": "A hundredfold cAMP rise enslaves the cell secretorily.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q552",
+   "lessonId": "mechanism-toxoids",
+   "topic": "Mechanisms of Action, Toxoids, Regulation and Exo/Endo Comparison",
+   "question": "Exotoxin genes may be located on:",
+   "choices": [
+    "Plasmid only, always",
+    "Plasmid, phage or chromosome",
+    "Chromosome only, always",
+    "No genes, being lipid"
+   ],
+   "correctIndex": 1,
+   "explanation": "The book table shortens to plasmid; all three are possible.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q553",
+   "lessonId": "diphtheria",
+   "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
+   "question": "A diphtheria membrane bleeds on attempted removal because it:",
+   "choices": [
+    "Adheres to necrotic tissue and fibrinous exudate",
+    "Is merely loose surface secretion",
+    "Consists only of bacterial spores",
+    "Is a blood clot without cells or bacteria"
+   ],
+   "correctIndex": 0,
+   "explanation": "The pseudomembrane overlies and adheres to necrosis.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q554",
+   "lessonId": "diphtheria",
+   "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
+   "question": "Correct functional order of diphtheria toxin domains?",
+   "choices": [
+    "A binds, B kills, T crosses",
+    "T binds, A crosses, B kills",
+    "B binds, T crosses, A kills enzymatically",
+    "All bind and kill together"
+   ],
+   "correctIndex": 2,
+   "explanation": "B binding, T crossing, A killing via EF-2 inactivation.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q555",
+   "lessonId": "clostridium-tetani",
+   "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
+   "question": "Tetanospasmin causes spasm by blocking release of:",
+   "choices": [
+    "Acetylcholine at the muscle junction",
+    "Histamine from mast cells",
+    "Insulin from beta cells",
+    "Inhibitory transmitters like glycine in spinal cord"
+   ],
+   "correctIndex": 3,
+   "explanation": "Lost inhibitory braking unleashes muscle contraction.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q556",
+   "lessonId": "clostridium-tetani",
+   "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
+   "question": "Why does C. tetani not grow with oxygen?",
+   "choices": [
+    "Excess catalase poisons it",
+    "It lacks cytochrome, catalase and peroxidase",
+    "Its spores dissolve in oxygen",
+    "It always needs light to grow"
+   ],
+   "correctIndex": 1,
+   "explanation": "No final hydrogen acceptor and no hydrogen-peroxide breakdown.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q557",
+   "lessonId": "clostridium-perfringens",
+   "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
+   "question": "Nagler opalescence proves alpha toxin specifically when it:",
+   "choices": [
+    "Disappears with alpha antitoxin present",
+    "Appears only on blood agar",
+    "Increases on boiling the plate",
+    "Is accompanied by bulging terminal spores"
+   ],
+   "correctIndex": 0,
+   "explanation": "Inhibition by alpha antitoxin is the specificity proof.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q558",
+   "lessonId": "clostridium-perfringens",
+   "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
+   "question": "A wound smear with thick Gram-positive bacilli without spores suggests C. perfringens because it:",
+   "choices": [
+    "Never forms spores under any condition",
+    "Has spores soluble in Gram stain",
+    "Rarely sporulates in tissues",
+    "Is motile by surface fimbriae"
+   ],
+   "correctIndex": 2,
+   "explanation": "Absence of spores in tissue supports rather than refutes.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q559",
+   "lessonId": "botulinum-staph",
+   "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
+   "question": "Fever with diarrhoea and cramps after a broad-spectrum antibiotic favours:",
+   "choices": [
+    "Afebrile staphylococcal enterotoxin poisoning",
+    "Scalded skin syndrome from exfoliatins",
+    "Foodborne botulism with flaccid paralysis",
+    "Staphylococcal colitis from enterotoxin B"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fever distinguishes staphylococcal colitis from enterotoxin food poisoning.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q560",
+   "lessonId": "botulinum-staph",
+   "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
+   "question": "Botulinum antitoxin is a race against time because it:",
+   "choices": [
+    "Instantly repairs cleaved synaptobrevin",
+    "Neutralises only free toxin before neural fixation",
+    "Kills spores in canned food",
+    "Converts toxin to toxoid inside the body"
+   ],
+   "correctIndex": 1,
+   "explanation": "It cannot help toxin already fixed to nervous tissue.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q561",
+   "lessonId": "enzymatic-toxins",
+   "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
+   "question": "E. coli heat-stable ST toxin causes diarrhoea by raising:",
+   "choices": [
+    "cGMP via a guanylate cyclase receptor",
+    "cAMP via Gs like cholera",
+    "Calcium via kainate receptors",
+    "Phosphorylation via phosphatase inhibition"
+   ],
+   "correctIndex": 0,
+   "explanation": "ST is guanylate cyclase/cGMP; LT raises cAMP.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q562",
+   "lessonId": "enzymatic-toxins",
+   "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
+   "question": "Perfringiolysin O target and disease:",
+   "choices": [
+    "Cholesterol and pneumonia",
+    "Phagocyte membrane and pyogenic infection",
+    "Cholesterol and gas gangrene",
+    "Cell membrane and urinary infection"
+   ],
+   "correctIndex": 2,
+   "explanation": "From the pore table: C. perfringens, cholesterol, gangrene.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q563",
+   "lessonId": "mycotoxins-aflatoxin",
+   "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
+   "question": "Bright greenish-yellow BGYF fluorescence on corn means:",
+   "choices": [
+    "The toxin itself fluoresces directly",
+    "No fungus is present in the kernel",
+    "Every fluorescent kernel is food-safe",
+    "A kojic-acid derivative accompanying the aflatoxin producer"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fluorescence is an accompanying indicator, not the toxin.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q564",
+   "lessonId": "mycotoxins-aflatoxin",
+   "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
+   "question": "Aflatoxin M1 in milk comes from:",
+   "choices": [
+    "Fungus growing inside the udder",
+    "B1 metabolism in an animal fed contaminated feed",
+    "Milk contamination only after milking",
+    "Bacterial fermentation of milk lactose"
+   ],
+   "correctIndex": 1,
+   "explanation": "M1 is a B1 metabolite excreted in milk.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q565",
+   "lessonId": "fumonisin-ochratoxin-citrinin",
+   "topic": "Fumonisins, Ochratoxin and Citrinin",
+   "question": "Fumonisin exam fingerprint in animals?",
+   "choices": [
+    "ELEM in horses and pulmonary oedema in pigs",
+    "Extremity gangrene and Saint Anthony's Fire",
+    "Yellow rice fever and nephropathy",
+    "Infertility and swollen vulva in pigs"
+   ],
+   "correctIndex": 0,
+   "explanation": "Equine leukoencephalomalacia and porcine pulmonary oedema.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q566",
+   "lessonId": "fumonisin-ochratoxin-citrinin",
+   "topic": "Fumonisins, Ochratoxin and Citrinin",
+   "question": "Ochratoxin B and C relation to A?",
+   "choices": [
+    "B more chlorinated, C free acid",
+    "Both milk metabolites",
+    "B non-chlorinated, C ethyl ester",
+    "B protein, C polysaccharide"
+   ],
+   "correctIndex": 2,
+   "explanation": "B is dechlorinated A; C is its ethyl ester.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q567",
+   "lessonId": "ergot-patulin",
+   "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
+   "question": "Pink-red ear mould from tip to base favours:",
+   "choices": [
+    "Diplodia with no known harmful toxins",
+    "Yellow-green Aspergillus",
+    "Green middle Penicillium",
+    "DON-producing Gibberella"
+   ],
+   "correctIndex": 3,
+   "explanation": "Gibberella direction, colour and DON toxin.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q568",
+   "lessonId": "ergot-patulin",
+   "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
+   "question": "Patulin and human carcinogenicity — most accurate book position?",
+   "choices": [
+    "Confirmed potent carcinogen",
+    "Possibly genotoxic, not shown carcinogenic",
+    "No toxicity at all",
+    "Liver carcinogen like aflatoxin B1"
+   ],
+   "correctIndex": 1,
+   "explanation": "Genotoxicity debated without proven carcinogenicity.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q569",
+   "lessonId": "mycotoxin-effects-control",
+   "topic": "Zearalenone, Sterigmatocystin, Effects and Control",
+   "question": "Insufficient fungicide may increase mycotoxins because it:",
+   "choices": [
+    "Stresses fungus without eliminating infection",
+    "Always eliminates fungus immediately",
+    "Converts toxin to safe toxoid",
+    "Automatically lowers grain moisture"
+   ],
+   "correctIndex": 0,
+   "explanation": "Stress without killing can stimulate toxin production.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q570",
+   "lessonId": "mycotoxin-effects-control",
+   "topic": "Zearalenone, Sterigmatocystin, Effects and Control",
+   "question": "Zearalenone is precisely called:",
+   "choices": [
+    "A plant phytoestrogen",
+    "A gangrenous ergot alkaloid",
+    "A nonsteroidal mycoestrogen, F-2 toxin",
+    "A citrinin-like kidney toxin"
+   ],
+   "correctIndex": 2,
+   "explanation": "A resorcylic acid lactone from Fusarium.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q571",
+   "lessonId": "algal-toxins-intro",
+   "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
+   "question": "Order blue-green death factors fastest first?",
+   "choices": [
+    "SDF, then FDF, then VFDF",
+    "All within minutes",
+    "FDF, then VFDF, then SDF",
+    "VFDF, then FDF, then SDF"
+   ],
+   "correctIndex": 3,
+   "explanation": "VFDF minutes, FDF an hour, SDF one to two days.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q572",
+   "lessonId": "algal-toxins-intro",
+   "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
+   "question": "Cooking saxitoxin-contaminated shellfish does not make it safe because the toxin is:",
+   "choices": [
+    "Always a heat-sensitive protein",
+    "A heat-stable non-protein",
+    "Dissolved and removed by cooking water",
+    "Dependent on live bacteria to act"
+   ],
+   "correctIndex": 1,
+   "explanation": "Heat stability is a general algal-toxin trait.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q573",
+   "lessonId": "marine-syndromes",
+   "topic": "The Five Marine Toxin Syndromes and Their Classification",
+   "question": "Saxitoxin and brevetoxin on sodium channels:",
+   "choices": [
+    "First closes, second opens and blocks inactivation",
+    "Both close them permanently",
+    "First opens, second closes",
+    "Neither relates to the channel"
+   ],
+   "correctIndex": 0,
+   "explanation": "Paralysis by closure versus over-excitation by prolonged opening.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q574",
+   "lessonId": "marine-syndromes",
+   "topic": "The Five Marine Toxin Syndromes and Their Classification",
+   "question": "No red water yet toxic shellfish is possible because Alexandrium poisons below:",
+   "choices": [
+    "10^7 cells/L",
+    "Only 10 cells/L",
+    "10^3 cells/L",
+    "Never without red tide"
+   ],
+   "correctIndex": 2,
+   "explanation": "Harmful concentration is species-specific and can be low without discoloration.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q575",
+   "lessonId": "freshwater-toxins",
+   "topic": "Freshwater Toxins, Microcystins and Blooms",
+   "question": "Completely clear water may be hazardous due to:",
+   "choices": [
+    "Obvious thick floating scum",
+    "Always severe water cold",
+    "Total absence of nutrients",
+    "Benthic cyanobacterial mats not visible at surface"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bottom light grows mats while water appears safe.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tox-q576",
+   "lessonId": "freshwater-toxins",
+   "topic": "Freshwater Toxins, Microcystins and Blooms",
+   "question": "Presence of a potentially toxic cyanobacterial species means:",
+   "choices": [
+    "Confirmed actual toxin always",
+    "Only a possibility, wild populations mixing toxic and non-toxic strains",
+    "Confirmed water safety",
+    "Inevitable surface bloom"
+   ],
+   "correctIndex": 1,
+   "explanation": "Wild populations mix strains, so presence does not equal toxin.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
   }
  ],
  "flashcards": [

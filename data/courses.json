@@ -177,7 +177,7 @@
       "access": "متاح للطلاب",
       "description": "دروس مركزة وصور تعليمية وأسئلة تدريبية صعبة وبطاقات ومساعد مذاكرة من مادة المقرر.",
       "lessons": 18,
-      "questions": 540,
+      "questions": 576,
       "flashcards": 108,
       "data": "data/microbial-toxins.json",
       "title_en": "Microbial Toxins",
