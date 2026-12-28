@@ -396,7 +396,9 @@
   }
   buildBottomNav();
   document.addEventListener("sciencawy:langchange", buildBottomNav);
-  // زر الهيدر الأخضر: للزائر «دخول»، وللمسجل «لوحة الطالب»
+  // زر الهيدر الأخضر: للزائر «دخول»، وللمسجل «لوحة الطالب».
+  // الإدارة بالإيميلين ليها كمان زر «لوحة الإدارة» جنبه للتنقل بين اللوحتين،
+  // والطالب العادي لوحة الطالب بس.
   function updateNavLogin() {
     var btn = document.querySelector(".nav-login");
     if (!btn) return;
@@ -408,6 +410,24 @@
     if ((loggedIn && page === "progress.html") || (!loggedIn && page === "login.html"))
       btn.setAttribute("aria-current", "page");
     else btn.removeAttribute("aria-current");
+    var guard = window.SciencawyGuard;
+    var isAdmin = Boolean(loggedIn && session.user && guard && guard.isAdminEmail &&
+      guard.isAdminEmail(session.user.email));
+    var adminBtn = document.querySelector(".nav-admin");
+    if (isAdmin && !adminBtn) {
+      adminBtn = document.createElement("a");
+      adminBtn.className = "nav-admin";
+      adminBtn.href = "admin.html";
+      btn.parentNode.insertBefore(adminBtn, btn.nextSibling);
+    }
+    if (adminBtn) {
+      if (!isAdmin) { adminBtn.remove(); }
+      else {
+        adminBtn.textContent = t("لوحة الإدارة", "Admin Dashboard");
+        if (page === "admin.html") adminBtn.setAttribute("aria-current", "page");
+        else adminBtn.removeAttribute("aria-current");
+      }
+    }
   }
   updateNavLogin();
   document.addEventListener("sciencawy:langchange", updateNavLogin);

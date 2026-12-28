@@ -1478,6 +1478,9 @@ label{font-weight:700}
 .main-nav>a[aria-current="page"],.nav-more-current .nav-more-btn{
   background:var(--brand-soft);color:var(--brand-dark);font-weight:800}
 .main-nav>a.nav-login{background:var(--brand);color:#fff;font-weight:800;padding-inline:18px;margin-inline-start:8px}
+.main-nav>a.nav-admin{background:var(--surface-soft);color:var(--brand-dark);font-weight:800;padding-inline:14px;border:1px solid var(--brand)}
+.main-nav>a.nav-admin:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav>a.nav-admin[aria-current="page"]{background:var(--brand-dark);color:#fff}
 .main-nav>a.nav-login:hover{background:var(--brand-dark);color:#fff}
 .main-nav>a.nav-login[aria-current="page"]{background:var(--brand-dark);color:#fff}
 .nav-more{position:relative}
