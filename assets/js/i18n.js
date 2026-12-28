@@ -69,8 +69,8 @@ window.SCIENCAWY_I18N = {
     "Sciencawy prepares each course for you in one place: simple explanations, questions, review flashcards, and an assistant that answers from the course content itself and cites its source.",
   "شوف المقررات": "Browse courses",
   "قولنا محتاج مقرر إيه": "Tell us which course you need",
-  "البيولوجيا الجزيئية: 18 درسًا و628 سؤالًا و72 بطاقة مراجعة.":
-    "Molecular Biology: 18 lessons, 628 questions and 72 review flashcards.",
+  "البيولوجيا الجزيئية: 18 درسًا و664 سؤالًا و72 بطاقة مراجعة.":
+    "Molecular Biology: 18 lessons, 664 questions and 72 review flashcards.",
   "بطاقة المقرر": "Course card",
   "مقرر متاح": "Available course",
   "ملخصات أصلية للمراجعة مبنية على مادة المقرر، من غير وعود بدرجات أو بأسئلة امتحان بعينها.":
@@ -86,8 +86,8 @@ window.SCIENCAWY_I18N = {
     "Lessons are divided and explained simply, with the English scientific terms, from the course material itself after review.",
   "متاحة في المقرر": "Available in the course",
   "بنك أسئلة": "Question bank",
-  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "628 questions with instant correction and explanations, including past exam questions and extra practice questions.",
+  "664 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "664 questions with instant correction and explanations, including past exam questions and extra practice questions.",
   "بطاقات مراجعة": "Review flashcards",
   "بطاقات قصيرة للمصطلحات والنقاط المهمة، علشان تراجع بسرعة قبل الامتحان.":
     "Short cards for key terms and points, so you can review quickly before the exam.",
@@ -158,8 +158,8 @@ window.SCIENCAWY_I18N = {
     "Short lessons in simple Arabic with English terms, comparison tables and images from the material.",
   "افتح الدروس ←": "Open the lessons →",
   "اتدرب الآن ←": "Practice now →",
-  "628 سؤالًا بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "628 questions with instant correction and explanations, including past exams and extra practice questions.",
+  "664 سؤالًا بتصحيح وشرح فوري، منها امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "664 questions with instant correction and explanations, including past exams and extra practice questions.",
   "72 بطاقة قصيرة للمصطلحات والنقاط المهمة، لمراجعة سريعة قبل الامتحان.":
     "72 short cards for key terms and points, for a quick pre-exam review.",
   "راجع بسرعة ←": "Review fast →",
@@ -202,10 +202,10 @@ window.SCIENCAWY_I18N = {
   "البيولوجيا الجزيئية جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو عايز مقررًا تانيًا يبقى من الأوائل، قولنا في نموذج الرأي.":
     "Molecular Biology is ready now with lessons, questions, flashcards and the assistant. If you want another course to come next, tell us in the feedback form.",
   "اطلب مقررك": "Request your course",
-  "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع قسم عملي وأسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "18 lessons, 628 questions and 72 review flashcards, with a practical section, past exam questions and extra practice questions.",
+  "18 درسًا و664 سؤالًا و72 بطاقة مراجعة، مع قسم عملي وأسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "18 lessons, 664 questions and 72 review flashcards, with a practical section, past exam questions and extra practice questions.",
   "18 درسًا": "18 lessons",
-  "628 سؤالًا": "628 questions",
+  "664 سؤالًا": "664 questions",
 
   // صفحة المقرر
   "المقرر | ساينساوي": "Course | Sciencawy",
@@ -223,8 +223,8 @@ window.SCIENCAWY_I18N = {
   "مثال: PCR أو التضفير أو أوكازاكي": "Example: PCR, splicing, or Okazaki",
   "اسأل من داخل المقرر، مع ذكر مصدر كل إجابة.": "Ask from within the course, with a source for every answer.",
   "افتح المساعد": "Open the assistant",
-  "628 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "628 questions with instant correction and explanations, including past exam questions and extra practice questions.",
+  "664 سؤالًا بتصحيح وشرح فوري، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "664 questions with instant correction and explanations, including past exam questions and extra practice questions.",
   "افتح بنك الأسئلة": "Open the question bank",
   "بطاقات سريعة للمصطلحات والنقاط المهمة.": "Quick cards for key terms and points.",
   "افتح البطاقات": "Open the flashcards",
@@ -234,12 +234,12 @@ window.SCIENCAWY_I18N = {
   "بنك أسئلة ساينساوي: تدريب بتصحيح وشرح فوري من محتوى المقرر.":
     "Sciencawy question bank: practice with instant correction and explanations from the course content.",
   "اتدرب واعرف غلطك فين": "Practice and see where you went wrong",
-  "628 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "628 Molecular Biology questions with instant correction and explanations, filterable by lesson, format, source and difficulty, including past exam questions and extra practice questions.",
+  "664 سؤالًا في البيولوجيا الجزيئية بتصحيح وشرح فوري، مع تصفية حسب الدرس والشكل والمصدر والصعوبة، منها أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "664 Molecular Biology questions with instant correction and explanations, filterable by lesson, format, source and difficulty, including past exam questions and extra practice questions.",
   "بنحمّل الأسئلة…": "Loading questions…",
   "لو الأسئلة ما ظهرتش، حدّث الصفحة.": "If the questions do not appear, refresh the page.",
   "نوع الأسئلة": "Question type",
-  "كل الأسئلة (628)": "All questions (628)",
+  "كل الأسئلة (664)": "All questions (664)",
   "على نمط الامتحان (18)": "Exam-style (18)",
   "باقي المقرر (50)": "Rest of the course (50)",
   "الدرس": "Lesson",
@@ -407,7 +407,7 @@ window.SCIENCAWY_I18N = {
   "الوراثة 2": "Genetics 2",
   "الفقاريات 2": "Vertebrates 2",
   "23 درسًا · 889 سؤالًا · 138 بطاقة": "23 lessons · 889 questions · 138 cards",
-  "18 درسًا · 628 سؤالًا · 72 بطاقة": "18 lessons · 628 questions · 72 cards",
+  "18 درسًا · 664 سؤالًا · 72 بطاقة": "18 lessons · 664 questions · 72 cards",
   "17 درسًا · 529 سؤالًا · 102 بطاقة": "17 lessons · 529 questions · 102 cards",
   "كل مقرر مبني على مادته الحقيقية، وكل درس مذكور مصدره.":
     "Each course is built on its real material, with a source cited for every lesson.",
@@ -431,8 +431,8 @@ window.SCIENCAWY_I18N = {
   "05 — اطلب مقررك": "05 — Request your course",
   "مقررات ساينساوي الأحد عشر: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية والسموم الميكروبية، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
     "Sciencawy's eleven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins — lessons, questions, flashcards and a study assistant.",
-  "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
-    "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
+  "18 درسًا و664 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
+    "18 lessons, 664 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
     "17 lessons, 529 questions and 102 review flashcards, from insect structure to metamorphosis and internal anatomy.",
   "72 بطاقة": "72 cards",

@@ -5,9 +5,9 @@
     "subtitle": "Organized review content",
     "status": "published",
     "access": "Open to students",
-    "description": "Original simplified revision summaries based on the submitted course material, with questions, flashcards, and an assistant that answers from the lesson content and cites its source.",
+    "description": "Full detailed lessons, questions, flashcards and a study assistant from the course material, with step-by-step mechanisms, examples, comparison tables and common mistakes.",
     "notice": "The content consists of original revision summaries based on the course material, not copies of the course files. There are no promises of grades or of specific exam questions.",
-    "coverage": "Covers the five core chapters of the material, Chapters 16 and 17, the lecture summaries, the PAGE practical section, and the topics in the exam memo, in a focused revision format that is not a complete substitute for the original material."
+    "coverage": "Covers the five core-material chapters, Chapters 16 and 17, lecture summaries, the PAGE practical and exam-memo topics, in full detailed original wording, not a substitute for the original material."
   },
   "lessons": [
     {
@@ -29,12 +29,30 @@
         [
           "Its relationship to related sciences",
           "Biochemistry focuses on the structure of biological molecules and their reactions, genetics studies the effect of genetic differences and mutations, while molecular biology studies the molecular mechanisms of replication, transcription, and translation and their regulation. The boundaries between them overlap, and the techniques are shared."
+        ],
+        [
+          "Course map: five chapters in one story",
+          "The core material is arranged as one connected story, not isolated topics. Chapter 1 defines the field and its relation to biochemistry and genetics, Chapter 2 proves DNA is the genetic material, Chapter 3 describes nucleic acid structure, the double helix and replication, Chapter 4 follows information into RNA and then protein, and Chapter 5 turns that understanding into laboratory tools: plasmids, PCR, electrophoresis, blotting, microarrays, sequencing and restriction enzymes. With this sequence, every Chapter 5 technique is an application of an earlier idea: PCR is replication in a tube, blotting is hybridisation by base pairing, and sequencing reads the base order itself. Always study by asking: where are we in the journey of the information?"
+        ],
+        [
+          "Genome, gene and genomic DNA in depth",
+          "The genome is the complete hereditary material, but its location differs: in eukaryotes most of it is linear nuclear DNA spread over chromosomes, with small DNA in mitochondria and plastids, while in bacteria it is usually a circular chromosome in the nucleoid, sometimes with plasmids. A gene is not only a protein-coding segment; the modern definition is a DNA region that can be expressed to produce a final functional product, either a polypeptide or a functional RNA such as tRNA or rRNA. Genomic DNA is the chromosomal DNA itself extracted from the cell, unlike cDNA made from mRNA in the laboratory. Note: the lecture summary's claim that the genome includes DNA, RNA and protein is wrong; it is the hereditary material only."
+        ],
+        [
+          "Genotype, phenotype, mutation and wild type",
+          "The genotype is the hereditary constitution an organism carries, and the phenotype is the observable trait produced by that constitution interacting with the environment. A mutation is a change in DNA sequence that may or may not change the phenotype, and loss of one gene's function is studied in genetics by comparing the mutant with the wild type, the normal usual form. This shows how the sciences overlap: the geneticist observes the effect of losing a component, the biochemist describes the molecule's structure and reactions, and the molecular biologist explains the mechanism — which step of replication, transcription or translation failed and why the effect appeared."
+        ],
+        [
+          "Why proteins are central: their five functions",
+          "Information usually flows to protein because proteins carry out most of the cell's work, thanks to their varied primary, secondary and tertiary structures. The material groups their functions into five: structural integrity such as hair, horn and eye lens; molecular recognition and signalling such as antibodies and hormones; catalysis of reactions by enzymes; molecular transport such as haemoglobin carrying oxygen; and movement by pumps and motors. A small change in primary structure can cause a severe genetic disease such as sickle-cell anaemia or phenylketonuria, so the cell must make proteins with high fidelity continuously. Yet not every gene product is a protein; some RNA is regulatory or catalytic, a modern refinement of the simple central dogma picture."
         ]
       ],
       "key": [
         "Information generally flows DNA → RNA → Protein, with exceptions such as reverse transcription in retroviruses.",
         "The gene is a unit of inheritance, and the genome is the totality of the genetic material.",
-        "Understanding the course begins by tracking the information: storing it, then copying it, then expressing it."
+        "Understanding the course begins by tracking the information: storing it, then copying it, then expressing it.",
+        "A gene may produce a functional RNA, not only a protein",
+        "Chapter 5 techniques apply base pairing and replication"
       ],
       "table": {
         "headers": [
@@ -57,6 +75,16 @@
             "Translation",
             "mRNA → Protein",
             "A polypeptide"
+          ],
+          [
+            "Genetics",
+            "Effect of differences and mutations",
+            "Mutant versus wild type"
+          ],
+          [
+            "Bioinformatics",
+            "Molecular biology + computing",
+            "Sequence and genome analysis"
           ]
         ]
       },
@@ -76,11 +104,20 @@
         [
           "Phenotype",
           "The observable trait"
+        ],
+        [
+          "Genome",
+          "All of the hereditary material"
+        ],
+        [
+          "Wild type",
+          "The normal, usual form"
         ]
       ],
       "mistakes": [
         "Defining the genome as DNA, RNA, and protein; the correct definition is all of the genetic material.",
-        "Treating transcription and translation as one process; transcription makes RNA and translation makes a polypeptide."
+        "Treating transcription and translation as one process; transcription makes RNA and translation makes a polypeptide.",
+        "Do not define a gene as only a protein-making segment; it may produce functional RNA."
       ],
       "summary": "The whole course revolves around genetic information stored in DNA, transcribed into RNA, and usually translated into protein, together with techniques for studying and manipulating these molecules.",
       "quick": [
@@ -91,6 +128,10 @@
         [
           "What is the product of transcription?",
           "RNA."
+        ],
+        [
+          "Where is a bacterial genome usually found?",
+          "As a circular chromosome in the nucleoid region, sometimes with plasmids."
         ]
       ],
       "keywords": "genome gene genomic dna genotype phenotype molecular biology genome gene",
@@ -129,12 +170,30 @@
         [
           "Additional evidence: Chargaff's rules",
           "Chargaff found that the composition of DNA differs between species, and that the amount of adenine is approximately equal to thymine (A=T) and guanine is equal to cytosine (G=C), which base pairing later explained."
+        ],
+        [
+          "The evidence in time order: from doubt to certainty",
+          "Order the evidence as it accumulated. In the 1920s chromosomes were known to contain DNA and protein, and protein was favoured for its diversity and specific functions while DNA structure was unknown. In 1928 Griffith proved a hereditary trait could pass from dead to living bacteria without identifying the substance. In 1944 Avery, MacLeod and McCarty chemically identified the transforming substance as DNA, giving nucleic acid biological specificity. Chargaff then showed in the late 1940s that DNA composition differs between species with A=T and G=C, and in 1952 Hershey and Chase confirmed that phage DNA alone enters the cell and directs making new phages. Each experiment closed a gap in the previous one."
+        ],
+        [
+          "Griffith's experiment: why each control group?",
+          "The strength of Griffith's experiment lies in its four groups. Live smooth S with its polysaccharide capsule kills the mouse because the capsule protects it from immunity; live rough R without a capsule does not; heat-killed S does not kill despite its surviving capsule, since heat does not destroy polysaccharides, so the capsule alone is not the cause of disease. But a mixture of dead S with live R killed the mice and live S appeared in their bodies, explicable only if R acquired hereditary material from dead S that transformed it into capsule-producing S — transformation. Note heat generally denatures protein, so the transforming material surviving heating weakened the protein hypothesis without by itself proving DNA."
+        ],
+        [
+          "Hershey and Chase step by step, and why the two labels?",
+          "They chose phage T2 because it is simply DNA inside a protein coat, making the question sharp: which enters E. coli? Radioactive labelling separates them chemically: sulphur-35 enters some amino acids and labels protein, phosphorus-32 enters the phosphate backbone and labels DNA. After a short infection of about ten minutes the samples were agitated in a blender to knock coats off the bacterial surface, then centrifuged so heavy bacteria formed a pellet and light coats stayed in the supernatant. Most 35S was in the supernatant and most 32P in the bacterial pellet, and new phages formed, so DNA entered and directed. The material notes at least 80% of DNA entered and 80% of protein stayed out, so the result is predominant, not absolute."
+        ],
+        [
+          "Supporting evidence: Chargaff and DNA quantity",
+          "Two further lines in the sources strengthen the conclusion. First, Chargaff: DNA composition differs from species to species, so it is not the monotonous repetitive molecule once assumed, yet A=T and G=C always, while the (A+T) to (C+G) ratio varies widely between species — later explained by base pairing. Second, DNA quantity: diploid body cells carry about twice the DNA of haploid sex cells, as expected for hereditary material distributed by meiosis. RNA is the genetic material only in some viruses, which does not overturn the general rule in cells. Together this evidence made DNA the repository of an organism's unique hereditary characteristics."
         ]
       ],
       "key": [
         "Griffith proved the transfer of a hereditary trait, and Avery identified the substance as DNA.",
         "Hershey and Chase distinguished DNA from protein by radioactive labeling.",
-        "A=T and G=C are Chargaff's rules."
+        "A=T and G=C are Chargaff's rules.",
+        "Avery (1944) identified the transforming substance as DNA",
+        "Body cells carry about twice the DNA of sex cells"
       ],
       "table": {
         "headers": [
@@ -157,6 +216,11 @@
             "Hershey–Chase",
             "What enters the cell from the phage?",
             "DNA"
+          ],
+          [
+            "Chargaff",
+            "Is DNA composition specific?",
+            "Differs between species; A=T and G=C"
           ]
         ]
       },
@@ -172,11 +236,20 @@
         [
           "Chargaff's rules",
           "Chargaff's rules"
+        ],
+        [
+          "Capsule",
+          "Polysaccharide coat protecting S strain"
+        ],
+        [
+          "Supernatant",
+          "Liquid above the centrifuge pellet"
         ]
       ],
       "mistakes": [
         "Saying that Griffith alone proved that DNA is the genetic material; he proved transformation, and the identification came after him.",
-        "Reversing the labels: 35S for protein and 32P for DNA."
+        "Reversing the labels: 35S for protein and 32P for DNA.",
+        "Do not say 35S entered the bacteria; most stayed in the supernatant outside them."
       ],
       "summary": "Three complementary lines of evidence: bacterial transformation, identification of the transforming substance as DNA, and entry of phage DNA into the cell without its protein.",
       "quick": [
@@ -187,6 +260,10 @@
         [
           "What phenomenon did Griffith discover?",
           "Genetic transformation."
+        ],
+        [
+          "Why did heat-killed S not kill mice despite its capsule?",
+          "Because the capsule alone is not the cause; live cells, or R transformed by S hereditary material, are needed."
         ]
       ],
       "keywords": "griffith hershey chase avery transformation bacteriophage chargaff Griffith Hershey Chargaff",
@@ -232,12 +309,30 @@
         [
           "DNA versus RNA",
           "DNA is usually double-stranded, its bases are A, T, G, C, and its function is to store information. RNA is usually single-stranded and may fold back on itself, its bases are A, U, G, C, and its types include mRNA, which carries the message, tRNA, which carries amino acids, and rRNA, which is a component of the ribosome, in addition to regulatory and catalytic types."
+        ],
+        [
+          "From nuclein to nucleotide: history of the structure",
+          "The story began around 1870 when Miescher isolated from white blood cell nuclei a weakly acidic substance he called nuclein, then separated it into protein and nucleic acid. In the 1920s nucleic acids proved to be major components of gene-carrying chromosomes. Elemental analysis showed phosphorus with carbon, hydrogen, nitrogen and oxygen, and no sulphur; the acidity comes from phosphoric acid. Complete hydrolysis gave inorganic phosphate, a sugar and heterocyclic bases. Because DNA's sugar is 2-deoxyribose it is deoxyribonucleic acid, and its ribose counterpart is ribonucleic acid. The four bases were once assumed equal in a monotonous starch-like structure, too simple to carry heredity, until Avery and Chargaff refuted that."
+        ],
+        [
+          "Anatomy of a nucleotide and primed numbering",
+          "A nucleotide is a trio: a nitrogenous base joined by an N-glycosidic bond to carbon 1' of a five-carbon sugar, and a phosphate group at carbon 5'. Sugar carbons are numbered with primes (1' to 5') to distinguish them from base atoms. A nucleoside is base plus sugar only; adding phosphate makes a nucleotide, which may carry one, two or three phosphates as in ATP and dATP. RNA nucleosides are adenosine, cytidine, guanosine and uridine, with deoxy counterparts in DNA. The key sugar difference is at carbon 2': ribose has an OH group, deoxyribose only hydrogen — hence deoxy, lacking oxygen — which makes DNA chemically more stable than RNA."
+        ],
+        [
+          "Bases: one ring, two rings and tautomers",
+          "Purines have two fused rings, six- and five-membered: adenine A and guanine G. Pyrimidines have one six-membered ring: cytosine C and thymine T in DNA, with uracil U replacing thymine in RNA; thymine is effectively uracil plus a methyl group. Bases can exist as tautomers, but the amide-like keto form is favoured, and it fixes the hydrogen-bond donor and acceptor positions that allow A to pair specifically with T and G with C. Pairing a purine with a pyrimidine always keeps the helix width uniform; two purines are too wide and two pyrimidines too narrow. Remember by letter shapes: A and T are straight lines, C and G are curves."
+        ],
+        [
+          "RNA types, proportions and roles",
+          "RNA has lower molecular weight than DNA but is more abundant and spread through the cell, while DNA is concentrated in the nucleus or nucleoid packed with proteins. The largest RNA class is rRNA, 85–90% of cellular RNA and the main component of ribosomes with proteins, generally less than a thousandth the size of DNA. mRNA is a smaller, short-lived message, and tRNA a small carrier of about 70–80 nucleotides. Campbell sources add more types: snRNA in splicing, snoRNA processing rRNA in the nucleolus, and small miRNA and siRNA regulating expression by silencing mRNA. RNA is therefore not only a message but also structure, catalysis and regulation."
         ]
       ],
       "key": [
         "Nucleotide = base + sugar + phosphate; nucleoside has no phosphate.",
         "The backbone is sugar–phosphate, and the information lies in the base sequence.",
-        "DNA: thymine and deoxyribose. RNA: uracil and ribose."
+        "DNA: thymine and deoxyribose. RNA: uracil and ribose.",
+        "rRNA is about 85–90% of cellular RNA",
+        "Missing 2' OH makes DNA more stable than RNA"
       ],
       "table": {
         "headers": [
@@ -265,6 +360,16 @@
             "Role",
             "Storing information",
             "Expressing information, generally"
+          ],
+          [
+            "rRNA",
+            "85–90% of RNA",
+            "Ribosome structure and catalysis"
+          ],
+          [
+            "snRNA/miRNA",
+            "Small fractions",
+            "Splicing and expression control"
           ]
         ]
       },
@@ -288,11 +393,20 @@
         [
           "Phosphodiester bond",
           "The bond of the nucleic acid backbone"
+        ],
+        [
+          "Nuclein",
+          "Miescher's first name for nuclear material"
+        ],
+        [
+          "snRNA",
+          "Small nuclear RNA in splicing"
         ]
       ],
       "mistakes": [
         "Confusing nucleotide with nucleoside.",
-        "Saying that RNA contains thymine or DNA contains uracil in the standard case."
+        "Saying that RNA contains thymine or DNA contains uracil in the standard case.",
+        "Do not say the four bases are present in equal amounts; DNA composition differs between species."
       ],
       "summary": "The base sequence on a sugar–phosphate backbone is the language of genetic information, and the difference in sugar and base distinguishes DNA from RNA.",
       "quick": [
@@ -303,6 +417,10 @@
         [
           "Which base is in RNA instead of thymine?",
           "Uracil U."
+        ],
+        [
+          "Why is DNA chemically more stable than RNA?",
+          "Its sugar lacks the 2' OH group, making it less prone to hydrolysis."
         ]
       ],
       "keywords": "nucleotide nucleoside purine pyrimidine ribose deoxyribose nucleotide purine pyrimidine",
@@ -348,12 +466,30 @@
         [
           "Why is the structure important?",
           "The complementarity of the two strands means that each strand is a template for making the other, and this is the basis of semiconservative replication and of copying and repairing the information."
+        ],
+        [
+          "B-helix numbers that get examined",
+          "The B form is the common physiological form in aqueous solution and is right-handed. Its key numbers: about 10 base pairs per complete turn, a rise of about 3.4 ångströms per base pair, so a turn length of about 34 ångströms, and a helix diameter of about 20 ångströms. Note the core material's error in writing that the helix rises 3.4 ångströms per turn; correctly it is 3.4 per base pair and 34 per turn. The major groove is about 22 ångströms wide and the minor about 12, so regulatory proteins can insert parts into the major groove and read the base sequence without unwinding the strands. Franklin's X-ray diffraction images showed this regularity: constant width, regular base spacing and helical structure."
+        ],
+        [
+          "Why this pairing specifically? Excluding alternatives",
+          "A pairing with T and G with C was not an arbitrary choice. Watson and Crick first thought bases paired like with like, A with A, which gave no uniform width matching the X-ray images. Purine with purine is too wide and pyrimidine with pyrimidine too narrow, so the solution is purine with pyrimidine. Among possibilities, C with T suffers carbonyl dipole repulsion and oxygen crowding, and G with A steric crowding, while A–T with two hydrogen bonds and G–C with three fit geometrically and chemically and explain Chargaff's rules exactly. Helix stability comes not from hydrogen bonds alone but also from bases stacking on each other through hydrophobic and π-stacking interactions in the core."
+        ],
+        [
+          "A, B and Z forms and thermal melting",
+          "DNA has other helical forms depending on conditions and sequence. The A form is right-handed but shorter and wider with tilted bases, appearing in less hydrated conditions, and is the usual form of DNA–RNA hybrids. The Z form is left-handed and zigzag, appearing in certain alternating purine–pyrimidine sequences. On heating, hydrogen bonds break and strands separate — melting or denaturation — and the melting temperature Tm rises with G+C content because three bonds are stronger than two, an idea used in PCR to choose annealing temperature. On slow cooling complementary strands reanneal, which is hybridisation, the basis of blotting and microarrays."
+        ],
+        [
+          "From structure to function: template, repair, reading",
+          "Watson and Crick's famous remark that specific pairing suggests a copying mechanism for the genetic material summarises the structure's value. Each strand is a complementary template for making the other; separated, each builds a new strand, which is semiconservative replication. The same complementarity serves repair: if one strand is damaged, the intact one templates replacement of the damaged part. The major groove lets transcription and regulatory proteins recognise specific sequences such as promoters without unwinding the helix. Watson, Crick and Wilkins received the 1962 Nobel Prize for nucleic acid structure and its significance for information transfer, and Franklin's X-ray data were decisive in building the model although she died before the prize."
         ]
       ],
       "key": [
         "A=T through two bonds, G=C through three hydrogen bonds.",
         "The two strands are antiparallel and complementary.",
-        "Each strand is a template for making a new strand."
+        "Each strand is a template for making a new strand.",
+        "10 bp/turn, 3.4 Å/bp, 34 Å/turn",
+        "Tm rises with G+C content"
       ],
       "table": {
         "headers": [
@@ -371,6 +507,21 @@
             "G–C",
             "3",
             "More stable"
+          ],
+          [
+            "B-DNA",
+            "Right-handed, physiological",
+            "10 bp/turn"
+          ],
+          [
+            "A-DNA",
+            "Right-handed, shorter/wider",
+            "DNA–RNA hybrids"
+          ],
+          [
+            "Z-DNA",
+            "Left-handed zigzag",
+            "Certain alternating sequences"
           ]
         ]
       },
@@ -390,11 +541,20 @@
         [
           "Complementary",
           "Complementary"
+        ],
+        [
+          "Base stacking",
+          "Bases piled inside the helix"
+        ],
+        [
+          "Melting (Tm)",
+          "Heat separation of the strands"
         ]
       ],
       "mistakes": [
         "Saying that the bases are on the outside and the backbone on the inside; the opposite is correct.",
-        "Treating the two strands as running in the same direction."
+        "Treating the two strands as running in the same direction.",
+        "Do not say a turn rises 3.4 Å; that is the rise of one base pair."
       ],
       "summary": "Uniform width, specific pairing, and two opposite directions: a structure that stores information and allows it to be copied accurately.",
       "quick": [
@@ -405,6 +565,10 @@
         [
           "Which pair is stronger?",
           "G–C, because of its three hydrogen bonds."
+        ],
+        [
+          "Why do proteins usually read sequence in the major groove?",
+          "It is wider and exposes distinctive base edges without unwinding the strands."
         ]
       ],
       "keywords": "double helix watson crick franklin antiparallel major groove double helix",
@@ -450,12 +614,30 @@
         [
           "The enzyme team",
           "Helicase unwinds the two strands, single-strand binding proteins (SSB) stabilize them, topoisomerase relieves the overwinding ahead of the fork, primase makes the primer, DNA polymerase III elongates the chains in bacteria, DNA polymerase I removes the primer and fills the gap, and ligase seals the nicks in the backbone."
+        ],
+        [
+          "The three models and Meselson–Stahl in detail",
+          "Before the verdict there were three models: conservative keeps the parental molecule whole and makes an entirely new one; semiconservative gives each daughter one old and one new strand; dispersive distributes old and new pieces in every strand. Meselson and Stahl labelled bacterial DNA with heavy nitrogen 15N, moved cells to light 14N medium, and separated DNA by density-gradient centrifugation. After one generation a single hybrid band of intermediate density appeared, excluding the conservative model, which would give heavy and light bands. After a second generation hybrid and light bands appeared, excluding the dispersive model, which would give one gradually lightening band. Semiconservative replication is therefore correct, as the helix structure predicted."
+        ],
+        [
+          "Chemistry of addition: why only 5' to 3'?",
+          "Each added nucleotide arrives as a nucleoside triphosphate dNTP and loses two phosphates as pyrophosphate on joining; pyrophosphate hydrolysis drives the reaction. The free 3'-OH of the growing chain attacks the incoming nucleotide's inner phosphate, forming a phosphodiester bond and regenerating a new 3'-OH. Hence DNA polymerase cannot start a chain from scratch and can only build 5'→3', while reading the template 3'→5'. The core material notes a subtle point: triphosphates are reactive and short-lived in water but the cell makes them continuously, whereas the growing strand must stay functional throughout replication, so building at its 3' end is the chemically safe solution."
+        ],
+        [
+          "The fork step by step, fragment sizes and speeds",
+          "Replication starts at an origin where strands separate into a bubble with two forks moving in opposite directions until bubbles meet and merge. Bacteria usually have one origin on their circular chromosome; a eukaryotic chromosome has hundreds or thousands because its genome is huge — a human cell has roughly 10^9 base pairs and divides in 14–24 hours, and elongation is about 50 nucleotides/second in humans and 500 in bacteria, so many sites must work in parallel. The RNA primer is short, 5–10 nucleotides, made from scratch by primase. Okazaki fragments are longer in bacteria (about 1000–2000 nucleotides) than in eukaryotes (about 100–200). The replication machine is a large, near-stationary protein complex that reels in parental DNA and extrudes daughters."
+        ],
+        [
+          "Enzyme roles precisely and in working order",
+          "Order the team by events: topoisomerase relieves overwinding ahead of the fork by cutting one or both strands, swivelling and rejoining; helicase breaks hydrogen bonds and separates strands using ATP; SSB proteins bind single strands, stabilising and protecting them and preventing reannealing; primase lays the RNA primer; DNA polymerase III in bacteria elongates the leading strand and Okazaki fragments and proofreads; DNA polymerase I removes the primer with its exonuclease activity and fills the gap with DNA; ligase seals the final nick in the sugar–phosphate backbone covalently. Note ligase builds no new bases; it joins a backbone nick between adjacent 3'-OH and 5'-phosphate ends."
         ]
       ],
       "key": [
         "Each daughter: an old strand + a new strand.",
         "Synthesis is always 5'→3' and requires a primer.",
-        "The leading strand is continuous, and the lagging strand consists of Okazaki fragments joined by ligase."
+        "The leading strand is continuous, and the lagging strand consists of Okazaki fragments joined by ligase.",
+        "First hybrid generation excludes conservative; hybrid+light excludes dispersive",
+        "Elongation: ~500 nt/s bacteria, ~50 nt/s human"
       ],
       "table": {
         "headers": [
@@ -490,6 +672,14 @@
           [
             "DNA ligase",
             "Joining Okazaki fragments"
+          ],
+          [
+            "dNTP",
+            "Building block and energy source — Loses pyrophosphate on addition"
+          ],
+          [
+            "Okazaki fragments",
+            "Bacteria 1000–2000 nt — Eukaryotes 100–200 nt"
           ]
         ]
       },
@@ -517,11 +707,20 @@
         [
           "Primer",
           "Primer"
+        ],
+        [
+          "Origin of replication",
+          "Site where replication starts"
+        ],
+        [
+          "Replication bubble",
+          "Opened region with two forks"
         ]
       ],
       "mistakes": [
         "Saying that DNA polymerase synthesizes 3'→5'; reading of the template is 3'→5' and synthesis is 5'→3'.",
-        "Attributing the joining of Okazaki fragments to primase; the joining is done by ligase."
+        "Attributing the joining of Okazaki fragments to primase; the joining is done by ligase.",
+        "Do not say ligase builds nucleotides; it only seals the backbone nick."
       ],
       "summary": "A fork opens the two strands, a primer starts synthesis, and polymerase builds 5'→3' continuously on one side and in fragments on the other.",
       "quick": [
@@ -532,6 +731,10 @@
         [
           "Why is the lagging strand discontinuous?",
           "Because synthesis can only occur 5'→3', while the direction in which the fork opens is opposite on that template."
+        ],
+        [
+          "What would one generation show if replication were conservative?",
+          "Two bands, fully heavy and fully light, not one hybrid band."
         ]
       ],
       "keywords": "replication semiconservative leading lagging okazaki helicase primase ligase replication Okazaki",
@@ -573,12 +776,30 @@
         [
           "Packaging DNA into chromatin",
           "Chromatin is DNA together with proteins. DNA wraps around a histone octamer (H2A, H2B, H3, H4), forming a nucleosome, and H1 helps with higher-order packaging. Open chromatin, euchromatin, is easier to express, and condensed chromatin, heterochromatin, is generally less expressed. The bacterial chromosome is usually circular, in the nucleoid region."
+        ],
+        [
+          "Layers of fidelity: from frequent error to rare",
+          "Replication accuracy is the result of successive layers, not one step. Base selection by pairing alone errs at a noticeable rate; then polymerase proofreads during synthesis, replacing a wrong nucleotide immediately with its 3'→5' exonuclease; then mismatch repair after replication recognises the distorted pair, removes a stretch of the new strand and rebuilds it on the old strand template. The core material notes polymerases correct errors to roughly ten per billion after proofreading, and with later repair the final rate is far lower. Distinguishing new from old strand is essential, otherwise repair would fix the error in the wrong direction and fix the mutation permanently."
+        ],
+        [
+          "Types of damage and excision repair step by step",
+          "DNA is damaged continually by chemicals, ionising radiation, X-rays, ultraviolet light and molecules in cigarette smoke. UV makes thymine dimers linking adjacent bases, distorting the helix and blocking polymerase. In nucleotide excision repair a repair complex recognises the distortion, a nuclease cuts the backbone on both sides of the damaged stretch, the stretch is removed, DNA polymerase fills the gap using the intact strand as template, and ligase seals the final nick. The common logic of all repair: recognise, cut and remove, fill on an intact template, seal. If repair fails and damage remains at the next replication, it becomes a permanent mutation passed to daughter cells."
+        ],
+        [
+          "Telomeres, telomerase, ageing and cancer",
+          "The end problem is specific to linear DNA: after the last primer is removed from the new strand's 5' end there is no preceding 3'-OH to fill its place, so the molecule shortens each cycle. Telomeres are repetitive non-coding sequences at the ends acting as a buffer that postpones erosion of genes without preventing shortening itself. Telomerase carries its own RNA used as template to extend the 3' end with new repeats; it is active in germ cells so gametes do not lose essential genes, and in some stem cells. Telomere shortening has been proposed to link to cellular ageing, and the division limit may protect against cancerous growth, while telomerase activity in many cancer cells lets them keep dividing."
+        ],
+        [
+          "Chromatin packing levels in numbers",
+          "Eukaryotic DNA is packed in graded levels. First the 10-nm fibre: DNA winds around a histone octamer (two each of H2A, H2B, H3, H4) forming a nucleosome, linker DNA strings nucleosomes like beads, and H1 assists the next level rather than sitting inside the core — note the lecture summary reversed H1's position. Then the 30-nm fibre from nucleosome interactions, then 300-nm looped domains attached to scaffold proteins, then the metaphase chromatid about 700 nm wide. Overall packing efficiency is thousands-fold. Loose euchromatin in interphase is easier to transcribe; condensed heterochromatin such as centromeres and telomeres is poorly expressed, and chemical histone modifications such as phosphorylation change chromatin organisation and chromosome behaviour."
         ]
       ],
       "key": [
         "Proofreading during synthesis, mismatch repair after it, and excision for major damage.",
         "The telomere postpones the loss of genes and does not eliminate the shortening of the ends.",
-        "The nucleosome is the first unit of packaging in eukaryotes."
+        "The nucleosome is the first unit of packaging in eukaryotes.",
+        "Repair logic: recognise, cut/remove, fill, seal",
+        "10-nm, 30-nm, 300-nm fibres, then 700-nm chromatid"
       ],
       "table": {
         "headers": [
@@ -601,6 +822,14 @@
           [
             "Telomerase",
             "Shortening of chromosome ends"
+          ],
+          [
+            "Euchromatin",
+            "Loose in interphase — Easier expression"
+          ],
+          [
+            "Heterochromatin",
+            "Condensed, e.g. centromeres — Poor expression"
           ]
         ]
       },
@@ -624,11 +853,20 @@
         [
           "Nucleosome",
           "DNA around histones"
+        ],
+        [
+          "Thymine dimer",
+          "UV damage linking adjacent thymines"
+        ],
+        [
+          "Heterochromatin",
+          "Condensed, poorly expressed chromatin"
         ]
       ],
       "mistakes": [
         "Saying that the telomere prevents shortening permanently.",
-        "Placing H1 inside the nucleosome core; the core is H2A/H2B/H3/H4 and H1 is a linker."
+        "Placing H1 inside the nucleosome core; the core is H2A/H2B/H3/H4 and H1 is a linker.",
+        "Do not put H1 inside the nucleosome core; the core is the H2A/H2B/H3/H4 octamer."
       ],
       "summary": "The accuracy of replication does not come from polymerase alone, but from multilayered proofreading and repair, and packaging regulates access to genes.",
       "quick": [
@@ -639,6 +877,10 @@
         [
           "Around what does DNA wrap in the nucleosome?",
           "Around the histones."
+        ],
+        [
+          "Why must mismatch repair distinguish the new strand?",
+          "To remove the error from it and rebuild on the correct old template, not the reverse."
         ]
       ],
       "keywords": "proofreading mismatch excision telomere telomerase chromatin histone nucleosome repair telomere chromatin",
@@ -677,12 +919,30 @@
         [
           "Why is RNA an intermediary?",
           "Many mRNA copies from a single gene increase protein production, RNA is a replaceable copy that relatively protects the original DNA, and regulation of transcription and RNA processing add levels of control."
+        ],
+        [
+          "From one gene–one enzyme to one gene–one polypeptide",
+          "Linking genes to enzymes began with Garrod in 1909, who proposed genes dictate phenotype through enzymes catalysing metabolic pathway steps, and inherited disease symptoms reflect inability to make a certain enzyme. Beadle and Tatum then exposed Neurospora mould to X-rays, obtaining mutants unable to survive on minimal medium because they could not make certain molecules, and identified three classes of arginine mutants each lacking a different enzyme in the pathway: precursor, then ornithine, then citrulline, then arginine. Hence one gene–one enzyme, revised to one gene–one protein since many proteins are not enzymes, then one gene–one polypeptide since many proteins consist of several chains each with its own gene."
+        ],
+        [
+          "Why three bases? Codon arithmetic and reading frame",
+          "A one-base word would give only 4 words and two bases 16, both fewer than 20 amino acids. Three bases give 4^3=64 codons, enough with spare, so the triplet code is the smallest uniform-length unit that suffices. Codons are consecutive and non-overlapping, read 5'→3' on mRNA in one correct reading frame; a sequence such as CUAGGU reads CUA then GGU in the correct frame, and any shift changes every later codon. Of 64 codons, 61 specify amino acids and 3 are stop. Methionine and tryptophan have one codon each and other amino acids several; note the core material's error giving leucine eight codons — correctly six, like serine and arginine."
+        ],
+        [
+          "Cracking the code experimentally and its four properties",
+          "All codons were deciphered by the mid-1960s. In early experiments Nirenberg combined synthetic RNA with broken E. coli cells whose enzymes stayed active: polyuridine gave poly-phenylalanine, so UUU codes phenylalanine, and alternating CACA RNA gave alternating histidine–threonine polypeptide. The code's properties: triplet and non-overlapping; degenerate, with synonymous codons usually differing in the third base; unambiguous, since one codon specifies no more than one amino acid in the standard code; and nearly universal from the simplest bacteria to complex animals, so a gene transplanted between species is transcribed and translated — the basis of genetic engineering and making human proteins in bacteria."
+        ],
+        [
+          "The central dogma in its revised form",
+          "The basic picture is one-way flow: DNA is transcribed to RNA and translated to polypeptide, with RNA intermediate between gene and protein. But the picture was revised as new RNA roles emerged. Reverse transcriptase in retroviruses such as HIV makes DNA from a single-stranded RNA template, and some viruses replicate RNA from RNA. Conversely no direct translation of DNA into protein has been observed in a living organism, and proteins are an informational dead end, providing no template for DNA or RNA. Many genes also produce functional regulatory or catalytic RNA, not protein. The dogma is a general framework for the predominant flow, not a law without exceptions, and knowing its limits is part of understanding it."
         ]
       ],
       "key": [
         "64 codons: 61 for an amino acid and 3 stop codons.",
         "AUG is start and methionine.",
-        "Degeneracy of the code does not mean that it is ambiguous."
+        "Degeneracy of the code does not mean that it is ambiguous.",
+        "Beadle and Tatum: three arginine mutant classes in Neurospora",
+        "Leucine, serine and arginine: six codons each"
       ],
       "table": {
         "headers": [
@@ -705,6 +965,14 @@
           [
             "Start codon",
             "Usually AUG"
+          ],
+          [
+            "UUU",
+            "Phenylalanine — Nirenberg's polyuridine experiment"
+          ],
+          [
+            "AUG",
+            "Methionine and start — Methionine's single codon"
           ]
         ]
       },
@@ -724,11 +992,20 @@
         [
           "Degeneracy",
           "Codon degeneracy"
+        ],
+        [
+          "Reading frame",
+          "Correct grouping of codons"
+        ],
+        [
+          "Synonymous codons",
+          "Different codons for one amino acid"
         ]
       ],
       "mistakes": [
         "Considering stop codons to specify an amino acid in the standard code.",
-        "Confusing the mRNA codon with the tRNA anticodon."
+        "Confusing the mRNA codon with the tRNA anticodon.",
+        "Do not say leucine has eight codons; it has six."
       ],
       "summary": "Three bases on mRNA specify an amino acid or a stop, and in this way the language of nucleotides is converted into the language of protein.",
       "quick": [
@@ -739,6 +1016,10 @@
         [
           "What is the start codon?",
           "AUG."
+        ],
+        [
+          "Why is a two-base word insufficient?",
+          "It gives only 16 words, fewer than 20 amino acids."
         ]
       ],
       "keywords": "central dogma codon genetic code degeneracy start stop genetic code codon",
@@ -784,12 +1065,30 @@
         [
           "An important difference from DNA polymerase",
           "RNA polymerase can start an RNA chain without a primer, whereas DNA polymerase needs a primer. In prokaryotes, translation may begin before transcription is complete because there is no nucleus, whereas in eukaryotes, pre-mRNA is processed in the nucleus and then exits to the cytoplasm."
+        ],
+        [
+          "Transcription components, unit and promoter",
+          "Transcription is RNA synthesis directed by DNA, catalysed by RNA polymerase, which pries DNA strands apart and hooks RNA nucleotides together by the same base-pairing rules with U replacing T. Where polymerase attaches is the promoter; the sequence signalling the end in bacteria is the terminator; the transcribed stretch between them is the transcription unit. The promoter determines which strand is template and the direction of transcription, so genes lie on both strands in different directions according to their promoters. Eukaryotes have several polymerases, the key one for protein-coding genes being RNA polymerase II making pre-mRNA. The initial transcript from any gene is the primary transcript before any processing."
+        ],
+        [
+          "Eukaryotic initiation: TATA box and transcription factors",
+          "Eukaryotic initiation does not begin with polymerase binding alone. Many promoters contain a TATA box before the start point; transcription factors bind the promoter first and mediate RNA polymerase II binding, then additional factors join forming the transcription initiation complex, which locally unwinds the helix and places the template in the active site. In bacteria it is simpler: polymerase with sigma factor recognises promoter sequences directly. The exam-critical difference: eukaryotic polymerase needs transcription factors to bind its promoter, while the bacterial enzyme recognises its promoter with simpler machinery. After initiation many factors leave and polymerase begins elongation."
+        ],
+        [
+          "Elongation and termination in numbers and differences",
+          "During elongation polymerase moves along the template unwinding 10–20 bases at a time as a transcription bubble, adding ribonucleotides to the growing RNA's 3' end at about 40 nucleotides/second in eukaryotes, while the helix rewinds behind it and RNA is released progressively. Several polymerases can transcribe one gene simultaneously, increasing mRNA amount. Termination differs: in bacteria polymerase stops at the terminator end and releases the transcript; in eukaryotes polymerase continues after pre-mRNA is cleaved at the polyadenylation signal and eventually falls off the DNA. RNA polymerase starts a chain from scratch without a primer, unlike DNA polymerase, but proofreads less."
+        ],
+        [
+          "Template and coding strands, direction: a worked example",
+          "Settle direction with a complete example. If the coding strand is 5'-ATGGCT-3', the complementary template is 3'-TACCGA-5', and the mRNA produced is 5'-AUGGCU-3', like the coding strand with U instead of T, specifying methionine then alanine. The template is read 3'→5' and RNA built 5'→3', and the promoter decides which strand is template. The core material calls the coding strand the sense strand and the template the antisense strand. A common error is copying the template sequence itself into RNA; correctly RNA is complementary to the template and matches the coding strand. Codons are read 5'→3' in translation, so transcription direction sets the reading direction of the whole message."
         ]
       ],
       "key": [
         "The promoter determines the start and the template strand.",
         "RNA is built 5'→3', complementary to the template.",
-        "RNA polymerase does not need a primer."
+        "RNA polymerase does not need a primer.",
+        "Transcription bubble 10–20 bases; elongation ~40 nt/s",
+        "RNA matches coding strand with U, complements template"
       ],
       "table": {
         "headers": [
@@ -804,6 +1103,14 @@
           [
             "Coding 5'→3'",
             "Like RNA, with T instead of U"
+          ],
+          [
+            "Bacteria",
+            "Polymerase + sigma — Terminator stops transcription"
+          ],
+          [
+            "Eukaryotes",
+            "Transcription factors + Pol II — Cleavage at poly-A signal"
           ]
         ]
       },
@@ -827,11 +1134,20 @@
         [
           "TATA box",
           "A sequence in many promoters"
+        ],
+        [
+          "Transcription factors",
+          "Mediate polymerase II binding"
+        ],
+        [
+          "Primary transcript",
+          "Initial transcript before processing"
         ]
       ],
       "mistakes": [
         "Considering the coding strand to be the template.",
-        "Saying that RNA is built 3'→5'."
+        "Saying that RNA is built 3'→5'.",
+        "Do not copy the template sequence into mRNA; mRNA complements the template."
       ],
       "summary": "The promoter selects the start point and the template, and the polymerase builds complementary RNA in three stages: initiation, elongation, and termination.",
       "quick": [
@@ -842,6 +1158,10 @@
         [
           "Does RNA polymerase need a primer?",
           "No."
+        ],
+        [
+          "Coding strand 5'-ATGGCT-3': what is the mRNA?",
+          "5'-AUGGCU-3'."
         ]
       ],
       "keywords": "transcription promoter template coding strand rna polymerase tata transcription promoter",
@@ -880,12 +1200,30 @@
         [
           "Types of RNA",
           "mRNA carries the message, tRNA transports the amino acid, rRNA is a structural and catalytic part of the ribosome and is the most abundant, snRNA participates in splicing, and other small types regulate expression."
+        ],
+        [
+          "End modification: cap and tail with shared functions",
+          "Each end of pre-mRNA is modified in a particular way. The 5' end receives a modified nucleotide 5' cap added during transcription, and the 3' end, after cleavage at the polyadenylation signal, receives a poly-A tail of 50–250 adenines added by an enzyme without a DNA template. Their functions are shared: facilitating mRNA export from the nucleus, protecting it from hydrolytic enzymes, and helping ribosomes attach to the 5' end to start translation. Removing the cap exposes the message to degradation from its end and greatly weakens translation, and gradual poly-A shortening in the cytoplasm times the message's life. Note the tail is not transcribed from a template but added enzymatically, so do not look for a matching thymine run in the gene."
+        ],
+        [
+          "Split genes, splicing and the spliceosome",
+          "Most eukaryotic genes and transcripts have long non-coding stretches between coding regions. Introns are intervening sequences removed, exons remain and are usually translated into amino acids, and splicing removes introns and joins exons into an mRNA with continuous coding sequence. In many cases splicing is carried out by the spliceosome, made of proteins and small nuclear ribonucleoproteins (snRNPs) that recognise splice sites at intron boundaries. Some introns are self-splicing and catalyse their own excision; they are ribozymes. Discovering ribozymes rendered obsolete the belief that all biological catalysts were proteins: RNA can be an enzyme with three-dimensional structure and an active site."
+        ],
+        [
+          "Importance of introns: alternative splicing and exon shuffling",
+          "Introns are not functionless junk. By alternative splicing one gene can encode more than one polypeptide depending on which segments are treated as exons, so possible proteins far outnumber genes — a major explanation of eukaryotic complexity without more genes. Many proteins have modular architecture of discrete domains, and different exons often code for different domains, so exon shuffling in evolution may create new proteins with combined functions. The core material notes most human DNA is intervening, intergenic and repetitive sequence (about 25% repetitive), so coding genes are a small genome fraction, yet processing flexibly regulates their output."
+        ],
+        [
+          "All RNA types in one picture, and the prokaryote comparison",
+          "Gather the types by role: mRNA coding message, tRNA translator carrier, rRNA ribosome structure and catalyst and the most abundant, snRNA in the spliceosome, snoRNA processing pre-rRNA in the nucleolus to build ribosomes, and small miRNA and siRNA silencing target mRNA to regulate expression after transcription. In prokaryotes mRNA is translated immediately without processing, and translation may begin before transcription finishes for lack of a nuclear envelope; in eukaryotes the envelope separates transcription from translation and the message is processed and exported mature. In archaea the transcription and translation machinery resembles eukaryotes in polymerases and ribosomes, while transcription and translation are likely coupled as in bacteria."
         ]
       ],
       "key": [
         "5' cap, Poly-A tail, and splicing: three basic processing steps.",
         "The exon remains and the intron is removed.",
-        "Alternative splicing: one gene and multiple proteins."
+        "Alternative splicing: one gene and multiple proteins.",
+        "Poly-A tail: 50–250 adenines, added without a template",
+        "miRNA and siRNA regulate expression by silencing mRNA"
       ],
       "table": {
         "headers": [
@@ -904,6 +1242,14 @@
           [
             "Splicing",
             "Removal of introns and joining of exons"
+          ],
+          [
+            "Prokaryotes",
+            "Usually no processing — Translation during transcription"
+          ],
+          [
+            "Eukaryotes",
+            "Cap, tail and splicing — Nuclear transcription, cytoplasmic translation"
           ]
         ]
       },
@@ -927,11 +1273,20 @@
         [
           "Ribozyme",
           "Catalytic RNA"
+        ],
+        [
+          "snRNP",
+          "Ribonucleoprotein particle in splicing"
+        ],
+        [
+          "Domain",
+          "Structural-functional protein module"
         ]
       ],
       "mistakes": [
         "Saying that introns are usually translated into protein.",
-        "Considering the Poly-A tail to be a part coding for an amino acid."
+        "Considering the Poly-A tail to be a part coding for an amino acid.",
+        "Do not say the poly-A tail is transcribed from DNA; it is added enzymatically after cleavage."
       ],
       "summary": "Processing protects the message and frees it from introns, and alternative splicing expands the output of a single gene.",
       "quick": [
@@ -942,6 +1297,10 @@
         [
           "How does a single gene produce several proteins?",
           "By alternative splicing."
+        ],
+        [
+          "How does alternative splicing explain protein numbers?",
+          "One gene yields different mRNAs by exon choice, hence multiple proteins."
         ]
       ],
       "keywords": "rna processing splicing exon intron cap poly-a ribozyme splicing intron exon",
@@ -972,12 +1331,30 @@
         [
           "Multiple ribosomes",
           "Several ribosomes on a single mRNA form a polyribosome and produce many copies of the polypeptide at the same time. In prokaryotes, translation may begin before transcription ends."
+        ],
+        [
+          "tRNA: cloverleaf, L shape and accurate charging",
+          "A tRNA molecule is a single RNA strand of about 70–80 nucleotides folded by internal pairing into a cloverleaf in two dimensions, then twisted by hydrogen bonds into a three-dimensional L shape. At one end the amino acid attaches by an ester bond at the 3' end; at the opposite end the anticodon triplet pairs with an mRNA codon. tRNAs are not identical: each carries a specific amino acid and a matching anticodon. Accurate translation requires two steps: matching tRNA to the correct amino acid by aminoacyl-tRNA synthetase using ATP, then matching anticodon to codon in the ribosome. A charging error is not corrected by the ribosome, because it reads the anticodon, not the amino acid carried."
+        ],
+        [
+          "Wobble, and why fewer tRNAs than codons",
+          "Flexible pairing at the third base of a codon is called wobble, allowing one anticodon to recognise more than one codon differing in its third base. The cell therefore does not need 61 tRNA types for the coding codons, but fewer. Wobble also explains code degeneracy in practice: synonymous codons usually differ in the third base because pairing there is flexible, while the first two bases pair strictly and usually determine the amino acid. Wobble is not randomness; allowed bases at the wobble position are chemically defined, and a tRNA does not pair with another amino acid's codon normally."
+        ],
+        [
+          "Ribosome and the three stages in kinetic detail",
+          "The ribosome's large and small subunits of rRNA and proteins facilitate coupling of tRNA anticodons with mRNA codons. Initiation brings together mRNA, an initiator tRNA carrying methionine, and both subunits: the small subunit binds mRNA and moves to the AUG start codon, initiation factors bring in the large subunit completing the translation initiation complex, and initiator tRNA occupies the P site. Elongation adds each amino acid in three steps: codon recognition as correct tRNA enters the A site with elongation factors, peptide bond formation catalysed by large-subunit rRNA, and translocation by one codon moving tRNA from A to P and P to E, exiting discharged. Termination occurs when a stop codon reaches the A site, which accepts a release factor that adds water instead of an amino acid, freeing the polypeptide and disassembling the complex."
+        ],
+        [
+          "Polyribosomes, production speed and prokaryotic coupling",
+          "Several ribosomes translate one mRNA simultaneously forming a polyribosome, making many polypeptide copies quickly from one message. An mRNA is typically used to make many copies before degradation, so output multiplies at two levels: many mRNAs from one gene, and many ribosomes on each mRNA. In prokaryotes, lacking a nuclear envelope, ribosomes may start translating an mRNA before its transcription is complete, coupling transcription and translation in time and place, while in eukaryotes the processes are separated and the message is processed and exported. All translation begins in the cytosol, even for endoplasmic reticulum proteins, as in the targeting lesson."
         ]
       ],
       "key": [
         "A for receiving, P for the growing chain, E for exit.",
         "Accuracy comes from the synthetase and from codon–anticodon pairing.",
-        "Stopping occurs by a release factor, not by tRNA."
+        "Stopping occurs by a release factor, not by tRNA.",
+        "A tRNA charging error is not corrected by the ribosome",
+        "Release factor adds water instead of an amino acid"
       ],
       "table": {
         "headers": [
@@ -996,6 +1373,18 @@
           [
             "E site",
             "Exit of the empty tRNA"
+          ],
+          [
+            "Initiation",
+            "Small subunit + AUG + initiator tRNA in P — Initiation factors"
+          ],
+          [
+            "Elongation",
+            "Recognition, peptide bond, translocation — Elongation factors"
+          ],
+          [
+            "Termination",
+            "Stop in A + release factor + water — Polypeptide released"
           ]
         ]
       },
@@ -1019,11 +1408,20 @@
         [
           "Release factor",
           "The release factor"
+        ],
+        [
+          "Wobble",
+          "Flexible pairing at the codon's third base"
+        ],
+        [
+          "Translocation",
+          "Ribosome movement by one codon"
         ]
       ],
       "mistakes": [
         "Confusing the A and P sites.",
-        "Saying that a stop codon usually pairs with a specific tRNA."
+        "Saying that a stop codon usually pairs with a specific tRNA.",
+        "Do not say the ribosome checks the amino acid carried; it reads the anticodon."
       ],
       "summary": "tRNA translates the codon into an amino acid, and the ribosome organizes entry, bonding, and movement until the stop codon.",
       "quick": [
@@ -1034,6 +1432,10 @@
         [
           "What releases the polypeptide at the stop?",
           "The release factor."
+        ],
+        [
+          "Why are there fewer than 61 tRNA types?",
+          "Wobble: one anticodon recognises several codons differing in the third base."
         ]
       ],
       "keywords": "translation trna ribosome anticodon wobble release factor translation ribosome",
@@ -1075,12 +1477,30 @@
         [
           "A note from the material: the bacterial wall",
           "The core material mentioned the peptidoglycan bacterial wall and transpeptidase enzymes as a context for modifying/building protein and sugar structures, but this is not part of translation itself; understand it as a separate application, not as a step in protein synthesis."
+        ],
+        [
+          "Folding, activation by cleavage and subunit assembly",
+          "During and after synthesis a polypeptide spontaneously coils and folds into its three-dimensional shape, sometimes helped by chaperones. It may need post-translational modifications before working: some polypeptides are activated by enzymes that cleave them, others come together as subunits of a complete protein. The material's insulin example: it is made as a longer precursor, the signal peptide is removed giving proinsulin which folds and forms disulfide bonds between cysteines, then a protease cleaves out a middle segment (the C chain), leaving A and B chains held by disulfide bonds in mature insulin. The point: primary sequence alone is not enough; folding, cleavage and bonds make the active hormone."
+        ],
+        [
+          "Kinds of post-translational modification and regulatory examples",
+          "Post-translational modifications expand what twenty amino acids can do: attachment of acyl, alkyl, phosphate, sulfate, lipid and carbohydrate groups, and changes such as dehydration, amidation, hydrolysis and oxidation including disulfide bond formation. Phosphorylation of serine, threonine or tyrosine makes them more hydrophilic and is usually transient, regulating protein activity like a switch. Citrullination converts positively charged arginine to uncharged citrulline, increasing hydrophobicity. Iodination of thyroglobulin tyrosines by thyroperoxidase gives mono- and diiodotyrosine that link to form thyroid hormones T3 and T4. The initiator methionine is often removed from the amino end. The material's list is long — acetylation, methylation, ubiquitination, glycosylation and more — all regulating activity, location and lifetime."
+        ],
+        [
+          "Targeting step by step: signal, SRP and ER",
+          "Cell ribosomes form two populations: free in the cytosol, mostly synthesising proteins that function there, and bound to the endoplasmic reticulum, making endomembrane and secreted proteins. Ribosomes are identical and switch between states according to the protein being made. Synthesis always begins in the cytosol and finishes there unless a signal peptide at the polypeptide's start directs the ribosome to the ER. The signal-recognition particle (SRP) binds the signal peptide, pauses elongation, and carries the complex to a receptor on the ER membrane; synthesis resumes and the polypeptide crosses into the ER lumen, where the signal peptide is usually cleaved and the protein folds and is modified, then travels via the Golgi to its destination: secretion, membrane or lysosome."
+        ],
+        [
+          "Material note: nisin and the peptidoglycan wall",
+          "In the modifications context the core material gives two bacterial examples understood as applications, not translation steps. Nisin is a 34-amino-acid polypeptide made by Lactococcus lactis that kills Gram-positive bacteria by binding their membranes and targeting lipid II, a cell-wall precursor; it is a lantibiotic, ribosomally synthesised then post-translationally modified into dehydrated residues and thioether bridges, and the material notes it is the only bacteriocin accepted as a food preservative. The bacterial wall is a peptidoglycan polymer of NAG and NAM cross-linked by transpeptidase peptide bonds, and lipid II is a target of antibiotics such as vancomycin. Exam value: post-translational modification can create an antibacterial, and wall building is a drug target."
         ]
       ],
       "key": [
         "Post-translational modification regulates activity and location.",
         "The signal peptide + SRP direct the ribosome to the endoplasmic reticulum.",
-        "Free and bound ribosomes are structurally identical and differ in location and product."
+        "Free and bound ribosomes are structurally identical and differ in location and product.",
+        "Mature insulin: A and B chains held by disulfide bonds",
+        "SRP pauses elongation and targets the ER"
       ],
       "table": {
         "headers": [
@@ -1095,6 +1515,14 @@
           [
             "Secretory/membrane protein",
             "Rough endoplasmic reticulum"
+          ],
+          [
+            "Phosphorylation",
+            "Ser/Thr/Tyr — Transient activity control"
+          ],
+          [
+            "Glycosylation",
+            "Carbohydrate addition — Folding, targeting, recognition"
           ]
         ]
       },
@@ -1114,11 +1542,20 @@
         [
           "Chaperone",
           "A folding chaperone protein"
+        ],
+        [
+          "Proinsulin",
+          "Insulin precursor after signal removal"
+        ],
+        [
+          "Phosphorylation",
+          "Usually transient regulatory modification"
         ]
       ],
       "mistakes": [
         "Considering free and bound ribosomes to be two structurally different types.",
-        "Forgetting that translation begins in the cytosol even for endoplasmic reticulum proteins."
+        "Forgetting that translation begins in the cytosol even for endoplasmic reticulum proteins.",
+        "Do not say ER proteins start translation on the ER; they start in the cytosol."
       ],
       "summary": "Making the chain is not enough; folding, modification, and targeting determine a functional protein in its correct location.",
       "quick": [
@@ -1129,6 +1566,10 @@
         [
           "Where does translation begin?",
           "In the cytosol."
+        ],
+        [
+          "What does SRP do on binding the signal peptide?",
+          "It pauses elongation and carries the ribosome to the ER membrane."
         ]
       ],
       "keywords": "signal peptide srp post translational modification targeting protein targeting",
@@ -1163,12 +1604,30 @@
         [
           "Mutagens and repair",
           "Mutagens are physical or chemical agents that increase mutations, such as ultraviolet radiation and some chemicals. The effect of a mutation depends on its position: in an active site or a splicing signal, it is usually more serious than in a position that does not affect function."
+        ],
+        [
+          "Classifying point mutations and their position in the gene",
+          "Point mutations within a gene fall into two categories: base-pair substitutions, and base-pair insertions or deletions. But their effect is set not by type alone but also by position: a mutation in a coding region may change an amino acid; at a splice site it may disrupt intron removal; in a promoter it may change transcription amount, not protein structure; and in a region whose exact sequence does not affect function it may have no effect. Other mutations may occur where the exact amino acid sequence is not essential for function, so the cell tolerates them. Assess any mutation with two questions: what changed, and where? A substitution in a codon's third base is often silent because of code degeneracy."
+        ],
+        [
+          "The three substitutions, with the sickle example worked",
+          "A base-pair substitution replaces one nucleotide and its partner with another pair. Silent mutations have no effect on the amino acid because of code redundancy. Missense still codes an amino acid, but not necessarily the right one; it may be acceptable or harmful depending on property difference and position. Nonsense changes an amino acid codon into a stop codon, nearly always leading to a nonfunctional truncated protein. Sickle-cell example: in the beta-globin gene a hydrophilic glutamate codon becomes a hydrophobic valine codon by one substitution, changing one amino acid in haemoglobin so it aggregates at low oxygen and deforms the red cell into a sickle. One DNA change to one protein change to a whole disease: the causal chain summarising the course."
+        ],
+        [
+          "Insertions, deletions, frameshift and the rule of three",
+          "Insertions and deletions are additions or losses of nucleotide pairs, and their effect is more often disastrous than substitutions because they may alter the reading frame. Inserting or deleting a number not divisible by 3 shifts codon grouping after that point, changing every later amino acid and usually creating a premature stop, giving a garbled truncated protein. Inserting or deleting exactly three bases adds or removes one amino acid and keeps the frame, so its effect may be limited or serious depending on position. Compare: deleting one base is a frameshift catastrophe; deleting three bases removes one amino acid. The earlier the shift in the gene, the larger the altered portion of protein."
+        ],
+        [
+          "Mutagens, spontaneous mutations and their fate",
+          "Spontaneous mutations can occur during DNA replication, recombination or repair if the machinery errs. Mutagens are chemical or physical agents that interact with DNA to cause mutations: UV makes thymine dimers, ionising radiation breaks the backbone, and chemicals modify bases or insert between them. Not every mutation is harmful; it may be neutral or beneficial in a given environment and is fuel for evolution, so harm depends on context. A mutation in a body cell passes only to daughter cells; in a germ cell it may pass to offspring. If a mutation disables a tumour-suppressor gene or activates an oncogene it is linked to cancer, which is why DNA repair is a first line of defence."
         ]
       ],
       "key": [
         "Silent: no amino acid change. Missense: a different amino acid. Nonsense: a premature stop.",
         "A frameshift is usually more serious than a single substitution.",
-        "Sickle cell anemia is an example of a missense substitution."
+        "Sickle cell anemia is an example of a missense substitution.",
+        "Mutation effect = type of change + its position",
+        "Sickle: hydrophilic glutamate to hydrophobic valine"
       ],
       "table": {
         "headers": [
@@ -1191,6 +1650,14 @@
           [
             "Frameshift",
             "A change in the reading frame"
+          ],
+          [
+            "In promoter",
+            "Transcription amount changes — Protein structure intact"
+          ],
+          [
+            "At splice site",
+            "Intron may remain — Garbled message and protein"
           ]
         ]
       },
@@ -1214,11 +1681,20 @@
         [
           "Mutagen",
           "A mutagen"
+        ],
+        [
+          "Silent mutation",
+          "No amino acid change"
+        ],
+        [
+          "Oncogene",
+          "Cancer gene when activated"
         ]
       ],
       "mistakes": [
         "Considering every substitution destructive; it may be silent.",
-        "Considering deletion of one base to be like deletion of three bases."
+        "Considering deletion of one base to be like deletion of three bases.",
+        "Do not judge a mutation by type alone; position can make a silent one affect splicing."
       ],
       "summary": "The type and position of the change determine whether the protein is intact, altered, truncated, or completely different after the mutation point.",
       "quick": [
@@ -1229,6 +1705,10 @@
         [
           "When does a frameshift occur?",
           "An insertion or deletion not divisible by 3."
+        ],
+        [
+          "Deleting 6 bases: frameshift or not?",
+          "No; it removes two amino acids and keeps the reading frame."
         ]
       ],
       "keywords": "mutation silent missense nonsense frameshift mutagen mutation",
@@ -1255,12 +1735,30 @@
         [
           "Measuring quantity and purity",
           "DNA absorbs at 260 nm. An A260/A280 ratio close to 1.8 usually indicates good purity with respect to protein, and a lower ratio indicates protein/phenol contamination, whereas a low A260/A230 ratio indicates organic contaminants/salts. A gel shows DNA integrity: a clear high band versus a degraded smear."
+        ],
+        [
+          "Why plasmids are ideal tools: four advantages",
+          "Plasmids are essential in molecular biology for four advantages the material lists. They are easy to work with at a convenient size, generally 1,000–20,000 base pairs, so creating and modifying a plasmid carrying the genetic element of interest is easy with cloning technology. They are self-replicating: once constructed, endless copies are made by growing them in bacteria. They are stable long-term as purified DNA or within bacteria as glycerol stocks. And they function in many species, driving gene expression in plants, worms, mice and cultured human cells, and are used not only for gene function but to investigate promoters, small RNAs and other genetic elements. Expression cloning is the most basic technique to study protein function: DNA coding for the protein is cloned by PCR and/or restriction enzymes into an expression vector plasmid."
+        ],
+        [
+          "The seven plasmid elements and each function",
+          "In simplest form a plasmid needs a bacterial origin of replication, an antibiotic resistance gene and at least one unique restriction site. Common elements: the origin ORI, a sequence initiating plasmid replication in the host; the antibiotic resistance gene selecting plasmid-containing bacteria; the multiple cloning site MCS, a segment with several restriction sites for easy DNA insertion, often downstream of a promoter in expression plasmids; the insert, the cloned gene or promoter under study; the promoter region driving target gene transcription and determining cell type and protein amount; a selectable marker for non-bacterial cells; and primer binding sites initiating PCR or sequencing to verify the plasmid. Note a correction to the material: the ORI recruits replication-initiation proteins, not transcription machinery."
+        ],
+        [
+          "Five plasmid types and getting them into cells",
+          "Element combination determines plasmid type. Cloning plasmids are simple, with resistance, origin and MCS to carry a fragment. Expression plasmids contain a promoter, transcription terminator and inserted gene, may include an enhancer increasing protein or RNA, and their promoter determines cell type. Gene knock-down plasmids express shRNA targeting an endogenous gene's mRNA to reduce it. Reporter plasmids contain a reporter gene such as luciferase or GFP giving a readout of a genetic element's activity, as placing a promoter before luciferase to measure its transcription. Viral plasmids make lentiviral, retroviral, AAV or adenoviral particles infecting cells efficiently. Introducing DNA into bacteria is transformation by naked DNA uptake, conjugation by cell contact, or transduction by viral vector; into eukaryotes it is transfection by calcium phosphate, electroporation, microinjection or liposomes, and the plasmid may integrate stably into the genome or remain independent transiently."
+        ],
+        [
+          "DNA extraction in detail: reagents, methods, assessment",
+          "Extraction aims to release nucleic acid from the cell free of protein, carbohydrate, lipids and other nucleic acids, with maximum recovery, inhibitor removal, nuclease inhibition and quality. Lysis buffer contains detergent dissolving membranes, EDTA chelating Mg2+ to inactivate Mg2+-dependent DNase, and proteinase K digesting proteins, about tenfold more active on SDS- or heat-denatured protein. Methods: organic phenol–chloroform, where DNA stays in the aqueous phase and protein and lipids go to organic and interphase, but phenol is corrosive and dangerous; non-organic proteinase K and salting out; and solid phase silica columns or anion-exchange resin binding DNA, washing contaminants and eluting. Precipitation uses two volumes of cold ethanol or one volume isopropanol with salt, a 70% ethanol wash, resuspension in TE, storage at 4°C short-term and -20°C long-term avoiding repeated freeze–thaw. Assessment: A260 estimates concentration (one absorbance unit dsDNA about 50 µg/ml), A260/A280 about 1.8 for pure and below 1.7 indicating protein contamination, low A260/A230 indicating organic contaminants, and a gel shows DNA integrity."
         ]
       ],
       "key": [
         "A good vector: an origin of replication, selection, and a cloning site.",
         "Extraction: lysis, then purification, then precipitation/binding, then dissolution.",
-        "A260 for quantity and absorbance ratios for purity."
+        "A260 for quantity and absorbance ratios for purity.",
+        "Plasmids are generally 1,000–20,000 bp",
+        "EDTA inactivates DNase by chelating Mg2+"
       ],
       "table": {
         "headers": [
@@ -1283,6 +1781,14 @@
           [
             "Promoter",
             "Driving expression in an expression vector"
+          ],
+          [
+            "Reporter plasmid",
+            "GFP/luciferase reporter — Readout of element activity"
+          ],
+          [
+            "Knock-down plasmid",
+            "shRNA — Reduce endogenous gene expression"
           ]
         ]
       },
@@ -1306,11 +1812,20 @@
         [
           "A260/A280",
           "Purity indicator"
+        ],
+        [
+          "Transfection",
+          "Introducing DNA into eukaryotic cells"
+        ],
+        [
+          "Glycerol stock",
+          "Frozen bacterial stock carrying plasmid"
         ]
       ],
       "mistakes": [
         "Considering every plasmid an expression vector; expression requires a suitable promoter.",
-        "Judging purity from concentration alone without absorbance ratios or a gel."
+        "Judging purity from concentration alone without absorbance ratios or a gel.",
+        "Do not say the ORI recruits transcription machinery; it recruits replication initiation proteins."
       ],
       "summary": "The plasmid carries the fragment and selects the cells, and good extraction yields pure DNA suitable for subsequent techniques.",
       "quick": [
@@ -1321,6 +1836,10 @@
         [
           "What does a low A260/A280 mean?",
           "Possible contamination with protein or phenol."
+        ],
+        [
+          "Why is EDTA added to lysis buffer?",
+          "It chelates Mg2+, inactivating Mg2+-dependent DNases and protecting DNA."
         ]
       ],
       "keywords": "plasmid vector cloning dna extraction a260 plasmid extraction",
@@ -1366,12 +1885,30 @@
         [
           "Practical calculations",
           "For short primers, an approximation is Tm = 4(G+C)+2(A+T)°C, and the annealing temperature is usually about 3–5°C below the Tm of the two primers. In the Master Mix, all components except the template are mixed, and it is calculated for N+1 reactions to compensate for loss. The dilution equation is C1V1=C2V2. Example from the questions file: a 50 µL reaction containing 10 µL template and 40 µL mix, but final concentrations differ according to the protocol and kit, so do not memorize numbers without context."
+        ],
+        [
+          "Components with concentrations, and Mg2+ and buffer roles",
+          "PCR copies a specific DNA segment in vitro and can amplify one molecule to about a billion in under two hours. Components: template DNA from animal, plant, virus or bacteria in nanogram amounts; two single-stranded DNA primers about 20 nucleotides defining the segment; dNTP building blocks; a thermostable polymerase such as Taq from Thermus aquaticus, or Pfu and Vent, also thermostable; a salt buffer stabilising components and enzyme activity; and MgCl2, whose ions are a polymerase cofactor and bind DNA affecting primer annealing and specificity — more magnesium lowers binding stringency and increases non-specific products, too little weakens amplification. Typical source concentrations: primers 0.1–2 µM, dNTPs 20–250 µM, MgCl2 1–5 mM, polymerase 0.5–2.5 units/reaction, varying by protocol."
+        ],
+        [
+          "The cycle, copy calculation and primer design",
+          "The cycle has three steps in a thermal cycler: denaturation at 94–95°C breaking hydrogen bonds and separating strands; primer annealing cooling usually to 50–65°C for primers to stick to complementary sequences; and extension at 72°C, Taq's optimum, adding nucleotides from the primer's 3' end. Repeated 20–35 times, amplification is exponential because each cycle's product templates the next: after n cycles ideally 2^n copies, so ten cycles give 1,024 and thirty about 10^9. Primer design: 20–30 bases, about 50% GC, avoid secondary structure especially at the 3' end and primer complementarity forming primer dimers, preferably G or C among the last 3' bases. Short-primer melting temperature approximates Tm=4(G+C)+2(A+T), with annealing about 3–5 degrees below. Taq is active even at low temperature causing mis-priming, cured by ice setup or hot-start."
+        ],
+        [
+          "All PCR types in the material, classified by purpose",
+          "Many types classify by purpose. For measurement: qPCR/real-time with fluorescent probes monitoring product in real time and quantifying it, and RT-PCR starting from RNA making cDNA by reverse transcription then amplifying, combinable as RT-qPCR. For specificity and sensitivity: nested, two rounds with inner primers; hot-start inhibiting Taq until heating; touchdown starting annealing high then lowering gradually; allele-specific primers matching a mutation; methylation-specific pairs for methylated and unmethylated DNA. For several targets: multiplex, several primer pairs in one sample. For building and modifying: assembly building longer pieces with overlapping primers, and introducing restriction sites or site-directed mutations. For screening and fingerprinting: colony PCR screening colonies after transformation, AFLP digestion then amplification then gel, Alu, ISSR and repetitive-sequence fingerprinting, and RAPD random primer. Special: asymmetric/LATE one strand, inverse for DNA next to a known sequence, in situ inside cells or fixed tissue, single-cell from one cell, and long-range polymerase mixtures for long stretches."
+        ],
+        [
+          "Controls, problems and cures: reading a PCR result",
+          "No PCR result stands without controls. The blank has all reagents without template and detects contamination; the negative has template lacking the target and tests amplification specificity; the positive has known target template and tests sensitivity and reagent validity. A correct result is one band of expected size on the gel and no product in the blank. Source problems and cures: non-specific bands from low annealing temperature, high Mg2+, excess primer or too many cycles, cured by gradient-raising annealing, reducing Mg2+ and primer, and hot-start. Diffuse smearing from excess template or Taq or contamination. Poor or no product from unsuitable annealing temperature, short extension for a long product, low Mg2+ or bad reagents, diagnosed by the positive control. Master mix is calculated for N+1 reactions without template, template added last to each tube, tips changed every time against cross-contamination, components kept on ice and enzyme added last."
         ]
       ],
       "key": [
         "Template, two primers, dNTPs, Taq, Mg2+, and buffer.",
         "95 denaturation, about 55 annealing, 72 extension.",
-        "RT from RNA, qPCR measurement during the reaction, and Multiplex for several targets."
+        "RT from RNA, qPCR measurement during the reaction, and Multiplex for several targets.",
+        "More Mg2+ lowers primer-binding stringency",
+        "Blank detects contamination; positive tests reagent validity"
       ],
       "table": {
         "headers": [
@@ -1394,6 +1931,16 @@
             "Extension",
             "72°C",
             "Synthesis of new DNA"
+          ],
+          [
+            "Nested PCR",
+            "Two rounds, inner primers",
+            "Higher sensitivity/specificity"
+          ],
+          [
+            "Multiplex PCR",
+            "Several primer pairs",
+            "Several targets in one reaction"
           ]
         ]
       },
@@ -1421,12 +1968,21 @@
         [
           "qPCR",
           "Real-time quantitative PCR"
+        ],
+        [
+          "Primer dimer",
+          "Primers annealed to each other"
+        ],
+        [
+          "Hot-start PCR",
+          "Taq held inactive until first heating"
         ]
       ],
       "mistakes": [
         "Saying that PCR occurs inside the cell; it is in vitro.",
         "Confusing RT-PCR with Real-time PCR; the first is reverse transcription and the second is real-time measurement, and they may be combined as RT-qPCR.",
-        "Considering Helicase a required component in PCR; heat separates the two strands."
+        "Considering Helicase a required component in PCR; heat separates the two strands.",
+        "Do not equate RT-PCR with real-time PCR; the first is reverse transcription, the second real-time measurement."
       ],
       "summary": "Two primers define the target; heat separates the strands, allows binding, and drives extension, and repeating the cycle amplifies the fragment exponentially.",
       "quick": [
@@ -1437,6 +1993,10 @@
         [
           "Where does Taq come from?",
           "From Thermus aquaticus."
+        ],
+        [
+          "What does a band in the blank control mean?",
+          "Reagent or equipment contamination with target DNA; results are unreliable."
         ]
       ],
       "keywords": "pcr taq primer denaturation annealing extension master mix tm rt-pcr qpcr",
@@ -1482,12 +2042,30 @@
         [
           "Reading the result and safety",
           "Compare the bands with a ladder of known weights/sizes. A single band may indicate apparent purity, not proof of identity. Unpolymerized acrylamide is neurotoxic, and DNA stains such as ethidium bromide are hazardous; follow laboratory instructions, use safe alternatives, and use suitable illumination."
+        ],
+        [
+          "Physics of movement: charge, field and friction",
+          "Electrophoresis separates charged molecules in an electric field toward the opposite electrode. A molecule's velocity is proportional to its net charge and field strength and inversely proportional to its frictional coefficient, v=Eq/f; note the core material wrote v=Eqf, which is inverted. Friction depends on mass, compactness, buffer viscosity, matrix porosity and temperature. Molecules of similar charge separate by friction differences, and similar mass/shape molecules may differ widely in charge and separate. DNA charge is uniformly distributed, one negative phosphate per nucleotide, so charge-to-mass is near constant and gel separation is essentially by size. Protein charge comes from amino acid side chains and modifications such as phosphorylation, so charge, size and shape all differ unless SDS unifies them."
+        ],
+        [
+          "Agarose and acrylamide: composition, pores and choice",
+          "Agarose is a polysaccharide of repeating agarobiose units (galactose and 3,6-anhydrogalactose) from seaweed, with uniform porosity varied by concentration: low concentration large pores for large DNA, high concentration small pores for smaller fragments; it is usually a horizontal gel of limited mechanical stability. Acrylamide polymerises cross-linked by N,N'-methylenebisacrylamide into a stronger, controlled-porosity, chemically inert gel; acrylamide to bis ratio is usually 40:1 for protein and 19:1 for DNA in the material. PAGE analyses protein size, amount, purity and isoelectric point, while SDS-PAGE separates by size only and denatures protein, so it cannot analyse native protein whose activity must be retained. Choose the gel by asking: what molecule, what size range, and separation by size, charge, or both as in two-dimensional gels?"
+        ],
+        [
+          "PAGE polymerisation factors: rate, porosity, homogeneity",
+          "Acrylamide polymerisation is free-radical, initiated by APS, catalysed by TEMED and cross-linked by bis-acrylamide. Rate increases with initiator and monomer concentration and temperature, and falls with impure reagents: copper inhibits, oxidised yellow TEMED loses activity, and highly hygroscopic APS breaks down on dissolving so is prepared fresh daily. The APS/TEMED system is optimal at pH 7–10, slows with acidity, and gives no polymerisation at pH 4. Optimal temperature is 23–25°C, equilibrating cold solutions to room temperature 10–20 minutes for reproducibility. Oxygen inhibits by trapping free radicals, so it is removed by degassing and the gel surface is overlaid. Porosity is set by total acrylamide and cross-linking degree: more cross-linker shrinks pores to a minimum then effective pore size grows again. Homogeneity is ruined by under-mixing causing swirls or over-mixing introducing oxygen, thickness above 3 mm, and polymerisation faster than 10 minutes or slower than 60."
+        ],
+        [
+          "Practical SDS-PAGE protocol and reading stains",
+          "The practical material: a 12% separating gel (Tris-HCl pH 8.8, acrylamide, SDS, APS, TEMED) is poured leaving 1.5 cm for stacking gel, overlaid and polymerised about 20 minutes; then 4% stacking gel (pH 6.8) with comb placed without bubbles polymerises about an hour. Plates mount in the apparatus with the small plate inward, chambers fill with running buffer, samples and a molecular-weight ladder load, and it runs at constant 20 mA until dye reaches the separating gel, then 40 mA to the bottom, monitoring temperature. Samples are heated at 100°C with SDS and reducing agent so subunits dissociate and are coated with negative charge proportional to weight. Stains: Coomassie blue protein detection about 200 ng, reversible Ponceau red 200, Amido black 400, SYPRO red 0.5, ethidium bromide DNA/RNA about 10 ng seen under UV, silver protein/DNA about 1. A 1-kilobase band migrates slower than 500 bp."
         ]
       ],
       "key": [
         "The smaller fragment moves farther in the gel.",
         "SDS gives a uniform-density negative charge, so it separates protein by size.",
-        "APS is the initiator, TEMED is the catalyst, and oxygen is an inhibitor of polymerization."
+        "APS is the initiator, TEMED is the catalyst, and oxygen is an inhibitor of polymerization.",
+        "v=Eq/f, not Eqf",
+        "APS is prepared fresh; oxygen inhibits polymerisation"
       ],
       "table": {
         "headers": [
@@ -1510,6 +2088,16 @@
             "SDS-PAGE",
             "Denatured protein",
             "Primarily by molecular weight"
+          ],
+          [
+            "Coomassie blue",
+            "Protein",
+            "About 200 ng"
+          ],
+          [
+            "Ethidium bromide",
+            "DNA/RNA",
+            "About 10 ng under UV"
           ]
         ]
       },
@@ -1537,11 +2125,20 @@
         [
           "Stacking gel",
           "Stacking (concentrating) gel"
+        ],
+        [
+          "Stacking gel",
+          "4% gel, pH 6.8"
+        ],
+        [
+          "Resolving gel",
+          "Usually 12% gel, pH 8.8"
         ]
       ],
       "mistakes": [
         "Saying that SDS-PAGE separates by the original charge.",
-        "Considering TEMED the cross-linking agent; cross-linking is by Bis-acrylamide."
+        "Considering TEMED the cross-linking agent; cross-linking is by Bis-acrylamide.",
+        "Do not call TEMED the cross-linker; bis-acrylamide cross-links and TEMED catalyses."
       ],
       "summary": "The gel is a sieve in an electric field: agarose for larger nucleic acids, and SDS-PAGE for denatured proteins separated by size.",
       "quick": [
@@ -1552,6 +2149,10 @@
         [
           "What is the role of SDS?",
           "Denaturing the protein and giving it a negative charge proportional to its length."
+        ],
+        [
+          "Why is a PAGE gel surface overlaid during polymerisation?",
+          "To stop air oxygen inhibiting surface polymerisation and making the gel non-homogeneous."
         ]
       ],
       "keywords": "electrophoresis agarose page sds-page aps temed electrophoresis",
@@ -1597,12 +2198,30 @@
         [
           "Limitations and interpretation",
           "Western is qualitative/semi-quantitative and requires loading controls and positive and negative samples. The many steps mean possible errors, the need for a suitable amount of sample, and accurate quantification is difficult without calibration."
+        ],
+        [
+          "Origin of the names and the shared four-step principle",
+          "Blot names are a scientific joke on Edwin Southern, inventor of Southern blotting for DNA, giving Northern for RNA, Western for protein and Eastern for protein modifications, with combinations such as Southwestern for protein–DNA, Northwestern for protein–RNA and Farwestern for protein–protein interactions. The shared principle has four steps: electrophoretic separation of protein or nucleic acid fragments; transfer to and immobilisation on a nitrocellulose, nylon or PVDF membrane as a faithful replica of the separation; binding of a specific analytical probe to the target on the membrane; and visualisation of bound probe. Transfer makes molecules accessible on a thin easily handled surface instead of inside a gel, and immobilisation preserves their positions."
+        ],
+        [
+          "Southern in detail: digestion, transfer, hybridisation, stringency",
+          "Southern detects a specific DNA sequence in a DNA sample. Restriction enzymes cut high-molecular-weight DNA into fragments separated by size on agarose. Fragments larger than 15 kb may be treated with dilute acid depurinating and breaking them smaller for efficient transfer. Alkaline NaOH transfer denatures DNA to single strands, binds it to a positively charged membrane and destroys residual RNA. A nitrocellulose or nylon membrane is placed on the gel under even pressure and buffer moves by capillary action from high water potential to absorbent paper, carrying DNA to the membrane, then fixed by baking at 80°C for 2 hours or UV for nylon. The membrane is exposed to a labelled complementary DNA probe, excess washed away, and visualised by autoradiography or colour. A probe hybridising to one fragment gives one band; several similar sequences give several bands; raising hybridisation temperature or lowering salt increases stringency and specificity. Modern uses include measuring transgene copy number and engineering knockout embryonic stem cells, and use has declined as PCR detects specific sequences."
+        ],
+        [
+          "Northern in detail: gene expression and message size",
+          "Northern studies expression pattern of a specific RNA comparing samples. Total RNA is extracted from homogenised tissue, and mRNA may be isolated by oligo(dT) cellulose chromatography retaining only poly(A)-tailed RNA. RNA is separated by size on a denaturing gel and transferred to positively charged nylon membrane with high affinity for negative nucleic acids; transfer buffer contains formamide lowering probe annealing temperature and preventing RNA degradation by high heat; it is immobilised by UV or heat, hybridised with labelled complementary probe, washed, detected on X-ray film and quantified by densitometry. Band intensity relates to target RNA amount and size to its length. Applications compare expression between tissues, organs, developmental stages, stress and infection, oncogene overexpression and tumour-suppressor down-regulation in cancer and transplant rejection, and band size differences reveal alternative splicing, deletions or processing errors."
+        ],
+        [
+          "Western and Eastern in detail: preparation, detection, analysis",
+          "Western detects a specific protein with antibodies. Sample from tissue or cells is prepared by mechanical disruption with detergents, salts and buffers to lyse and solubilise, protease and phosphatase inhibitors, and cold to avoid denaturing. Proteins separate by SDS-PAGE by weight, or two-dimensional gel by isoelectric point then weight, with a ladder lane. They electro-transfer to PVDF or nitrocellulose preserving organisation, binding by hydrophobic and charged interactions; nitrocellulose is cheaper and more fragile, PVDF better for reprobing, and transfer is checked by Ponceau S, easily destained, or Coomassie. The membrane is blocked with BSA or non-fat dry milk plus Tween 20 filling empty sites and reducing noise. Specific primary antibody 0.5–5 µg/ml incubates 30 minutes to overnight, is washed, then secondary antibody against the primary's species linked to horseradish peroxidase or alkaline phosphatase amplifies signal by multiple binding. Detection is colorimetric by dye precipitation, chemiluminescent by film or CCD and most sensitive in routine use, radioactive expensive and hazardous, or fluorescent among the most sensitive. Analysis compares the ladder and normalises target to a constant structural protein such as actin or tubulin. Eastern extends this to post-translational modifications with probes for lipids such as cholera toxin B subunit, carbohydrates such as concanavalin A, and phosphoproteins."
         ]
       ],
       "key": [
         "Southern DNA, Northern RNA, Western protein, Eastern protein modification.",
         "The secondary antibody binds the primary antibody, not the target directly.",
-        "Blocking reduces non-specific binding."
+        "Blocking reduces non-specific binding.",
+        "Southern fragments over 15 kb are acid-treated before transfer",
+        "Western normalisation to actin or tubulin"
       ],
       "table": {
         "headers": [
@@ -1630,6 +2249,16 @@
             "Eastern",
             "Protein modification",
             "Detection of post-translational modification"
+          ],
+          [
+            "Southwestern",
+            "Protein–DNA interaction",
+            "DNA probe on blotted protein"
+          ],
+          [
+            "Farwestern",
+            "Protein–protein interaction",
+            "Protein probe on blotted protein"
           ]
         ]
       },
@@ -1653,11 +2282,20 @@
         [
           "Blocking",
           "Blocking of empty sites"
+        ],
+        [
+          "Stringency",
+          "Hybridisation strictness via temperature/salt"
+        ],
+        [
+          "Densitometry",
+          "Measuring band intensity optically"
         ]
       ],
       "mistakes": [
         "Reversing Southern and Northern.",
-        "Saying that the secondary antibody recognizes the target protein directly."
+        "Saying that the secondary antibody recognizes the target protein directly.",
+        "Do not say the secondary antibody binds the target; it binds the primary and amplifies signal."
       ],
       "summary": "Separate, transfer to a membrane, then detect specifically: a probe for nucleic acids and an antibody for protein.",
       "quick": [
@@ -1668,6 +2306,10 @@
         [
           "What is the function of blocking?",
           "Preventing non-specific binding to the membrane."
+        ],
+        [
+          "How is Southern hybridisation specificity increased?",
+          "Raise hybridisation temperature or lower salt, reducing imperfect-sequence binding."
         ]
       ],
       "keywords": "southern northern western eastern blotting antibody blot",
@@ -1709,12 +2351,30 @@
         [
           "Maxam–Gilbert and high-throughput sequencing",
           "Maxam–Gilbert chemically modifies specific bases and then cleaves at them; it is more toxic and radioactive and less efficient than Sanger. High-throughput sequencing reads millions of fragments in parallel by methods such as sequencing by synthesis and pyrosequencing, reducing genome sequencing time and cost, but it requires computational processing and quality control."
+        ],
+        [
+          "Microarray: spots, hybridisation and expression comparison",
+          "A DNA array is a collection of spots on a solid support such as a microscope slide, each spot containing single-stranded DNA complementary to one sequence, spots about 100 micrometres across and numbering from 100 to more than 10,000. In expression profiling, tissue RNA is isolated, converted to labelled cDNA, hybridised to array fragments, and each spot's signal reflects message amount. Because identical-position arrays can be made, expression of two tissues such as healthy and cancerous can be compared, or expression change with time or factor measured. Baker's yeast has about 7,000 genes whose expression and change with temperature, for example, can each be measured. Fabrication includes silicon chips, spotted slides, custom arrays and macroarrays with larger spots on porous membranes, and antibody arrays detect proteins or bacteria in blood. ASO is a labelled 20–25 nucleotide probe detecting a single-base mutation without PCR or gel, because its short length makes one base change hinder hybridisation, always with a control."
+        ],
+        [
+          "Maxam–Gilbert: chemical modification and specific cleavage",
+          "DNA sequencing determines the order of A, G, C and T bases; first sequences came in the 1970s by two-dimensional chromatography, then dye methods and automation eased it through the Human Genome Project. Maxam and Gilbert in 1976–1977 developed chemical modification and cleavage at specific bases: a DNA fragment is radioactively end-labelled and purified, treated in four reactions generating breaks at a small proportion of one or two bases (G, A+G, C, C+T), producing labelled fragments from the labelled end to the first cut site in each molecule, separated side by side on polyacrylamide gel and shown by autoradiography as dark bands from which sequence is inferred, reading at least 100 bases from the label. The purine reagent is dimethyl sulphate and the pyrimidine reagent hydrazine. Its drawbacks are toxic chemicals, radioactivity and slowness, so Sanger surpassed it in efficiency and safety."
+        ],
+        [
+          "Sanger in detail: ddNTPs and reading from shortest",
+          "Sanger's 1975 chain-termination method needs single-stranded DNA template, primer, polymerase, labelled nucleotides and ddNTP terminators lacking the 3'-OH required for a phosphodiester bond. In the original form four reactions each contain all four dNTPs and one ddNTP, producing fragments of varying length ending in a known base, heat-denatured and separated on denaturing polyacrylamide–urea gel in four lanes A, T, G, C, visualised by autoradiography and read bottom to top, shortest to longest. In modern dye-terminator form each ddNTP carries a fluorescent dye of different wavelength, so one reaction runs, fragments separate in capillaries, and a chromatogram of coloured peaks is read. Limits include non-specific primer binding and secondary structures, poor quality in the first 15–40 bases and deteriorating traces after 700–900 bases, and unequal peaks from dye incorporation differences. Automated instruments sequence up to 384 samples per batch and 24 batches a day in the material."
+        ],
+        [
+          "Large-scale and high-throughput sequencing, applications, problems",
+          "Direct methods sequence only short 300–1000 nucleotide fragments because separation cannot resolve longer fragments differing by one nucleotide. Large-scale sequencing cuts long DNA with restriction enzymes or mechanical shearing, clones fragments into a vector, amplifies in E. coli, sequences individually and assembles electronically into one contiguous sequence — de novo, with no prior information — filling gaps by primer walking. High-throughput parallels the process with thousands or millions of sequences: MPSS on beads; polony with emulsion PCR and ligation reading; 454 pyrosequencing with emulsion PCR in droplets and luciferase light on nucleotide addition; Illumina/Solexa with bridge amplification adding one nucleotide per cycle, fluorescent imaging then dye and blocker removal; SOLiD by oligonucleotide ligation; nanoball by rolling-circle replication with short reads hard to map; and single-molecule Heliscope and SMRT in zero-mode waveguides detecting base modifications by polymerase kinetics with reads around 1000. Applications include protein structure and function, disease causes and gene therapy, mutation detection, kinship, DNA fingerprinting and the human genome. Automated problems: reaction failure, mixed signal with multiple peaks, short poor reads, excess free dye peaks, primer dimers, and polymerase slippage on mononucleotide repeats."
         ]
       ],
       "key": [
         "Microarray: parallel hybridization on a chip.",
         "ddNTP stops extension because it lacks a 3'-OH.",
-        "Sanger is simpler and less toxic than Maxam–Gilbert."
+        "Sanger is simpler and less toxic than Maxam–Gilbert.",
+        "Array spots ~100 µm, up to more than 10,000",
+        "Sanger quality poor in first 15–40 and after 700–900 bases"
       ],
       "table": {
         "headers": [
@@ -1737,6 +2397,14 @@
           [
             "High-throughput",
             "Reading millions of fragments in parallel"
+          ],
+          [
+            "Illumina",
+            "Bridge amplification, one base/cycle — Repeated fluorescent imaging"
+          ],
+          [
+            "Pyrosequencing",
+            "Emulsion PCR in droplets — Luciferase light on addition"
           ]
         ]
       },
@@ -1756,11 +2424,20 @@
         [
           "Sanger sequencing",
           "Sanger sequencing"
+        ],
+        [
+          "Primer walking",
+          "Filling sequence gaps with successive primers"
+        ],
+        [
+          "De novo sequencing",
+          "Sequencing without prior information"
         ]
       ],
       "mistakes": [
         "Considering ddNTP a primer; it is a terminating nucleotide incorporated into the chain.",
-        "Reading Sanger fragments from longest to shortest."
+        "Reading Sanger fragments from longest to shortest.",
+        "Do not read Sanger bands longest first; read shortest to longest."
       ],
       "summary": "The microarray asks about many sequences by hybridization, and Sanger reads the sequence from fragments terminated at known bases.",
       "quick": [
@@ -1771,6 +2448,10 @@
         [
           "What is the advantage of a microarray?",
           "Testing many targets in parallel."
+        ],
+        [
+          "Why do direct methods not sequence much beyond ~1000 bases?",
+          "Separation cannot resolve large fragments differing by one nucleotide."
         ]
       ],
       "keywords": "microarray aso sanger sequencing ddntp maxam gilbert sequencing",
@@ -1805,12 +2486,30 @@
         [
           "Isoschizomers and methylation",
           "Isoschizomers are enzymes from different organisms that recognize the same sequence, and they may cut at the same position or at different positions, leaving different ends. Methylation of bases within the recognition site may prevent cutting by some enzymes or be required for enzymes such as DpnI, which cuts GATC when the adenine is methylated."
+        ],
+        [
+          "Cutting mechanism: recognition and backbone cleavage, not hydrogen bonds",
+          "Restriction enzymes are endonucleases hydrolysing the phosphodiester backbone at specific sites after recognising a particular sequence, accepting no substitute. BamHI searches for GGATCC in double-stranded DNA and cuts the backbone between the G pair on each strand, leaving a four-nucleotide single-stranded 5' overhang GATC on each side. Bonds broken are covalent backbone bonds; hydrogen bonds between bases are not broken by the enzyme but separate by thermal motion, so ends melt and fragments move apart. Each enzyme cuts the backbone once on each strand. New ends usually carry a 5' phosphate, with NciI a noted exception leaving a 3' phosphate. This explains ligation of complementary ends: overhangs pair by hydrogen bonds and bring backbone nicks together for sealing."
+        ],
+        [
+          "Naming and palindromes with source examples",
+          "Restriction enzyme names come from the source species: first letter genus, next two species, then strain and a Roman numeral for discovery order. BamHI from Bacillus amyloliquefaciens strain H, SmaI from Serratia marcescens, MluI from Micrococcus luteus, HpaI from Haemophilus parainfluenzae, EcoRI from E. coli and HindIII from Haemophilus influenzae. Recognition sites are usually palindromic, reading the same 5'→3' on both strands, a two-fold symmetry axis: GGATCC has reverse complement GGATCC. Material cutting examples: BamHI cuts G^GATCC leaving a 5' overhang, SacI cuts GAGCT^C leaving a 3' overhang, and SmaI cuts CCC^GGG leaving a blunt end. The caret ^ marks backbone cleavage position."
+        ],
+        [
+          "Sticky and blunt ends, ligation, cloning and analysis",
+          "Overhanging ends are called sticky or cohesive because they hydrogen-bond to complementary ends, directing ligation of a fragment into a vector cut with the same enzyme or one producing the same overhang, then ligase seals nicks. A 5' overhang has the longer free 5' end, a 3' overhang the longer 3', and blunt ends are straight cuts with no overhang joining any blunt end but less efficiently, less specifically and without set orientation. Cutting applications: cloning an insert into a vector MCS, mapping restriction sites, DNA fingerprinting by comparing lambda digestion patterns with EcoRI and HindIII singly and together on a gel with a size ladder, verifying an insert by its size after digestion, and detecting sequence differences abolishing or creating a site. One linear DNA cut once gives one linear piece; cut twice, three pieces."
+        ],
+        [
+          "Isoschizomers and GATC methylation: DpnI, MboI, Sau3AI",
+          "Isoschizomers are enzymes from different organisms recognising the same sequence, possibly cutting at different positions. SmaI cuts CCC^GGG blunt and XmaI cuts C^CCGGG with an overhang, so they are isoschizomers with different ends worth keeping both, while PspAI cuts exactly like XmaI so keeping both is pointless except price. Methylation inside the recognition site modifies cutting: DpnI cuts GA^TC only if the adenine is methylated, MboI cuts ^GATC unless the adenine is methylated, and Sau3AI cuts ^GATC whether or not adenine is methylated but not if cytosine is methylated. E. coli has dam methylase methylating GATC adenine, so its DNA resists MboI and is cut by DpnI and Sau3AI. A plasmid moved into human cells, which do not methylate GATC adenine, loses methylation by replication and becomes MboI-sensitive and DpnI-resistant over time."
         ]
       ],
       "key": [
         "Specific, usually palindromic recognition and specific cleavage.",
         "Complementary sticky ends facilitate ligation.",
-        "Methylation may prevent or enable cutting depending on the enzyme."
+        "Methylation may prevent or enable cutting depending on the enzyme.",
+        "The enzyme breaks covalent backbone bonds, not hydrogen bonds",
+        "DpnI requires methylated GATC adenine; MboI is blocked by it"
       ],
       "table": {
         "headers": [
@@ -1828,6 +2527,21 @@
             "Blunt",
             "Straight cut with no overhang",
             "Less specific"
+          ],
+          [
+            "BamHI",
+            "G^GATCC",
+            "5' overhang"
+          ],
+          [
+            "SacI",
+            "GAGCT^C",
+            "3' overhang"
+          ],
+          [
+            "SmaI",
+            "CCC^GGG",
+            "Blunt"
           ]
         ]
       },
@@ -1851,11 +2565,20 @@
         [
           "Isoschizomer",
           "Enzyme that recognizes the same sequence"
+        ],
+        [
+          "Palindrome",
+          "Sequence reading the same on both strands"
+        ],
+        [
+          "Cohesive ends",
+          "Complementary sticky ends"
         ]
       ],
       "mistakes": [
         "Considering that all restriction enzymes leave sticky ends.",
-        "Saying that isoschizomers necessarily come from the same organism."
+        "Saying that isoschizomers necessarily come from the same organism.",
+        "Do not say restriction enzymes break hydrogen bonds; they cut the phosphodiester backbone."
       ],
       "summary": "An enzyme recognizes a short address in DNA and cuts precisely there, so the fragments become tools for cloning and analysis.",
       "quick": [
@@ -1866,6 +2589,10 @@
         [
           "Why are sticky ends useful?",
           "They are complementary and direct the joining of the correct fragments."
+        ],
+        [
+          "DNA from dam+ E. coli: which enzyme is resisted?",
+          "MboI, because GATC adenine is methylated; DpnI and Sau3AI cut it."
         ]
       ],
       "keywords": "restriction enzyme ecori sticky blunt isoschizomer methylation restriction enzyme",
@@ -12833,6 +13560,584 @@
       "tag": "exam-style",
       "difficulty": "easy",
       "doctorPattern": "Order of extraction steps and their goal"
+    },
+    {
+      "id": "mol-q629",
+      "lessonId": "intro",
+      "topic": "Gene definition",
+      "type": "mcq",
+      "question": "A gene produces only tRNA and no polypeptide. What is correct?",
+      "choices": [
+        "It is a gene because its product is a final functional RNA",
+        "It is not a gene because genes make proteins",
+        "It is a plasmid",
+        "It is an intron"
+      ],
+      "correctIndex": 0,
+      "explanation": "Modern definition: a DNA region expressed to a functional product, polypeptide or functional RNA.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q630",
+      "lessonId": "intro",
+      "topic": "Related sciences",
+      "type": "short-answer",
+      "question": "A mutant lacks an enzyme in a metabolic pathway. How do a geneticist, biochemist and molecular biologist each study it?",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "The three sciences overlap and differ by question angle, not molecule studied.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "The geneticist compares mutant with wild type and observes the phenotype effect; the biochemist describes enzyme structure and reaction; the molecular biologist identifies the failed mechanism — which transcription, translation or splicing step failed and why."
+    },
+    {
+      "id": "mol-q631",
+      "lessonId": "genetic-material",
+      "topic": "Griffith",
+      "type": "mcq",
+      "question": "If heat-killed S mixed with live R is treated with a DNA-degrading enzyme and mice survive, the strongest conclusion is?",
+      "choices": [
+        "The capsule is the genetic material",
+        "The transforming substance is DNA, since degrading it abolished transformation",
+        "Protein is the transforming substance",
+        "R gained immunity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abolishing transformation by specifically degrading DNA links the phenomenon to DNA, Avery's logic.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q632",
+      "lessonId": "genetic-material",
+      "topic": "Hershey and Chase",
+      "type": "true-false",
+      "question": "In Hershey and Chase, all 35S was found inside bacteria and all 32P outside.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "explanation": "The reverse predominated: most 32P inside bacteria, most 35S in the supernatant outside.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q633",
+      "lessonId": "nucleic-acids",
+      "topic": "Base calculation",
+      "type": "mcq",
+      "question": "DNA is 30% adenine. Approximately what percentage is guanine?",
+      "choices": [
+        "30%",
+        "40%",
+        "20%",
+        "10%"
+      ],
+      "correctIndex": 2,
+      "explanation": "A=T=30%, leaving G+C=40%, and G=C so each is 20%.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q634",
+      "lessonId": "nucleic-acids",
+      "topic": "RNA types",
+      "type": "completion",
+      "question": "Complete: the most abundant RNA is ...(1)... at 85–90%, and the RNA processing pre-rRNA in the nucleolus is ...(2)...",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "rRNA is the main ribosome component; snoRNA processes pre-rRNA transcripts.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "(1) rRNA — (2) snoRNA."
+    },
+    {
+      "id": "mol-q635",
+      "lessonId": "double-helix",
+      "topic": "Helix numbers",
+      "type": "mcq",
+      "question": "A B-DNA segment is 340 Å long. About how many base pairs and turns?",
+      "choices": [
+        "34 bp and 3.4 turns",
+        "10 bp and 100 turns",
+        "340 bp and 34 turns",
+        "100 bp and 10 turns"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each bp is 3.4 Å giving 100 bp; each turn is 10 bp giving 10 turns.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q636",
+      "lessonId": "double-helix",
+      "topic": "DNA melting",
+      "type": "mcq",
+      "question": "Two equal-length DNAs, one 70% GC and one 30% GC. Which has higher Tm and why?",
+      "choices": [
+        "30%, because A–T is stronger",
+        "Equal, same length",
+        "70%, because G–C has three hydrogen bonds",
+        "Composition does not affect Tm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three G–C bonds are stronger than two A–T bonds, needing more heat to separate.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q637",
+      "lessonId": "replication",
+      "topic": "Meselson and Stahl",
+      "type": "mcq",
+      "question": "After two generations in light medium, hybrid and light bands appear. Which model does this alone exclude?",
+      "choices": [
+        "Dispersive",
+        "Semiconservative",
+        "It cannot distinguish conservative and dispersive",
+        "It excludes nothing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dispersive would give one gradually lightening band, not separate hybrid and light bands.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q638",
+      "lessonId": "replication",
+      "topic": "Replication fork",
+      "type": "diagram",
+      "question": "A fork moves right; the upper template runs 3' left to 5' right. Which new strand is built on it, continuous or fragments, and why?",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "Template direction relative to fork movement determines leading or lagging.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "The lagging strand in Okazaki fragments, because 5'→3' synthesis on this template runs left, away from the rightward fork, so newly exposed template starts a new primed fragment, later joined by ligase after primer removal."
+    },
+    {
+      "id": "mol-q639",
+      "lessonId": "repair-chromatin",
+      "topic": "DNA repair",
+      "type": "mcq",
+      "question": "A UV thymine dimer in one strand. What is the correct repair order?",
+      "choices": [
+        "Ligase, nuclease, polymerase",
+        "Telomerase extends the end",
+        "Polymerase copies straight over damage",
+        "Recognise distortion, cut and remove, fill on intact template, seal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nucleotide excision repair: recognise, cut/remove, fill, seal.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q640",
+      "lessonId": "repair-chromatin",
+      "topic": "Chromatin",
+      "type": "mcq",
+      "question": "Which correctly describes the nucleosome core and packing levels?",
+      "choices": [
+        "H1 inside core; 30-nm before 10-nm fibre",
+        "H2A/H2B/H3/H4 octamer, then 10-nm, 30-nm, 300-nm loops",
+        "One histone per nucleosome",
+        "Heterochromatin is more expressed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Core is a histone octamer with H1 as linker; packing grades 10, 30, then 300 nm.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q641",
+      "lessonId": "gene-to-protein",
+      "topic": "Genetic code",
+      "type": "mcq",
+      "question": "Two codons specify the same amino acid differing in the third base. This exemplifies?",
+      "choices": [
+        "Code ambiguity",
+        "Code degeneracy/redundancy",
+        "Frameshift",
+        "Alternative splicing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Degeneracy: several codons per amino acid; unambiguous since one codon does not specify two amino acids.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q642",
+      "lessonId": "gene-to-protein",
+      "topic": "Central dogma",
+      "type": "correct-word",
+      "question": "Correct the bracketed word: in retroviruses reverse transcription makes [RNA] from an RNA template.",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "Reverse transcription is RNA→DNA by reverse transcriptase.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "Correct word: DNA."
+    },
+    {
+      "id": "mol-q643",
+      "lessonId": "transcription",
+      "topic": "Template and coding",
+      "type": "mcq",
+      "question": "Coding strand 5'-ATGTTT-3'. What is the mRNA sequence?",
+      "choices": [
+        "5'-ATGTTT-3'",
+        "5'-UACAAA-3'",
+        "3'-AUGUUU-5'",
+        "5'-AUGUUU-3'"
+      ],
+      "correctIndex": 3,
+      "explanation": "mRNA matches the coding strand 5'→3' with U instead of T.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q644",
+      "lessonId": "transcription",
+      "topic": "Transcription initiation",
+      "type": "short-answer",
+      "question": "Compare transcription initiation in bacteria and eukaryotes regarding promoter recognition.",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "Eukaryotic polymerase does not bind its promoter alone.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "In bacteria RNA polymerase with sigma factor recognises the promoter directly with simple machinery. In eukaryotes transcription factors bind the promoter (often containing a TATA box) first and mediate RNA polymerase II binding, forming the initiation complex that locally unwinds the helix."
+    },
+    {
+      "id": "mol-q645",
+      "lessonId": "rna-processing",
+      "topic": "RNA processing",
+      "type": "mcq",
+      "question": "Which statement about the poly-A tail is correct?",
+      "choices": [
+        "Added enzymatically, 50–250 adenines, after transcript cleavage",
+        "Transcribed from a thymine run in the gene",
+        "Translated into a polypeptide",
+        "Always present in bacterial mRNA"
+      ],
+      "correctIndex": 0,
+      "explanation": "The tail is added without template after cleavage at the polyadenylation signal, aiding stability, export and translation.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q646",
+      "lessonId": "rna-processing",
+      "topic": "Alternative splicing",
+      "type": "mcq",
+      "question": "One gene gave two different proteins in two tissues. Most likely explanation?",
+      "choices": [
+        "Semiconservative replication",
+        "Reverse transcription",
+        "Alternative splicing with different exon choice",
+        "Nonsense mutation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Different exon choice from the same pre-mRNA yields different mRNAs and proteins.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q647",
+      "lessonId": "translation",
+      "topic": "tRNA charging",
+      "type": "mcq",
+      "question": "A tRNA with a leucine-codon anticodon is charged with the wrong amino acid. What happens in the ribosome?",
+      "choices": [
+        "The ribosome rejects the wrong amino acid",
+        "Synthetase corrects it inside the ribosome",
+        "It stops at a stop codon",
+        "The wrong amino acid enters at the leucine position because the ribosome reads the anticodon"
+      ],
+      "correctIndex": 3,
+      "explanation": "Charging accuracy lies with aminoacyl-tRNA synthetase; the ribosome only matches anticodon to codon.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q648",
+      "lessonId": "translation",
+      "topic": "Ribosome sites",
+      "type": "completion",
+      "question": "Complete: new tRNA enters the ...(1)... site, the growing chain is held at ...(2)..., and discharged tRNA exits at ...(3)...",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "A accepts, P holds the growing chain, E is exit.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "(1) A — (2) P — (3) E."
+    },
+    {
+      "id": "mol-q649",
+      "lessonId": "protein-targeting",
+      "topic": "Protein targeting",
+      "type": "mcq",
+      "question": "The signal peptide is deleted from a secretory protein. Most likely result?",
+      "choices": [
+        "It is secreted faster",
+        "It becomes a membrane protein",
+        "Translation stays in the cytosol and it is not targeted to the ER",
+        "Translation stops at AUG"
+      ],
+      "correctIndex": 2,
+      "explanation": "SRP recognises the signal peptide and targets the ribosome to the ER; without it synthesis completes in the cytosol.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q650",
+      "lessonId": "protein-targeting",
+      "topic": "Post-translational modifications",
+      "type": "short-answer",
+      "question": "Give two post-translational modifications changing protein activity or function and explain each effect.",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "Modifications expand twenty amino acids' functions and regulate activity, location and lifetime.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "Phosphorylation of serine/threonine/tyrosine is a transient change in charge and hydrophilicity regulating activity like a switch. Precursor cleavage, as proinsulin to mature insulin by C-chain removal, activates the hormone. Glycosylation, ubiquitination and disulfide bonds with explained effects are also acceptable."
+    },
+    {
+      "id": "mol-q651",
+      "lessonId": "mutations",
+      "topic": "Mutations",
+      "type": "mcq",
+      "question": "Four bases are deleted early in a coding region. Most likely effect?",
+      "choices": [
+        "Loss of one amino acid only",
+        "Frameshift changing everything after, usually premature stop",
+        "Silent mutation",
+        "Increased gene transcription"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 is not divisible by 3, so the reading frame shifts.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q652",
+      "lessonId": "mutations",
+      "topic": "Sickle cell",
+      "type": "mcq",
+      "question": "In sickle-cell anaemia a glutamate codon becomes valine. Mutation type and cause of harm?",
+      "choices": [
+        "Missense; hydrophobic instead of hydrophilic amino acid, haemoglobin aggregates",
+        "Silent, no protein change",
+        "Nonsense, premature stop",
+        "Frameshift"
+      ],
+      "correctIndex": 0,
+      "explanation": "One missense substitution changes amino acid properties and haemoglobin behaviour.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q653",
+      "lessonId": "cloning-extraction",
+      "topic": "Plasmids",
+      "type": "mcq",
+      "question": "A plasmid has ORI, antibiotic resistance and MCS but no promoter. Best use?",
+      "choices": [
+        "Protein expression vector",
+        "Reporter plasmid",
+        "Cloning vector to carry and select a fragment",
+        "Knock-down plasmid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expression needs a promoter driving insert transcription; without one it is a cloning vector.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q654",
+      "lessonId": "cloning-extraction",
+      "topic": "DNA purity",
+      "type": "mcq",
+      "question": "A DNA sample has A260/A280 = 1.4 and high concentration. Judgement?",
+      "choices": [
+        "Pure because concentration is high",
+        "Cannot judge at all",
+        "Pure RNA",
+        "Probably protein/phenol contaminated despite concentration"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pure is about 1.8 and below 1.7 indicates protein contamination; concentration alone does not judge purity.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q655",
+      "lessonId": "pcr",
+      "topic": "PCR calculation",
+      "type": "mcq",
+      "question": "Starting with two DNA molecules and five ideal cycles, how many molecules?",
+      "choices": [
+        "32",
+        "64",
+        "10",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each molecule gives 2^5=32; two give 64.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q656",
+      "lessonId": "pcr",
+      "topic": "PCR controls",
+      "type": "mcq",
+      "question": "No product in samples or positive control; blank is clean. Most likely interpretation?",
+      "choices": [
+        "Reagent, cycler or setup problem because the known positive failed",
+        "Reagent contamination",
+        "All samples truly negative",
+        "Annealing temperature is ideal"
+      ],
+      "correctIndex": 0,
+      "explanation": "The positive control tests sensitivity and reagent validity; its failure invalidates sample judgement.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q657",
+      "lessonId": "electrophoresis-page",
+      "topic": "PAGE polymerisation",
+      "type": "mcq",
+      "question": "A PAGE gel surface stayed liquid and did not polymerise. Most likely cause from the material?",
+      "choices": [
+        "Excess bis-acrylamide",
+        "pH 8.8",
+        "25°C temperature",
+        "Air oxygen trapping free radicals at the surface"
+      ],
+      "correctIndex": 3,
+      "explanation": "Oxygen inhibits acrylamide polymerisation, so the gel surface is overlaid and oxygen degassed.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q658",
+      "lessonId": "electrophoresis-page",
+      "topic": "SDS-PAGE",
+      "type": "mcq",
+      "question": "Two proteins of different native charge but equal molecular weight in SDS-PAGE. Result?",
+      "choices": [
+        "They separate by native charge",
+        "They migrate together approximately because SDS unifies charge density and separation is by size",
+        "They do not move",
+        "They separate by isoelectric point"
+      ],
+      "correctIndex": 1,
+      "explanation": "SDS coats protein with negative charge proportional to length, so separation is essentially by weight.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q659",
+      "lessonId": "blotting",
+      "topic": "Blotting",
+      "type": "mcq",
+      "question": "You want whether a gene's mRNA increased in cancer tissue and its message size. Which blot?",
+      "choices": [
+        "Southern",
+        "Western",
+        "Northern",
+        "Eastern"
+      ],
+      "correctIndex": 2,
+      "explanation": "Northern detects RNA and compares expression; band intensity gives amount and size gives message length.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q660",
+      "lessonId": "blotting",
+      "topic": "Western blot",
+      "type": "short-answer",
+      "question": "Why is a Western membrane blocked before primary antibody, and why normalise to actin?",
+      "choices": [],
+      "correctIndex": null,
+      "explanation": "Blocking for specificity; normalisation for fair quantitative comparison.",
+      "tag": "training",
+      "difficulty": "hard",
+      "answer": "Blocking with inert protein such as BSA or non-fat dry milk fills empty membrane binding sites, preventing non-specific antibody binding and reducing noise and false positives. Normalising to a constant structural protein such as actin corrects loading and transfer differences between samples."
+    },
+    {
+      "id": "mol-q661",
+      "lessonId": "microarray-sequencing",
+      "topic": "Sanger sequencing",
+      "type": "mcq",
+      "question": "Why does a ddNTP stop chain elongation in Sanger sequencing?",
+      "choices": [
+        "It lacks the 3'-OH needed to add the next nucleotide",
+        "It is an RNA primer",
+        "It degrades DNA",
+        "It binds the promoter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Without 3'-OH no phosphodiester bond forms to the next nucleotide, ending the fragment at a known base.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q662",
+      "lessonId": "microarray-sequencing",
+      "topic": "Microarray and ASO",
+      "type": "mcq",
+      "question": "A short ASO probe did not hybridise to a sample but did to a normal control. Conclusion?",
+      "choices": [
+        "Sample certainly has no DNA",
+        "A single-base change at the probe site likely hindered hybridisation",
+        "Probe is too long",
+        "The control failed"
+      ],
+      "correctIndex": 1,
+      "explanation": "ASO shortness (20–25 nt) makes one base change hinder hybridisation, and control success proves the experiment worked.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q663",
+      "lessonId": "restriction",
+      "topic": "Cutting and ligation",
+      "type": "mcq",
+      "question": "A linear DNA has two BamHI sites. How many fragments after complete digestion?",
+      "choices": [
+        "Two fragments",
+        "Four fragments",
+        "Three fragments",
+        "One fragment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each cut in linear DNA adds one fragment: two cuts give three fragments.",
+      "tag": "training",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mol-q664",
+      "lessonId": "restriction",
+      "topic": "Methylation and isoschizomers",
+      "type": "mcq",
+      "question": "Plasmid DNA from dam+ E. coli was not cut by MboI but was cut by DpnI. Explanation?",
+      "choices": [
+        "It has no GATC sites",
+        "DpnI cuts any sequence",
+        "The plasmid is RNA",
+        "GATC adenine is methylated by dam methylase, blocking MboI and enabling DpnI"
+      ],
+      "correctIndex": 3,
+      "explanation": "DpnI requires methylated GATC adenine; the same methylation blocks MboI.",
+      "tag": "training",
+      "difficulty": "hard"
     }
   ],
   "flashcards": [
