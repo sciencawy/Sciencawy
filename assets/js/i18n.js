@@ -309,6 +309,7 @@ window.SCIENCAWY_I18N = {
   "إنشاء حساب": "Create account",
   "تسجيل الخروج": "Log out",
   "تسجيل الدخول بحساب جوجل": "Sign in with Google",
+  "سجّل دخولك عشان تفتح المقررات": "Sign in to open the courses",
   "بعد أول دخول بجوجل أو بالإيميل هتكمل بياناتك مرة واحدة، وبعدين المقررات تتفتح لك.":
     "After your first sign-in with Google or email, you will complete your profile once, then the courses open for you.",
   "أو بالإيميل": "or with email",

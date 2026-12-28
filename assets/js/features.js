@@ -1,4 +1,4 @@
-// ساينساوي — ميزات الموقع: بحث موحد، وضع ليلي، حجم خط، مفضلة،
+// ساينساوي — ميزات الموقع: بحث موحد، مفضلة،
 // رجوع لآخر مكان، بلاغ خطأ، وتثبيت كتطبيق (PWA).
 (function () {
   "use strict";
@@ -14,35 +14,9 @@
     try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
   }
 
-  // ---------- الوضع الليلي ----------
-  function applyTheme(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#10201a" : "#17604a");
-    document.querySelectorAll(".theme-toggle").forEach(function (btn) {
-      var label = btn.querySelector("[data-theme-label]");
-      if (label) label.textContent = theme === "dark" ? t("نهاري", "Light") : t("ليلي", "Dark");
-      else btn.textContent = theme === "dark" ? "☀" : "☾";
-      btn.setAttribute("aria-label", theme === "dark"
-        ? t("الوضع النهاري", "Light mode") : t("الوضع الليلي", "Dark mode"));
-      btn.setAttribute("aria-pressed", String(theme === "dark"));
-    });
-  }
-  function initTheme() {
-    var saved = null;
-    try { saved = localStorage.getItem("sciencawy_theme"); } catch (e) {}
-    var theme = saved === "dark" || saved === "light" ? saved
-      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    applyTheme(theme);
-    return theme;
-  }
-  S.toggleTheme = function () {
-    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    try { localStorage.setItem("sciencawy_theme", next); } catch (e) {}
-    applyTheme(next);
-    return next;
-  };
-
+  // الموقع فاتح دايمًا: لا وضع ليلي ولا زر له
+  document.documentElement.setAttribute("data-theme", "light");
+  try { localStorage.removeItem("sciencawy_theme"); } catch (e) {}
 
   try { localStorage.removeItem("sciencawy_font_scale"); localStorage.removeItem("sciencawy_voice_rate"); } catch (e) {}
 
@@ -261,16 +235,13 @@
     tools.className = "header-tools";
     tools.innerHTML =
       '<button type="button" class="tool-btn search-btn" aria-label="' + esc(t("بحث في الموقع", "Search the site")) +
-        '" title="' + esc(t("بحث", "Search")) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>' +
-      '<button type="button" class="tool-btn theme-toggle" aria-label="' + esc(t("الوضع الليلي", "Dark mode")) + '">☾</button>';
+        '" title="' + esc(t("بحث", "Search")) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>';
     var langBtn = headerInner.querySelector(".lang-toggle");
     var navToggle = headerInner.querySelector(".nav-toggle");
     if (langBtn) headerInner.insertBefore(tools, langBtn);
     else if (navToggle) headerInner.insertBefore(tools, navToggle);
     else headerInner.appendChild(tools);
     tools.querySelector(".search-btn").addEventListener("click", openSearch);
-    tools.querySelector(".theme-toggle").addEventListener("click", S.toggleTheme);
-    applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
   }
 
   // ---------- أدوات التذييل المدمجة (من غير تكرار روابط الهيدر) ----------
@@ -284,13 +255,11 @@
     tools.setAttribute("aria-label", t("أدوات سريعة", "Quick tools"));
     tools.innerHTML =
       '<button type="button" class="footer-tool footer-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg> <span>' + esc(t("بحث", "Search")) + "</span></button>" +
-      '<button type="button" class="footer-tool theme-toggle">☾ <span data-theme-label>' + esc(t("ليلي", "Dark")) + "</span></button>" +
       '<button type="button" class="footer-tool footer-lang">' + esc(S.lang() === "en" ? "العربية" : "English") + "</button>" +
       '<button type="button" class="footer-tool footer-install">⤓ <span>' + esc(t("تثبيت التطبيق", "Install app")) + "</span></button>";
     var copy = footer.querySelector(".footer-copy");
     if (copy) footer.insertBefore(tools, copy); else footer.appendChild(tools);
     tools.querySelector(".footer-search").addEventListener("click", openSearch);
-    tools.querySelector(".theme-toggle").addEventListener("click", S.toggleTheme);
     tools.querySelector(".footer-lang").addEventListener("click", function () {
       S.setLang(S.lang() === "en" ? "ar" : "en");
     });
@@ -304,7 +273,6 @@
           t("من قائمة المتصفح: تثبيت التطبيق", "Browser menu: Install app");
       }
     });
-    applyTheme(document.documentElement.getAttribute("data-theme") || initTheme());
   }
 
   // ---------- PWA: تثبيت كتطبيق ----------

@@ -1616,3 +1616,31 @@ label{font-weight:700}
   .hero-actions{flex-direction:column;align-items:stretch}
   .hero-actions .btn{flex:none;width:100%}
 }
+
+/* إصلاح 2026-12-28: ألوان كروت ظاهرة + أول شاشة مليانة + دخول عند المقررات */
+.index-row{background:linear-gradient(-90deg,var(--course-soft),transparent 78%);border-inline-start:5px solid var(--course);border-radius:12px;margin-bottom:6px}
+[dir="ltr"] .index-row{background:linear-gradient(90deg,var(--course-soft),transparent 78%)}
+.index-row:hover{background:var(--course-soft)}
+.index-row .index-main strong{color:var(--course-dark)}
+.index-no{background:var(--course);color:#fff;border:0;border-radius:999px;padding:2px 10px;font-weight:800}
+.index-arrow{color:var(--course)}
+.course-card{background:linear-gradient(120deg,var(--course-soft),var(--surface) 62%);border:1.5px solid var(--course-border);border-inline-start:7px solid var(--course)}
+.course-card h2{color:var(--course-dark)}
+.course-card .course-row-no{color:var(--course);font-weight:900}
+.course-card .btn-primary{background:var(--course);border-color:var(--course)}
+.course-card .tag{background:var(--surface);border-color:var(--course-border);color:var(--course-dark)}
+.courses-login-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--brand-soft);border:1.5px solid var(--border-dark);border-radius:16px;padding:14px 18px;margin-bottom:16px}
+.courses-login-cta p{margin:0;font-weight:800;color:var(--brand-dark)}
+.courses-login-cta .btn-google{width:auto;min-height:46px;padding:9px 18px}
+@media(min-width:981px){
+  .hero{padding:30px 0 34px}
+  .hero-grid{grid-template-columns:.92fr 1.08fr;gap:44px;align-items:start}
+  .hero-copy{padding-top:10px}
+  .course-index{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;align-content:start}
+  .course-index .index-head,.course-index .courses-login-cta,.course-index .index-note{grid-column:1/-1}
+  .index-row{padding:11px 12px;margin-inline:0}
+  .index-main strong{font-size:1rem}
+  .index-main small{font-size:.8rem}
+}
+[data-theme="dark"] .index-row{background:linear-gradient(-90deg,var(--course-soft),transparent 80%)}
+[data-theme="dark"] .course-card{background:linear-gradient(120deg,var(--course-soft),var(--surface) 65%)}
