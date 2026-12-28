@@ -16,7 +16,8 @@
   };
   // الحقول المطلوبة لإكمال بيانات الطالب (نفس قائمة profile.js وSQL الترقية).
   var REQUIRED_PROFILE_FIELDS = [
-    "name_ar", "whatsapp", "university", "faculty", "academic_year", "department"
+    "name_ar", "name_en", "whatsapp", "university", "faculty", "academic_year",
+    "department", "program_type", "how_heard"
   ];
 
   function isAdminEmail(email) {
@@ -46,7 +47,7 @@
       var v = fieldValue(profile, field);
       if (!v) return true;
       if (field === "whatsapp" && !isValidEgyptianMobile(v)) return true;
-      if ((field === "university" || field === "faculty" || field === "department") &&
+      if (["university","faculty","academic_year","department","program_type","how_heard"].indexOf(field) !== -1 &&
           v === "أخرى" && !fieldValue(profile, field + "_other")) return true;
       return false;
     });
@@ -148,7 +149,7 @@
   function fetchProfile(token) {
     var fields = REQUIRED_PROFILE_FIELDS.concat([
       "id", "email", "full_name", "cohort", "university_other", "faculty_other",
-      "department_other", "profile_completed_at", "is_admin"
+      "academic_year_other", "department_other", "program_type_other", "how_heard_other", "profile_completed_at", "is_admin"
     ]).join(",");
     return fetch(cfg.SUPABASE_URL.replace(/\/$/, "") +
       "/rest/v1/profiles?id=eq." + encodeURIComponent(userId) +

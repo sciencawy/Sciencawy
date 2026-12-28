@@ -282,7 +282,7 @@
     var shown = rows.filter(function (r) {
       if (!q) return true;
       return [r.name_ar, r.name_en, r.full_name, r.email, r.whatsapp, r.university,
-        r.faculty, r.academic_year, r.cohort, r.department, r.governorate, r.city]
+        r.faculty, r.academic_year, r.cohort, r.department, r.program_type, r.how_heard]
         .join(" ").toLowerCase().indexOf(q) !== -1;
     });
     if (!shown.length) {
@@ -298,20 +298,10 @@
         [S.t("واتساب", "WhatsApp"), r.whatsapp],
         [S.t("الجامعة", "University"), r.university === "أخرى" ? r.university_other : r.university],
         [S.t("الكلية", "Faculty"), r.faculty === "أخرى" ? r.faculty_other : r.faculty],
-        [S.t("الفرقة", "Year"), r.academic_year || r.cohort],
+        [S.t("الفرقة", "Year"), (r.academic_year || r.cohort) === "أخرى" ? r.academic_year_other : (r.academic_year || r.cohort)],
         [S.t("القسم", "Department"), r.department === "أخرى" ? r.department_other : r.department],
-        [S.t("المحافظة / المدينة", "Governorate / City"),
-          [r.governorate, r.city].filter(Boolean).join(" / ")],
-        [S.t("النوع", "Gender"), r.gender],
-        [S.t("تاريخ الميلاد", "Date of birth"), r.birth_date],
-        [S.t("البرنامج / لغة الدراسة", "Program / Study language"),
-          [r.program_type, r.study_language].filter(Boolean).join(" / ")],
-        [S.t("التخصص الدقيق", "Specialization"), r.specialization],
-        [S.t("سنة التخرج المتوقعة", "Expected graduation"), r.expected_graduation_year],
-        [S.t("تيليجرام", "Telegram"), r.telegram],
-        [S.t("عرفنا منين", "Heard from"), r.how_heard],
-        [S.t("الاهتمامات والمقررات المطلوبة", "Interests / Needed courses"), r.interests],
-        [S.t("ملاحظات", "Notes"), r.notes],
+        [S.t("نوع البرنامج", "Program type"), r.program_type === "أخرى" ? r.program_type_other : r.program_type],
+        [S.t("عرفت ساينساوي منين", "How heard about Sciencawy"), r.how_heard === "أخرى" ? r.how_heard_other : r.how_heard],
         [S.t("تاريخ التسجيل", "Registered"), r.created_at ? fmtDate(r.created_at) : ""]
       ].filter(function (x) { return x[1]; });
       return '<article class="student-card"><h4>' + esc(name) + ' <span class="student-badge' +
@@ -347,11 +337,7 @@
   function exportStudentsCsv() {
     var st = dashState.students;
     if (!st || st.state !== "ok") return;
-    var cols = ["name_ar","name_en","email","whatsapp","university","university_other",
-      "faculty","faculty_other","academic_year","department","department_other",
-      "governorate","city","gender","birth_date","program_type","study_language",
-      "specialization","second_department","expected_graduation_year","alt_phone",
-      "telegram","how_heard","interests","notes","is_admin","profile_completed_at","created_at"];
+    var cols = ["name_ar","name_en","email","whatsapp","university","university_other","faculty","faculty_other","academic_year","academic_year_other","department","department_other","program_type","program_type_other","how_heard","how_heard_other","is_admin","profile_completed_at","created_at"];
     function cell(v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; }
     var csv = "\uFEFF" + cols.join(",") + "\n" + st.rows.map(function (r) {
       return cols.map(function (c) { return cell(r[c]); }).join(",");

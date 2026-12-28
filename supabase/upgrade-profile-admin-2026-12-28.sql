@@ -37,6 +37,9 @@ alter table public.profiles add column if not exists telegram text;
 alter table public.profiles add column if not exists how_heard text;
 alter table public.profiles add column if not exists interests text;
 alter table public.profiles add column if not exists notes text;
+alter table public.profiles add column if not exists academic_year_other text;
+alter table public.profiles add column if not exists program_type_other text;
+alter table public.profiles add column if not exists how_heard_other text;
 alter table public.profiles add column if not exists profile_completed_at timestamptz;
 alter table public.profiles add column if not exists updated_at timestamptz not null default now();
 
