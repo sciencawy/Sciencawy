@@ -1423,3 +1423,45 @@ label{font-weight:700}
 @media(max-width:760px){
   .site-header .container{width:calc(100% - 28px)}
 }
+
+/* دخول جوجل وإكمال بيانات الطالب */
+.auth-card .google-login{margin-bottom:18px}
+.btn-google{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
+  background:#fff;color:#1f2a24;border:1.5px solid var(--border);border-radius:999px;
+  padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;min-height:54px;
+  box-shadow:var(--shadow-sm);transition:border-color .15s ease,transform .15s ease}
+.btn-google:hover{border-color:#9dc3a8;transform:translateY(-1px)}
+.btn-google svg{flex:0 0 auto}
+.google-login .form-note{text-align:center;margin:10px 0 0}
+.auth-divider{display:flex;align-items:center;gap:14px;color:var(--muted);
+  font-weight:700;font-size:.92rem;margin:4px 0 20px}
+.auth-divider::before,.auth-divider::after{content:"";flex:1;border-top:1px solid var(--border)}
+.account-actions{margin-top:14px}
+.profile-wrap{max-width:860px;margin-inline:auto}
+.profile-form .req{color:#b3261e}
+.profile-required-note{margin:0 0 20px;font-weight:700}
+.profile-field .field-error{color:#b3261e;font-weight:750;margin:7px 0 0;font-size:.93rem}
+.profile-field input[aria-invalid="true"],.profile-field select[aria-invalid="true"]{
+  border-color:#d98a80;box-shadow:0 0 0 4px rgba(179,38,30,.10)}
+.profile-field input[readonly]{background:var(--surface-soft,#f3f6f1);color:var(--muted)}
+.profile-actions{margin-top:8px}
+@media(min-width:761px){
+  .profile-form{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+  .profile-form .profile-required-note,.profile-form .notice,
+  .profile-form .profile-actions,.profile-form .form-status{grid-column:1/-1}
+  .profile-field[data-field="interests"],.profile-field[data-field="notes"]{grid-column:1/-1}
+}
+[data-theme="dark"] .btn-google{background:#fff;color:#1f2a24}
+/* بيانات الطلاب في لوحة الإدارة */
+.admin-students{margin-top:28px}
+.admin-students-tools{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.admin-students-tools input,.admin-students-tools select{flex:1 1 200px;width:auto}
+.student-cards{display:grid;gap:14px}
+.student-card{border:1px solid var(--border);border-radius:16px;background:var(--surface);
+  padding:18px;box-shadow:var(--shadow-sm)}
+.student-card h4{margin:0 0 6px;font-size:1.08rem}
+.student-card p{margin:4px 0;color:var(--ink-2);overflow-wrap:anywhere}
+.student-card .hero-actions{margin-top:12px}
+.student-badge{display:inline-block;border-radius:999px;padding:2px 12px;font-size:.84rem;
+  font-weight:800;background:var(--brand-soft);color:var(--brand-dark)}
+.student-badge.incomplete{background:#fbf0d5;color:#6b551f}

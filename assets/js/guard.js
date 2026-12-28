@@ -1,34 +1,81 @@
-// ساينساوي — حارس تسجيل الدخول.
-// أي زائر غير مسجل يحاول فتح مادة أو دروسها أو أسئلتها أو بطاقاتها أو
-// ليلة امتحانها أو امتحانها أو محاكاتها أو تحديها أو خطتها أو مساعدها
-// (وكل أدوات الطالب) يتحول لصفحة تسجيل الدخول أولًا، وبعد الدخول يرجع
-// لنفس الصفحة اللي كان رايحها عن طريق return آمن داخلي فقط.
-// الصفحة الرئيسية وقائمة المقررات والتعريف والخصوصية والشروط والحالة
-// وصفحة الدخول نفسها تفضل مفتوحة للزائر.
-// بيتحمّل في <head> من غير defer علشان يشتغل قبل عرض محتوى المادة،
-// وبيعتمد على نفس جلسة Supabase المحفوظة في localStorage
-// (sciencawy_session) اللي بيستخدمها app.js وrefreshSession.
+// ساينساوي — حارس تسجيل الدخول وإكمال البيانات وصلاحية الإدارة.
+// الزائر غير المسجل يتحول للدخول، والمسجل اللي بياناته ناقصة يتحول
+// لصفحة إكمال البيانات، وبعد الإكمال يرجع لنفس الصفحة (return آمن داخلي).
+// الإدارة محصورة في الإيميلين المعلنين هنا وفي سياسات RLS بقاعدة البيانات؛
+// إخفاء الواجهة وحده مش حماية، الحماية الفعلية في Supabase بعد تشغيل SQL الترقية.
 (function () {
   "use strict";
 
+  var ADMIN_EMAILS = ["shehab.ibrahim.a@gmail.com", "sciencaawy@gmail.com"];
   var GUARDED = {
-    "course.html": true,      // المادة ودروسها
-    "questions.html": true,   // بنك الأسئلة
-    "flashcards.html": true,  // البطاقات
-    "night.html": true,       // ليلة الامتحان
-    "exam.html": true,        // الامتحان المؤقت
-    "simulation.html": true,  // المحاكاة الكاملة
-    "challenge.html": true,   // التحدي اليومي
-    "plan.html": true,        // خطة المذاكرة
-    "assistant.html": true,   // المساعد الذكي
-    "progress.html": true,    // تقدم الطالب
-    "calendar.html": true,    // تقويم الامتحانات
-    "focus.html": true,       // جلسات التركيز
-    "admin.html": true        // لوحة الإدارة
+    "course.html": true, "questions.html": true, "flashcards.html": true,
+    "night.html": true, "exam.html": true, "simulation.html": true,
+    "challenge.html": true, "plan.html": true, "assistant.html": true,
+    "progress.html": true, "calendar.html": true, "focus.html": true,
+    "admin.html": true
   };
+  // الحقول المطلوبة لإكمال بيانات الطالب (نفس قائمة profile.js وSQL الترقية).
+  var REQUIRED_PROFILE_FIELDS = [
+    "name_ar", "name_en", "university", "faculty", "academic_year",
+    "department", "governorate", "city", "whatsapp"
+  ];
 
-  // return آمن: صفحة داخلية محروسة واحدة فقط، من غير نطاق ولا مسار
-  // مطلق ولا ../ ولا صفحة الدخول نفسها (علشان ما يحصلش حلقة تحويل).
+  function isAdminEmail(email) {
+    return ADMIN_EMAILS.indexOf(String(email || "").trim().toLowerCase()) !== -1;
+  }
+  function normalizePhone(value) {
+    var v = String(value || "")
+      .replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); })
+      .replace(/[\s\-()]/g, "");
+    if (v.indexOf("+20") === 0) v = "0" + v.slice(3);
+    else if (v.indexOf("0020") === 0) v = "0" + v.slice(4);
+    else if (/^20(10|11|12|15)\d{8}$/.test(v)) v = "0" + v.slice(2);
+    return v;
+  }
+  function isValidEgyptianMobile(value) {
+    return /^01[0125]\d{8}$/.test(normalizePhone(value));
+  }
+  function fieldValue(profile, field) {
+    if (!profile) return "";
+    var v = profile[field];
+    if ((v == null || v === "") && field === "name_ar") v = profile.full_name;
+    if ((v == null || v === "") && field === "academic_year") v = profile.cohort;
+    return String(v == null ? "" : v).trim();
+  }
+  function missingProfileFields(profile) {
+    return REQUIRED_PROFILE_FIELDS.filter(function (field) {
+      var v = fieldValue(profile, field);
+      if (!v) return true;
+      if (field === "whatsapp" && !isValidEgyptianMobile(v)) return true;
+      if ((field === "university" || field === "faculty" || field === "department") &&
+          v === "أخرى" && !fieldValue(profile, field + "_other")) return true;
+      return false;
+    });
+  }
+  function isProfileComplete(profile) {
+    return !!profile && missingProfileFields(profile).length === 0;
+  }
+  function profileCacheKey(userId) { return "sciencawy_profile_" + userId; }
+  function readProfileCache(userId) {
+    if (!userId) return null;
+    try { return JSON.parse(localStorage.getItem(profileCacheKey(userId)) || "null"); }
+    catch (e) { return null; }
+  }
+  function writeProfileCache(userId, profile, cloudSaved) {
+    if (!userId || !profile) return;
+    try {
+      localStorage.setItem(profileCacheKey(userId), JSON.stringify({
+        profile: profile, cloud_saved: !!cloudSaved, saved_at: Date.now()
+      }));
+    } catch (e) {}
+  }
+  function cachedProfile(userId) {
+    var cached = readProfileCache(userId);
+    return cached && cached.profile ? cached.profile : null;
+  }
+
+  // return آمن: صفحة داخلية محروسة واحدة فقط (أو courses.html كوجهة عامة
+  // بعد الإكمال)، من غير نطاق ولا مسار مطلق ولا ../ ولا login/profile.
   function safeReturn(value) {
     if (!value || typeof value !== "string") return null;
     var v = value.trim();
@@ -38,45 +85,137 @@
     var m = /^([a-z0-9-]+\.html)(\?[^#]*)?(#.*)?$/i.exec(v);
     if (!m) return null;
     var page = m[1].toLowerCase();
-    if (!GUARDED[page]) return null;
+    if (!GUARDED[page] && page !== "courses.html" && page !== "index.html") return null;
     return page + (m[2] || "") + (m[3] || "");
   }
 
-  window.SciencawyGuard = { guarded: GUARDED, safeReturn: safeReturn };
+  window.SciencawyGuard = {
+    guarded: GUARDED, safeReturn: safeReturn, adminEmails: ADMIN_EMAILS.slice(),
+    isAdminEmail: isAdminEmail, requiredProfileFields: REQUIRED_PROFILE_FIELDS.slice(),
+    missingProfileFields: missingProfileFields, isProfileComplete: isProfileComplete,
+    normalizePhone: normalizePhone, isValidEgyptianMobile: isValidEgyptianMobile,
+    readProfileCache: readProfileCache, writeProfileCache: writeProfileCache,
+    cachedProfile: cachedProfile, profileCacheKey: profileCacheKey
+  };
 
   var page = (window.location.pathname.split("/").pop() || "").toLowerCase();
-  if (!GUARDED[page]) return; // صفحة مفتوحة (منها login.html): لا تحويل
+  if (!GUARDED[page]) return; // صفحة مفتوحة (منها login/profile): لا تحويل هنا
 
+  function currentReturn() {
+    return page + window.location.search + window.location.hash;
+  }
   function toLogin() {
-    var ret = page + window.location.search + window.location.hash;
-    window.location.replace("login.html?return=" + encodeURIComponent(ret));
+    window.location.replace("login.html?return=" + encodeURIComponent(currentReturn()));
+  }
+  function toProfile() {
+    window.location.replace("profile.html?return=" + encodeURIComponent(currentReturn()));
   }
 
   var session = null;
   try { session = JSON.parse(localStorage.getItem("sciencawy_session") || "null"); }
   catch (e) { session = null; }
-
   if (!session || !session.access_token) { toLogin(); return; }
 
-  var expiresAt = Number(session.expires_at || 0);
-  // جلسة صالحة لسه (أو من غير وقت انتهاء مسجل): ادخل عادي من غير شبكة.
-  if (!expiresAt || expiresAt * 1000 > Date.now() + 60000) return;
+  var user = session.user || {};
+  var userId = user.id || null;
+  var email = user.email || "";
+  var admin = isAdminEmail(email);
 
+  // لوحة الإدارة للإيميلين فقط في الواجهة، وRLS بيمنع قراءة بيانات غيرهم فعليًا.
+  if (page === "admin.html" && !admin) {
+    window.location.replace("courses.html");
+    return;
+  }
   var cfg = window.SCIENCAWY_CONFIG || {};
-  if (!session.refresh_token || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) {
-    if (expiresAt * 1000 <= Date.now()) {
-      try { localStorage.removeItem("sciencawy_session"); } catch (e) {}
-      toLogin();
-    }
+  var expiresAt = Number(session.expires_at || 0);
+  var sessionFresh = !expiresAt || expiresAt * 1000 > Date.now() + 60000;
+  // الأدمن الكامل لا يقف عند إكمال بيانات الطالب (لكن الجلسة المنتهية تتجدد أولًا).
+  if (admin && sessionFresh) return;
+  var localProfile = cachedProfile(userId);
+
+  // بيانات مكتملة محفوظة محليًا (سحابيًا أو احتياطيًا معلنًا): ادخل فورًا،
+  // ونتحقق في الخلفية من السحابة لو الجلسة صالحة من غير ما نعطّل الطالب.
+  if (isProfileComplete(localProfile) && sessionFresh) {
+    verifyProfileInBackground();
     return;
   }
 
-  // الجلسة منتهية أو قربت تنتهي: اخفي الصفحة لحد ما التجديد يتحسم،
-  // علشان محتوى المادة ما يظهرش قبل التأكد من الدخول.
+  // غير كده: اخفي المحتوى لحد ما يتأكد الدخول واكتمال البيانات.
   var hide = document.createElement("style");
   hide.textContent = "html{visibility:hidden!important}";
   (document.head || document.documentElement).appendChild(hide);
   function show() { if (hide.parentNode) hide.parentNode.removeChild(hide); }
+
+  function fetchProfile(token) {
+    var fields = REQUIRED_PROFILE_FIELDS.concat([
+      "id", "email", "full_name", "cohort", "university_other", "faculty_other",
+      "department_other", "profile_completed_at", "is_admin"
+    ]).join(",");
+    return fetch(cfg.SUPABASE_URL.replace(/\/$/, "") +
+      "/rest/v1/profiles?id=eq." + encodeURIComponent(userId) +
+      "&select=" + encodeURIComponent(fields), {
+      headers: { apikey: cfg.SUPABASE_ANON_KEY, Authorization: "Bearer " + token }
+    }).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (data) {
+        return { ok: r.ok, status: r.status, rows: Array.isArray(data) ? data : null };
+      });
+    });
+  }
+
+  function decideFromProfile(profile, cloudSaved) {
+    if (profile) writeProfileCache(userId, profile, cloudSaved);
+    if (isProfileComplete(profile)) { show(); return; }
+    toProfile();
+  }
+
+  function verifyProfileInBackground() {
+    if (!userId || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return;
+    fetchProfile(session.access_token).then(function (res) {
+      if (res.ok && res.rows && res.rows[0]) {
+        var remote = res.rows[0];
+        // لو السحابة بتقول ناقص والمحلي مكتمل كاحتياطي (SQL لسه ما اشتغلش)،
+        // ما نطردش الطالب في حلقة؛ المحلي المكتمل يفضل هو البوابة لحد الحفظ السحابي.
+        if (isProfileComplete(remote)) writeProfileCache(userId, remote, true);
+      }
+    }).catch(function () {});
+  }
+
+  function checkProfile(token) {
+    if (admin) { show(); return; }
+    if (!userId || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) {
+      decideFromProfile(localProfile, false);
+      return;
+    }
+    fetchProfile(token).then(function (res) {
+      if (res.ok && res.rows) {
+        var remote = res.rows[0] || null;
+        if (isProfileComplete(remote)) { decideFromProfile(remote, true); return; }
+        if (isProfileComplete(localProfile)) { show(); return; }
+        // ادمج القديم (full_name/cohort/department) في الاحتياطي علشان النموذج يعبّيه.
+        if (remote) writeProfileCache(userId, remote, true);
+        toProfile();
+        return;
+      }
+      // أعمدة جديدة لسه مش موجودة (SQL الترقية ما اشتغلش) أو خطأ خادم:
+      // الاحتياطي المحلي المكتمل يفتح، وغير المكتمل يروح يكمل بياناته.
+      if (isProfileComplete(localProfile)) { show(); return; }
+      toProfile();
+    }).catch(function () {
+      if (isProfileComplete(localProfile)) { show(); return; }
+      toProfile();
+    });
+  }
+
+  if (sessionFresh) { checkProfile(session.access_token); return; }
+
+  if (!session.refresh_token || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) {
+    if (expiresAt * 1000 <= Date.now()) {
+      try { localStorage.removeItem("sciencawy_session"); } catch (e) {}
+      toLogin();
+    } else if (admin || isProfileComplete(localProfile)) show();
+    else toProfile();
+    return;
+  }
 
   fetch(cfg.SUPABASE_URL.replace(/\/$/, "") + "/auth/v1/token?grant_type=refresh_token", {
     method: "POST",
@@ -85,27 +224,31 @@
   }).then(function (r) {
     return r.json().catch(function () { return {}; }).then(function (data) {
       if (r.ok && data.access_token) {
+        var freshUser = data.user || session.user;
         try {
           localStorage.setItem("sciencawy_session", JSON.stringify({
             access_token: data.access_token,
             refresh_token: data.refresh_token || session.refresh_token,
-            user: data.user || session.user,
+            user: freshUser,
             expires_at: data.expires_at ||
               (data.expires_in ? Math.floor(Date.now() / 1000) + Number(data.expires_in) : null)
           }));
         } catch (e) {}
-        show();
+        if (freshUser && isAdminEmail(freshUser.email)) { show(); return; }
+        if (page === "admin.html") { window.location.replace("courses.html"); return; }
+        userId = (freshUser && freshUser.id) || userId;
+        localProfile = cachedProfile(userId);
+        checkProfile(data.access_token);
         return;
       }
       if (r.status === 400 || r.status === 401) {
-        // جلسة قديمة مرفوضة: امسحها وحوّل للدخول مع الرجوع لنفس الصفحة.
         try { localStorage.removeItem("sciencawy_session"); } catch (e) {}
         toLogin();
         return;
       }
-      show(); // خطأ خادم مؤقت: الجلسة محفوظة، ما نطردش الطالب المسجل
+      if (admin || isProfileComplete(localProfile)) show(); else toProfile();
     });
   }).catch(function () {
-    show(); // مفيش شبكة: الجلسة محفوظة للمحاولة بها، زي refreshSession
+    if (admin || isProfileComplete(localProfile)) show(); else toProfile();
   });
 })();

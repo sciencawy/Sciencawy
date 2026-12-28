@@ -287,6 +287,22 @@ window.SCIENCAWY_I18N = {
   "تسجيل الدخول": "Log in",
   "إنشاء حساب": "Create account",
   "تسجيل الخروج": "Log out",
+  "تسجيل الدخول بحساب جوجل": "Sign in with Google",
+  "بعد أول دخول بجوجل أو بالإيميل هتكمل بياناتك مرة واحدة، وبعدين المقررات تتفتح لك.":
+    "After your first sign-in with Google or email, you will complete your profile once, then the courses open for you.",
+  "أو بالإيميل": "or with email",
+  "بياناتي وتعديلها": "My profile & edit",
+  "لوحة الإدارة": "Admin dashboard",
+  "هنطلب بيانات دراستك وتواصلك بس علشان نرتّب لك المقررات المناسبة، وبياناتك مش بتظهر لأي طالب تاني ومش هنبيعها. التفاصيل في":
+    "We only ask for your study and contact details to arrange the right courses for you; your data is never shown to another student and we will not sell it. Details are on the",
+  "بيانات الطالب | ساينساوي": "Student Profile | Sciencawy",
+  "إكمال بيانات طالب ساينساوي وتعديلها: الجامعة والكلية والفرقة والقسم وبيانات التواصل.":
+    "Complete and edit your Sciencawy student profile: university, faculty, year, department and contact details.",
+  "كمّل بياناتك": "Complete your profile",
+  "بياناتك بتساعدنا نرتّب لك المقررات المناسبة لجامعتك وفرقتك وقسمك، وتقدر تعدّلها في أي وقت من هنا.":
+    "Your details help us arrange the right courses for your university, year and department, and you can edit them here anytime.",
+  "بياناتك مش بتظهر لأي طالب تاني، ومش هنبيعها. التفاصيل في":
+    "Your data is never shown to another student, and we will not sell it. Details are on the",
   "ليه تعمل حساب؟": "Why create an account?",
   "علشان تقدمك في الدروس والأسئلة والبطاقات يتحفظ، والمقررات اللي اشتركت فيها تتفتح لك، وحد الأسئلة اليومي للمساعد يتحسب على حسابك.":
     "So your progress in lessons, questions and flashcards is saved, your enrolled courses open for you, and the assistant's daily question limit is counted on your account.",

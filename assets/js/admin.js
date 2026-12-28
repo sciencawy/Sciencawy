@@ -1,6 +1,10 @@
 (function () {
   "use strict";
   var S = window.Sciencawy;
+  var G = window.SciencawyGuard || {};
+  var session0 = S.session && S.session();
+  var isAdmin = Boolean(session0 && session0.user && G.isAdminEmail &&
+    G.isAdminEmail(session0.user.email));
   var form = document.querySelector("#ingest-form");
   var status = document.querySelector("#ingest-status");
   var result = document.querySelector("#ingest-result");
@@ -16,7 +20,7 @@
   // بصراحة من غير أي أرقام مخترعة. مفتاح الإدارة مش بيتحفظ في أي تخزين؛
   // بيتبعت مرة واحدة للتحقق ويفضل في حقل كلمة المرور طول ما الصفحة مفتوحة بس.
   var dash = document.querySelector("[data-admin-dash]");
-  var dashState = { busy: false, status: null, data: null, loadedAt: null, feedback: null };
+  var dashState = { busy: false, status: null, data: null, loadedAt: null, feedback: null, students: null, studentQuery: '' };
 
   function esc(value) { return S.escapeHtml(value); }
   function num(n) {
@@ -95,8 +99,8 @@
         (dashState.loadedAt ? " (" + fmtDate(dashState.loadedAt) + ")" : "") + ".")) + "</p>";
     if (session && session.access_token) {
       html += '<p class="form-note">' + esc(S.t(
-        "ملحوظة: أنت مسجّل دخول كطالب في المتصفح ده، فقراءات الآراء والبروفايلات تحت بصلاحيات جلستك أنت بس (صفوفك)، مش كل الطلاب.",
-        "Note: you are signed in as a student in this browser, so the feedback and profile reads below use your own session's permissions (your rows only), not all students.")) + "</p>";
+        "أنت مسجّل دخول بإيميل إدارة ساينساوي، فبيانات الطلاب تحت بتتقرأ بصلاحيات الإدارة في RLS بعد تشغيل SQL الترقية في لوحة Supabase.",
+        "You are signed in with a Sciencawy admin email, so student profiles below are read with admin RLS permissions once the upgrade SQL has run in the Supabase dashboard.")) + "</p>";
     }
 
     // أعداد المحتوى المنشور
@@ -159,11 +163,11 @@
     if (!data.profiles.ok) {
       html += readFailureHtml("عدد الطلاب (جدول profiles)", "Student count (profiles table)", data.profiles.error);
     } else {
-      html += unreadableHtml(
-        "عدد الطلاب الكلي غير مقروء بصلاحيات الواجهة: جدول profiles بيرجّع بروفايل صاحب الجلسة بس (" +
-          num(data.profiles.rows.length) + " صف راجع دلوقتي)، فده مش عدد الطلاب. العدد الحقيقي من لوحة Supabase (Authentication / profiles).",
-        "The total student count is not readable with front-end permissions: the profiles table only returns the session owner's own profile (" +
-          num(data.profiles.rows.length) + " row(s) returned now), so that is not the student count. The real count is in the Supabase dashboard (Authentication / profiles).");
+      html += '<p class="form-note">' + esc(S.t(
+        "عدد صفوف الطلاب الراجعة بصلاحيات الإدارة: " + num(data.profiles.rows.length) +
+        " (تفاصيلهم في قسم بيانات الطلاب). لو العدد ده حسابك بس وفيه طلاب تانيين، SQL ترقية الصلاحيات لسه ما اشتغلش في لوحة Supabase.",
+        "Student rows returned with admin permissions: " + num(data.profiles.rows.length) +
+        " (details in the Student profiles section). If that is only your account while other students exist, the permissions upgrade SQL has not run in the Supabase dashboard yet.")) + "</p>";
     }
     return html;
   }
@@ -236,6 +240,130 @@
     });
   }
 
+
+  // ---------- بيانات الطلاب (للإيميلين الإداريين فقط، وRLS بيفرضها فعليًا) ----------
+  function studentComplete(r) {
+    return G.isProfileComplete ? G.isProfileComplete(r) : false;
+  }
+  function studentsHtml() {
+    var st = dashState.students;
+    var html = '<div class="admin-students"><h3>' +
+      esc(S.t("بيانات الطلاب", "Student profiles")) + "</h3>";
+    if (!st) return html + '<p class="form-note">' +
+      esc(S.t("بنحمّل بيانات الطلاب…", "Loading student profiles…")) + "</p></div>";
+    if (st.state === "error") {
+      return html + unreadableHtml(
+        "تعذّرت قراءة بيانات الطلاب دلوقتي" + (st.code ? " (" + st.code + ")" : "") +
+        ". لو SQL ترقية الصلاحيات لسه ما اشتغلش في لوحة Supabase، القراءة هتفضل مقصورة على حسابك بس.",
+        "Student profiles could not be read right now" + (st.code ? " (" + st.code + ")" : "") +
+        ". If the permissions upgrade SQL has not run in the Supabase dashboard yet, reads stay limited to your own account.") + "</div>";
+    }
+    var rows = st.rows;
+    var complete = rows.filter(studentComplete).length;
+    html += '<p class="form-note">' + esc(S.t(
+      "إجمالي الطلاب المسجلين: " + num(rows.length) + "، بياناتهم مكتملة: " + num(complete) +
+      "، لسه ناقصة: " + num(rows.length - complete) + ".",
+      "Registered students: " + num(rows.length) + ", complete profiles: " + num(complete) +
+      ", still incomplete: " + num(rows.length - complete) + ".")) + "</p>";
+    if (rows.length <= 1) {
+      html += unreadableHtml(
+        "الراجع دلوقتي حساب واحد بس. لو فيه طلاب تانيين مسجلين، ده معناه إن SQL ترقية صلاحيات الإدارة لسه ما اشتغلش في لوحة Supabase، وRLS لسه بيقصر القراءة على صاحب الحساب.",
+        "Only one account came back. If other students are registered, the admin-permissions upgrade SQL has not run in the Supabase dashboard yet, and RLS still limits reads to the account owner.");
+    }
+    html += '<div class="admin-students-tools">' +
+      '<input type="search" id="student-search" placeholder="' +
+      esc(S.t("ابحث بالاسم أو الإيميل أو الواتساب أو الجامعة…", "Search by name, email, WhatsApp or university…")) +
+      '" value="' + esc(dashState.studentQuery) + '">' +
+      '<button class="btn btn-secondary" type="button" data-students-refresh>' +
+      esc(S.t("تحديث", "Refresh")) + "</button>" +
+      '<button class="btn btn-secondary" type="button" data-students-csv>' +
+      esc(S.t("تصدير CSV", "Export CSV")) + "</button></div>";
+    var q = dashState.studentQuery.trim().toLowerCase();
+    var shown = rows.filter(function (r) {
+      if (!q) return true;
+      return [r.name_ar, r.name_en, r.full_name, r.email, r.whatsapp, r.university,
+        r.faculty, r.academic_year, r.cohort, r.department, r.governorate, r.city]
+        .join(" ").toLowerCase().indexOf(q) !== -1;
+    });
+    if (!shown.length) {
+      return html + '<p class="form-note">' +
+        esc(S.t("مفيش طالب مطابق للبحث.", "No student matches the search.")) + "</p></div>";
+    }
+    html += '<div class="student-cards">' + shown.map(function (r) {
+      var done = studentComplete(r);
+      var name = r.name_ar || r.full_name || r.name_en || S.t("من غير اسم", "No name");
+      var lines = [
+        [S.t("الاسم بالإنجليزي", "English name"), r.name_en],
+        [S.t("البريد", "Email"), r.email],
+        [S.t("واتساب", "WhatsApp"), r.whatsapp],
+        [S.t("الجامعة", "University"), r.university === "أخرى" ? r.university_other : r.university],
+        [S.t("الكلية", "Faculty"), r.faculty === "أخرى" ? r.faculty_other : r.faculty],
+        [S.t("الفرقة", "Year"), r.academic_year || r.cohort],
+        [S.t("القسم", "Department"), r.department === "أخرى" ? r.department_other : r.department],
+        [S.t("المحافظة / المدينة", "Governorate / City"),
+          [r.governorate, r.city].filter(Boolean).join(" / ")],
+        [S.t("النوع", "Gender"), r.gender],
+        [S.t("تاريخ الميلاد", "Date of birth"), r.birth_date],
+        [S.t("البرنامج / لغة الدراسة", "Program / Study language"),
+          [r.program_type, r.study_language].filter(Boolean).join(" / ")],
+        [S.t("التخصص الدقيق", "Specialization"), r.specialization],
+        [S.t("سنة التخرج المتوقعة", "Expected graduation"), r.expected_graduation_year],
+        [S.t("تيليجرام", "Telegram"), r.telegram],
+        [S.t("عرفنا منين", "Heard from"), r.how_heard],
+        [S.t("الاهتمامات والمقررات المطلوبة", "Interests / Needed courses"), r.interests],
+        [S.t("ملاحظات", "Notes"), r.notes],
+        [S.t("تاريخ التسجيل", "Registered"), r.created_at ? fmtDate(r.created_at) : ""]
+      ].filter(function (x) { return x[1]; });
+      return '<article class="student-card"><h4>' + esc(name) + ' <span class="student-badge' +
+        (done ? "" : " incomplete") + '">' +
+        esc(done ? S.t("بيانات مكتملة", "Complete") : S.t("بيانات ناقصة", "Incomplete")) +
+        (r.is_admin ? " · " + esc(S.t("إدارة", "Admin")) : "") + "</span></h4>" +
+        lines.map(function (x) {
+          return "<p><strong>" + esc(x[0]) + ":</strong> " + esc(x[1]) + "</p>";
+        }).join("") +
+        '<div class="hero-actions"><a class="btn btn-secondary" href="profile.html?admin_edit=' +
+        esc(r.id) + '">' + esc(S.t("تعديل بياناته", "Edit profile")) + "</a>" +
+        (r.whatsapp ? '<a class="btn btn-secondary" target="_blank" rel="noopener" href="https://wa.me/2' +
+          esc(String(r.whatsapp).replace(/\D/g, "")) + '">' +
+          esc(S.t("واتساب", "WhatsApp")) + "</a>" : "") +
+        '<button class="btn btn-secondary" type="button" data-student-delete="' + esc(r.id) + '">' +
+        esc(S.t("حذف البروفايل", "Delete profile")) + "</button></div></article>";
+    }).join("") + "</div></div>";
+    return html;
+  }
+  function loadStudents() {
+    if (!S.supabaseReady) { dashState.students = { state: "error", code: null }; renderDash(true); return; }
+    S.refreshSession().then(function () {
+      return selectAll("profiles", "select=*&order=created_at.desc");
+    }).then(function (rows) {
+      dashState.students = { state: "ok", rows: rows || [] };
+      renderDash(true);
+    }).catch(function (error) {
+      var match = /(\d{3})/.exec(String((error && error.message) || ""));
+      dashState.students = { state: "error", code: match ? Number(match[1]) : null };
+      renderDash(true);
+    });
+  }
+  function exportStudentsCsv() {
+    var st = dashState.students;
+    if (!st || st.state !== "ok") return;
+    var cols = ["name_ar","name_en","email","whatsapp","university","university_other",
+      "faculty","faculty_other","academic_year","department","department_other",
+      "governorate","city","gender","birth_date","program_type","study_language",
+      "specialization","second_department","expected_graduation_year","alt_phone",
+      "telegram","how_heard","interests","notes","is_admin","profile_completed_at","created_at"];
+    function cell(v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; }
+    var csv = "\uFEFF" + cols.join(",") + "\n" + st.rows.map(function (r) {
+      return cols.map(function (c) { return cell(r[c]); }).join(",");
+    }).join("\n");
+    var blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "sciencawy-students.csv";
+    a.click();
+    window.setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  }
+
   function renderDash(preserveKey) {
     if (!dash) return;
     var keyInput = dash.querySelector("#dash-admin-key");
@@ -258,6 +386,7 @@
       '<p class="form-status" id="dash-status" role="status" aria-live="polite">' +
         (dashState.status ? esc(S.t(dashState.status.ar, dashState.status.en)) : "") + "</p>" +
       (dashState.data ? resultsHtml(dashState.data) : "") +
+      studentsHtml() +
       inboxHtml() +
       quickLinksHtml() +
       "</div>";
@@ -305,7 +434,7 @@
       attempt(selectAll("flashcards", "select=id,course_id&status=eq.published")),
       attempt(S.supabaseSelect("error_reports",
         "select=id,course_slug,question,answer,status,created_at&order=created_at.desc&limit=10")),
-      attempt(S.supabaseSelect("profiles", "select=id,created_at&order=created_at.desc&limit=5"))
+      attempt(selectAll("profiles", "select=id,created_at&order=created_at.desc"))
     ]).then(function (r) {
       return { courses: r[0], lessons: r[1], questions: r[2], flashcards: r[3],
                errorReports: r[4], profiles: r[5] };
@@ -375,9 +504,53 @@
     });
   }
 
+  if (!isAdmin) {
+    if (dash) dash.innerHTML = '<div class="feedback-form"><h2>' +
+      esc(S.t("لوحة الإدارة", "Admin dashboard")) + "</h2><p>" + esc(S.t(
+        "الصفحة دي لإدارة ساينساوي فقط. بيانات الطلاب مش بتظهر لأي حساب تاني.",
+        "This page is for Sciencawy admins only. Student data is not shown to any other account.")) +
+      '</p><p><a class="btn btn-primary" href="courses.html">' +
+      esc(S.t("المقررات", "Courses")) + "</a></p></div>";
+    if (form) form.hidden = true;
+    return;
+  }
   renderDash(false);
+  loadStudents();
 
+  dash.addEventListener("input", function (event) {
+    if (event.target && event.target.id === "student-search") {
+      dashState.studentQuery = event.target.value;
+      var pos = event.target.selectionStart;
+      renderDash(true);
+      var input = dash.querySelector("#student-search");
+      if (input) { input.focus(); try { input.setSelectionRange(pos, pos); } catch (e) {} }
+    }
+  });
   dash.addEventListener("click", function (event) {
+    if (event.target.closest("[data-students-refresh]")) { loadStudents(); return; }
+    if (event.target.closest("[data-students-csv]")) { exportStudentsCsv(); return; }
+    var delBtn = event.target.closest("[data-student-delete]");
+    if (delBtn) {
+      if (!window.confirm(S.t("تحذف بروفايل الطالب ده نهائيًا؟ حساب الدخول نفسه مش هيتمسح.",
+                               "Delete this student's profile permanently? The login account itself will not be deleted."))) return;
+      delBtn.disabled = true;
+      S.refreshSession().then(function (fresh) {
+        var token = (fresh || S.session() || {}).access_token;
+        return fetch(S.config.SUPABASE_URL.replace(/\/$/, "") +
+          "/rest/v1/profiles?id=eq." + encodeURIComponent(delBtn.getAttribute("data-student-delete")), {
+          method: "DELETE",
+          headers: { apikey: S.config.SUPABASE_ANON_KEY, Authorization: "Bearer " + token }
+        });
+      }).then(function (r) {
+        if (!r.ok) throw new Error("delete " + r.status);
+        loadStudents();
+      }).catch(function () {
+        setDashStatus("تعذّر حذف البروفايل. ممكن SQL صلاحيات الإدارة لسه ما اشتغلش في لوحة Supabase.",
+                      "Could not delete the profile. The admin-permissions SQL may not have run in the Supabase dashboard yet.");
+        renderDash(true);
+      });
+      return;
+    }
     var copyBtn = event.target.closest("[data-fb-copy]");
     if (copyBtn && dashState.feedback && dashState.feedback.items) {
       var text = dashState.feedback.items.map(function (r) {
