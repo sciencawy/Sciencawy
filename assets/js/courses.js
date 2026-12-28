@@ -61,7 +61,7 @@
     S.supabaseSelect("courses", "select=slug,title,description,is_free&status=eq.published&order=created_at.asc")
       .then(function (rows) {
         var localSlugs = (localCourses || []).map(function (c) { return c.slug; });
-        remoteCourses = rows.filter(function (c) { return localSlugs.indexOf(c.slug) === -1 && c.slug !== "molecular-biology" && c.slug !== "entomology-2" && c.slug !== "invertebrates-2" && c.slug !== "plant-physiology-2" && c.slug !== "tissue-culture-2" && c.slug !== "genetics-2" && c.slug !== "vertebrates-2" && c.slug !== "bacteriology-2" && c.slug !== "physical-chemistry-2" && c.slug !== "organic-chemistry-2" && c.slug !== "microbial-toxins"; });
+        remoteCourses = rows.filter(function (c) { return localSlugs.indexOf(c.slug) === -1 && c.slug !== "molecular-biology" && c.slug !== "entomology-2" && c.slug !== "invertebrates-2" && c.slug !== "plant-physiology-2" && c.slug !== "tissue-culture-2" && c.slug !== "genetics-2" && c.slug !== "vertebrates-2" && c.slug !== "bacteriology-2" && c.slug !== "physical-chemistry-2" && c.slug !== "organic-chemistry-2" && c.slug !== "microbial-toxins" && c.slug !== "industrial-biotechnology"; });
         render();
       })
       .catch(function () {});

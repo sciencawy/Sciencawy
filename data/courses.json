@@ -186,6 +186,23 @@
       "description_en": "Focused lessons, educational figures, hard training questions, flashcards and a study assistant from the course material.",
       "data_en": "data/microbial-toxins.en.json",
       "actualQuestions": 0
+    },
+    {
+      "slug": "industrial-biotechnology",
+      "title": "التكنولوجيا الحيوية الصناعية والتخمير",
+      "status": "متاح الآن",
+      "access": "متاح للطلاب",
+      "description": "دروس مفصلة كاملة وأسئلة امتحانات فعلية وبنك تدريبي وبطاقات ومساعد مذاكرة من مادة المقرر.",
+      "lessons": 18,
+      "questions": 441,
+      "flashcards": 108,
+      "data": "data/industrial-biotechnology.json",
+      "title_en": "Industrial Biotechnology and Fermentation",
+      "status_en": "Available now",
+      "access_en": "Open to students",
+      "description_en": "Full detailed lessons, actual past-exam questions, a training bank, flashcards and a study assistant from the course material.",
+      "data_en": "data/industrial-biotechnology.en.json",
+      "actualQuestions": 78
     }
   ],
   "upcoming": []
