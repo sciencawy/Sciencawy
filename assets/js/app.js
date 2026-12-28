@@ -396,6 +396,22 @@
   }
   buildBottomNav();
   document.addEventListener("sciencawy:langchange", buildBottomNav);
+  // زر الهيدر الأخضر: للزائر «دخول»، وللمسجل «لوحة الطالب»
+  function updateNavLogin() {
+    var btn = document.querySelector(".nav-login");
+    if (!btn) return;
+    var session = window.Sciencawy.session();
+    var loggedIn = Boolean(session && session.access_token);
+    btn.textContent = loggedIn ? t("لوحة الطالب", "Student Dashboard") : t("دخول", "Login");
+    btn.href = loggedIn ? "progress.html" : "login.html";
+    var page = location.pathname.split("/").pop() || "index.html";
+    if ((loggedIn && page === "progress.html") || (!loggedIn && page === "login.html"))
+      btn.setAttribute("aria-current", "page");
+    else btn.removeAttribute("aria-current");
+  }
+  updateNavLogin();
+  document.addEventListener("sciencawy:langchange", updateNavLogin);
+
   var resizeTimer;
   window.addEventListener("resize", function () {
     clearTimeout(resizeTimer);
