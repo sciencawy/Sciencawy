@@ -18,7 +18,7 @@ window.SCIENCAWY_I18N = {
   "40 سؤال في 60 دقيقة بتوزيع درجات تقريبي معلن، ونتيجة بمواضع ضعفك درس درس.": "40 questions in 60 minutes with a declared approximate mark split, and results by weak lesson.",
   "جرّب المحاكاة ←": "Try the simulation →",
   "تقويم امتحاناتك": "Your Exam Calendar",
-  "حط تاريخ امتحان كل مقرر وشوف العد التنازلي وخطة توزيع الدروس لحد يومه، مع تذكير بموافقتك.": "Set each course exam date, see the countdown and a lesson plan until that day, with opt-in reminders.",
+  "حط تاريخ امتحان كل مقرر وشوف العد التنازلي وخطة توزيع الدروس لحد يومه.": "Set each course exam date, see the countdown and a lesson plan until that day.",
   "شوف تقويمك ←": "See your calendar →",
   "حالة الخدمة": "Service Status",
   "حالة الخدمة | ساينساوي": "Service Status | Sciencawy",
