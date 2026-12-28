@@ -335,13 +335,70 @@
         S.t("شيل من المفضلة", "Remove from favorites") + "</button></article>";
     }).join("");
   }
+
+  function dashboardHtml() {
+    var profile = S.studentProfile ? S.studentProfile() : null;
+    var doneLessons = readJson("sciencawy_done_lessons", []);
+    if (!Array.isArray(doneLessons)) doneLessons = [];
+    var last = readJson("sciencawy_last_lesson", null) || readJson("sciencawy_last_course", null);
+    var due = 0, totalMistakes = 0;
+    COURSES.forEach(function (slug) {
+      S.mistakes.list(slug).forEach(function (m) {
+        totalMistakes++; if (!m.due || m.due <= Date.now()) due++;
+      });
+    });
+    var rows = COURSES.map(function (slug, i) {
+      var lessons = (courseData[slug] && courseData[slug].lessons) || [];
+      var done = lessons.filter(function (l) { return doneLessons.indexOf(l.id) !== -1 || doneLessons.indexOf(slug + ":" + l.id) !== -1; }).length;
+      return { slug: slug, i: i, done: done, total: lessons.length,
+               score: S.courseScore ? S.courseScore(slug, profile) : 0 };
+    }).sort(function (a, b) { return (b.done > 0) - (a.done > 0) || b.score - a.score || a.i - b.i; });
+    var started = rows.filter(function (r) { return r.done > 0; });
+    var mine = (started.length ? started : rows.slice(0, 4));
+    var totalDone = rows.reduce(function (n, r) { return n + r.done; }, 0);
+    var totalLessons = rows.reduce(function (n, r) { return n + r.total; }, 0);
+    var pct = totalLessons ? Math.round(totalDone / totalLessons * 100) : 0;
+    var html = '<section class="card" style="margin-bottom:24px"><h2 style="margin-top:0">' +
+      S.t("لوحة الطالب", "Student dashboard") + "</h2>";
+    if (profile && (profile.name_ar || profile.academic_year)) {
+      html += '<p class="form-status">' + S.escapeHtml([profile.name_ar, profile.academic_year,
+        profile.department_other || profile.department].filter(Boolean).join(" • ")) + "</p>";
+    }
+    html += '<p class="form-status">' + S.t(
+      "تقدمك الكلي: " + totalDone + " من " + totalLessons + " درسًا (" + pct + "٪) • أخطاء محتاجة مراجعة دلوقتي: " + due + " من " + totalMistakes,
+      "Overall: " + totalDone + " of " + totalLessons + " lessons (" + pct + "%) • Mistakes due now: " + due + " of " + totalMistakes) + "</p>" +
+      progressBar(pct, S.t("تقدمك الكلي", "Overall progress"));
+    if (last && last.slug && COURSES.indexOf(last.slug) !== -1) {
+      html += '<p class="form-status">' + S.t("آخر حاجة فتحتها: ", "Last opened: ") +
+        S.escapeHtml(courseTitle(last.slug)) +
+        (last.title ? " — " + S.escapeHtml(last.title) : "") + "</p>" +
+        '<div class="hero-actions" style="margin:8px 0"><a class="btn btn-primary" href="course.html?slug=' +
+        last.slug + (last.lessonId ? "#lesson-" + S.escapeHtml(last.lessonId) : "") + '">' +
+        S.t("كمّل من آخر درس", "Continue where you left off") + "</a></div>";
+    }
+    html += "<h3>" + S.t(started.length ? "مقرراتي اللي بدأتها" : "مقررات فرقتك وقسمك",
+      started.length ? "Courses I started" : "Courses for your year and department") + "</h3>" +
+      mine.map(function (r) {
+        var p = r.total ? Math.round(r.done / r.total * 100) : 0;
+        return '<p class="form-status"><a href="course.html?slug=' + r.slug + '">' +
+          S.escapeHtml(courseTitle(r.slug)) + "</a> — " +
+          S.t(r.done + " من " + r.total + " درسًا (" + p + "٪)",
+              r.done + " of " + r.total + " lessons (" + p + "%)") + "</p>" +
+          progressBar(p, courseTitle(r.slug));
+      }).join("") +
+      '<div class="hero-actions" style="margin-top:12px">' +
+      '<a class="btn btn-secondary" href="courses.html">' + S.t("كل المقررات مرتبة لفرقتك", "All courses sorted for you") + "</a>" +
+      '<a class="btn btn-secondary" href="#mistakes">' + S.t("راجع أخطاءك", "Review your mistakes") + "</a></div></section>";
+    return html;
+  }
+
   function renderHero() {
     document.title = S.t("تقدمي وأخطائي | ساينساوي", "My Progress & Mistakes | Sciencawy");
     var eyebrow = document.querySelector("[data-hero-eyebrow]");
     var title = document.querySelector("[data-hero-title]");
     var sub = document.querySelector("[data-hero-sub]");
-    if (eyebrow) eyebrow.textContent = S.t("تقدمي وأخطائي", "My Progress & Mistakes");
-    if (title) title.textContent = S.t("شوف تقدمك وصلّح أخطاءك", "See your progress and fix your mistakes");
+    if (eyebrow) eyebrow.textContent = S.t("لوحة الطالب", "Student dashboard");
+    if (title) title.textContent = S.t("لوحتك: مقرراتك وتقدمك وأخطاؤك", "Your dashboard: courses, progress and mistakes");
     if (sub) sub.textContent = S.t(
       "دروسك المنجزة ومحاولات الامتحان وتقدم خطتك، وأخطاؤك محفوظة هنا ترجع تحلها لحد ما تتصلح.",
       "Your finished lessons, exam attempts and plan progress — and your mistakes saved here to retry until they are fixed.");
@@ -360,7 +417,7 @@
       '<a class="btn btn-secondary" href="questions.html">' + S.t("بنك الأسئلة", "Question bank") + "</a>" +
       '<a class="btn btn-secondary" href="flashcards.html">' + S.t("البطاقات", "Flashcards") + "</a>" +
       '<a class="btn btn-secondary" href="exam.html">' + S.t("امتحان تجريبي", "Mock exam") + "</a></div>";
-    wrap.innerHTML = quickLinks + countersHtml() + favoritesHtml() + mistakesHtml();
+    wrap.innerHTML = dashboardHtml() + quickLinks + countersHtml() + favoritesHtml() + '<div id="mistakes"></div>' + mistakesHtml();
   }
 
   function findStored(slug, qid) {

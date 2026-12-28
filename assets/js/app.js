@@ -189,6 +189,53 @@
       }
       return S._registryPromise;
     },
+
+    // ---------- مشاركة + ترتيب المقررات حسب فرقة الطالب وقسمه ----------
+    share: function (title, text, url) {
+      var data = { title: title, text: text, url: url };
+      if (navigator.share) return navigator.share(data).then(function(){return "shared";}).catch(function(){return "cancelled";});
+      var full = text + " " + url;
+      if (navigator.clipboard && navigator.clipboard.writeText)
+        return navigator.clipboard.writeText(full).then(function(){return "copied";}).catch(function(){return "failed";});
+      window.open("https://wa.me/?text=" + encodeURIComponent(full), "_blank");
+      return Promise.resolve("whatsapp");
+    },
+    courseMeta: {
+      "molecular-biology": { year: "الفرقة الثانية", depts: ["علم الحيوان","الميكروبيولوجي","الكيمياء الحيوية","البيوتكنولوجي","الوراثة","شعبة عامة"] },
+      "entomology-2": { year: "الفرقة الثانية", depts: ["علم الحيوان","علم الحشرات","شعبة عامة"] },
+      "invertebrates-2": { year: "الفرقة الثانية", depts: ["علم الحيوان","شعبة عامة"] },
+      "plant-physiology-2": { year: "الفرقة الثانية", depts: ["علم النبات","شعبة عامة"] },
+      "tissue-culture-2": { year: "الفرقة الثانية", depts: ["علم النبات","البيوتكنولوجي","شعبة عامة"] },
+      "genetics-2": { year: "الفرقة الثانية", depts: ["علم الحيوان","علم النبات","الوراثة","الميكروبيولوجي","شعبة عامة"] },
+      "vertebrates-2": { year: "الفرقة الثانية", depts: ["علم الحيوان","شعبة عامة"] },
+      "bacteriology-2": { year: "الفرقة الثانية", depts: ["الميكروبيولوجي","علم النبات","علم الحيوان","شعبة عامة"] },
+      "physical-chemistry-2": { year: "الفرقة الثانية", depts: ["الكيمياء","الكيمياء الفيزيائية","شعبة عامة"] },
+      "organic-chemistry-2": { year: "الفرقة الثانية", depts: ["الكيمياء","الكيمياء العضوية","شعبة عامة"] },
+      "microbial-toxins": { year: "الفرقة الثالثة", depts: ["الميكروبيولوجي","الكيمياء الحيوية","شعبة عامة"] }
+    },
+    studentProfile: function () {
+      try {
+        var session = JSON.parse(localStorage.getItem("sciencawy_session") || "null");
+        var uid = session && session.user && session.user.id;
+        if (!uid) return null;
+        var cached = JSON.parse(localStorage.getItem("sciencawy_profile_" + uid) || "null");
+        return cached && cached.profile ? cached.profile : null;
+      } catch (e) { return null; }
+    },
+    courseScore: function (slug, profile) {
+      var meta = this.courseMeta[slug]; if (!meta || !profile) return 0;
+      var score = 0;
+      if (profile.academic_year && profile.academic_year === meta.year) score += 2;
+      var dept = profile.department_other || profile.department || "";
+      if (dept && meta.depts.some(function(d){ return dept.indexOf(d) !== -1 || d.indexOf(dept) !== -1; })) score += 3;
+      return score;
+    },
+    sortCoursesForStudent: function (courses) {
+      var profile = this.studentProfile(); var self = this;
+      if (!profile) return courses.slice();
+      return courses.map(function(c,i){ return {c:c,i:i,s:self.courseScore(c.slug,profile)}; })
+        .sort(function(a,b){ return b.s-a.s || a.i-b.i; }).map(function(x){ return x.c; });
+    },
     // ---------- تتبع أخطاء الطالب محليًا لكل مقرر ----------
     mistakes: {
       all: function () {

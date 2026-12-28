@@ -12,6 +12,7 @@
   var searchEl = document.querySelector("#lesson-search");
   var progressEl = document.querySelector("[data-lesson-progress]");
   var allLessons = [];
+  try { localStorage.setItem("sciencawy_last_course", JSON.stringify({ slug: slug, at: Date.now() })); } catch (e) {}
   var allQuestions = [];
   document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : slug === "invertebrates-2" ? "course-theme-invertebrates" : slug === "plant-physiology-2" ? "course-theme-plant" : slug === "tissue-culture-2" ? "course-theme-tissue" : slug === "genetics-2" ? "course-theme-genetics" : slug === "vertebrates-2" ? "course-theme-vertebrates" : "course-theme-molecular");
 
@@ -442,7 +443,12 @@
   });
   if (searchEl) searchEl.addEventListener("input", applySearch);
   lessonsEl.addEventListener("toggle", function (event) {
-    if (event.target.open) ensureIntegrated(event.target);
+    if (!event.target.open) return;
+    ensureIntegrated(event.target);
+    var lid = (event.target.id || "").replace(/^lesson-/, "");
+    var lesson = allLessons.filter(function (l) { return l.id === lid; })[0];
+    try { localStorage.setItem("sciencawy_last_lesson", JSON.stringify({
+      slug: slug, lessonId: lid, title: lesson ? lesson.title : "", at: Date.now() })); } catch (e) {}
   }, true);
   function load() {
     if (true) {
@@ -450,6 +456,20 @@
         lessonsEl.querySelectorAll("details[open]"), function (el) { return el.id; });
       S.loadLocalCourse(slug).then(function (data) {
         titleEl.textContent = data.course.title;
+        if (!document.querySelector("[data-share-course]")) {
+          var shareBtn = document.createElement("button");
+          shareBtn.type = "button"; shareBtn.className = "btn btn-secondary";
+          shareBtn.setAttribute("data-share-course", "");
+          shareBtn.textContent = S.t("شارك المقرر مع زمايلك", "Share this course");
+          shareBtn.addEventListener("click", function () {
+            S.share(data.course.title,
+              S.t("ذاكر مقرر " + data.course.title + " على ساينساوي: شرح وأسئلة وبطاقات ومساعد.",
+                  "Study " + data.course.title + " on Sciencawy: lessons, questions, flashcards and an assistant."),
+              location.origin + location.pathname + "?slug=" + slug)
+              .then(function (how) { if (how === "copied") shareBtn.textContent = S.t("اتنسخ الرابط ✓", "Link copied ✓"); });
+          });
+          countsEl.parentNode.appendChild(shareBtn);
+        }
         descEl.textContent = data.course.description + " " + data.course.coverage;
         statusEl.textContent = S.t("متاح الآن", "Available now");
         accessEl.textContent = data.course.access;

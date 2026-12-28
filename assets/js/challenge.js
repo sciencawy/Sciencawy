@@ -619,6 +619,8 @@
         "This result already counts toward your points and streak and will not be counted again today. A new challenge appears tomorrow.") + "</p>";
     }
     html += '<div class="hero-actions" style="margin-top:8px">' +
+      '<button type="button" class="btn btn-primary" data-share-challenge>' +
+      S.t("شارك نتيجتك مع زمايلك", "Share your result") + "</button>" +
       '<button type="button" class="btn btn-secondary" data-challenge-setup>' +
       S.t("غيّر المقرر أو شوف شاراتك", "Change course or see your badges") + "</button></div></div>";
     html += statsHtml() + badgesHtml(newBadgeIds);
@@ -676,6 +678,15 @@
   root.addEventListener("click", function (event) {
     var t = event.target;
     if (!t.closest) return;
+    if (t.closest("[data-share-challenge]") && result) {
+      var btn = t.closest("[data-share-challenge]");
+      S.share(S.t("تحدي ساينساوي اليومي", "Sciencawy daily challenge"),
+        S.t("جبت " + result.correct + " من " + result.total + " في تحدي النهارده في " + scopeTitle(result.scope) + " على ساينساوي. جرّب تنافسني!",
+            "I scored " + result.correct + " of " + result.total + " in today's " + scopeTitle(result.scope) + " challenge on Sciencawy. Try to beat me!"),
+        location.origin + location.pathname)
+        .then(function (how) { if (how === "copied") btn.textContent = S.t("اتنسخ الرابط ✓", "Link copied ✓"); });
+      return;
+    }
     if (t.closest("[data-challenge-start]")) { startChallenge(); return; }
     if (t.closest("[data-challenge-review]")) { openReview(); return; }
     if (t.closest("[data-challenge-setup]")) {

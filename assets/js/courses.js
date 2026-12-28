@@ -22,10 +22,12 @@
     if (!published) return;
     var html = "";
     if (localCourses && localCourses.length) {
-      html += localCourses.map(function (c) {
+      var profile = S.studentProfile ? S.studentProfile() : null;
+      html += S.sortCoursesForStudent(localCourses).map(function (c) {
+        var mine = profile && S.courseScore(c.slug, profile) >= 5;
         return '<article class="course-card course-accent-' + c.slug + '"><div><span class="status-pill">' +
           S.escapeHtml(pick(c, "status") || S.t("متاح الآن", "Available now")) +
-          '</span><h2 style="margin-top:14px">' + S.escapeHtml(pick(c, "title")) + "</h2><p>" +
+          '</span>' + (mine ? ' <span class="tag">' + S.t("من مقررات فرقتك وقسمك", "For your year and department") + '</span>' : '') + '<h2 style="margin-top:14px">' + S.escapeHtml(pick(c, "title")) + "</h2><p>" +
           S.escapeHtml(pick(c, "description")) + '</p><div class="course-meta"><span class="tag">' +
           S.escapeHtml(pick(c, "access")) + '</span><span class="tag">' +
           S.t(c.lessons + " درسًا", c.lessons + " lessons") + '</span><span class="tag">' +
