@@ -5,9 +5,9 @@
   "subtitle": "Organized review content",
   "status": "published",
   "access": "Open to students",
-  "description": "Original simplified review summaries based on the course material, with educational figures from the material, real past-exam questions and flashcards.",
+  "description": "Full detailed lessons with educational figures, questions, flashcards and a study assistant from the course material.",
   "notice": "Content is original review summaries based on the course material, not a copy of the material file. No grade or specific exam-question promises.",
-  "coverage": "Covers chordates, hemichordates, urochordates, cephalochordates, vertebrates, lamprey, dogfish, Bolti, amphibians, reptiles, birds, mammals, skull, jaw suspension and joints."
+  "coverage": "Covers in detail chordates, hemichordates and their classification dispute, urochordates, cephalochordates, vertebrates, lamprey, dogfish, Bolti, amphibians, reptiles, birds, mammals, skull, jaw suspension and joints, with definitions, anatomy, comparative system functions, life cycles, classification, examples, tables, numbers, exceptions and common mistakes."
  },
  "lessons": [
   {
@@ -29,6 +29,22 @@
     [
      "The three subphyla",
      "Notochord extent defines the subphyla: in Urochordata it is only in the larval tail and disappears in the adult; in Cephalochordata it extends the whole body to the tip of the rostrum and persists for life; in Vertebrata it stops below the forebrain and is gradually replaced by the vertebral column."
+    ],
+    [
+     "Each character: function and fate",
+     "The notochord is a flexible rod of vacuolated cells supporting the body against muscle compression during swimming; it persists for life in cephalochordates, while in vertebrates the vertebral column replaces it and remnants persist in intervertebral discs. The dorsal hollow nerve cord above it expands anteriorly into the brain and continues as the spinal cord. Pharyngeal slits serve filter feeding and respiration in protochordates and fishes, and their pouches become middle ear, tonsils and parathyroid glands in tetrapods. The endostyle secretes food-trapping mucus and concentrates iodine, corresponding to the thyroid. Notice: learn each character with its function and what it became, not its name alone."
+    ],
+    [
+     "Chordates among deuterostomes",
+     "Chordates are deuterostomes with echinoderms and hemichordates: the blastopore usually becomes the anus and the mouth forms anew, cleavage is radial and indeterminate, and the coelom arises from gut pouches (enterocoely). This explains why the tornaria larva of hemichordates resembles the bipinnaria of echinoderms although adults differ completely. The body is bilaterally symmetrical with segmented myomeres separated by septa, the gut is complete, circulation is generally closed in vertebrates and cephalochordates, and the nervous system is dorsal, not ventral as in annelids and arthropods. Notice: a dorsal nerve cord quickly separates chordates from protostomes."
+    ],
+    [
+     "Classification of the phylum with examples",
+     "Chordata has three subphyla: Urochordata, about 3,000 marine species such as Ascidia, salps and Oikopleura; Cephalochordata, about 30 species such as Amphioxus (Branchiostoma); and Vertebrata, over 65,000 species from lamprey to humans. The first two are traditionally called Protochordata or invertebrate chordates because they lack a vertebral column and true skull — a descriptive grouping, not proof they are closer to each other than to vertebrates; urochordates are evolutionarily closer to vertebrates. Hemichordata is not a chordate subphylum in the modern presentation but a related separate phylum. Notice: protochordate describes absence of vertebrae, not a strict rank in every scheme."
+    ],
+    [
+     "Exceptions that trap in exams",
+     "The five characters need only appear at some life stage, so the sessile adult ascidian is a chordate although it lost tail, notochord and tubular nerve cord, because its larva bears them all. The human embryo has a post-anal tail, pharyngeal slits and notochord that later vanish or transform. An exoskeleton is not a general chordate character: Amphioxus and ascidians have none, and fish scales, bird feathers and mammal hair are skin derivatives in some vertebrates only; the hallmark is the living internal skeleton. Protochordates also lack a distinct head, and Amphioxus lacks a heart. Notice: 'which is not a general character?' is usually answered by exoskeleton."
     ]
    ],
    "key": [
@@ -36,7 +52,9 @@
     "Dorsal hollow nerve cord: Hollow dorsal nerve cord running above the notochord",
     "Pharyngeal slits: Openings in the pharynx wall connecting it to the outside or to pouches",
     "Endostyle: Glandular groove in the pharynx floor, equivalent to the vertebrate thyroid",
-    "Post-anal tail: Extension of the body behind the anus"
+    "Post-anal tail: Extension of the body behind the anus",
+    "Deuterostomes: blastopore usually becomes anus, mouth forms anew; chordates, echinoderms, hemichordates",
+    "Exoskeleton is not a general chordate character; the living internal skeleton marks vertebrates"
    ],
    "table": {
     "headers": [
@@ -59,6 +77,18 @@
      [
       "Endostyle",
       "Glandular groove in the pharynx floor, equivalent to the vertebrate thyroid"
+     ],
+     [
+      "Deuterostomia",
+      "Blastopore usually becomes anus, mouth forms anew"
+     ],
+     [
+      "Protochordata",
+      "Urochordates and cephalochordates without vertebrae; descriptive grouping"
+     ],
+     [
+      "Myosepta",
+      "Connective septa separating successive myomeres"
      ]
     ]
    },
@@ -94,12 +124,26 @@
     [
      "Cephalochordata",
      "Notochord extends the whole body to the rostrum tip and persists for life"
+    ],
+    [
+     "Deuterostomia",
+     "Blastopore usually becomes anus, mouth forms anew"
+    ],
+    [
+     "Protochordata",
+     "Urochordates and cephalochordates without vertebrae; descriptive grouping"
+    ],
+    [
+     "Myosepta",
+     "Connective septa separating successive myomeres"
     ]
    ],
    "mistakes": [
     "An exoskeleton is not a general chordate character; Amphioxus has none at all.",
     "The five characters may appear only in the larva and vanish in the adult, as in tunicates.",
-    "In vertebrates the notochord does not reach the head tip; it stops below the forebrain."
+    "In vertebrates the notochord does not reach the head tip; it stops below the forebrain.",
+    "Protochordata is descriptive; urochordates are evolutionarily closer to vertebrates than cephalochordates.",
+    "Pharyngeal slits in tetrapod embryos are pouches, not open respiratory openings."
    ],
    "summary": "Recognize chordates by their five basic characters and link notochord extent to the three subphyla. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -110,6 +154,10 @@
     [
      "What is meant by Dorsal hollow nerve cord?",
      "Hollow dorsal nerve cord running above the notochord"
+    ],
+    [
+     "Why is the adult ascidian a chordate despite losing most characters?",
+     "Because its larva bears all five; they need only appear at some life stage"
     ]
    ],
    "keywords": [
@@ -118,7 +166,11 @@
     "notochord",
     "الحبل الظهري",
     "pharyngeal slits",
-    "Chordata: the five characters and classification"
+    "Chordata: the five characters and classification",
+    "Each character: function and fate",
+    "Chordates among deuterostomes",
+    "Classification of the phylum with examples",
+    "Exceptions that trap in exams"
    ],
    "order": 1,
    "source": "Chordata lecture 2026 pp.15–30; course book pp.2–8",
@@ -158,6 +210,22 @@
     [
      "Classes and larva",
      "Two classes: Enteropneusta such as Balanoglossus, and Pterobranchia. Fertilization is external, producing a tornaria larva resembling the echinoderm bipinnaria, evidence of relationship. Respiration is by gill slits ranging from one pair to numerous pairs, not a fixed seven pairs."
+    ],
+    [
+     "The dispute, evidence in order",
+     "Book and notes presentation: Hemichordata is a class within Protochordata because it has gill slits, a structure once thought a notochord, and a partly dorsal nervous system. The 2026 lecture modern presentation: a separate phylum Hemichordata among deuterostomes, close to echinoderms, because the stomochord is an outpocketing of the buccal cavity roof into the proboscis, not homologous with the notochord histologically or embryologically; there is no post-anal tail or true tubular nerve cord; gill slits are a general deuterostome trait, not proof of chordate status; and tornaria resembles echinoderm bipinnaria. Notice: give the presentation the question asks for, and state the dispute explicitly when classification is asked."
+    ],
+    [
+     "Balanoglossus: burrowing and feeding",
+     "Balanoglossus is a marine worm living in a U-shaped burrow in sand and mud. The muscular ciliated proboscis digs and collects food particles in mucus, passing them to the mouth at its base, then a perforated pharynx where water exits through gill slits while food continues to oesophagus and intestine. The long trunk has three regions: anterior branchial with the slits, middle genital with gonads, and posterior hepatic with digestive hepatic caeca. When threatened it secretes foul-smelling substances such as iodoform, and the trunk may break and regenerate. Feeding is filter and deposit feeding depending on species. Notice: trunk order branchial, genital, hepatic is a repeated ordering question."
+    ],
+    [
+     "Systems compared with chordates",
+     "The nervous system is a diffuse subepidermal plexus without true ganglia, with dorsal and ventral non-tubular cords — no brain or spinal cord. Circulation is open: a dorsal pulsating heart in the proboscis drives colourless blood without red cells into sinuses. Excretion is by the glomerulus in the proboscis gland filtering coelomic waste. Respiration uses dorsal gill slits at the front of the trunk, from one pair to many pairs by species, not a fixed seven. Sexes are usually separate, fertilisation external, gonads in the middle trunk without complex ducts. Notice: absence of tubular nerve cord and post-anal tail denies true chordate status."
+    ],
+    [
+     "The two classes with examples",
+     "Enteropneusta: solitary burrowing acorn worms such as Balanoglossus and Saccoglossus, long proboscis, trunk in three regions, many gill slits. Pterobranchia: small, usually sessile in tubes and colonies such as Rhabdopleura and Cephalodiscus, with ciliated feeding arms around the mouth, short shield-like proboscis, few or no gill slits, reproducing sexually and asexually by budding. The tornaria larva of enteropneusts is a ciliated swimmer gradually transforming into a burrowing adult. Notice: feather-like filter arms mark the second class, burrowing the first."
     ]
    ],
    "key": [
@@ -165,7 +233,9 @@
     "Stomochord: Outpocketing of the mouth cavity, not homologous with the notochord",
     "Glomerulus: Excretory organ in the proboscis gland of Balanoglossus",
     "Tornaria larva: Hemichordate larva resembling the echinoderm bipinnaria",
-    "Enteropneusta: The Balanoglossus class of hemichordates"
+    "Enteropneusta: The Balanoglossus class of hemichordates",
+    "Stomochord is a buccal outpocketing, not a homologous notochord; modern view: separate phylum",
+    "Balanoglossus trunk: branchial, genital, hepatic; slits from one to many pairs"
    ],
    "table": {
     "headers": [
@@ -188,6 +258,18 @@
      [
       "Tornaria larva",
       "Hemichordate larva resembling the echinoderm bipinnaria"
+     ],
+     [
+      "Acorn worms",
+      "Enteropneusts named for acorn-shaped proboscis"
+     ],
+     [
+      "Pterobranchia",
+      "Sessile with ciliated filter arms, e.g. Rhabdopleura"
+     ],
+     [
+      "Hepatic caeca",
+      "Digestive caeca in the posterior trunk of Balanoglossus"
      ]
     ]
    },
@@ -223,12 +305,26 @@
     [
      "Tripartite coelom",
      "Single in proboscis, paired in collar and trunk"
+    ],
+    [
+     "Acorn worms",
+     "Enteropneusts named for acorn-shaped proboscis"
+    ],
+    [
+     "Pterobranchia",
+     "Sessile with ciliated filter arms, e.g. Rhabdopleura"
+    ],
+    [
+     "Hepatic caeca",
+     "Digestive caeca in the posterior trunk of Balanoglossus"
     ]
    ],
    "mistakes": [
     "The book makes it a class in Protochordata, the 2026 lecture an independent phylum; match the question.",
     "The stomochord is not a true notochord and is not homologous with it.",
-    "Gill slits are not a fixed seven pairs but range from one to numerous pairs."
+    "Gill slits are not a fixed seven pairs but range from one to numerous pairs.",
+    "Gill slits alone do not make an animal a chordate; they are a wider deuterostome trait.",
+    "Pterobranchs are not burrowers like Balanoglossus but mostly sessile filter feeders."
    ],
    "summary": "Describe the tripartite hemichordate body, coelom, feeding and larva, and understand its classification dispute. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -239,6 +335,10 @@
     [
      "What is meant by Stomochord?",
      "Outpocketing of the mouth cavity, not homologous with the notochord"
+    ],
+    [
+     "Order Balanoglossus trunk regions front to back?",
+     "Branchial, then genital, then hepatic"
     ]
    ],
    "keywords": [
@@ -247,7 +347,11 @@
     "Balanoglossus",
     "tornaria",
     "proboscis",
-    "Hemichordata: the tripartite body and the classification dispute"
+    "Hemichordata: the tripartite body and the classification dispute",
+    "The dispute, evidence in order",
+    "Balanoglossus: burrowing and feeding",
+    "Systems compared with chordates",
+    "The two classes with examples"
    ],
    "order": 2,
    "source": "Hemichordata lecture 2026; course book pp.9–28",
@@ -287,6 +391,22 @@
     [
      "Physiological oddities",
      "The tunicate heart periodically reverses its pumping direction, and some, like Ciona, concentrate vanadium up to two million times its seawater level. Feeding is by filtration through two siphons: oral inflow and atrial outflow after passing the pharyngeal slits."
+    ],
+    [
+     "Water and food path step by step",
+     "Water enters the oral siphon into a wide pharynx perforated by rows of stigmata; the endostyle in the pharynx floor secretes mucus trapping food particles, cilia move the food-laden mucus net to oesophagus, stomach and intestine, while filtered water crosses the slits into the atrial cavity and exits the atrial siphon carrying wastes and gametes. The pharynx is thus both filter and respiratory organ. The body lies in a tunic of cellulose-like tunicin with muscles to contract and squirt water when disturbed. Notice: water enters orally and leaves atrially, opposite to what names suggest."
+    ],
+    [
+     "Retrogressive metamorphosis in detail",
+     "The ascidian larva is a swimming tadpole with muscular tail, notochord, tubular nerve cord, simple eye and ear, usually not feeding. It attaches head-first to a hard surface; tail, muscles and notochord are resorbed, the nervous system reduces to one dorsal ganglion between the siphons, the pharynx expands with many slits, and mouth and atrial siphon move upward. This is retrogressive metamorphosis because the adult is simpler with fewer chordate characters than the larva, retaining only pharyngeal slits and endostyle. Notice: retrogressive describes loss of characters, not return to an earlier stage."
+    ],
+    [
+     "Reproduction and colonies",
+     "Ascidians are usually hermaphrodite but self-fertilisation is rare because gonads mature at different times; fertilisation is external in water or in the atrial cavity. Many ascidians are colonial, budding asexually into zooids embedded in a common tunic; some are solitary like Ciona. Pelagic thaliaceans such as salps alternate solitary sexual and chained asexual generations, jetting water to swim. Appendicularia keep tail and notochord for life — sexual maturity in larval form, neoteny — and build a mucus filter house abandoned every few hours. Notice: appendicularians are the exception that never loses the tail."
+    ],
+    [
+     "Comparing the three classes",
+     "Ascidiacea are sessile attached to rocks, solitary or colonial, both siphons close together at the top. Thaliacea are transparent barrel-shaped pelagic forms with siphons at opposite ends and circular muscles pumping water for swimming and filtering together, like salps and doliolids. Appendicularia are small pelagic forms with permanent tail and mucus house, like Oikopleura. The tubular heart periodically reverses pumping direction in tunicates, and blood cells concentrate vanadium in Ciona up to two million times seawater. There are no true kidneys; nitrogenous waste is stored in renal cells in the tunic. Notice: siphon position separates sessile ascidians from pelagic salps."
     ]
    ],
    "key": [
@@ -294,7 +414,9 @@
     "Ascidiacea: Sessile tunicate class, e.g. Ascidia",
     "Thaliacea: Pelagic tunicate class",
     "Appendicularia: Keep larval characters and build a mucous house",
-    "Oral siphon: Water inlet for filter feeding"
+    "Oral siphon: Water inlet for filter feeding",
+    "Water path: oral siphon, perforated pharynx, atrial cavity, atrial siphon",
+    "Adult keeps only slits and endostyle; appendicularians keep the tail for life"
    ],
    "table": {
     "headers": [
@@ -317,6 +439,18 @@
      [
       "Appendicularia",
       "Keep larval characters and build a mucous house"
+     ],
+     [
+      "Tunicin",
+      "Cellulose-like material of the tunic"
+     ],
+     [
+      "Neoteny",
+      "Sexual maturity retaining larval characters, as in appendicularians"
+     ],
+     [
+      "Zooids",
+      "Individuals produced by budding in a common tunic"
      ]
     ]
    },
@@ -352,12 +486,26 @@
     [
      "Vanadium",
      "Element concentrated by Ciona up to two million times seawater"
+    ],
+    [
+     "Tunicin",
+     "Cellulose-like material of the tunic"
+    ],
+    [
+     "Neoteny",
+     "Sexual maturity retaining larval characters, as in appendicularians"
+    ],
+    [
+     "Zooids",
+     "Individuals produced by budding in a common tunic"
     ]
    ],
    "mistakes": [
     "The adult keeps only two characters: pharyngeal slits and endostyle.",
     "The notochord is only in the larval tail, not throughout the body.",
-    "The appendicularian house is abandoned about every four hours and rebuilt."
+    "The appendicularian house is abandoned about every four hours and rebuilt.",
+    "The atrial siphon is for exit, the oral for entry.",
+    "The tunicate heart reverses direction; circulation is not fixed as in vertebrates."
    ],
    "summary": "Trace chordate characters in the ascidian larva and their loss in the sessile adult. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -368,6 +516,10 @@
     [
      "What is meant by Ascidiacea?",
      "Sessile tunicate class, e.g. Ascidia"
+    ],
+    [
+     "Which two chordate characters remain in the adult ascidian?",
+     "Pharyngeal slits and endostyle"
     ]
    ],
    "keywords": [
@@ -376,7 +528,11 @@
     "Ascidia",
     "tunicate",
     "metamorphosis",
-    "Urochordata and tunicates: the ascidian and its metamorphosis"
+    "Urochordata and tunicates: the ascidian and its metamorphosis",
+    "Water and food path step by step",
+    "Retrogressive metamorphosis in detail",
+    "Reproduction and colonies",
+    "Comparing the three classes"
    ],
    "order": 3,
    "source": "Chordata lecture 2026 pp.31–45",
@@ -416,6 +572,22 @@
     [
      "Circulation, excretion, nerves",
      "There is no heart, no red blood cells and no haemoglobin; contractile vessels drive the colourless blood. Excretion is by about 100 pairs of tiny nephridia behind the pharynx. The nervous system is a dorsal tubular cord without a defined brain, with an anterior eye spot and simple sense organs; dorsal nerves carry both sensory and motor functions."
+    ],
+    [
+     "Filter path from mouth to atriopore",
+     "Amphioxus lives buried in sand with its front end protruding; oral cirri around the mouth strain large particles, a wheel organ creates a water current, and Hatschek's pit is glandular in the mouth roof. Water enters a wide pharynx with dozens of slits separated by gill bars; the endostyle secretes mucus trapping food, driven by an epipharyngeal groove to the oesophagus. Filtered water enters the atrium around the pharynx and exits the atriopore, while the anus opens independently near the tail. Notice: atriopore exits filter water, anus exits faeces; they do not mix."
+    ],
+    [
+     "Muscles, movement and burrowing",
+     "About sixty pairs of V-shaped myomeres separated by septa line the body sides, contracting alternately to bend the body sideways for short swimming and burrowing in sand, supported by the flexible notochord reaching the rostrum tip. There are no paired fins or limbs, only unpaired dorsal, ventral and lance-shaped caudal fin folds — hence lancelet. Skin is thin and transparent without scales or exoskeleton; the body is laterally compressed, pointed at both ends, 3–7 cm long. It usually burrows tail-first and protrudes its front to filter. Notice: absence of paired fins separates it from any fish it resembles."
+    ],
+    [
+     "Circulation without heart, excretion, nerves",
+     "No heart, red blood cells or haemoglobin; colourless blood is driven by pulsating vessels: a ventral aorta below the pharynx pushes blood to gill arches, then paired dorsal aortae join into a dorsal aorta supplying the body, returning by cardinal veins, with a hepatic portal circuit through the hepatic caecum. Excretion is by about a hundred pairs of small nephridia above the pharynx, annelid-like with solenocytes. The nervous system is a dorsal tubular cord slightly expanded anteriorly without a defined brain, with an anterior eye spot and eye spots along the cord; dorsal nerves are both sensory and motor. Notice: nephridia without kidneys and blood without a heart mark a protochordate."
+    ],
+    [
+     "Why a vertebrate model, and what it lacks",
+     "Amphioxus is a model because it retains all five chordate characters clearly for life: complete notochord, tubular nerve cord, many pharyngeal slits, endostyle and post-anal tail, with myomeres and directed closed circulation. But it is not a vertebrate: no vertebral column, skull, distinct head, heart, kidneys, specialised sense organs, paired fins or jaws. Sexes are separate; gonads are multiple sacs beside the atrium releasing gametes into it and out the atriopore, fertilisation external. Notice: a model of chordate characters, not a living direct ancestor of vertebrates."
     ]
    ],
    "key": [
@@ -423,7 +595,9 @@
     "Atriopore: Opening where water leaves the atrial cavity",
     "Hepatic caecum: Mid-gut diverticulum secreting lipase, amylase and protease",
     "Ileocolonic ring: The only intestinal part without gland cells",
-    "Nephridia: About 100 pairs of tiny excretory tubes behind the pharynx"
+    "Nephridia: About 100 pairs of tiny excretory tubes behind the pharynx",
+    "Atriopore exits filter water; anus is independent near the tail",
+    "About 60 myomere pairs and 100 nephridia pairs; no heart or defined brain"
    ],
    "table": {
     "headers": [
@@ -446,6 +620,18 @@
      [
       "Ileocolonic ring",
       "The only intestinal part without gland cells"
+     ],
+     [
+      "Oral cirri",
+      "Tentacles around mouth straining large particles"
+     ],
+     [
+      "Solenocytes",
+      "Cells in Amphioxus nephridia resembling annelids"
+     ],
+     [
+      "Hatschek's pit",
+      "Glandular organ in Amphioxus mouth roof"
      ]
     ]
    },
@@ -481,12 +667,26 @@
     [
      "Rostrum",
      "Anterior tip reached by the notochord"
+    ],
+    [
+     "Oral cirri",
+     "Tentacles around mouth straining large particles"
+    ],
+    [
+     "Solenocytes",
+     "Cells in Amphioxus nephridia resembling annelids"
+    ],
+    [
+     "Hatschek's pit",
+     "Glandular organ in Amphioxus mouth roof"
     ]
    ],
    "mistakes": [
     "Amphioxus has no exoskeleton, no heart and no defined brain.",
     "Nephridia number about 100 pairs, not seven pairs.",
-    "The fins are three unpaired fins, not paired."
+    "The fins are three unpaired fins, not paired.",
+    "Amphioxus is not a fish: no paired fins, heart or skull.",
+    "Gonads are multiple sacs releasing gametes into the atrium, without genital ducts."
    ],
    "summary": "Study Amphioxus as a model keeping chordate characters for life, without a distinct head or heart. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -497,6 +697,10 @@
     [
      "What is meant by Atriopore?",
      "Opening where water leaves the atrial cavity"
+    ],
+    [
+     "Where do filter water and faeces exit in Amphioxus?",
+     "Water via atriopore, faeces via independent anus near tail"
     ]
    ],
    "keywords": [
@@ -505,7 +709,11 @@
     "Cephalochordata",
     "atriopore",
     "nephridia",
-    "Cephalochordata and Amphioxus: the complete chordate model"
+    "Cephalochordata and Amphioxus: the complete chordate model",
+    "Filter path from mouth to atriopore",
+    "Muscles, movement and burrowing",
+    "Circulation without heart, excretion, nerves",
+    "Why a vertebrate model, and what it lacks"
    ],
    "order": 4,
    "source": "Cephalochordata lecture 2026; course book pp.35–49",
@@ -545,6 +753,22 @@
     [
      "Temperature and membranes",
      "Fishes and amphibians lack embryonic membranes (Anamniota) and usually lay eggs in water, while reptiles, birds and mammals are Amniota. Body temperature is variable in fishes, amphibians and reptiles and constant in birds and mammals; the precise terms are ectothermic and endothermic."
+    ],
+    [
+     "Skeleton and circulation ladder",
+     "The living internal skeleton is cartilaginous in lampreys and cartilaginous fishes, mostly bony thereafter, divided into axial (skull, vertebral column, ribs, sternum) and appendicular (girdles and limbs or paired fins), muscles attaching outside so it grows with the body. Circulation is always closed with a ventral heart: two true chambers in fishes with single circulation through gills then body; three chambers in amphibians and most reptiles with incomplete double circulation and partial mixing; four fully separated chambers in crocodiles, birds and mammals. Red cells are nucleated except in mammals. Notice: chamber number alone is not enough; ask whether the ventricle is fully divided."
+    ],
+    [
+     "Respiration and excretion across groups",
+     "Respiration is branchial in fishes and amphibian larvae, pulmonary in tetrapods with assisting respiratory skin in amphibians and air sacs in birds; the diaphragm is a main respiratory muscle only in mammals. Kidneys grade embryonically: pronephros in embryos and fish larvae, mesonephros working in adult fishes and amphibians, metanephros in adult reptiles, birds and mammals with its own ureter. Excretion is mainly ammonia in bony fishes, urea in cartilaginous fishes, adult amphibians and mammals, and semi-solid uric acid in reptiles and birds saving water. Notice: excretory product mirrors water availability in the habitat."
+    ],
+    [
+     "Nervous system, senses, brain evolution",
+     "The brain has five regions: forebrain with olfactory lobes and cerebrum, diencephalon with thalamus, hypothalamus and pituitary, optic midbrain, hindbrain with cerebellum, and medulla joining the spinal cord. Cerebrum and cortex enlarge progressively to a peak in mammals; cerebellum is large in fishes and birds for movement balance and flight. Senses specialise: lateral line in fishes and amphibian larvae senses water vibration, ampullae of Lorenzini in sharks sense electric fields, camera eye with lens, inner ear for hearing and balance plus middle ear in tetrapods. Cranial nerves are ten pairs in fishes and amphibians, twelve from reptiles onward. Notice: cranial nerve number is a repeated counting question."
+    ],
+    [
+     "Reproduction, amniotic egg and classes",
+     "Fertilisation is usually external in bony fishes and amphibians, internal in cartilaginous fishes and terrestrial tetrapods. The amniote egg has four embryonic membranes: amnion protecting the embryo in fluid, chorion for gas exchange, allantois storing waste and respiring, yolk sac for food — freeing reproduction from water. Course classes: Cyclostomata, Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves, Mammalia. Jaws came from the first visceral arch and paired limbs from lobe-finned fish fins. Notice: amnion protects, yolk sac feeds."
     ]
    ],
    "key": [
@@ -552,7 +776,9 @@
     "Gnathostomata: Jawed vertebrates, jaws from the first gill arch",
     "Tetrapoda: Two pairs of limbs, typically pentadactyl",
     "Anamniota: Fishes and amphibians without embryonic membranes",
-    "Amniota: Reptiles, birds and mammals with embryonic membranes"
+    "Amniota: Reptiles, birds and mammals with embryonic membranes",
+    "Kidneys: pronephros embryonic, mesonephros in fishes/amphibians, metanephros in reptiles/birds/mammals",
+    "Cranial nerves: 10 pairs in fishes/amphibians, 12 from reptiles onward"
    ],
    "table": {
     "headers": [
@@ -575,6 +801,18 @@
      [
       "Anamniota",
       "Fishes and amphibians without embryonic membranes"
+     ],
+     [
+      "Metanephros",
+      "Adult kidney of reptiles, birds and mammals with own ureter"
+     ],
+     [
+      "Amnion",
+      "Membrane protecting amniote embryo in fluid"
+     ],
+     [
+      "Lateral line",
+      "Sense organ detecting water vibration in fishes"
      ]
     ]
    },
@@ -610,12 +848,26 @@
     [
      "Mandibular arch",
      "First visceral arch that formed the jaws"
+    ],
+    [
+     "Metanephros",
+     "Adult kidney of reptiles, birds and mammals with own ureter"
+    ],
+    [
+     "Amnion",
+     "Membrane protecting amniote embryo in fluid"
+    ],
+    [
+     "Lateral line",
+     "Sense organ detecting water vibration in fishes"
     ]
    ],
    "mistakes": [
     "Jaws came from the first gill arch, not the vertebral column.",
     "Fishes and amphibians are Anamniota; reptiles upward are Amniota.",
-    "Precise terms are ectothermic/endothermic, not merely cold/warm-blooded."
+    "Precise terms are ectothermic/endothermic, not merely cold/warm-blooded.",
+    "Red blood cells are nucleated in all vertebrates except mammals.",
+    "The diaphragm is a main respiratory muscle only in mammals, not all tetrapods."
    ],
    "summary": "Link vertebrate characters to their divisions: Agnatha/Gnathostomata, Pisces/Tetrapoda, body temperature and embryonic membranes. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -626,6 +878,10 @@
     [
      "What is meant by Gnathostomata?",
      "Jawed vertebrates, jaws from the first gill arch"
+    ],
+    [
+     "Which kidney works in adult frog and adult human?",
+     "Frog mesonephros, human metanephros"
     ]
    ],
    "keywords": [
@@ -634,7 +890,11 @@
     "Agnatha",
     "Gnathostomata",
     "Amniota",
-    "Vertebrata: characters and major divisions"
+    "Vertebrata: characters and major divisions",
+    "Skeleton and circulation ladder",
+    "Respiration and excretion across groups",
+    "Nervous system, senses, brain evolution",
+    "Reproduction, amniotic egg and classes"
    ],
    "order": 5,
    "source": "Cyclostomata lecture 2026 pp.1–15; Chordata lecture pp.48–61",
@@ -674,6 +934,22 @@
     [
      "Life cycle",
      "The ammocoete larva lives buried filter-feeding, and its endostyle becomes the thyroid at metamorphosis. The adult reproduces once then dies after spawning: semelparity. Its relative the hagfish has from one to sixteen pairs of gill openings."
+    ],
+    [
+     "Lamprey versus hagfish, decisive comparison",
+     "Both lack jaws, paired fins and scales, with cartilaginous skeleton and persistent notochord. The lamprey has developed eyes, seven pairs of gill pouches, buccal funnel with horny teeth and one dorsal nostril, parasitising fishes or not feeding as adult in some species. The hagfish is nearly blind with reduced subcutaneous eyes, tentacles around the mouth, horny teeth on a muscular tongue, one to sixteen pairs of gill openings, secretes copious defensive slime and feeds on carrion and invertebrates. Notice: seven gill pairs for lamprey, variable number for hagfish."
+    ],
+    [
+     "Complete life cycle and migration",
+     "Lampreys lay eggs in gravel nests in freshwater streams and both adults die after spawning. The blind ammocoete larva without horny teeth lives buried in mud three to seven years filter feeding with its endostyle like Amphioxus. At metamorphosis eyes, buccal funnel and teeth appear and the endostyle becomes thyroid; many migrate to sea parasitising fishes for years, then return to fresh water to breed once and die — semelparity. Other species stay in fresh water and do not feed after metamorphosis. Notice: ammocoete is a buried filter feeder; adult is parasitic or fasting by species."
+    ],
+    [
+     "Systems without jaws or genital ducts",
+     "Skeleton cartilaginous: incomplete skull, branchial basket and notochord with small vertebral arches but no true vertebral bodies. Heart three-chambered with sinus venosus, atrium and ventricle; single circulation through seven gill pouches. Nervous system a simple brain, ten cranial nerve pairs, eyes, single nostril, light-sensitive pineal organ and skin photoreceptors denser in the tail. Kidneys mesonephric. No genital ducts: gametes mature in the body cavity and exit through genital pores behind the anus. No stomach; intestine with spiral typhlosole valve. Notice: absent genital ducts are an explicit vertebrate exception."
+    ],
+    [
+     "Parasitic adaptation and exceptions",
+     "The buccal funnel is a suction disc with papillae and horny teeth attaching to host skin; a rasping tongue scrapes tissue and buccal glands secrete anticoagulant so blood and fluids flow into its mouth; the long flexible body without paired fins swims by undulation. Some lamprey species are non-parasitic, not feeding as adults and living on larval fat until breeding and death, so not all are parasitic. Hagfish are not parasites but carrion scavengers tying their body in a knot to tear flesh and clear slime. Notice: 'all cyclostomes are parasitic' is wrong in both cases."
     ]
    ],
    "key": [
@@ -681,7 +957,9 @@
     "Horny teeth: Hard structures rasping host tissue",
     "Ammocoete: Buried filter-feeding lamprey larva",
     "Semelparity: Adult reproduces once, then dies after spawning",
-    "Branchial basket: Cartilaginous box around the gill pouches"
+    "Branchial basket: Cartilaginous box around the gill pouches",
+    "Ammocoete buried filter feeder 3–7 years; endostyle becomes thyroid at metamorphosis",
+    "No genital ducts or stomach; heart three-chambered, single circulation"
    ],
    "table": {
     "headers": [
@@ -704,6 +982,18 @@
      [
       "Semelparity",
       "Adult reproduces once, then dies after spawning"
+     ],
+     [
+      "Hagfish",
+      "Blind cyclostome scavenger secreting copious slime"
+     ],
+     [
+      "Pineal organ",
+      "Light-sensitive organ on lamprey head"
+     ],
+     [
+      "Genital pores",
+      "Openings releasing gametes, genital ducts absent"
      ]
     ]
    },
@@ -739,12 +1029,26 @@
     [
      "Skin photoreceptors",
      "Most numerous in the tail region"
+    ],
+    [
+     "Hagfish",
+     "Blind cyclostome scavenger secreting copious slime"
+    ],
+    [
+     "Pineal organ",
+     "Light-sensitive organ on lamprey head"
+    ],
+    [
+     "Genital pores",
+     "Openings releasing gametes, genital ducts absent"
     ]
    ],
    "mistakes": [
     "One nostril, not a pair, and no genital ducts in the lamprey.",
     "No true stomach; the spiral valve is in the intestine.",
-    "It dies after spawning because it reproduces only once."
+    "It dies after spawning because it reproduces only once.",
+    "Not all lamprey species are parasitic; some do not feed as adults.",
+    "Hagfish are scavengers not parasites, with variable gill openings."
    ],
    "summary": "Describe the lamprey: buccal funnel, horny teeth, pouch gills, and life cycle from ammocoete to death after spawning. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -755,6 +1059,10 @@
     [
      "What is meant by Horny teeth?",
      "Hard structures rasping host tissue"
+    ],
+    [
+     "How do lamprey gametes exit without genital ducts?",
+     "Into body cavity then through genital pores behind anus"
     ]
    ],
    "keywords": [
@@ -763,7 +1071,11 @@
     "Cyclostomata",
     "ammocoete",
     "buccal funnel",
-    "Cyclostomata and the lamprey: the jawless parasite"
+    "Cyclostomata and the lamprey: the jawless parasite",
+    "Lamprey versus hagfish, decisive comparison",
+    "Complete life cycle and migration",
+    "Systems without jaws or genital ducts",
+    "Parasitic adaptation and exceptions"
    ],
    "order": 6,
    "source": "Cyclostomata lecture 2026 pp.16–44",
@@ -803,6 +1115,22 @@
     [
      "Skeleton",
      "The skeleton is entirely cartilaginous, not bony, and the cranium joins three pairs of sense capsules: olfactory, optic and auditory. Teeth stand in successive replacing rows; the upper jaw is the palatoquadrate and the lower Meckel's cartilage."
+    ],
+    [
+     "Classification of cartilaginous fishes",
+     "Chondrichthyes, about a thousand mostly marine species, in two classes: Elasmobranchii with exposed gill slits and placoid scales, including sharks Selachii such as dogfish Squalus and white shark, and rays Batoidea flattened dorsoventrally such as stingrays and sawfish; and Holocephali such as chimaeras with one gill cover, plate-like teeth, whip tail and usually no placoid scales. Mouth is ventral in sharks and rays, eyes dorsal in rays. Notice: chimaera is the exception with a gill cover among cartilaginous fishes."
+    ],
+    [
+     "Fins, movement and buoyancy",
+     "Large pectoral fins act as wings for lift and steering, pelvic fins for balance bearing claspers in males, first and second dorsal fins for stability, anal fin in some species, and heterocercal caudal fin with larger upper lobe driving forward and upward together. No swim bladder; buoyancy is compensated by a huge liver rich in squalene oil lighter than water, light cartilaginous skeleton and continuous swimming in many sharks. Body fusiform streamlined with pointed snout reducing drag. Notice: heterocercal tail lifts the heavy front body without a swim bladder."
+    ],
+    [
+     "Senses: lateral line, ampullae, smell",
+     "The lateral line is subcutaneous canals with hair cells sensing water vibration and distant prey movement. Ampullae of Lorenzini are pores around snout and mouth sensing weak electric fields from buried prey muscles. Smell is very strong with two nasal sacs not connected to the mouth; a shark detects drops of blood in huge water volumes. Eyes usually lack movable lids, some sharks have a nictitating membrane; ear is internal only for hearing and balance. The spiracle behind the eye is a remnant first gill slit admitting water when head is buried or feeding. Notice: fish nose is for smell only, not breathing."
+    ],
+    [
+     "Skin, teeth and predator adaptation",
+     "Placoid scales are tooth-like: basal plate in dermis and enamel-covered spine pointing backward, homologous with teeth, reducing friction and directing flow. Triangular serrated teeth in successive rows on jaws are replaced continuously like a conveyor belt as they fall or wear. Jaws are strong, upper palatoquadrate and lower Meckel's cartilage, hyostylically suspended by the hyomandibula so they protrude when biting. Mucous glands lubricate skin; no sebaceous glands. Notice: scales and teeth are exoskeleton; jaws and skull are internal cartilaginous skeleton."
     ]
    ],
    "key": [
@@ -810,7 +1138,9 @@
     "Heterocercal tail: Upper lobe larger than lower, as in sharks",
     "Spiracle: Opening behind the eye leading to the pharynx",
     "Claspers: Paired structures on the male pelvic fins",
-    "Appendicular skeleton: Pectoral and pelvic girdles and fins"
+    "Appendicular skeleton: Pectoral and pelvic girdles and fins",
+    "Elasmobranchii sharks and rays; Holocephali chimaeras exceptionally with gill cover",
+    "Ampullae of Lorenzini for electricity, lateral line for vibration, nose for smell only"
    ],
    "table": {
     "headers": [
@@ -833,6 +1163,18 @@
      [
       "Claspers",
       "Paired structures on the male pelvic fins"
+     ],
+     [
+      "Ampullae of Lorenzini",
+      "Electroreceptors around shark snout"
+     ],
+     [
+      "Batoidea",
+      "Flattened cartilaginous fishes such as stingrays"
+     ],
+     [
+      "Chimaera",
+      "Holocephalan with gill cover and plate teeth"
      ]
     ]
    },
@@ -868,12 +1210,26 @@
     [
      "Sense capsules",
      "Three pairs: olfactory, optic and auditory"
+    ],
+    [
+     "Ampullae of Lorenzini",
+     "Electroreceptors around shark snout"
+    ],
+    [
+     "Batoidea",
+     "Flattened cartilaginous fishes such as stingrays"
+    ],
+    [
+     "Chimaera",
+     "Holocephalan with gill cover and plate teeth"
     ]
    ],
    "mistakes": [
     "Dogfish has no operculum and no swim bladder.",
     "Glands are mucous, not sebaceous; scales are placoid, not cycloid.",
-    "The skeleton is wholly cartilaginous; teeth are exoskeleton, not axial."
+    "The skeleton is wholly cartilaginous; teeth are exoskeleton, not axial.",
+    "Fish nose is for smell only, not connected to pharynx for breathing.",
+    "Chimaera is cartilaginous despite gill cover and usually absent placoid scales."
    ],
    "summary": "Recognize the dogfish by placoid scales, heterocercal tail, exposed gill slits and cartilaginous skeleton. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -884,6 +1240,10 @@
     [
      "What is meant by Heterocercal tail?",
      "Upper lobe larger than lower, as in sharks"
+    ],
+    [
+     "Functions of ampullae of Lorenzini and lateral line?",
+     "Ampullae sense electricity, lateral line senses water vibration"
     ]
    ],
    "keywords": [
@@ -892,7 +1252,11 @@
     "Chondrichthyes",
     "placoid",
     "heterocercal",
-    "Chondrichthyes and dogfish: external form, skin and skeleton"
+    "Chondrichthyes and dogfish: external form, skin and skeleton",
+    "Classification of cartilaginous fishes",
+    "Fins, movement and buoyancy",
+    "Senses: lateral line, ampullae, smell",
+    "Skin, teeth and predator adaptation"
    ],
    "order": 7,
    "source": "Dogfish lecture 2026 pp.2–18; course book pp.78–85",
@@ -932,6 +1296,22 @@
     [
      "Nerves and reproduction",
      "There are ten pairs of cranial nerves, and the eye moves by three pairs of muscles. Fertilization is internal via claspers, presented in the course as ovoviviparous: eggs hatching inside the mother. There is no swim bladder or operculum as in bony fishes."
+    ],
+    [
+     "Blood path and single circulation",
+     "Venous blood enters sinus venosus, then atrium, muscular ventricle and valved conus arteriosus, then ventral aorta to gill arches where it is oxygenated in gill capillaries, collected by dorsal aorta to the body, returning via hepatic and renal portal systems and cardinal veins to the heart. This is single circulation because blood passes the heart once per complete circuit, and the heart is venous because only deoxygenated blood passes through it. True chambers are atrium and ventricle; sinus and conus are accessories. Notice: four successive parts, not four equal chambers."
+    ],
+    [
+     "Gill respiration and arch counting",
+     "Five pairs of exposed gill slits separated by interbranchial septa, each gill arch bearing two rows of filaments except first and last. Mouth opens admitting water, then closes and pharynx contracts pushing water out through slits; the spiracle helps when mouth is closed on prey. Gas exchange is countercurrent: blood in filaments flows opposite water, maintaining an oxygen gradient along the filament and extracting a high proportion. Visceral arches: mandibular, hyoid and five branchial. Notice: countercurrent is efficiency, not mere water flow."
+    ],
+    [
+     "Excretion and osmotic regulation by urea",
+     "Paired mesonephric kidneys on the dorsal body wall filter waste; urine exits via urinary papilla into cloaca. Sharks retain high urea and trimethylamine oxide TMAO in blood and tissues, approaching seawater osmotic concentration so they do not lose water; slight water entry exits as urine. Excess salt is secreted by the rectal gland as concentrated solution into rectum. Cartilaginous excretion is therefore urea not ammonia, a special marine osmotic adaptation. Notice: urea here is a retained osmolyte, not merely waste to expel."
+    ],
+    [
+     "Internal fertilisation and birth modes",
+     "Fertilisation is internal: the male inserts one clasper into the female cloaca transferring sperm; gonads and genital ducts are partly separate from urinary and open into cloaca. Course dogfish is ovoviviparous, eggs hatching inside the mother's uterus, embryo feeding on yolk. But sharks generally have three modes: oviparous laying horny egg cases like catshark, ovoviviparous, and truly viviparous with yolk-sac placenta like hammerhead. Notice: do not generalise ovoviviparity to all sharks."
     ]
    ],
    "key": [
@@ -939,7 +1319,9 @@
     "Rectal gland: Regulates salt, secreting concentrated salt solution",
     "Conus arteriosus: Fourth part of the dogfish heart after the ventricle",
     "Sinus venosus: First heart part receiving venous blood",
-    "Venous heart: Carries only deoxygenated blood"
+    "Venous heart: Carries only deoxygenated blood",
+    "Single circulation, venous heart of four parts and two true chambers",
+    "Urea and TMAO for osmoregulation, rectal gland expels salt"
    ],
    "table": {
     "headers": [
@@ -962,6 +1344,18 @@
      [
       "Sinus venosus",
       "First heart part receiving venous blood"
+     ],
+     [
+      "Countercurrent",
+      "Filament blood opposite water flow for efficient gas exchange"
+     ],
+     [
+      "Claspers",
+      "Male structures transferring sperm internally"
+     ],
+     [
+      "Egg case",
+      "Horny case of oviparous shark eggs"
      ]
     ]
    },
@@ -997,12 +1391,26 @@
     [
      "Hepatic portal system",
      "Intestinal blood passes through the liver before the heart"
+    ],
+    [
+     "Countercurrent",
+     "Filament blood opposite water flow for efficient gas exchange"
+    ],
+    [
+     "Claspers",
+     "Male structures transferring sperm internally"
+    ],
+    [
+     "Egg case",
+     "Horny case of oviparous shark eggs"
     ]
    ],
    "mistakes": [
     "Four heart parts, but the true chambers are auricle and ventricle.",
     "The rectal gland is for salt, not protein digestion.",
-    "No swim bladder; the oily liver aids buoyancy."
+    "No swim bladder; the oily liver aids buoyancy.",
+    "Not all sharks are ovoviviparous; some are oviparous or viviparous with yolk-sac placenta.",
+    "Shark urea is retained osmotically, not all expelled as waste."
    ],
    "summary": "Trace the dogfish stomach, spiral valve, venous heart, rectal gland and internal fertilization. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1013,6 +1421,10 @@
     [
      "What is meant by Rectal gland?",
      "Regulates salt, secreting concentrated salt solution"
+    ],
+    [
+     "Why is dogfish circulation single and heart venous?",
+     "Blood passes heart once per circuit and only deoxygenated blood through it"
     ]
    ],
    "keywords": [
@@ -1021,7 +1433,11 @@
     "spiral valve",
     "rectal gland",
     "conus arteriosus",
-    "Dogfish internal systems: digestion, circulation and reproduction"
+    "Dogfish internal systems: digestion, circulation and reproduction",
+    "Blood path and single circulation",
+    "Gill respiration and arch counting",
+    "Excretion and osmotic regulation by urea",
+    "Internal fertilisation and birth modes"
    ],
    "order": 8,
    "source": "Dogfish lecture 2026 pp.19–36; course book pp.86–93",
@@ -1061,6 +1477,22 @@
     [
      "Tail types and ossification",
      "Tail types: protocercal in lamprey, heterocercal in sharks, homocercal in Bolti, diphycercal in lungfishes. Ossification is endochondral, transforming cartilage to bone, or intramembranous, forming bone directly in dermal connective tissue; the bony-fish skeleton has both replacing and dermal bones, not dermal only."
+    ],
+    [
+     "Bony fish classification: ray, lobe, lung",
+     "Osteichthyes is the largest vertebrate class, over 30,000 species. Actinopterygii have fins supported by thin bony rays and are most modern fishes such as Bolti, salmon and eel. Sarcopterygii have fleshy lobed fins with internal bones resembling limb bones, including coelacanth Latimeria and lungfishes Dipnoi such as African Protopterus breathing air with a lung and aestivating in a mud cocoon. Tetrapods arose from lobe-finned fishes. Notice: Bolti is ray-finned; coelacanth and lungfish are lobe-finned."
+    ],
+    [
+     "Four scale types compared",
+     "Placoid tooth-like minute scales in cartilaginous fishes do not grow with the fish; new ones are added. Ganoid rhombic thick enamelled scales in primitive fishes like gar. Cycloid smooth-edged with annual growth rings in Bolti and salmon. Ctenoid posterior edge toothed like a comb in perch and many advanced ray-fins. Bony scales arise in dermis covered by epidermis and mucous glands lubricating the body, reducing friction and infection. Some bony fishes lack scales like catfish. Notice: growth rings in cycloid and ctenoid scales estimate fish age."
+    ],
+    [
+     "Fins, lateral line and senses",
+     "Dorsal fin for stability, homocercal caudal fin for main thrust, anal fin for stability, paired pectoral and pelvic fins for steering, braking and balance — ancestors of tetrapod limbs. Lateral line, two lines on each side in Bolti, canals with hair cells sensing water vibration and currents. Eye without lids, spherical lens moving forward and back to focus, not changing shape. Two nostrils each side for smell only. Inner ear with otoliths for balance and hearing, also used for ageing. Notice: fish lens is spherical and movable; human lens is elastic and shape-changing."
+    ],
+    [
+     "Skull, visceral arches and their fate",
+     "Bolti skull is bony in three segments: occipital four bones, parietal four, frontal five, with olfactory, optic and auditory sense capsules attached. Visceral arches are seven: first mandibular with upper and lower jaws, second hyoid suspending jaws to skull via hyomandibula, following five branchial, first four bearing gills and fifth usually without. Bony operculum protects four gills and helps pump water. Ossification is both endochondral and intramembranous. Notice: seven visceral arches, five branchial, four gills — do not mix numbers."
     ]
    ],
    "key": [
@@ -1068,7 +1500,9 @@
     "Homocercal tail: Lobes externally equal, as in Bolti",
     "Operculum: Bony cover over the four gills",
     "Occipital segment: Four bones: supra-, basi- and paired exoccipitals",
-    "Endochondral ossification: Transformation of cartilage into bone"
+    "Endochondral ossification: Transformation of cartilage into bone",
+    "Ray-fins are most bony fishes; lobe-fins are coelacanth and lungfish, source of tetrapods",
+    "Seven visceral arches, five branchial, four gills under one operculum"
    ],
    "table": {
     "headers": [
@@ -1091,6 +1525,18 @@
      [
       "Occipital segment",
       "Four bones: supra-, basi- and paired exoccipitals"
+     ],
+     [
+      "Actinopterygii",
+      "Ray-finned fishes such as Bolti"
+     ],
+     [
+      "Sarcopterygii",
+      "Lobe-finned fishes such as coelacanth and lungfish"
+     ],
+     [
+      "Otoliths",
+      "Inner-ear structures for balance, hearing and ageing"
      ]
     ]
    },
@@ -1126,12 +1572,26 @@
     [
      "Lateral line",
      "Sense organ along the body side; two in Bolti"
+    ],
+    [
+     "Actinopterygii",
+     "Ray-finned fishes such as Bolti"
+    ],
+    [
+     "Sarcopterygii",
+     "Lobe-finned fishes such as coelacanth and lungfish"
+    ],
+    [
+     "Otoliths",
+     "Inner-ear structures for balance, hearing and ageing"
     ]
    ],
    "mistakes": [
     "The cranium has three segments, not four; the occipital has four bones.",
     "Visceral arches are seven, branchial arches five.",
-    "Skeleton has replacing and dermal bones together, not dermal only."
+    "Skeleton has replacing and dermal bones together, not dermal only.",
+    "Catfish is bony despite lacking scales; scales are not required for all bony fishes.",
+    "Fish eye lens is spherical and movable, not shape-changing like human lens."
    ],
    "summary": "Recognize Bolti by cycloid scales, homocercal tail, operculum and three-segment cranium. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1142,6 +1602,10 @@
     [
      "What is meant by Homocercal tail?",
      "Lobes externally equal, as in Bolti"
+    ],
+    [
+     "From which bony fish group did tetrapods arise?",
+     "Sarcopterygii, lobe-finned fishes like coelacanth and lungfish"
     ]
    ],
    "keywords": [
@@ -1151,7 +1615,11 @@
     "cycloid",
     "homocercal",
     "operculum",
-    "Osteichthyes and Bolti: external form, skull and tail types"
+    "Osteichthyes and Bolti: external form, skull and tail types",
+    "Bony fish classification: ray, lobe, lung",
+    "Four scale types compared",
+    "Fins, lateral line and senses",
+    "Skull, visceral arches and their fate"
    ],
    "order": 9,
    "source": "Bolti lecture 2026 pp.4–9; course book pp.98–118",
@@ -1191,6 +1659,22 @@
     [
      "Cartilaginous versus bony",
      "Cartilaginous: cartilaginous skeleton, placoid scales, heterocercal tail, exposed slits without operculum, no swim bladder, internal fertilization and a cloaca. Bony: bony skeleton, cycloid or ctenoid scales, homocercal tail, operculum, usually a swim bladder, usually external fertilization and two separate apertures."
+    ],
+    [
+     "Swim bladder: open and closed",
+     "The swim bladder arises as a dorsal diverticulum of the anterior gut. In physostomous fishes like carp and salmon a pneumatic duct keeps it connected to the oesophagus, so the fish gulps or expels air. In physoclistous fishes like Bolti and perch the duct is lost in adults; the gas gland secretes gases from blood into the bladder cavity and the oval absorbs them when buoyancy must fall. Functions are hydrostatic, respiratory in some species, sound production and vibration transmission to inner ear in cyprinids. Never excretory. Notice: Bolti is physoclistous, carp physostomous."
+    ],
+    [
+     "Circulation and double-pump respiration",
+     "Bolti heart: sinus venosus, atrium, ventricle and elastic bulbus arteriosus absorbing ventricular pulse; true chambers atrium and ventricle, single circulation through four gills then body. Respiration is a double pump: mouth opens and buccal cavity expands admitting water; mouth closes, buccal cavity contracts and opercular cavity expands passing water over gills; operculum contracts expelling water posteriorly — near-continuous flow with countercurrent in filaments. Notice: bulbus arteriosus in bony fishes functionally corresponds to conus arteriosus in cartilaginous."
+    ],
+    [
+     "Excretion and osmoregulation, fresh and salt",
+     "Bolti kidneys are mesonephric on the dorsal body wall; urine exits by a urinogenital aperture separate from anus, no cloaca. Freshwater fish like Bolti is hypertonic to its medium, water enters osmotically, so it excretes much dilute urine, does not drink, and absorbs salts by gill chloride cells. Marine bony fish is hypotonic to sea, loses water, drinks seawater, excretes little concentrated urine and expels excess salt by gill chloride cells. Excretion is mainly ammonia leaving via gills. Notice: freshwater does not drink, much urine; marine drinks, little urine."
+    ],
+    [
+     "Bolti reproduction, mouthbrooding, full comparison",
+     "Bolti fertilisation is usually external but it mouthbroods: female lays eggs, male fertilises them, then she collects them in her mouth incubating until hatching and fry swimming, sheltering them back in her mouth when threatened. Full comparison: cartilaginous — cartilage skeleton, placoid scales, heterocercal tail, exposed slits, no bladder, internal fertilisation, cloaca, urea excretion, rectal gland; bony — bony skeleton, cycloid or ctenoid scales, homocercal tail, operculum, bladder usually, external fertilisation usually, two separate openings, ammonia excretion. Notice: mouthbrooding is parental care, not internal fertilisation."
     ]
    ],
    "key": [
@@ -1198,7 +1682,9 @@
     "Gas gland: Secretes gases into the swim-bladder lumen",
     "Oval: Region absorbing gas from the swim bladder",
     "Bulbus arteriosus: Elastic part after the bony-fish ventricle",
-    "Hydrostatic function: Adjusting buoyancy by changing bladder gas"
+    "Hydrostatic function: Adjusting buoyancy by changing bladder gas",
+    "Bolti physoclistous, carp physostomous; gas gland secretes, oval absorbs",
+    "Freshwater does not drink, much dilute urine; marine drinks, little concentrated urine"
    ],
    "table": {
     "headers": [
@@ -1221,6 +1707,18 @@
      [
       "Bulbus arteriosus",
       "Elastic part after the bony-fish ventricle"
+     ],
+     [
+      "Physostomous",
+      "Bladder connected to oesophagus, e.g. carp"
+     ],
+     [
+      "Physoclistous",
+      "Bladder duct lost in adult, e.g. Bolti"
+     ],
+     [
+      "Mouthbrooding",
+      "Carrying eggs and fry in mother's mouth, e.g. Bolti"
      ]
     ]
    },
@@ -1256,12 +1754,26 @@
     [
      "Respiratory mechanism",
      "Pumping water by buccal cavity and operculum"
+    ],
+    [
+     "Physostomous",
+     "Bladder connected to oesophagus, e.g. carp"
+    ],
+    [
+     "Physoclistous",
+     "Bladder duct lost in adult, e.g. Bolti"
+    ],
+    [
+     "Mouthbrooding",
+     "Carrying eggs and fry in mother's mouth, e.g. Bolti"
     ]
    ],
    "mistakes": [
     "The swim bladder is not excretory and arises from the anterior gut.",
     "The gas gland secretes into the bladder lumen, not its own.",
-    "Bolti heart: two true chambers with accessory sinus and bulbus."
+    "Bolti heart: two true chambers with accessory sinus and bulbus.",
+    "Mouthbrooding in Bolti does not mean internal fertilisation.",
+    "Freshwater fish does not drink; marine bony fish drinks."
    ],
    "summary": "Understand swim-bladder origin and functions, and compare cartilaginous and bony fishes on exam points. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1272,6 +1784,10 @@
     [
      "What is meant by Gas gland?",
      "Secretes gases into the swim-bladder lumen"
+    ],
+    [
+     "How does Bolti adjust bladder gas without oesophageal duct?",
+     "Gas gland secretes gas into its cavity, oval absorbs it"
     ]
    ],
    "keywords": [
@@ -1280,7 +1796,11 @@
     "المثانة الهوائية",
     "gas gland",
     "مقارنة الأسماك",
-    "Bolti systems, swim bladder, and cartilaginous versus bony fishes"
+    "Bolti systems, swim bladder, and cartilaginous versus bony fishes",
+    "Swim bladder: open and closed",
+    "Circulation and double-pump respiration",
+    "Excretion and osmoregulation, fresh and salt",
+    "Bolti reproduction, mouthbrooding, full comparison"
    ],
    "order": 10,
    "source": "Bolti lecture 2026 pp.10–11; course book pp.104–124",
@@ -1320,6 +1840,22 @@
     [
      "The three orders",
      "Apoda: limbless burrowers with long worm-like bodies in the tropics. Urodela: salamanders and newts with long bodies and tails aiding locomotion on land and in water. Anura: frogs and toads that lost the tail and specialized for jumping. Eggs and wastes exit through the cloaca."
+    ],
+    [
+     "Water to land: gains and shortcomings",
+     "Amphibians are the first tetrapods: paired pentadactyl limbs bearing the body, lungs for air breathing, three-chambered heart with double circulation, middle ear with columella, eyelids and tear glands protecting eyes on land. But shortcomings tie them to water: moist permeable skin losing water, jelly eggs without embryonic membranes or shell drying on land, aquatic gilled larvae, variable temperature. Their double life is real, not just a name. They arose from lobe-finned fishes with lobed fins and primitive lungs. Notice: every terrestrial adaptation has a matching shortcoming explaining return to water."
+    ],
+    [
+     "Skeleton, limbs and skull",
+     "Skull broad and flat with two occipital condyles joining the first vertebra, fewer bones than fishes. Vertebral column short in anurans: one cervical, seven trunk, one sacral vertebra and a urostyle from fused caudal vertebrae absorbing jumping shock. Hind limbs longer than forelimbs in frogs for jumping, webbed toes, usually no true claws. Urodeles keep a tail, longer column and roughly equal limbs for walking and swimming. Apodans secondarily lost limbs and girdles for burrowing. Notice: two occipital condyles in amphibians and mammals, one in reptiles and birds."
+    ],
+    [
+     "Excretion, reproduction, tadpole metamorphosis",
+     "Kidneys mesonephric; larva excretes ammonia, adult mostly urea; urinary bladder stores water reabsorbed in drought; eggs, faeces and urine exit via cloaca. Fertilisation external in most frogs by amplexus, male squeezing female abdomen as she lays eggs he fertilises; internal in most urodeles and apodans. Tadpole is aquatic with gills, tail, two-chambered heart and long herbivorous gut; at metamorphosis hind legs then forelegs appear, gills and tail are resorbed, lungs form, gut shortens and it becomes mostly carnivorous, driven by thyroxine. Notice: hind legs first in the frog."
+    ],
+    [
+     "Comparing orders and exceptions",
+     "Apoda such as caecilians: legless, tropical burrowers, eyes reduced under skin, internal fertilisation, skin with rings and sometimes minute scales. Urodela such as salamanders, newts and axolotl: permanent tail and equal limbs, some retaining external gills as adults, lungless salamanders breathing only by skin and mouth lining. Anura such as frogs and toads: tail lost in adult, jumping hind legs, smooth skin in frogs and rough relatively dry skin in toads. Notice: axolotl retains larval characters while sexually mature."
     ]
    ],
    "key": [
@@ -1327,7 +1863,9 @@
     "Urodela: Salamanders and newts with locomotor tails",
     "Anura: Frogs that lost the tail and specialized for jumping",
     "Respiratory skin: Moist highly vascular skin exchanging gases",
-    "Columella: Single auditory ossicle of the middle ear"
+    "Columella: Single auditory ossicle of the middle ear",
+    "Two occipital condyles, short column with urostyle in anurans, hind legs first in metamorphosis",
+    "Gilled herbivorous tadpole transforms by thyroxine to lunged mostly carnivorous adult"
    ],
    "table": {
     "headers": [
@@ -1350,6 +1888,18 @@
      [
       "Respiratory skin",
       "Moist highly vascular skin exchanging gases"
+     ],
+     [
+      "Urostyle",
+      "Bone from fused caudal vertebrae in frog"
+     ],
+     [
+      "Amplexus",
+      "Male frog clasping female during egg laying"
+     ],
+     [
+      "Tadpole",
+      "Aquatic gilled amphibian larva with tail"
      ]
     ]
    },
@@ -1385,12 +1935,26 @@
     [
      "Double life",
      "Aquatic larvae, terrestrial adults returning to water to breed"
+    ],
+    [
+     "Urostyle",
+     "Bone from fused caudal vertebrae in frog"
+    ],
+    [
+     "Amplexus",
+     "Male frog clasping female during egg laying"
+    ],
+    [
+     "Tadpole",
+     "Aquatic gilled amphibian larva with tail"
     ]
    ],
    "mistakes": [
     "Apoda are legless, Anura tailless; do not confuse them.",
     "Heart is three-chambered: two auricles, one ventricle.",
-    "Skin is a true respiratory organ, not just a covering."
+    "Skin is a true respiratory organ, not just a covering.",
+    "Apodans secondarily lost legs for burrowing, not primitively limbless like fishes.",
+    "Lungless salamanders are an exception breathing by skin and mouth lining only."
    ],
    "summary": "Recognize amphibians by their double life, moist respiratory skin, and orders Apoda, Urodela and Anura. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1401,6 +1965,10 @@
     [
      "What is meant by Urodela?",
      "Salamanders and newts with locomotor tails"
+    ],
+    [
+     "Order of leg appearance and tail loss in frog metamorphosis?",
+     "Hind then forelegs, then resorption of gills and tail"
     ]
    ],
    "keywords": [
@@ -1410,7 +1978,11 @@
     "Urodela",
     "Anura",
     "frog",
-    "Amphibia: general characters and the three orders"
+    "Amphibia: general characters and the three orders",
+    "Water to land: gains and shortcomings",
+    "Skeleton, limbs and skull",
+    "Excretion, reproduction, tadpole metamorphosis",
+    "Comparing orders and exceptions"
    ],
    "order": 11,
    "source": "Amphibia material, Dr Mohsen, pp.85–87",
@@ -1450,6 +2022,22 @@
     [
      "Heart and aortic arches",
      "The amphibian heart has sinus venosus, two auricles, one ventricle and truncus arteriosus: three-chambered. The typical number of aortic arches is six pairs, as in all vertebrate embryos. In tailless amphibians arches 1, 2 and 5 disappear; the third forms the carotid, the fourth the systemic and the sixth the pulmocutaneous arch."
+    ],
+    [
+     "Incomplete double circulation, ventricular mixing",
+     "Frog heart: sinus venosus receiving body blood, right atrium for deoxygenated and left for oxygenated blood from lungs and skin, one muscular ventricle with trabeculae reducing mixing, truncus arteriosus with spiral valve directing blood. Circulation is double: pulmocutaneous to lungs and skin, systemic to body, but incomplete because blood partly mixes in the single ventricle. Red cells are nucleated and oval. When diving, lung flow falls and skin flow rises. Notice: two atria separate incoming blood, one ventricle partly mixes it."
+    ],
+    [
+     "Fate of the six arches as a table",
+     "The typical number is six pairs of aortic arches in vertebrate embryos. In adult frog arches 1, 2 and 5 disappear completely. Third is carotid supplying head and brain, with carotid body sensing pressure and oxygen. Fourth is systemic, its right and left arches joining posteriorly into dorsal aorta distributing to body. Sixth is pulmocutaneous going to lungs and skin. No fifth arch persists in amphibians, reptiles, birds and mammals generally. Notice: survivors 3 carotid, 4 systemic, 6 pulmocutaneous — learn numbers with functions."
+    ],
+    [
+     "Seasonal respiration, hibernation, skin",
+     "In summer on land pulmonary and buccopharyngeal respiration dominate, cutaneous supplementary; in water and winter hibernation buried in mud, cutaneous becomes main as metabolism and heart rate fall. Skin is moist with mucous glands and dense capillary network, attached to body by lymph sacs, and must stay moist for gas exchange. Lungs are simple sacs with internal septa increasing surface; no diaphragm or movable ribs as in mammals, so pumping is by throat not chest. Notice: frog pumps air with its throat, does not inhale with its chest."
+    ],
+    [
+     "Frog nervous, excretory, reproductive",
+     "Brain five regions with olfactory lobes, cerebral hemispheres, optic lobes, small cerebellum and medulla; ten cranial nerve pairs; eye with transparent third eyelid nictitating membrane; middle ear with external tympanum and columella. Kidneys mesonephric on dorsal body wall; urine stored in urinary bladder opening into cloaca, its water reabsorbed in drought; excretion urea in adult, ammonia in tadpole. Sexes separate; male smaller with vocal sac and thumb pad in breeding season; fertilisation external by amplexus, jelly eggs in water. Notice: urinary bladder is a water store, not merely a urine passage."
     ]
    ],
    "key": [
@@ -1457,7 +2045,9 @@
     "Buccopharyngeal respiration: Through the buccopharyngeal lining by throat movements",
     "Aspiration: Air passing from outside into the buccopharyngeal cavity",
     "Inspiration: Forcing air from the buccopharyngeal cavity into the lungs",
-    "Expiration: Air leaving the lungs to the outside"
+    "Expiration: Air leaving the lungs to the outside",
+    "Surviving arches 3 carotid, 4 systemic, 6 pulmocutaneous; 1, 2, 5 disappear",
+    "Incomplete double circulation from partial mixing in one ventricle despite separate atria"
    ],
    "table": {
     "headers": [
@@ -1480,6 +2070,18 @@
      [
       "Inspiration",
       "Forcing air from the buccopharyngeal cavity into the lungs"
+     ],
+     [
+      "Carotid body",
+      "Pressure and oxygen receptor on third arch"
+     ],
+     [
+      "Nictitating membrane",
+      "Transparent third eyelid protecting frog eye"
+     ],
+     [
+      "Vocal sac",
+      "Male frog sac amplifying croaking"
      ]
     ]
    },
@@ -1515,12 +2117,26 @@
     [
      "Glottis",
      "Laryngeal opening leading to the lungs"
+    ],
+    [
+     "Carotid body",
+     "Pressure and oxygen receptor on third arch"
+    ],
+    [
+     "Nictitating membrane",
+     "Transparent third eyelid protecting frog eye"
+    ],
+    [
+     "Vocal sac",
+     "Male frog sac amplifying croaking"
     ]
    ],
    "mistakes": [
     "In buccopharyngeal respiration the external nares stay open, not closed.",
     "Aspiration is into the buccopharyngeal cavity; inspiration into the lungs.",
-    "Typical arches are six pairs; 3, 4 and 6 persist."
+    "Typical arches are six pairs; 3, 4 and 6 persist.",
+    "No diaphragm in frog; air pumping is by throat not chest.",
+    "Fifth arch does not persist in adult frog despite embryonic presence."
    ],
    "summary": "Explain the adult frog's three respiratory modes, pulmonary steps, and fate of the six aortic arches. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1531,6 +2147,10 @@
     [
      "What is meant by Buccopharyngeal respiration?",
      "Through the buccopharyngeal lining by throat movements"
+    ],
+    [
+     "Which arches persist in frog and each function?",
+     "3 carotid to head, 4 systemic to body, 6 pulmocutaneous to lungs and skin"
     ]
    ],
    "keywords": [
@@ -1539,7 +2159,11 @@
     "aortic arches",
     "buccopharyngeal",
     "aspiration",
-    "Frog respiration, heart and aortic arches"
+    "Frog respiration, heart and aortic arches",
+    "Incomplete double circulation, ventricular mixing",
+    "Fate of the six arches as a table",
+    "Seasonal respiration, hibernation, skin",
+    "Frog nervous, excretory, reproductive"
    ],
    "order": 12,
    "source": "Amphibia material, Dr Mohsen, pp.88–94",
@@ -1579,6 +2203,22 @@
     [
      "Heart and arches",
      "The heart is incompletely four-chambered: two auricles and a partly divided ventricle, except crocodiles with a completely divided ventricle. Persisting arches are 3, 4 and 6: third carotid, fourth forming right and left systemic arches joining posteriorly into the dorsal aorta, sixth pulmonary. Blood partly mixes in the dorsal aorta."
+    ],
+    [
+     "Amniotic egg membranes and functions",
+     "Reptile egg shell is leathery or calcareous and porous, allowing gas exchange and preventing drying; inside are four embryonic membranes: amnion, fluid sac protecting embryo from shock and drying; chorion, outer membrane for gas exchange with shell; allantois, sac storing semi-solid nitrogenous waste and assisting respiration; yolk sac feeding embryo. Albumen supplies water and protein. With this egg reproduction became fully independent of water, laid on land even in sea turtles and crocodiles. Notice: allantois for waste and respiration, amnion for protection only."
+    ],
+    [
+     "Full classification with examples and shell",
+     "Anapsida, turtles Testudines: shell of domed dorsal carapace and flat ventral plastron of bony plates covered by horny scutes, vertebrae and ribs fused to carapace, no teeth but horny beak, eggs always terrestrial. Diapsida: Lepidosauria including New Zealand tuatara Rhynchocephalia, a living fossil, and Squamata lizards, snakes and legless glass lizards; Archosauria including Crocodilia, extinct dinosaurs and evolutionarily birds. Notice: birds are archosaurs evolutionarily although studied as a separate class."
+    ],
+    [
+     "Circulatory, respiratory, excretory",
+     "Heart two atria and partly divided ventricle in most reptiles with partial mixing, except crocodiles with fully divided four chambers and foramen of Panizza connecting systemic arches. Surviving arches 3 carotid, 4 right and left systemic joining into dorsal aorta, 6 pulmonary. Respiration pulmonary by rib movement; snake lungs one usually reduced; turtles pump air by limb muscles because of rigid shell. Kidneys metanephric, excretion semi-solid uric acid, urinary bladder in turtles and lizards, usually absent in snakes and crocodiles. Notice: crocodile has four complete chambers despite ectothermy."
+    ],
+    [
+     "Senses and trapping exceptions",
+     "Jacobson's vomeronasal organ in roof of lizard and snake mouth detects scent molecules collected by forked flicking tongue. Pit vipers and some boas have heat pits between eye and nostril sensing infrared from warm prey. Chameleon eyes move independently and tongue is long and projectile. Some lizards and snakes are viviparous or ovoviviparous, not egg-laying; some reproduce parthenogenetically like whiptail lizards. Sea turtles lay eggs on land despite marine life; sea snakes usually give birth in water. Notice: not all reptiles lay eggs or live on land."
     ]
    ],
    "key": [
@@ -1586,7 +2226,9 @@
     "Plastron: Flat ventral part of the turtle shell",
     "Uric acid: Semi-solid excretion saving water in reptiles",
     "Occipital condyle: Single in reptiles, joining skull to vertebral column",
-    "Squamata: Lizards and snakes among diapsids"
+    "Squamata: Lizards and snakes among diapsids",
+    "Egg membranes: amnion protection, chorion gases, allantois waste/respiration, yolk sac food",
+    "Crocodiles fully divided ventricle with foramen of Panizza; other reptiles partial"
    ],
    "table": {
     "headers": [
@@ -1609,6 +2251,18 @@
      [
       "Occipital condyle",
       "Single in reptiles, joining skull to vertebral column"
+     ],
+     [
+      "Allantois",
+      "Membrane storing embryo waste and assisting respiration"
+     ],
+     [
+      "Jacobson's organ",
+      "Smell organ in roof of snake and lizard mouth"
+     ],
+     [
+      "Foramen of Panizza",
+      "Opening connecting systemic arches in crocodiles"
      ]
     ]
    },
@@ -1644,12 +2298,26 @@
     [
      "Three-chambered cloaca",
      "Coprodaeum, urodaeum and proctodaeum in reptiles"
+    ],
+    [
+     "Allantois",
+     "Membrane storing embryo waste and assisting respiration"
+    ],
+    [
+     "Jacobson's organ",
+     "Smell organ in roof of snake and lizard mouth"
+    ],
+    [
+     "Foramen of Panizza",
+     "Opening connecting systemic arches in crocodiles"
     ]
    ],
    "mistakes": [
     "Eggs are laid on land even in aquatic reptiles.",
     "Ventricle partly divided except crocodiles, completely.",
-    "Turtles have no teeth; a horny beak and anapsid skull."
+    "Turtles have no teeth; a horny beak and anapsid skull.",
+    "Not all reptiles lay eggs; some are viviparous, some parthenogenetic.",
+    "Sea turtle lays eggs on land despite marine life."
    ],
    "summary": "Describe reptilian land adaptation, classification, the turtle shell, and the incompletely divided heart except in crocodiles. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1660,6 +2328,10 @@
     [
      "What is meant by Plastron?",
      "Flat ventral part of the turtle shell"
+    ],
+    [
+     "Functions of amnion and allantois in reptile egg?",
+     "Amnion fluid protection; allantois waste storage and respiration"
     ]
    ],
    "keywords": [
@@ -1669,7 +2341,11 @@
     "Diapsida",
     "carapace",
     "crocodiles",
-    "Reptiles: first true terrestrial vertebrates, classification and heart"
+    "Reptiles: first true terrestrial vertebrates, classification and heart",
+    "Amniotic egg membranes and functions",
+    "Full classification with examples and shell",
+    "Circulatory, respiratory, excretory",
+    "Senses and trapping exceptions"
    ],
    "order": 13,
    "source": "Reptiles material, Dr Mohsen, pp.95–102",
@@ -1709,6 +2385,22 @@
     [
      "Flight adaptation",
      "A streamlined boat-shaped body reduces air resistance; massive flight muscles, pectoralis major for the downstroke and minor for the upstroke, attach to a large keeled sternum. Lightness comes from pneumatic bones, loss of teeth and some bones, reduced tail, short rectum, no urinary bladder and one ovary. Rigidity comes from fused vertebrae except cervicals, and energy from efficient respiration and circulation."
+    ],
+    [
+     "Feather types, structure and moulting",
+     "Feathers are horny keratin skin derivatives like reptile scales. Quill feathers on wing and tail for flight and steering, contour feathers covering body for streamlining and insulation, down beneath contour trapping air for warmth, filoplumes sensory around beak. Flight feather has rachis shaft and calamus quill embedded in skin, barbs with hooklets barbules interlocking like a zip into a coherent vane, repaired by beak with oil from uropygial preen gland. Feathers moult periodically, gradually not all at once usually. Notice: feathers insulate and fly, not flight only."
+    ],
+    [
+     "Integrated light flight skeleton",
+     "Bones are pneumatic, hollow connected to air sacs, light and strong with internal struts. Skull large-eyed with fused bones and horny beak without teeth. Cervical vertebrae many and flexible for head movement, thoracic fused, sacral fused with pelvis as synsacrum, last caudal fused as pygostyle bearing tail feathers. Sternum with huge keel anchoring flight muscles: pectoralis major depresses wing, minor raises it by tendon pulley. Wing bones humerus, radius, ulna and fused hand with reduced fingers; leg bones fused such as tibiotarsus. Notice: bone fusion gives rigidity, hollowness lightness."
+    ],
+    [
+     "Unidirectional respiration, complete circulation",
+     "Lungs are small and relatively rigid, not expanding like mammals; nine flexible air sacs act as bellows: first inhalation fills posterior sacs, exhalation pushes their air through lungs, second inhalation moves air to anterior sacs, final exhalation expels it, so air passes lungs one way during both inhalation and exhalation, extracting oxygen very efficiently for flight. Sacs do not exchange gases directly. Heart four fully separated chambers, large and fast-beating; surviving systemic arch is right fourth only. Notice: two full breath cycles for air to cross lungs and exit."
+    ],
+    [
+     "Excretion, reproduction, feet and beaks",
+     "Kidneys metanephric, excretion white semi-solid uric acid leaving with faeces via cloaca, no urinary bladder saving weight except ostrich. Female usually left ovary and oviduct only, right reduced; egg with hard calcareous shell and four membranes like reptiles, incubated by body heat with parental care. Beaks adapted: conical for seed cracking, hooked for predation, flat for filter feeding in ducks, long for nectar. Feet for perching with opposing toes, swimming with webs, running with reduced toes — ostrich two toes. Notice: usually one working left ovary, not two."
     ]
    ],
    "key": [
@@ -1716,7 +2408,9 @@
     "Crop: Oesophageal pouch storing food",
     "Proventriculus: True stomach secreting acid and pepsin",
     "Gizzard: Muscular stomach grinding food with grit",
-    "Air sacs: Nine sacs making airflow unidirectional"
+    "Air sacs: Nine sacs making airflow unidirectional",
+    "Nine sacs as bellows, unidirectional air through rigid lungs, two breath cycles per air parcel",
+    "Usually one working left ovary, no urinary bladder, uric acid excretion"
    ],
    "table": {
     "headers": [
@@ -1739,6 +2433,18 @@
      [
       "Gizzard",
       "Muscular stomach grinding food with grit"
+     ],
+     [
+      "Uropygial gland",
+      "Oil gland birds use to preen feathers"
+     ],
+     [
+      "Pygostyle",
+      "Fused caudal vertebrae bearing tail feathers"
+     ],
+     [
+      "Down feathers",
+      "Soft insulating feathers under contour feathers"
      ]
     ]
    },
@@ -1774,12 +2480,26 @@
     [
      "Pectoralis major",
      "Moves the wing in the powerful downstroke"
+    ],
+    [
+     "Uropygial gland",
+     "Oil gland birds use to preen feathers"
+    ],
+    [
+     "Pygostyle",
+     "Fused caudal vertebrae bearing tail feathers"
+    ],
+    [
+     "Down feathers",
+     "Soft insulating feathers under contour feathers"
     ]
    ],
    "mistakes": [
     "Air sacs are nine, not seven, and do not directly exchange gases.",
     "Crop stores, gizzard grinds; do not confuse them.",
-    "The persisting systemic arch in birds is the right fourth."
+    "The persisting systemic arch in birds is the right fourth.",
+    "Air sacs are bellows, not gas-exchange surface; exchange is in lungs.",
+    "Ostrich is an exception with urinary bladder and only two toes."
    ],
    "summary": "Explain bird feathers, feet, digestive and respiratory systems with nine air sacs, and flight adaptations. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1790,6 +2510,10 @@
     [
      "What is meant by Crop?",
      "Oesophageal pouch storing food"
+    ],
+    [
+     "How many breath cycles for air to cross bird lungs and exit?",
+     "Two full cycles via posterior then anterior sacs"
     ]
    ],
    "keywords": [
@@ -1800,7 +2524,11 @@
     "crop",
     "gizzard",
     "flight adaptation",
-    "Birds: feathers, air sacs and flight adaptation"
+    "Birds: feathers, air sacs and flight adaptation",
+    "Feather types, structure and moulting",
+    "Integrated light flight skeleton",
+    "Unidirectional respiration, complete circulation",
+    "Excretion, reproduction, feet and beaks"
    ],
    "order": 14,
    "source": "Aves–Mammals material, Dr Mohsen",
@@ -1840,6 +2568,22 @@
     [
      "Heart and arches",
      "The heart is four-chambered: two auricles and two ventricles keeping oxygenated and deoxygenated blood apart. Arch arrangement resembles birds except the systemic arch is the left fourth with the lateral dorsal aorta behind it, while the right fourth contributes to the right subclavian artery. The alimentary canal usually ends in a separate anus, not a cloaca."
+    ],
+    [
+     "Skin, glands and hair",
+     "Mammal skin is thick with glands: mammary in females secreting milk from modified sweat glands, usually with nipples except monotremes secreting onto skin patches; sweat glands for cooling in many; sebaceous lubricating hair and skin; scent glands for communication. Keratin hair insulates and senses touch as whiskers, greatly reduced in whales and elephants; aquatic platypus has dense fur. Claws, nails, hooves and horns are horny skin derivatives. Subcutaneous fat insulates aquatically in whales. Notice: mammary gland marks the class; hair may be greatly reduced exceptionally."
+    ],
+    [
+     "Skeleton: cervicals, teeth, diaphragm",
+     "Seven cervical vertebrae in almost all mammals from mouse to giraffe, rare exceptions in sloths and manatees. Skull with two occipital condyles, lower jaw a single dentary bone articulating with squamosal, three ear ossicles: malleus, incus, stapes. Teeth heterodont — incisors, canines, premolars, molars — replaced once usually, diphyodont. Diaphragm separates chest from abdomen and is a main respiratory muscle. Limbs under body, not sprawling as reptiles; knee joint forward, elbow backward. Notice: seven cervicals despite neck length differences."
+    ],
+    [
+     "Circulatory, respiratory, nervous",
+     "Heart four fully separated chambers, systemic arch left fourth only, red cells disc-shaped without nuclei carrying more oxygen. Lungs spongy with millions of alveoli increasing exchange surface; breathing by diaphragm and ribs, no air sacs. Brain with large neocortex for learning and memory, cerebellum for balance, smell and hearing usually advanced, colour vision in primates. Internal constant temperature with hair, fat and high metabolism. Notice: left arch in mammals, right in birds — a repeated exam reversal."
+    ],
+    [
+     "Excretion, reproduction, placenta, exceptions",
+     "Kidneys metanephric bean-shaped, excretion urea in liquid urine, urinary bladder and urethra separate from anus usually, no cloaca except monotremes. Placental embryo fed by true placenta in uterus, gestation by animal size. Marsupial gives birth to bean-sized young crawling to pouch and attaching to nipple. Monotremes lay eggs and suckle without nipples; platypus has duck bill, venom in male hind spur and senses prey electricity. Whales and bats are mammals despite water and flight, giving birth and suckling. Notice: live birth is not required; suckling is the mark."
     ]
    ],
    "key": [
@@ -1847,7 +2591,9 @@
     "Monotremes: Egg-laying mammals: echidna and platypus",
     "Marsupials: Bear incompletely developed young usually completing growth in a pouch",
     "Placentals: Embryo nourished through the placenta in the uterus",
-    "Placenta: Organ connecting embryo to uterine wall for nourishment"
+    "Placenta: Organ connecting embryo to uterine wall for nourishment",
+    "Seven cervical vertebrae, three ear ossicles, heterodont teeth, diaphragm",
+    "Suckling marks mammals, not live birth; monotremes lay eggs and suckle"
    ],
    "table": {
     "headers": [
@@ -1870,6 +2616,18 @@
      [
       "Placentals",
       "Embryo nourished through the placenta in the uterus"
+     ],
+     [
+      "Alveoli",
+      "Minute sacs in mammal lung for gas exchange"
+     ],
+     [
+      "Heterodont teeth",
+      "Incisors, canines and molars differing in form and function"
+     ],
+     [
+      "Neocortex",
+      "Mammal brain cortex for learning and memory"
      ]
     ]
    },
@@ -1905,12 +2663,26 @@
     [
      "Right subclavian artery",
      "Proximal part from the right fourth arch in mammals"
+    ],
+    [
+     "Alveoli",
+     "Minute sacs in mammal lung for gas exchange"
+    ],
+    [
+     "Heterodont teeth",
+     "Incisors, canines and molars differing in form and function"
+    ],
+    [
+     "Neocortex",
+     "Mammal brain cortex for learning and memory"
     ]
    ],
    "mistakes": [
     "Monotremes lay eggs although they are suckling mammals.",
     "Marsupial young are incomplete; placentals develop in the uterus.",
-    "Systemic arch is left in mammals, right in birds."
+    "Systemic arch is left in mammals, right in birds.",
+    "Whale and bat are mammals giving birth and suckling despite water and flight.",
+    "Platypus lays eggs, suckles without nipples, male is venomous."
    ],
    "summary": "Recognize mammals by hair, mammary glands and parental care, and their monotreme, marsupial and placental groups. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -1921,6 +2693,10 @@
     [
      "What is meant by Monotremes?",
      "Egg-laying mammals: echidna and platypus"
+    ],
+    [
+     "What unites platypus, whale and bat as mammals?",
+     "Mammary glands suckling young, hair at some stage, endothermy"
     ]
    ],
    "keywords": [
@@ -1929,7 +2705,11 @@
     "monotremes",
     "marsupials",
     "placentals",
-    "Mammals: mammary glands and the three groups"
+    "Mammals: mammary glands and the three groups",
+    "Skin, glands and hair",
+    "Skeleton: cervicals, teeth, diaphragm",
+    "Circulatory, respiratory, nervous",
+    "Excretion, reproduction, placenta, exceptions"
    ],
    "order": 15,
    "source": "Aves–Mammals material, Dr Mohsen; three types of mammals reading",
@@ -1962,6 +2742,22 @@
     [
      "Joints and pentadactyl limb",
      "A joint is where two bones meet; three types: immovable like cranial sutures, slightly movable like a symphysis, and freely movable synovial with synovial fluid reducing friction. Ball-and-socket in shoulder and hip allows all movements except gliding; hinge in knee and between phalanges moves in one plane. Pentadactyl limb: one proximal bone (humerus/femur), then two (radius and ulna / tibia and fibula), then wrist/ankle, metapodials and five digits with phalanges."
+    ],
+    [
+     "Fate of jaw and hyoid cartilages across groups",
+     "First visceral arch is mandibular: upper palatoquadrate and lower Meckel's cartilage. In cartilaginous fishes second hyoid arch suspends jaws by hyomandibula — hyostylic suspension. In bony fishes methyostylic suspension with hyomandibula and other bones helping. In tetrapods except mammals upper jaw fuses to skull and hyomandibula becomes columella transmitting sound in middle ear. In mammals quadrate becomes incus, articular from Meckel's becomes malleus, hyomandibula becomes stapes, and dentary articulates with squamosal — craniostylic suspension. Notice: mammal ear ossicles were jaw bones of ancestors."
+    ],
+    [
+     "Temporal fossae, jaw muscles, classification",
+     "Temporal fossae are openings behind eye socket through which jaw muscles pass and bulge when contracting, increasing bite force. Anapsid no fossa in turtles, muscles inside skull. Synapsid one low fossa in mammals and ancestors. Diapsid two fossae upper and lower in tuatara and crocodiles, modified by bar loss in lizards and snakes widening jaw movement for swallowing large prey. Parapsid one high fossa in extinct marine reptiles like ichthyosaurs, none living today. Notice: number and position together; synapsid and parapsid both have one."
+    ],
+    [
+     "Synovial joint types and examples",
+     "Joints are three: immovable fibrous like skull sutures; slightly movable cartilaginous like pubic symphysis and vertebral discs; freely movable synovial with synovial fluid, articular cartilage and ligaments. Synovial types: ball-and-socket shoulder and hip, all movements except gliding; hinge knee, elbow and finger joints in one plane; pivot between first and second cervical vertebrae rotating head; saddle base of human thumb; condyloid wrist; gliding between carpal and tarsal bones. Notice: knee is a modified hinge allowing slight rotation when flexed."
+    ],
+    [
+     "Pentadactyl limb evolution and homologous adaptations",
+     "Pentadactyl limb is one pattern: proximal humerus or femur, then two bones radius and ulna or tibia and fibula, then carpals or tarsals, metapodials and five digits with phalanges. It arose from a lobed fleshy fin and adapted homologously with same bones to different functions: bat wing with long fingers, bird wing with fused reduced fingers, whale flipper with short fingers in a paddle, horse leg with one toe and hoof, grasping human hand. Homology evidences common origin despite different function, opposite analogous similarity like bird and insect wings. Notice: same bones different functions homology; same function different origin analogy."
     ]
    ],
    "key": [
@@ -1969,7 +2765,9 @@
     "Autostylic: Upper jaw fused to skull, lower suspended from it",
     "Craniostylic: Mammal jaw suspension: dentary with squamosal",
     "Anapsid skull: No temporal fossa, as in turtles",
-    "Synapsid skull: One temporal fossa, as in mammals"
+    "Synapsid skull: One temporal fossa, as in mammals",
+    "Mammal ear ossicles from quadrate, articular and hyomandibula, former jaw/suspension bones",
+    "Pentadactyl homology: same bones, different functions, evidence of common origin"
    ],
    "table": {
     "headers": [
@@ -1992,6 +2790,18 @@
      [
       "Anapsid skull",
       "No temporal fossa, as in turtles"
+     ],
+     [
+      "Homology",
+      "Same origin and bones, different functions, e.g. bat and whale limbs"
+     ],
+     [
+      "Analogy",
+      "Same function, different origin, e.g. bird and insect wings"
+     ],
+     [
+      "Pivot joint",
+      "Head-rotating joint between first two cervical vertebrae"
      ]
     ]
    },
@@ -2027,12 +2837,26 @@
     [
      "Hinge joint",
      "Movement in one plane, as the knee"
+    ],
+    [
+     "Homology",
+     "Same origin and bones, different functions, e.g. bat and whale limbs"
+    ],
+    [
+     "Analogy",
+     "Same function, different origin, e.g. bird and insect wings"
+    ],
+    [
+     "Pivot joint",
+     "Head-rotating joint between first two cervical vertebrae"
     ]
    ],
    "mistakes": [
     "Shark hyostylic, mammals craniostylic, amphibians autosystylic.",
     "Synapsid has one fossa, not two.",
-    "Ball-and-socket: all but gliding; hinge: one plane."
+    "Ball-and-socket: all but gliding; hinge: one plane.",
+    "Synapsid and parapsid both have one fossa; difference is low versus high position.",
+    "Bat wing and insect wing are analogous, not homologous."
    ],
    "summary": "Compare jaw-suspension types, temporal fossae, synovial joint types and pentadactyl limb structure. Review the eight terms and common mistakes before the next lesson.",
    "quick": [
@@ -2043,6 +2867,10 @@
     [
      "What is meant by Autostylic?",
      "Upper jaw fused to skull, lower suspended from it"
+    ],
+    [
+     "From which bones came mammal malleus, incus, stapes?",
+     "Articular malleus, quadrate incus, hyomandibula stapes"
     ]
    ],
    "keywords": [
@@ -2053,7 +2881,11 @@
     "synapsid",
     "joints",
     "pentadactyl",
-    "Skull, jaw suspension, joints and the pentadactyl limb"
+    "Skull, jaw suspension, joints and the pentadactyl limb",
+    "Fate of jaw and hyoid cartilages across groups",
+    "Temporal fossae, jaw muscles, classification",
+    "Synovial joint types and examples",
+    "Pentadactyl limb evolution and homologous adaptations"
    ],
    "order": 16,
    "source": "Jaw suspension and joints material, Dr Mohsen",
@@ -11389,6 +12221,514 @@
     "False"
    ],
    "correctIndex": 1
+  },
+  {
+   "id": "ver-q385",
+   "lessonId": "chordata-general",
+   "topic": "Deuterostomes",
+   "question": "An animal whose blastopore becomes anus, nerve cord dorsal tubular, post-anal tail only in larva. Its classification?",
+   "choices": [
+    "Chordate, urochordate",
+    "Protostome annelid",
+    "Adult echinoderm",
+    "Adult hemichordate"
+   ],
+   "correctIndex": 0,
+   "explanation": "Deuterostome with chordate characters only in larva is a urochordate tunicate.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q386",
+   "lessonId": "chordata-general",
+   "topic": "Exoskeleton",
+   "question": "True or false: exoskeleton is a general chordate character because fish scales and bird feathers are skin derivatives.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: Amphioxus and ascidians have none; skin derivatives occur in some vertebrates only.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q387",
+   "lessonId": "hemichordata",
+   "topic": "Classification dispute",
+   "question": "Which evidence best supports the 2026 lecture view that Hemichordata is a separate phylum, not a chordate class?",
+   "choices": [
+    "It has gill slits",
+    "Stomochord is buccal outpocketing not homologous with notochord, no post-anal tail",
+    "Body is tripartite",
+    "It lives in the sea"
+   ],
+   "correctIndex": 1,
+   "explanation": "Absence of true notochord, tubular nerve cord and post-anal tail denies chordate status.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q388",
+   "lessonId": "hemichordata",
+   "topic": "Trunk regions",
+   "question": "Complete: Balanoglossus trunk front to back: ______, ______, ______; excretory organ ______ in proboscis gland.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Order branchial, genital, hepatic; excretion by glomerulus.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "branchial, genital, hepatic, glomerulus"
+  },
+  {
+   "id": "ver-q389",
+   "lessonId": "urochordata",
+   "topic": "Water path",
+   "question": "Correct water path in adult ascidian is?",
+   "choices": [
+    "Atrial siphon, pharynx, oral siphon",
+    "Mouth, stomach, atriopore",
+    "Oral siphon, perforated pharynx, atrial cavity, atrial siphon",
+    "Oral siphon, intestine, atrial siphon"
+   ],
+   "correctIndex": 2,
+   "explanation": "Water enters orally, is filtered through pharyngeal slits, exits atrially.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q390",
+   "lessonId": "urochordata",
+   "topic": "Appendicularian exception",
+   "question": "A pelagic tunicate keeping tail and notochord for life, building a mucus house abandoned every few hours, is?",
+   "choices": [
+    "Ascidia",
+    "Salp",
+    "Balanoglossus",
+    "Oikopleura, an appendicularian"
+   ],
+   "correctIndex": 3,
+   "explanation": "Appendicularia show neoteny with permanent tail and mucus house.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q391",
+   "lessonId": "cephalochordata-amphioxus",
+   "topic": "Atriopore and anus",
+   "question": "In Amphioxus filter water exits via ______ and faeces via ______.",
+   "choices": [
+    "Atriopore, independent anus near tail",
+    "Anus, atriopore",
+    "Mouth, atriopore",
+    "Atriopore, mouth"
+   ],
+   "correctIndex": 0,
+   "explanation": "Atriopore for filter water, anus independent near tail.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q392",
+   "lessonId": "cephalochordata-amphioxus",
+   "topic": "Chordate model",
+   "question": "True or false: Amphioxus is a cephalochordate, not a vertebrate, having no vertebral column, skull or heart despite complete chordate characters.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: a model of chordate characters without vertebral column, skull, heart or kidneys.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q393",
+   "lessonId": "vertebrata-general",
+   "topic": "Kidneys and excretion",
+   "question": "Working kidney and excretion of bony fish, adult frog and bird respectively?",
+   "choices": [
+    "Metanephros urea, pronephros ammonia, mesonephros uric acid",
+    "Mesonephros ammonia, mesonephros urea, metanephros uric acid",
+    "Pronephros uric acid, metanephros ammonia, mesonephros urea",
+    "Mesonephros urea, metanephros ammonia, pronephros uric acid"
+   ],
+   "correctIndex": 1,
+   "explanation": "Fishes and amphibians mesonephros; birds metanephros with water-saving uric acid.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q394",
+   "lessonId": "vertebrata-general",
+   "topic": "Egg membranes",
+   "question": "Complete: in amniote egg ______ protects embryo in fluid, ______ stores waste and respires, ______ feeds embryo.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Amnion protection, allantois waste/respiration, yolk sac food, chorion gas exchange.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "amnion, allantois, yolk sac"
+  },
+  {
+   "id": "ver-q395",
+   "lessonId": "cyclostomata-lamprey",
+   "topic": "Lamprey and hagfish",
+   "question": "A jawless, nearly blind animal with mouth tentacles and copious slime feeding on carrion is?",
+   "choices": [
+    "Parasitic lamprey",
+    "Amphioxus",
+    "Hagfish",
+    "Dogfish"
+   ],
+   "correctIndex": 2,
+   "explanation": "Hagfish is a carrion scavenger with defensive slime and variable gill openings.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q396",
+   "lessonId": "cyclostomata-lamprey",
+   "topic": "Life cycle",
+   "question": "Correct sequence of migratory lamprey life cycle?",
+   "choices": [
+    "Marine parasitic ammocoete then buried adult",
+    "Larva with horny teeth then tadpole",
+    "Freshwater adult breeding repeatedly then ammocoete",
+    "Freshwater eggs, buried filter ammocoete, metamorphosis and sea migration, return, breed once and die"
+   ],
+   "correctIndex": 3,
+   "explanation": "Buried ammocoete for years, metamorphosis, endostyle becomes thyroid, breed once.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q397",
+   "lessonId": "chondrichthyes-dogfish-external",
+   "topic": "Shark senses",
+   "question": "A shark detects buried prey by electric fields, water vibration and distant blood smell. Organs in order?",
+   "choices": [
+    "Ampullae of Lorenzini, lateral line, nasal sacs for smell",
+    "Lateral line, ampullae of Lorenzini, nose",
+    "Eye, spiracle, lateral line",
+    "Ampullae of Lorenzini, eye, spiracle"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ampullae for electricity, lateral line for vibration, nose for smell only.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q398",
+   "lessonId": "chondrichthyes-dogfish-external",
+   "topic": "Chimaera",
+   "question": "True or false: chimaera is a bony fish because it has one gill cover and plate teeth.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: chimaera is a cartilaginous holocephalan despite its exceptional gill cover.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q399",
+   "lessonId": "dogfish-systems",
+   "topic": "Osmoregulation",
+   "question": "Why does a shark not lose water in the sea despite salinity?",
+   "choices": [
+    "It drinks seawater continuously",
+    "It retains urea and TMAO approaching seawater concentration; rectal gland expels salt",
+    "Skin is completely impermeable",
+    "It excretes ammonia via gills"
+   ],
+   "correctIndex": 1,
+   "explanation": "Retained urea osmotically and rectal gland for excess salt.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q400",
+   "lessonId": "dogfish-systems",
+   "topic": "Heart and circulation",
+   "question": "Complete: dogfish heart parts in order: ______, ______, ______, ______; true chambers ______ and ______.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Four successive parts, two true chambers, single circulation, venous heart.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "sinus venosus, atrium, ventricle, conus arteriosus, atrium and ventricle"
+  },
+  {
+   "id": "ver-q401",
+   "lessonId": "osteichthyes-bolti-external",
+   "topic": "Bony fish classification",
+   "question": "A fish with fleshy lobed fins with internal bones, breathing air and aestivating in a mud cocoon, is?",
+   "choices": [
+    "Bolti, ray-finned",
+    "Dogfish, cartilaginous",
+    "Protopterus, lobe-finned lungfish",
+    "Lamprey, jawless"
+   ],
+   "correctIndex": 2,
+   "explanation": "Lungfishes are lobe-finned, like African Protopterus.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q402",
+   "lessonId": "osteichthyes-bolti-external",
+   "topic": "Arch numbers",
+   "question": "Correct Bolti numbers: visceral arches, branchial arches, gills?",
+   "choices": [
+    "5, 7, 4",
+    "6, 5, 4",
+    "7, 4, 5",
+    "7, 5, 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Seven visceral: mandibular, hyoid, five branchial, first four bearing gills.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q403",
+   "lessonId": "bolti-systems-swimbladder",
+   "topic": "Closed bladder",
+   "question": "Bolti wants to descend deeper with no duct between bladder and oesophagus. What happens?",
+   "choices": [
+    "Oval absorbs bladder gas, buoyancy falls",
+    "It gulps more air",
+    "Gas gland secretes more gas",
+    "It expels gas from mouth"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bolti is physoclistous: gas gland secretes, oval absorbs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q404",
+   "lessonId": "bolti-systems-swimbladder",
+   "topic": "Osmoregulation",
+   "question": "True or false: freshwater Bolti does not drink, excretes much dilute urine and absorbs salts via gills.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: opposite marine bony fish which drinks and excretes little concentrated urine.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q405",
+   "lessonId": "amphibia-general-orders",
+   "topic": "Tadpole metamorphosis",
+   "question": "Correct frog tadpole metamorphosis sequence?",
+   "choices": [
+    "Forelegs, tail lengthens, gills",
+    "Hind legs, forelegs, resorption of gills and tail, lungs form",
+    "Lungs, hind legs, eggs",
+    "Tail disappears before any legs"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hind legs first, then forelegs; thyroxine drives metamorphosis.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q406",
+   "lessonId": "amphibia-general-orders",
+   "topic": "Condyles and column",
+   "question": "Complete: amphibian skull has two ______ condyles; anuran column ends in ______ from fused caudal vertebrae.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Two occipital condyles like mammals; urostyle absorbs jumping shock.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "occipital, urostyle"
+  },
+  {
+   "id": "ver-q407",
+   "lessonId": "frog-respiration-heart-aortic",
+   "topic": "Surviving arches",
+   "question": "Frog aortic arches supplying head, lungs/skin, and joining dorsal aorta. Numbers in order?",
+   "choices": [
+    "4, 3, 6",
+    "6, 4, 3",
+    "3, 6, 4",
+    "3, 4, 5"
+   ],
+   "correctIndex": 2,
+   "explanation": "3 carotid, 6 pulmocutaneous, 4 systemic; 1, 2, 5 disappear.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q408",
+   "lessonId": "frog-respiration-heart-aortic",
+   "topic": "Winter respiration",
+   "question": "True or false: a frog buried in mud in winter relies mainly on pulmonary respiration with a diaphragm.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: no diaphragm; cutaneous respiration dominates in hibernation with low metabolism.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q409",
+   "lessonId": "reptiles",
+   "topic": "Amniotic egg",
+   "question": "Membrane in sea turtle egg storing embryo waste and assisting respiration, and where is egg laid?",
+   "choices": [
+    "Amnion, in sea",
+    "Chorion, on land",
+    "Yolk sac, in sea",
+    "Allantois, on land"
+   ],
+   "correctIndex": 3,
+   "explanation": "Allantois waste/respiration; sea turtle eggs always terrestrial.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q410",
+   "lessonId": "reptiles",
+   "topic": "Crocodile heart",
+   "question": "What distinguishes crocodile heart from most reptiles?",
+   "choices": [
+    "Fully divided ventricle, four chambers, foramen of Panizza connecting systemic arches",
+    "Three chambers without septum",
+    "One atrium and two ventricles",
+    "No systemic arches"
+   ],
+   "correctIndex": 0,
+   "explanation": "Crocodiles have four complete chambers despite ectothermy.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q411",
+   "lessonId": "aves",
+   "topic": "Bird respiration",
+   "question": "Air entering bird lungs first time needs how many breath cycles to exit, passing where?",
+   "choices": [
+    "One cycle directly from lungs",
+    "Two cycles: posterior sacs, lungs, anterior sacs, out",
+    "Three cycles via swim bladder",
+    "One cycle via anterior sacs only"
+   ],
+   "correctIndex": 1,
+   "explanation": "Nine sacs as bellows, unidirectional flow through rigid lungs.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q412",
+   "lessonId": "aves",
+   "topic": "Ovary and excretion",
+   "question": "Complete: female bird working ovary usually ______, no urinary ______, excretion ______ leaving with faeces.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Left ovary, no bladder except ostrich, uric acid saving water and weight.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "left, bladder, uric acid"
+  },
+  {
+   "id": "ver-q413",
+   "lessonId": "mammals",
+   "topic": "Mammal mark",
+   "question": "An animal laying eggs, suckling without nipples, with bill and venomous male; another flying, giving birth and suckling. Both are?",
+   "choices": [
+    "Birds",
+    "Reptiles",
+    "Mammals: platypus and bat",
+    "Amphibians"
+   ],
+   "correctIndex": 2,
+   "explanation": "Suckling by mammary glands marks mammals, not live birth or flight.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q414",
+   "lessonId": "mammals",
+   "topic": "Cervical vertebrae",
+   "question": "True or false: giraffe and mouse both have seven cervical vertebrae; difference is bone length, not number.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: seven cervicals in almost all mammals except rare cases like sloths.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q415",
+   "lessonId": "skull-jaw-joints",
+   "topic": "Ear ossicles",
+   "question": "Ancestral jaw bones became mammal ear ossicles. Correct order malleus, incus, stapes?",
+   "choices": [
+    "Quadrate, articular, hyomandibula",
+    "Dentary, squamosal, quadrate",
+    "Hyomandibula, quadrate, articular",
+    "Articular, quadrate, hyomandibula"
+   ],
+   "correctIndex": 3,
+   "explanation": "Articular malleus, quadrate incus, hyomandibula stapes; dentary with squamosal.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "ver-q416",
+   "lessonId": "skull-jaw-joints",
+   "topic": "Homology and analogy",
+   "question": "Complete: bat wing and whale flipper are ______ same bones different functions; bird wing and insect wing ______ same function different origin.",
+   "choices": [],
+   "correctIndex": null,
+   "explanation": "Homology common origin; analogy convergent function.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard",
+   "answer": "homologous, analogous"
   }
  ],
  "flashcards": [

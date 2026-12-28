@@ -406,6 +406,10 @@ window.SCIENCAWY_I18N = {
   "زراعة الأنسجة 2": "Tissue Culture 2",
   "الوراثة 2": "Genetics 2",
   "الفقاريات 2": "Vertebrates 2",
+  "16 درسًا · 612 سؤالًا · 96 بطاقة": "16 lessons · 612 questions · 96 cards",
+  "16 درسًا و612 سؤالًا و96 بطاقة مراجعة، مع صور تعليمية من المادة وأسئلة امتحانات سابقة.":
+    "16 lessons, 612 questions and 96 review flashcards, with educational figures from the material and past exam questions.",
+  "612 سؤالًا": "612 questions",
   "23 درسًا · 935 سؤالًا · 138 بطاقة": "23 lessons · 935 questions · 138 cards",
   "18 درسًا · 664 سؤالًا · 72 بطاقة": "18 lessons · 664 questions · 72 cards",
   "17 درسًا · 563 سؤالًا · 102 بطاقة": "17 lessons · 563 questions · 102 cards",
