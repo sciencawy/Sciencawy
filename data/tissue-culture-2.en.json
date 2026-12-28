@@ -41,6 +41,26 @@
     [
      "Disadvantages and limits",
      "Micropropagation is labour-intensive and expensive, and the resulting monoculture leads to lack of disease resistance because all plants are genetically identical. Not all plants can be successfully tissue cultured, and unwanted somaclonal variation may occur when propagating through callus."
+    ],
+    [
+     "Totipotency, the founding idea",
+     "Tissue culture rests on the idea that a living plant cell carries in its nucleus the genetic information to build the whole plant. Given a suitable medium and the right hormonal signals it can divide and redifferentiate into organs or a complete embryo: this is totipotency, extending the cell theory of Schleiden and Schwann (1838). In practice the capacity is unequal: meristematic and young cells respond fastest, while highly specialised or dead cells such as xylem vessels do not divide. Note: totipotency is a latent potential that needs medium, hormones and sterility to appear, not an automatic result from any plant piece."
+    ],
+    [
+     "An extended timeline",
+     "After Haberlandt's 1902 attempt with single cells that did not divide, Hannig cultured crucifer embryos (1904), Kotte and Robbins grew root tips (1922), and White kept tomato tissue growing continuously (1939). Skoog and Miller set the auxin-to-cytokinin ratio rule in tobacco (1957), Cocking obtained protoplasts enzymatically (1960), and Murashige and Skoog formulated MS medium (1962). Anther culture for haploids followed (1964), somatic hybridisation by protoplasts (1972), and the term synthetic seeds (1977). Note: progress came from medium, hormones and asepsis together, not one discovery."
+    ],
+    [
+     "Terms for where growth happens",
+     "In vitro means growth in a sterile laboratory vessel on artificial medium; in vivo, in the whole plant or nature; in situ, in the natural position itself; ex vivo, outside the organism while organisation stays near-natural. The explant is the piece taken for culture, a plantlet is a small complete plant with shoot and root, and regeneration is re-forming organs or a plant from cells or tissues. Organised cultures keep an organ structure such as a tip or embryo; unorganised ones such as callus and suspensions lose organisation. Note: in vitro describes place and conditions, not one single method."
+    ],
+    [
+     "A map of applications",
+     "Applications fall into five families: micropropagation and virus-free plants from meristems; genetic improvement by somaclonal variation, haploidy, somatic hybridisation and transformation; production of active compounds and therapeutic proteins in cells and hairy roots; germplasm conservation by slow growth or cryopreservation; and basic research on differentiation, hormones and disease. Method follows goal: genetic fidelity favours axillary shoots, while deliberately creating new variation may use callus. Note: the fastest method for numbers is not always the best genetically or economically."
+    ],
+    [
+     "Limits that do not cancel the value",
+     "Main limits are microbial contamination because the medium is rich, high labour and energy cost, recalcitrance of some species and cultivars, unwanted somaclonal variation, difficult acclimatisation after transfer to soil, and possible latent viruses despite a healthy look. Genetic uniformity also raises the risk of one disease sweeping a monoculture. Feasibility is therefore measured by healthy plants fit to sell or plant, not by green tubes alone. Note: success inside the tube is half the success; survival outside it is the other half."
     ]
    ],
    "key": [
@@ -48,7 +68,9 @@
     "Explant: The part taken from the mother plant to be cultured on the nutrient medium",
     "In vitro: Growth inside glass vessels under sterile, controlled laboratory conditions",
     "Haberlandt: First to attempt single plant cell culture in 1902; his cells did not divide",
-    "MS medium: Famous nutrient medium devised by Murashige and Skoog in 1962 for tobacco tissue"
+    "MS medium: Famous nutrient medium devised by Murashige and Skoog in 1962 for tobacco tissue",
+    "Totipotency: a living cell can rebuild a whole plant under suitable conditions",
+    "Skoog and Miller 1957: auxin/cytokinin ratio directs callus, shoots or roots"
    ],
    "table": {
     "headers": [
@@ -71,6 +93,14 @@
      [
       "Haberlandt",
       "First to attempt single plant cell culture in 1902; his cells did not divide"
+     ],
+     [
+      "In vitro",
+      "In a sterile laboratory vessel on artificial medium"
+     ],
+     [
+      "In vivo",
+      "In the whole plant or its natural environment"
      ]
     ]
    },
@@ -138,6 +168,14 @@
     [
      "Therapeutic proteins",
      "Human proteins such as interferon produced by genetically engineered plant cells"
+    ],
+    [
+     "Recalcitrance",
+     "Poor response of a species or cultivar to tissue culture despite varied media"
+    ],
+    [
+     "Regeneration",
+     "Re-forming organs or a whole plant from cultured cells or tissues"
     ]
    ],
    "mistakes": [
@@ -146,7 +184,9 @@
     "Tissue culture is not only propagation; it includes compound production, genetic improvement and therapeutic proteins.",
     "Genetic uniformity is an advantage for propagation but a drawback for disease spread in monoculture.",
     "Taking an explant usually does not destroy the mother plant, so the technique suits rare and endangered plants.",
-    "Not all species respond to tissue culture with the same ease."
+    "Not all species respond to tissue culture with the same ease.",
+    "Totipotency does not mean every cell, even dead or highly specialised, will divide in practice.",
+    "Virus-free does not mean virus-resistant; plants can be reinfected after planting."
    ],
    "summary": "Define plant tissue culture and trace its milestones from Haberlandt to MS medium and protoplasts. Link tissue culture to its applications in propagation, compound production and virus-free plants, with its advantages and disadvantages. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -157,6 +197,10 @@
     [
      "Give an example or function linked to Explant.",
      "The part taken from the mother plant to be cultured on the nutrient medium."
+    ],
+    [
+     "Why did Haberlandt's cells not divide?",
+     "The medium was inadequate and growth-regulator roles were unknown, not because totipotency was wrong."
     ]
    ],
    "keywords": "history concepts Plant tissue culture Explant In vitro Haberlandt MS medium (Murashige & Skoog) Protoplast Totipotency Cell theory Micropropagation Virus-free plants Active plant compounds Germplasm conservation Monoculture Somaclonal variation Plantlet Therapeutic proteins Concept, History, Importance and Applications",
@@ -210,6 +254,26 @@
     [
      "Preventing contamination during work",
      "Tissue culture medium suits microbial growth, so unknown microbes may grow on it and must be disposed of immediately before spreading. Hands are not passed over explants ready for transfer or open culture vessels, and tubes and Petri dishes are covered with Parafilm before incubation because it allows gas exchange and prevents microbes entering."
+    ],
+    [
+     "One-way movement and separation",
+     "A good laboratory is designed for one-way movement: dirty samples and tools enter the washing room, sterile media and disinfected explants move to the culture room, then closed cultures go to the growth room, without contaminated material returning through the clean path. Separating washing, preparation, transfer, growth and observation reduces spread of spores, bacteria and insects. Doors and windows seal well, surfaces are washable, and soil or infected plants are never stored near the cabinet. Note: laboratory cleanliness is a system of movement and separation, not just wiping surfaces with disinfectant."
+    ],
+    [
+     "Equipment in each room",
+     "Washing room: sinks, running water, drying space and cleaning tools. Preparation room: sensitive balance, pH meter, hotplate and magnetic stirrer, autoclave, refrigerator and -20°C freezer for hormones, distilled or deionised water. Culture room: horizontal or vertical laminar-airflow cabinet with HEPA filter, flame or electric tool steriliser, dissecting microscope for meristems. Growth room: shelves with timed lighting and temperature and humidity control. Observation room: lenses, microscopes and records. Note: the autoclave belongs in preparation, not the culture room, so heat, steam and contamination stay away from the cabinet."
+    ],
+    [
+     "Laminar cabinet and HEPA",
+     "The cabinet fan pushes air through a HEPA filter retaining 99.97% of particles at 0.3 micrometres, giving a clean laminar stream over the work surface. Run the cabinet before work, wipe the surface with 70% alcohol, arrange tools so nothing unsterile passes over open vessels, and do not block airflow with hands or boxes. Ultraviolet light sterilises only exposed surfaces, does not penetrate shadow or lids, and is switched off during work to protect eyes and skin. Note: the cabinet protects the culture from room air; it does not sterilise an internally contaminated explant."
+    ],
+    [
+     "Growth-room conditions",
+     "Most cultures incubate at 24-28°C with a 14-16 hour photoperiod and light around 3000-5000 lux depending on species and stage, at moderate room humidity while humidity inside the closed vessel is 90-100%. Shelves and vessels are labelled with date, medium and explant, and inspected regularly so contamination is isolated at once without opening it in the growth room. Temperature differences between upper and lower shelves can explain different growth among identical replicates. Note: recording vessel position is part of the experiment, because light and heat are not equal on every shelf."
+    ],
+    [
+     "Safety, disposal and records",
+     "Mercuric chloride is highly toxic, volatile and absorbed through skin; acids and alkalis for pH adjustment are corrosive; alcohol is flammable near flame; ethylene oxide is toxic and flammable; ultraviolet harms eyes and skin. Never open the autoclave before pressure falls and temperature drops below 100°C. Contaminated cultures are sterilised before disposal and not opened in air. Record each batch: explant source, medium composition, sterilisation date, operator, contamination and response rates. Note: without records you cannot tell whether medium, sterilisation or explant failed."
     ]
    ],
    "key": [
@@ -217,7 +281,9 @@
     "Media preparation room: Where nutrient media are prepared and sterilized, holding chemicals, glassware and equipment",
     "Culture and transfer room: The least contaminated place, holding the laminar airflow cabinet for culturing and transfer",
     "Growth/incubation room: Where cultures are incubated with control of temperature, humidity and light",
-    "Observation room: Where cultured tissues are examined and results recorded with lenses and microscopes"
+    "Observation room: Where cultured tissues are examined and results recorded with lenses and microscopes",
+    "One-way movement from dirty to clean prevents recontamination",
+    "HEPA retains 99.97% at 0.3 micrometres; UV works only on exposed surfaces"
    ],
    "table": {
     "headers": [
@@ -240,6 +306,14 @@
      [
       "Growth/incubation room",
       "Where cultures are incubated with control of temperature, humidity and light"
+     ],
+     [
+      "Preparation room",
+      "Making and autoclaving the medium"
+     ],
+     [
+      "Culture room",
+      "Transferring explants inside the HEPA cabinet"
      ]
     ]
    },
@@ -307,6 +381,14 @@
     [
      "Lab coat",
      "Worn with head and shoe covers, gloves and mouth cover before work"
+    ],
+    [
+     "Laminar flow",
+     "A uniform sterile airstream over the cabinet work surface"
+    ],
+    [
+     "Indexing",
+     "Testing mother plants or cultures for latent contaminants before propagation"
     ]
    ],
    "mistakes": [
@@ -315,7 +397,9 @@
     "The laboratory is not one open space but separate rooms for each operation.",
     "Never pipette solutions by mouth; use a pipette filler.",
     "When autoclaving, do not open the device before pressure drops and temperature falls below 100 degrees Celsius.",
-    "Avoid passing alcohol bottles near the flame in the culture cabinet because it ignites causing major damage."
+    "Avoid passing alcohol bottles near the flame in the culture cabinet because it ignites causing major damage.",
+    "The cabinet does not sterilise internally contaminated tissue; surface disinfection and latent-contaminant testing are essential.",
+    "Do not open a contaminated vessel in the growth room to inspect it; isolate and sterilise before disposal."
    ],
    "summary": "Know the departments of the tissue culture laboratory, the function of each, and its basic equipment. Apply safety and cleanliness rules in the laboratory and handle hazardous sterilizing materials correctly. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -326,6 +410,10 @@
     [
      "Give an example or function linked to Media preparation room.",
      "Where nutrient media are prepared and sterilized, holding chemicals, glassware and equipment."
+    ],
+    [
+     "Why separate washing from transfer?",
+     "So soil, spores and insects from dirty samples do not reach the sterile transfer area."
     ]
    ],
    "keywords": "lab departments Washing room Media preparation room Culture and transfer room Growth/incubation room Observation room Laminar airflow cabinet HEPA filter Greenhouse/glasshouse Pipette filler Mercuric chloride Ultraviolet (UV) rays Ethylene gas Parafilm Autoclave Sodium hypochlorite hazard Lab coat The Laboratory, Its Departments and Safety Rules",
@@ -358,7 +446,7 @@
    "sections": [
     [
      "Macronutrients",
-     "The medium contains the macronutrients: nitrogen, phosphorus, potassium, calcium, magnesium and sulphur. Nitrogen is for synthesizing amino acids, proteins and some secondary metabolites; phosphorus for nucleic acids and energy compounds; potassium for balancing negative ions; calcium for cell walls and chlorophyll and as an enzyme cofactor; magnesium as an enzyme cofactor; and sulphur for sulphur amino acids."
+     "The medium contains the macronutrients: nitrogen, phosphorus, potassium, calcium, magnesium and sulphur. Nitrogen is for synthesizing amino acids, proteins and some secondary metabolites; phosphorus for nucleic acids and energy compounds; potassium for balancing negative ions; calcium for cell walls and membrane integrity and as an enzyme cofactor; magnesium as the centre of the chlorophyll molecule and an enzyme cofactor; and sulphur for sulphur amino acids."
     ],
     [
      "Micronutrients",
@@ -367,6 +455,26 @@
     [
      "Types of media",
      "Common media by chemical composition include White's medium, Murashige and Skoog MS medium which is the most used, Gamborg B5 medium used for protoplast culture, N6 medium used for plantlets, and Nitsch's medium used for anther culture. Any medium is prepared with distilled or double-distilled water, and deionized water is preferred in some cases."
+    ],
+    [
+     "MS composition in numbers",
+     "MS medium (Murashige and Skoog, 1962) is salt-rich: ammonium nitrate 1650 mg/L, potassium nitrate 1900, hydrated calcium chloride 440, hydrated magnesium sulfate 370, and monopotassium phosphate 170 mg/L. It therefore suits many species but can be too concentrated for rooting or some woody plants, where half strength is used. These are the macronutrient amounts; micronutrients and vitamins are added in small milligram quantities. Note: half-strength MS usually means reducing the major salts, not automatically halving sugar, agar and hormone by the same ratio."
+    ],
+    [
+     "Nitrogen forms and their ratio",
+     "MS supplies nitrogen in two forms, ammonium NH4+ and nitrate NO3-, and their ratio affects medium pH and cell growth. Ammonium uptake tends to acidify the medium, nitrate uptake to raise pH, so drift partly balances. Nitrogen builds amino acids, proteins, nucleic acids and chlorophyll; deficiency yellows leaves and weakens growth, while excess can inhibit some cultures and encourage soft vegetative growth. Some media such as B5 reduce ammonium. Note: total nitrogen amount is not enough; the nitrogen form itself is an experimental factor."
+    ],
+    [
+     "Macronutrient functions, corrected",
+     "Phosphorus serves nucleic acids, ATP and phospholipid membranes; potassium balances negative ions, regulates osmosis, activates enzymes and opens stomata; calcium serves middle-lamella pectate, membrane integrity and cell signalling; magnesium is the centre of the chlorophyll molecule and an enzyme cofactor; sulfur serves sulfur amino acids such as cysteine and methionine and coenzyme A. Important correction: calcium is not a chlorophyll component, and iron is required to form chlorophyll, not part of it. Note: calcium deficiency shows in young tips because it moves poorly, magnesium deficiency usually in older leaves."
+    ],
+    [
+     "Micronutrients and chelated iron",
+     "In MS, approximately: potassium iodide 0.83, boric acid 6.2, manganese sulfate 22.3, zinc sulfate 8.6, sodium molybdate 0.25, copper sulfate 0.025 and cobalt chloride 0.025 mg/L depending on hydrated forms. Iron is added chelated, ferrous sulfate 27.8 with Na2-EDTA 37.3 mg/L, so it does not precipitate with phosphate. Manganese serves water splitting in PSII, zinc enzymes and auxin, copper oxidases, boron walls and fertilisation, molybdenum nitrate reduction, nickel urease. Note: small quantity does not permit careless weighing; excess boron or copper is toxic."
+    ],
+    [
+     "Choosing medium and stock solutions",
+     "MS is general and rich; B5 (Gamborg) has less ammonium and suits protoplasts and some legumes; N6 is rich in potassium and ammonium and suits cereal anthers such as rice; White's medium is low-salt for roots and endosperm; WPM was designed for woody plants; SH is another alternative. Concentrated stock solutions (for example 10x or 100x) are stored refrigerated, keeping calcium and chelated iron separate from concentrated phosphate so salts do not precipitate. Water is distilled or deionised. Note: changing medium changes salts and nitrogen together, so do not attribute a result to one element without controlling the rest."
     ]
    ],
    "key": [
@@ -374,7 +482,9 @@
     "Micronutrients: Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni",
     "Nitrogen: Macronutrient for synthesizing amino acids, proteins and secondary compounds",
     "Potassium: Macronutrient that balances negative ions in the plant cell",
-    "Iron: Micronutrient for chlorophyll synthesis and redox reactions"
+    "Iron: Micronutrient for chlorophyll synthesis and redox reactions",
+    "MS is rich: NH4NO3 1650 and KNO3 1900 mg/L; half strength often for rooting",
+    "Magnesium is the chlorophyll centre; iron is needed to form it, not in it"
    ],
    "table": {
     "headers": [
@@ -397,6 +507,18 @@
      [
       "Potassium",
       "Macronutrient that balances negative ions in the plant cell"
+     ],
+     [
+      "MS",
+      "General, salt-rich, most widely used"
+     ],
+     [
+      "B5",
+      "Lower ammonium, protoplasts and legumes"
+     ],
+     [
+      "N6",
+      "Cereal anthers such as rice and maize"
      ]
     ]
    },
@@ -432,12 +554,22 @@
     [
      "Deionized water",
      "Water preferred for medium preparation in some cases instead of distilled water"
+    ],
+    [
+     "Stock solution",
+     "A concentrated solution of a component group, diluted when making medium"
+    ],
+    [
+     "Fe-EDTA",
+     "Iron bound to EDTA, staying soluble and available instead of precipitating"
     ]
    ],
    "mistakes": [
     "Potassium is a macronutrient, not a micronutrient; a recurring exam point.",
     "MS is the most used medium, while B5 is linked to protoplast culture.",
-    "Micronutrients are small in amount, not importance; their absence blocks growth."
+    "Micronutrients are small in amount, not importance; their absence blocks growth.",
+    "Calcium is not part of chlorophyll; magnesium is its centre.",
+    "Do not mix concentrated calcium and phosphate stocks or salts precipitate."
    ],
    "summary": "Distinguish macro and micronutrients in tissue culture medium and the function of each element. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -448,6 +580,10 @@
     [
      "Give an example or function linked to Micronutrients.",
      "Elements needed in small amounts: Fe, Zn, Mn, B, Cu, Mo, Co and Ni."
+    ],
+    [
+     "Why add iron with EDTA?",
+     "To keep it soluble and available and prevent precipitation with phosphate."
     ]
    ],
    "keywords": "media components Macronutrients Micronutrients Nitrogen Potassium Iron B5 medium (Gamborg) White's medium Deionized water Medium Components: Macro and Micronutrients",
@@ -482,6 +618,26 @@
     [
      "Antibiotics and medium adjustment",
      "Microbial contamination very often appears on some plant tissues, especially from field plants, when cultured on nutrient medium, so antibiotics are added to protect plants from harmful microbes, such as carbenicillin and timentin. Medium preparation notes include adjusting pH, and preparing plant hormones and usually storing them dry in the dark in the freezer at -20 degrees Celsius."
+    ],
+    [
+     "Carbon and energy source",
+     "An explant in a tube is usually weakly photosynthetic because of small area, high humidity and low CO2, so it needs external sugar: sucrose 30 g/L (3%) is standard, with glucose, fructose or maltose for some species. Sugar is carbon source, energy and osmotic regulator at once; excess raises osmotic pressure and reduces water uptake, shortage starves the culture. For acclimatisation or photoautotrophic propagation sugar is reduced to encourage photosynthesis and lessen contamination. Note: 3% means 30 g/L, not 3 g/L."
+    ],
+    [
+     "Vitamins and amino acids",
+     "MS vitamins: myo-inositol 100, nicotinic acid 0.5, pyridoxine 0.5, thiamine 0.1 and glycine 2 mg/L. Thiamine is often essential as a coenzyme; myo-inositol is a cyclic sugar alcohol involved in cell signalling and wall formation, not merely an energy source. Amino acids, glutamine, casein hydrolysate or coconut water may be added as complex additives, but their variable composition makes experiments hard to repeat. Note: a complex additive may work practically while weakening explanation of why it worked."
+    ],
+    [
+     "Gelling agent or liquid",
+     "Agar at 6-8 g/L is standard; it melts near 100°C and gels near 45°C, staying solid at incubation temperature. Too much makes medium hard and slows water and nutrient movement; too little makes it soft and the explant sinks. Gellan gum is clearer and purer but sensitive to calcium and magnesium. Liquid medium suits suspensions, hairy roots and bioreactors and needs shaking or aeration, and can cause shoot hyperhydricity. Note: agar is not a main food; its role is support and controlling available water."
+    ],
+    [
+     "pH adjustment and preparation order",
+     "pH is usually set to 5.7-5.8 before autoclaving with dilute NaOH or HCl, because acidity affects nutrient solubility, agar gelling and hormone uptake; heat sterilisation usually lowers pH by about 0.3-0.5. Order: dissolve salts and sugar, add vitamins and heat-stable hormones, adjust pH, add agar and heat until dissolved, dispense, then autoclave. Heat-sensitive substances are filter-sterilised and added after cooling medium to about 45-50°C before gelling. Note: measuring pH in hot agar medium is inaccurate and risks the electrode."
+    ],
+    [
+     "Charcoal, antibiotics and antioxidants",
+     "Activated charcoal at 0.5-3 g/L adsorbs phenolics and excess hormones and darkens the root zone, sometimes promoting rooting, but it also adsorbs desired growth regulators and changes their effective concentration. Antibiotics such as carbenicillin and cefotaxime suppress bacteria, and timentin is an antibiotic mixture, but they can inhibit growth and mask latent contamination and do not replace sterilisation. Ascorbic or citric acid or PVP reduces phenolic browning, especially in woody plants. Note: every additive treating one problem can cause another if overused."
     ]
    ],
    "key": [
@@ -489,7 +645,9 @@
     "Myo-inositol: Hexose sugar alcohol added as an extra energy source that promotes growth",
     "Thiamine: Essential vitamin added to the medium because explants need it externally",
     "Agar: Most common gelling agent; melts at 100 and gels at 45 degrees Celsius",
-    "Agarose: Purest type of agar, used as a gelling agent for the medium"
+    "Agarose: Purest type of agar, used as a gelling agent for the medium",
+    "Sucrose 3% = 30 g/L, agar 6-8 g/L, pH 5.7-5.8 before autoclaving",
+    "Charcoal adsorbs phenolics and hormones together, changing effective concentration"
    ],
    "table": {
     "headers": [
@@ -512,6 +670,14 @@
      [
       "Agar",
       "Most common gelling agent; melts at 100 and gels at 45 degrees Celsius"
+     ],
+     [
+      "Agar-solid medium",
+      "Supports shoots, slower nutrient movement"
+     ],
+     [
+      "Liquid medium",
+      "Suspensions and roots, needs shaking and aeration"
      ]
     ]
    },
@@ -547,12 +713,22 @@
     [
      "Glycine",
      "Amino acid added to the medium that stimulates tissue growth isolated from the mother plant"
+    ],
+    [
+     "Hyperhydricity",
+     "Glassy, watery, distorted shoots from humidity, liquid medium and excess cytokinin"
+    ],
+    [
+     "Complex additive",
+     "A natural material of variable composition such as coconut water or casein hydrolysate"
     ]
    ],
    "mistakes": [
     "Agar melts at 100 degrees and gels at 45 degrees, not the reverse.",
     "The common carbon source concentration is 3% sucrose, not 30% or 40%.",
-    "Hormones are stored dry in the dark in the freezer at -20 degrees Celsius."
+    "Hormones are stored dry in the dark in the freezer at -20 degrees Celsius.",
+    "Myo-inositol is not the main energy sugar; sucrose is the standard source.",
+    "Antibiotics suppress contamination and never replace correct sterilisation and disinfection."
    ],
    "summary": "Know the role of sugars, vitamins, amino acids, agar, antibiotics and pH adjustment in the medium. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -563,6 +739,10 @@
     [
      "Give an example or function linked to Myo-inositol.",
      "Hexose sugar alcohol added as an extra energy source that promotes growth."
+    ],
+    [
+     "Why add filter-sterilised material after cooling?",
+     "It is heat-sensitive, and is added before gelling so it distributes evenly."
     ]
    ],
    "keywords": "media additives Sucrose Myo-inositol Thiamine Agar Agarose Antibiotics pH Glycine Medium Additives: Sugars, Vitamins, Agar and pH",
@@ -597,6 +777,26 @@
     [
      "Other regulators",
      "Gibberellins such as GA3 stimulate normal plant development and shoot elongation. Abscisic acid ABA and ethylene regulate maturation and senescence; polyamines such as putrescine, spermidine and spermine take part in cell division and morphogenesis; jasmonic acid responds to wounds and pathogens, forms stress proteins and retards callus formation; brassinosteroids promote cell expansion and stem elongation; and salicylic acid is a phenolic hormone involved in defence against biotic and abiotic stresses."
+    ],
+    [
+     "Auxins: types and stability",
+     "The natural auxin IAA breaks down quickly with light, heat and enzymes, so more stable analogues are preferred in medium: NAA and IBA for organogenesis and rooting, and strong 2,4-D to induce callus and somatic embryos, though it can increase variation and prevent rooting if continued. Auxins promote cell division and elongation, adventitious roots and apical dominance; high concentration can inhibit growth and stimulate ethylene production. A common experimental range is 0.1-5 mg/L depending on goal and species. Note: the auxin name is not enough; its stability and strength determine the real effect."
+    ],
+    [
+     "Cytokinins: types and effects",
+     "Cytokinins include BA/BAP (6-benzylaminopurine, names for one compound), the most used and stable; kinetin, older and usually weaker; zeatin, natural, expensive and sensitive; 2iP; and thidiazuron TDZ, a very strong regulator at low concentrations that can cause hyperhydricity and distortion in excess. Cytokinins promote cell division, adventitious buds, breaking apical dominance and delaying leaf senescence. A common range is 0.1-5 mg/L, far less for TDZ. Note: more cytokinin may multiply shoots but make them smaller and distorted."
+    ],
+    [
+     "The ratio rule as a mental table",
+     "Skoog and Miller's rule: cytokinin relatively higher than auxin gives shoots and buds; auxin relatively higher gives roots; a relatively high balance gives undifferentiated callus; both low may give no response. Ratio alone is not enough: absolute concentration, endogenous hormone in the explant, genotype, explant type and exposure time all modify the result, so a grid of concentrations is tested, not one. Note: the ratio is a general direction found originally in tobacco, not one numeric law for all plants."
+    ],
+    [
+     "Other regulators with specific roles",
+     "Gibberellin GA3 promotes shoot elongation and breaks dormancy of some seeds and embryos, but can weaken rooting. Abscisic acid ABA relates to maturation, dormancy, stress tolerance and somatic-embryo maturation. Ethylene is a gas accumulating in closed vessels, causing stunting and leaf fall; ventilation, silver nitrate or AVG reduce it. Polyamines (putrescine, spermidine, spermine) join division and morphogenesis, jasmonic and salicylic acids serve defence and stress, and brassinosteroids cell elongation. Note: not all regulators are growth promoters; some are stress and maturation signals."
+    ],
+    [
+     "Preparing and sterilising solutions",
+     "Auxins and cytokinins are usually dissolved in drops of dilute NaOH or HCl or ethanol depending on compound, made up with water, and stored as stock refrigerated or frozen protected from light. IAA, zeatin and gibberellins are relatively heat- and light-sensitive, so they are filter-sterilised and added after autoclaving, while many stable analogues tolerate heat sterilisation within limits. Record preparation date and discard old discoloured solution. Note: a dissolving or sterilising error makes the nominal medium concentration unreal."
     ]
    ],
    "key": [
@@ -604,7 +804,9 @@
     "Cytokinin: Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)",
     "IAA: Natural auxin commonly used in tissue culture media",
     "6-BA: Synthetic cytokinin commonly used to promote shoot formation",
-    "Gibberellin GA3: Regulator stimulating normal development and shoot elongation"
+    "Gibberellin GA3: Regulator stimulating normal development and shoot elongation",
+    "IAA is natural and fast-degrading; NAA and IBA are stabler, 2,4-D strong for callus",
+    "Higher cytokinin shoots, higher auxin roots, high balance callus"
    ],
    "table": {
     "headers": [
@@ -627,6 +829,18 @@
      [
       "6-BA (6-benzyladenine)",
       "Synthetic cytokinin commonly used to promote shoot formation"
+     ],
+     [
+      "BA/BAP",
+      "Stable cytokinin common for shoots"
+     ],
+     [
+      "2,4-D",
+      "Strong auxin for callus induction"
+     ],
+     [
+      "IBA",
+      "Auxin common for rooting"
      ]
     ]
    },
@@ -662,12 +876,22 @@
     [
      "Coconut water",
      "Natural additive used to promote protocorm-like body formation"
+    ],
+    [
+     "Thidiazuron TDZ",
+     "A strong cytokinin-like regulator used at very low concentrations"
+    ],
+    [
+     "Apical dominance",
+     "Suppression of lateral buds by the growing tip through auxin"
     ]
    ],
    "mistakes": [
     "Cytokinin promotes shoots and buds, auxin promotes roots; do not reverse them.",
     "IAA is an auxin and 6-BA is a cytokinin, a basic exam distinction.",
-    "In this course auxin does not inhibit root growth; it is used to induce roots."
+    "In this course auxin does not inhibit root growth; it is used to induce roots.",
+    "BA, BAP and 6-BA are names for one compound, not three different cytokinins.",
+    "Continuing 2,4-D in rooting medium blocks roots despite its use in callus induction."
    ],
    "summary": "Distinguish auxins, cytokinins, gibberellins and other regulators, their functions, and the auxin to cytokinin ratio. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -678,6 +902,10 @@
     [
      "Give an example or function linked to Cytokinin.",
      "Growth regulator promoting shoot differentiation and lateral buds, such as benzyladenine BA (also called BAP)."
+    ],
+    [
+     "High cytokinin and low auxin in medium: what is expected?",
+     "Shoot and adventitious bud formation, usually."
     ]
    ],
    "keywords": "growth regulators Auxin Cytokinin IAA (indole-3-acetic acid) 6-BA (6-benzyladenine) Gibberellin GA3 Abscisic acid (ABA) Polyamines Coconut water Plant Growth Regulators: Auxins, Cytokinins and Others",
@@ -719,6 +947,26 @@
     [
      "Cold fine filtration",
      "Some plant hormones, sugars, antibiotics and protein-containing organic compounds that spoil if sterilized by dry or moist heat and cannot be chemically sterilized because they may react and change chemically are sterilized by fine filtration through Millipore filters, then added to the sterilized medium after cooling. Almost all materials and tools must be sterile: glassware, culture tools, media, plant tissues, culture room, growth room, laboratory floor and even the worker's hands."
+    ],
+    [
+     "Sterilisation, disinfection, surface sterilisation",
+     "Sterilisation destroys or removes all microbes and their spores from a tool or medium; disinfection reduces microbes on a non-living surface without guaranteeing spores; surface sterilisation of an explant treats living tissue to kill surface contaminants while keeping it alive, so it is a balance, not absolute sterilisation. Aseptic technique prevents new contaminants entering during transfer. Confusing these terms explains expecting a surface disinfectant to kill an internal microbe. Note: a living explant cannot be absolutely sterilised without killing it."
+    ],
+    [
+     "Autoclave: numbers and limits",
+     "Pressurised steam sterilisation is usually 121°C at about 15 psi (1.05 kg/cm2) for 15-20 minutes for media and tools depending on volume and load, timing starting after temperature and pressure are reached and air expelled. Excess time or heat breaks sugars, vitamins and agar, lowers pH and forms inhibitors; too little leaves living spores. Do not fill vessels to the mouth or seal them pressure-tight. Chemical and biological indicators verify the cycle. Note: 121°C alone is not enough; steam must reach every surface and liquid volume."
+    ],
+    [
+     "Dry heat and flame",
+     "A dry oven sterilises glass and resistant metals usually at 160-180°C for 2-4 hours, slower than steam because dry air transfers heat less and dry spores resist more. Flame sterilises forceps and scalpels instantly by heating to redness then cooling before touching tissue; it does not sterilise liquids or media. Heat-sensitive plastic melts in dry heat and is sterilised industrially by radiation or ethylene oxide. Note: a quick pass through flame without redness and cooling can contaminate or burn the explant."
+    ],
+    [
+     "Cold fine filtration in detail",
+     "Heat-sensitive substances such as IAA, zeatin, gibberellins, some antibiotics, enzymes and proteins are sterilised through a Millipore membrane filter, usually 0.22 micrometre pores (0.45 for prefiltration), then added to sterile medium cooled to about 45-50°C or to sterile liquid medium. Filtration removes bacteria and fungi but may not remove small viruses or toxins, and needs sterile handling of filter and syringe. Note: a 0.22 filter removes microbes by retention; it does not kill them by heat or chemistry."
+    ],
+    [
+     "Radiation, gas and choosing",
+     "Ultraviolet sterilises exposed cabinet surfaces and nearby air, does not penetrate glass, shadow or liquid depth, and harms eyes and skin. Gamma rays sterilise plastic and ready dry media industrially; ethylene oxide sterilises heat-sensitive tools but is toxic, flammable and needs aeration. Choice follows material: liquid medium autoclave, sensitive hormone filtration, forceps flame or oven, cabinet UV and HEPA, explant surface disinfection. Note: the strongest method is not best if it destroys the material being sterilised."
     ]
    ],
    "key": [
@@ -726,7 +974,9 @@
     "Dry heat sterilization: Sterilizing metal, glass and resistant plastic tools with dry heat",
     "Moist heat sterilization: Sterilizing liquids, media and distilled water in the autoclave under pressure",
     "Filter sterilization: Sterilizing heat-sensitive materials such as hormones through Millipore filters",
-    "Sterilization by exclusion: Physically removing microbes by washing and filtration without killing them"
+    "Sterilization by exclusion: Physically removing microbes by washing and filtration without killing them",
+    "Autoclave 121°C, 15 psi, 15-20 minutes depending on volume and load",
+    "0.22 micrometre filtration for heat-sensitive substances"
    ],
    "table": {
     "headers": [
@@ -749,6 +999,18 @@
      [
       "Filter sterilization",
       "Sterilizing heat-sensitive materials such as hormones through Millipore filters"
+     ],
+     [
+      "Nutrient medium",
+      "Autoclave"
+     ],
+     [
+      "Sensitive hormone",
+      "Fine filtration"
+     ],
+     [
+      "Metal forceps",
+      "Flame or dry oven"
      ]
     ]
    },
@@ -784,12 +1046,22 @@
     [
      "Double sterilization",
      "Using two sterilizing agents in sequence for hard-to-sterilize explants"
+    ],
+    [
+     "Aseptic technique",
+     "Procedures preventing new contaminants during transfer and culture"
+    ],
+    [
+     "Biological indicator",
+     "Known resistant spores testing whether a sterilisation cycle worked"
     ]
    ],
    "mistakes": [
     "Media and liquids are moist-heat sterilized in the autoclave; metal and glass tools by dry heat.",
     "Hormones and antibiotics are not heat-sterilized but filter-sterilized and added after the medium cools.",
-    "Mixing several sterilants together is wrong; they are used in sequence with rinsing between."
+    "Mixing several sterilants together is wrong; they are used in sequence with rinsing between.",
+    "UV does not sterilise inside a closed tube, under a lid or in shadow.",
+    "Extending autoclaving as a precaution can break sugar and agar and inhibit growth."
    ],
    "summary": "Classify sterilization by killing and exclusion and distinguish dry heat, moist heat, radiation and fine filtration. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -800,6 +1072,10 @@
     [
      "Give an example or function linked to Dry heat sterilization.",
      "Sterilizing metal, glass and resistant plastic tools with dry heat."
+    ],
+    [
+     "Why is IAA usually not autoclaved?",
+     "It is heat- and light-sensitive and would degrade and lose activity."
     ]
    ],
    "keywords": "sterilization methods Sterilization Dry heat sterilization Moist heat sterilization Filter sterilization Sterilization by exclusion Gamma rays Ethylene oxide Double sterilization Sterilization Methods in Tissue Cultures",
@@ -834,6 +1110,26 @@
     [
      "Seed sterilization and insects",
      "Seeds are sterilized by dry sterilization using chlorine gas produced from reacting hydrochloric acid with commercial bleach Clorox. To eliminate insects in the tissue culture laboratory: culture vessels are sealed with Parafilm or incubated in closed glass trays, Difol is added to media or tube caps saturated with it, the laboratory is sprayed with Actellic weekly, insecticide strips are hung from the ceiling, and the laboratory is sprayed monthly with insecticides."
+    ],
+    [
+     "The kill-versus-viability balance",
+     "Surface disinfection aims to kill bacteria, fungi and spores on the explant surface without killing its cells or weakening response. Every increase in concentration or time lowers contamination and raises tissue damage; every decrease preserves viability and raises contamination. Protocol is therefore tuned by explant type: a hard seed tolerates more than a delicate meristem tip or soft leaf, and a greenhouse plant is cleaner than a field plant. Record contamination rate and survival rate together. Note: a protocol with no contamination that killed the explants is a complete failure."
+    ],
+    [
+     "A detailed practical sequence",
+     "Wash the explant in running water for half an hour to 6 hours depending on dirt, then with water and soap or mild detergent and rinse well, then 70% ethanol for half a minute to two minutes to break surface tension and kill many microbes, then the main disinfectant for a timed period with a wetting agent, then rinse 3-5 times in sterile distilled water, trim damaged parts with sterile tools and culture at once in the cabinet. Do not leave explants in disinfectant while preparing vessels. Note: trimming after disinfection exposes a clean inner surface and removes chemically burnt edges."
+    ],
+    [
+     "Disinfectants and concentrations compared",
+     "Sodium hypochlorite from bleach at about 1% available chlorine for 10-20 minutes is common; calcium hypochlorite about 0.8% is gentler on some tissues; mercuric chloride 0.1% is effective but highly toxic to people and tissue and needs special disposal; hydrogen peroxide is a less toxic alternative for some seeds. Teepol or Tween 20 in drops lowers surface tension so disinfectant reaches cracks and hairs. Concentrations are guides tuned by species. Note: calcium hypochlorite is not absolutely harmless; it is only relatively gentler."
+    ],
+    [
+     "Seeds, dry sterilisation and insects",
+     "Small seeds or seeds damaged by wetting may be dry-sterilised with chlorine gas from hydrochloric acid plus commercial bleach in a closed vessel; it is a toxic corrosive gas needing care and ventilation, never mixed casually. The alternative is controlled wet disinfection, rinsing and sterile surface drying. Insects such as thrips and mites carry spores and breach lids; prevent them with tight Parafilm, growth-room cleanliness, traps and inspection, and insecticide outside culture times under safety instructions, never spraying cultures themselves. Note: laboratory insecticide can contaminate media and poison tissues if used uncontrolled."
+    ],
+    [
+     "Latent contamination and early detection",
+     "Some bacteria live inside vessels or between cells as endophytes, unreachable by surface disinfectant, appearing after days or subcultures as turbidity or a halo around the explant. Reduce them by choosing a healthy mother plant, indexing samples on detection media, propagating small tips, and temporary antibiotic when needed after testing its toxicity. Do not open contaminated vessels in the clean cabinet to rescue them except by a separate controlled procedure. Note: late-appearing contamination does not always mean an error on culture day; it may be latent from the mother plant."
     ]
    ],
    "key": [
@@ -841,7 +1137,9 @@
     "Ethyl alcohol 70%: Explant is dipped in it for half a minute to two minutes at the start of sterilization",
     "Sodium hypochlorite: Common sterilant prepared from Clorox at about 1% chlorine",
     "Calcium hypochlorite: Preferred sterilant because calcium is non-toxic to plants, prepared at 0.8%",
-    "Tween 20: Surfactant added to the sterilant to increase penetration into fine explant crevices"
+    "Tween 20: Surfactant added to the sterilant to increase penetration into fine explant crevices",
+    "70% alcohol half a minute to two minutes, then hypochlorite about 1% available chlorine",
+    "Judge contamination and explant survival together when tuning protocol"
    ],
    "table": {
     "headers": [
@@ -864,6 +1162,18 @@
      [
       "Calcium hypochlorite",
       "Preferred sterilant because calcium is non-toxic to plants, prepared at 0.8%"
+     ],
+     [
+      "NaOCl",
+      "Common, about 1% available chlorine"
+     ],
+     [
+      "HgCl2",
+      "Effective but highly toxic"
+     ],
+     [
+      "Tween 20",
+      "Wetting agent, not main disinfectant"
      ]
     ]
    },
@@ -899,12 +1209,22 @@
     [
      "Rinsing with sterile water",
      "Explant is rinsed three to five times after sterilization to remove the sterilant"
+    ],
+    [
+     "Endophyte",
+     "A microbe living inside tissue, unreachable by surface disinfectant"
+    ],
+    [
+     "Wetting agent",
+     "Lowers surface tension so disinfectant reaches explant cracks"
     ]
    ],
    "mistakes": [
     "Ethyl alcohol for sterilization is 70%, not 50%, and for a short time so the explant does not dry out.",
     "Calcium hypochlorite is preferred over sodium hypochlorite because calcium is non-toxic to plants.",
-    "Excessive alcohol sterilization or higher concentration harms the explant and dehydrates it."
+    "Excessive alcohol sterilization or higher concentration harms the explant and dehydrates it.",
+    "Tween 20 and Teepol are helper wetting agents, not substitutes for the main disinfectant.",
+    "Mercuric chloride is never poured down the sink; human and environmental toxicity is part of the decision."
    ],
    "summary": "Carry out surface sterilization steps with correct concentrations and know dry seed sterilization and laboratory insect control. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -915,6 +1235,10 @@
     [
      "Give an example or function linked to Ethyl alcohol 70%.",
      "Explant is dipped in it for half a minute to two minutes at the start of sterilization."
+    ],
+    [
+     "Why rinse explants 3-5 times after disinfectant?",
+     "To remove toxic disinfectant residues before culturing on medium."
     ]
    ],
    "keywords": "surface sterilization Surface sterilization Ethyl alcohol 70% Sodium hypochlorite Calcium hypochlorite Tween 20 Dry seed sterilization Mercuric chloride Rinsing with sterile water Surface Sterilization of Explants and Seeds, and Insect Control",
@@ -961,6 +1285,26 @@
     [
      "Oxygen, light and charcoal",
      "Oxygen availability may be why shoots propagated classically in soil root better than tube shoots, and roots growing in agar often lack root hairs for lack of oxygen. Light inhibits root formation in certain plants, so culture tubes are wrapped externally to block light to shoots, or charcoal is added to the medium for the same purpose. Activated charcoal absorbs organic substances and prevents light effect, believed to promote adventitious rooting, and high auxin concentrations are generally required to induce root primordia."
+    ],
+    [
+     "Mother-plant preparation and initiation in practice",
+     "Preparing the mother plant means choosing a healthy genotype true to the cultivar, feeding, watering and protecting it from insects and disease, taking explants in active growth season, and sometimes treating shoots with heat or darkness to reduce viruses and phenolics. Initiation succeeds if the explant stays alive, sterile and starts growing; record contamination, death and response rates. A larger explant survives more easily but carries more contaminants and viruses; a smaller tip is cleaner but weaker. Note: explant size is a trade-off between cleanliness and survival."
+    ],
+    [
+     "Multiplication routes and fidelity",
+     "Multiplication by axillary buds from nodal segments has the highest genetic fidelity because it uses existing organised meristems, but is slower. Adventitious buds from leaf or stem are faster and can give large numbers with higher variation risk. Passing through callus or somatic embryos gives huge numbers but the highest variation and needs fidelity checking. Multiplication rate counts usable shoots per explant per subculture, not every small distorted bud. Note: in commercial propagation fidelity matters more than maximum number."
+    ],
+    [
+     "Elongation and rooting",
+     "Short crowded shoots are separated onto elongation medium with less cytokinin or GA3 when needed until long enough to root and handle. Rooting is often on half-strength MS with low IBA or NAA, sufficient sugar, darkness or covering the shoot base in species whose rooting light inhibits, and sometimes activated charcoal. Good roots are branched with root hairs, not a callus mass at the base. Note: many thick roots from callus do not mean a stronger plant after transfer."
+    ],
+    [
+     "Acclimatisation physiologically",
+     "A tube plant lives at 90-100% humidity with external sugar and weak light, so its stomata close poorly, cuticle is thin and photosynthesis low. Acclimatisation lowers humidity gradually, raises light, and moves the plantlet to porous sterile substrate such as peat and perlite after washing agar from roots, with watering and protection from direct sun then increasing ventilation over days to weeks. Failure is usually wilting or root rot. Note: direct transfer from tube to field is a water and light shock together."
+    ],
+    [
+     "Common problems and solutions",
+     "Hyperhydricity: glassy shoots from high cytokinin, liquid medium, humidity and poor ventilation; treat by lowering cytokinin and increasing agar or ventilation. Phenolic browning, especially woody plants: treat by rapid transfer, charcoal, antioxidants and lighter medium. Yellowing may be nutrient deficiency or pH. Ethylene accumulation stunts and drops leaves; gas-permeable lids improve it. Decline with many subcultures calls for renewing the line from a documented mother plant. Note: treat each problem by changing one recorded factor, not the whole medium at random."
     ]
    ],
    "key": [
@@ -968,7 +1312,9 @@
     "Culture initiation: Sterilizing explants and culturing them on medium without contamination or damage",
     "Multiplication: Inducing tissues to form structures from which complete plants can be obtained",
     "Axillary branching: Enhancing axillary bud growth to multiply shoots",
-    "Adventitious buds: Buds formed from tissues other than the original axillary buds"
+    "Adventitious buds: Buds formed from tissues other than the original axillary buds",
+    "Axillary buds highest fidelity; callus faster numbers, higher variation",
+    "Gradual humidity and light acclimatisation because tube stomata and cuticle are weak"
    ],
    "table": {
     "headers": [
@@ -991,6 +1337,14 @@
      [
       "Axillary branching",
       "Enhancing axillary bud growth to multiply shoots"
+     ],
+     [
+      "Axillary buds",
+      "High fidelity, medium speed"
+     ],
+     [
+      "Callus/somatic embryos",
+      "Huge numbers, higher variation"
      ]
     ]
    },
@@ -1058,6 +1412,14 @@
     [
      "Cuticle",
      "Incomplete protective covering in tube plants due to high humidity, needing acclimatization"
+    ],
+    [
+     "Adventitious bud",
+     "A bud formed from non-meristematic tissue such as leaf or callus"
+    ],
+    [
+     "Hardening",
+     "Gradually accustoming plantlets to lower humidity and higher light before field"
     ]
    ],
    "mistakes": [
@@ -1066,7 +1428,9 @@
     "Moving a plant from tube to soil directly without acclimatization is a shock that may kill it.",
     "Light may inhibit rooting in certain plants; it is not always useful for every stage.",
     "Increasing subculture number usually decreases rooting ability, not increases it.",
-    "Excessive explant wounding harms by releasing much ethylene."
+    "Excessive explant wounding harms by releasing much ethylene.",
+    "Shoot number alone does not measure success; distorted or unrootable shoots do not count.",
+    "Washing agar from roots before planting reduces acclimatisation rot."
    ],
    "summary": "Order micropropagation stages from mother plant preparation to acclimatization and the purpose of each. Analyse factors in shoot rooting success from plant age and size to oxygen, light and activated charcoal. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1077,6 +1441,10 @@
     [
      "Give an example or function linked to Culture initiation.",
      "Sterilizing explants and culturing them on medium without contamination or damage."
+    ],
+    [
+     "Why does a tube plant wilt on direct transfer?",
+     "Its stomata close poorly, cuticle is thin, and it is used to near-saturated humidity."
     ]
    ],
    "keywords": "micropropagation stages Mother plant preparation Culture initiation Multiplication Axillary branching Adventitious buds Shoot elongation Rooting Acclimatization and hardening Adventitious roots Wounding the explant Apolar position Subculture Activated charcoal Root primordia Root hairs Cuticle Propagation Stages, Rooting and Acclimatization",
@@ -1118,6 +1486,26 @@
     [
      "Meristem, shoot tip and nodal cultures",
      "Meristem culture requires skill to excise meristems without mechanical injury, and success in obtaining virus-free plants depends on plant type, bud type terminal or lateral, growth season and medium composition. Meristems are virus-free because of rapid cell division in the region and no direct vascular connection between plant vessels and meristem cells. Shoot tip culture excises larger shoot tips than meristems, and nodal culture cuts internodes into segments each containing a node and axillary bud."
+    ],
+    [
+     "Seed culture and orchids",
+     "Sterile seed culture produces clean plantlets as explant sources and overcomes dormancy or weak germination. Orchid seeds are minute with almost no endosperm and in nature depend on a mycorrhizal fungus for carbon, while in the tube sugar and nutrients supply them so they germinate without the fungus. Surface-sterilising and sowing seed also reveals viability. Note: orchid success in the tube does not deny fungal dependence in nature; the medium replaced the fungus nutritionally."
+    ],
+    [
+     "Embryo rescue",
+     "Embryo culture isolates a mature or immature embryo and feeds it artificially. Its main uses are rescuing wide-hybrid embryos that abort from embryo-endosperm incompatibility, shortening seed dormancy, and studying embryo nutrition. The smaller the embryo, the richer and more osmotic the medium with sugars and amino acids; the larger, the simpler the medium. Timing before embryo abortion is decisive. Note: embryo rescue bypasses endosperm failure; it does not repair a dead or genetically defective embryo."
+    ],
+    [
+     "Ovary, ovule and endosperm",
+     "Culture of unfertilised ovary or ovule can produce haploid plants from female gametophytic cells (gynogenesis), especially when anther culture fails. Endosperm is triploid 3n tissue; its culture may regenerate triploid shoots or embryos useful for seedless watermelon and ornamentals, but triploid plants are usually sterile. Book conditions: White's medium preferred, pH about 5, 25°C, darkness or dim light for callus formation. Note: enucleate endosperm cells do not grow; growth comes from living nucleate cells."
+    ],
+    [
+     "Meristem tip and virus freedom",
+     "A true meristem tip is a small dome, often 0.1-0.5 mm, without differentiated vessels; rapid division, no direct vascular connection and hormonal activity keep virus concentration low or absent. Smaller tips raise virus-freedom probability and lower survival; larger shoot tips with leaf primordia raise survival and lower freedom. Heat treatment of the mother plant before excision raises success, and resulting plants must be virus-indexed. Note: plants are not called virus-free merely for taking a tip; testing is required."
+    ],
+    [
+     "Whole organs, nodal segments and comparison",
+     "Organ culture of root, leaf, flower or fruit keeps organ organisation to study its growth or production. A nodal segment carries a node and axillary bud and grows organised with high fidelity. Comparison: seed for a clean source, embryo to rescue a hybrid, endosperm for triploids, meristem for virus freedom, node for faithful propagation, anther for haploids, callus for variation or compounds. Culture type is a goal decision before a medium decision. Note: similar medium does not mean similar genetic outcome between node and callus."
     ]
    ],
    "key": [
@@ -1125,7 +1513,9 @@
     "Embryo culture: Excising mature or immature embryos and growing them on sterile artificial media",
     "Endosperm: Triploid nutritive tissue in flowering plant seeds",
     "Meristem culture: Culturing tiny meristem tips to obtain virus-free plants",
-    "Shoot tip culture: Culturing shoot tips larger than meristem tips"
+    "Shoot tip culture: Culturing shoot tips larger than meristem tips",
+    "Smaller meristem, higher virus freedom and lower survival; indexing required",
+    "Endosperm 3n may give a usually sterile triploid plant"
    ],
    "table": {
     "headers": [
@@ -1148,6 +1538,18 @@
      [
       "Meristem culture",
       "Culturing tiny meristem tips to obtain virus-free plants"
+     ],
+     [
+      "Meristem tip",
+      "Possible virus freedom"
+     ],
+     [
+      "Nodal segment",
+      "Faithful propagation"
+     ],
+     [
+      "Endosperm",
+      "Triploid 3n plant"
      ]
     ]
    },
@@ -1183,12 +1585,22 @@
     [
      "Embryo incompatibility",
      "Failure of embryo maturation in the seed, treated by culturing the embryo in vitro"
+    ],
+    [
+     "Embryo rescue",
+     "Culturing a hybrid embryo before abortion from endosperm incompatibility"
+    ],
+    [
+     "Gynogenesis",
+     "Producing a haploid from unfertilised ovule or ovary"
     ]
    ],
    "mistakes": [
     "Endosperm is triploid; its preferred medium is White's, pH 5 and temperature 25 degrees.",
     "The meristem tip is smaller and harder to excise than the shoot tip but most reliable for virus freedom.",
-    "Orchid seeds naturally need Rhizoctonia fungus; artificial medium substitutes for it."
+    "Orchid seeds naturally need Rhizoctonia fungus; artificial medium substitutes for it.",
+    "A large shoot tip is not a true meristem tip, and virus probability is higher.",
+    "A triploid from endosperm is not a normal diploid; sterility is usually expected."
    ],
    "summary": "Distinguish seed, embryo, endosperm, meristem, shoot tip and nodal cultures and the purpose of each. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1199,6 +1611,10 @@
     [
      "Give an example or function linked to Embryo culture.",
      "Excising mature or immature embryos and growing them on sterile artificial media."
+    ],
+    [
+     "Why do orchid seeds germinate in the tube without fungus?",
+     "Medium sugar and nutrients replace what the mycorrhizal fungus supplies in nature."
     ]
    ],
    "keywords": "culture types Seed culture Embryo culture Endosperm Meristem culture Shoot tip culture Nodal segment culture Mycorrhiza Embryo incompatibility Types of Tissue Cultures: Seed, Embryo, Endosperm and Meristem",
@@ -1240,6 +1656,26 @@
     [
      "Synthetic seeds and microtubers",
      "Somatic embryos are the basis of synthetic seed technology, a term coined by Murashige in 1977 for somatic embryos that can replace seeds, uncoated or coated with calcium gelatine. Some plants such as potato Solanum tuberosum form microtubers in vitro as an alternative vegetative propagation method to conventional tubers."
+    ],
+    [
+     "Callus induction and dedifferentiation",
+     "Callus is induced by placing a wounded explant on medium usually with a strong auxin, 2,4-D, with or without cytokinin, so differentiated cells return to unorganised division: dedifferentiation. Friable callus crumbles for cell suspensions; compact callus is firmer and slower. Colour, texture and growth rate vary with species and medium. Keeping it long increases variation and loss of regeneration capacity. Note: callus is not one homogeneous tissue; its cells differ in ploidy and capacity."
+    ],
+    [
+     "Callus and suspension growth curve",
+     "Culture passes through a lag phase of adaptation, a fast exponential log phase, deceleration, then stationary phase from nutrient shortage, waste accumulation and pH change. Subculturing at late log phase preserves viability and capacity. In suspension, growth is measured by fresh and dry weight, packed cell volume and cell number. Harvesting secondary compounds may be in stationary, not growth, phase. Note: largest cell mass does not mean highest compound production or regeneration."
+    ],
+    [
+     "Direct and indirect organogenesis",
+     "Organogenesis forms a unipolar bud or root: one growing tip, needing later rooting if it is a bud. Direct organogenesis forms from the explant without intervening callus, so fidelity is higher; indirect passes through callus, giving larger numbers and higher variation. Higher cytokinin directs buds, higher auxin roots, with genetic exceptions. Adventitious buds may arise from one or several cells and be chimeric. Note: a bud has no embryonic root, so rooting is a separate stage."
+    ],
+    [
+     "Bipolar somatic embryos",
+     "A somatic embryo is bipolar: shoot apex and root apex in one structure, passing through globular, heart and torpedo stages then cotyledons in dicots. It is often induced with strong auxin then auxin is lowered or removed for maturation, sometimes needing ABA, higher sugar for maturation and partial drying for germination. Direct embryos come from ready embryogenic cells, indirect through embryogenic callus. Unlike a zygotic embryo: no fertilisation and no endosperm. Note: bipolarity is the decisive mark separating somatic embryo from bud."
+    ],
+    [
+     "Synthetic seeds and microtubers in detail",
+     "A synthetic seed is a somatic embryo usually encapsulated in calcium alginate with nutrients and possibly pesticide or beneficial microbe; Murashige's 1977 term. Advantages are propagating hybrids and sterile hybrids and clean transport; limits are embryo production cost, maturation synchrony, drying and field germination. Potato microtubers form in vitro under short day, sugar and suitable hormone, store and transport more easily than plantlets and reduce disease. Note: encapsulating an embryo does not make it a true seed with dormancy and natural coat."
     ]
    ],
    "key": [
@@ -1247,7 +1683,9 @@
     "Dedifferentiation: Return of differentiated parenchyma cells to division to form callus",
     "Organogenesis: Forming organs such as shoots and roots from callus guided by regulators",
     "Somatic embryos: Embryos formed from somatic cells without pollination, fertilization or zygote",
-    "Direct embryogenesis: Somatic embryos forming directly from tissue cells without callus"
+    "Direct embryogenesis: Somatic embryos forming directly from tissue cells without callus",
+    "Somatic embryo bipolar; organogenic bud unipolar and needs rooting",
+    "Longer callus maintenance usually means more variation, less regeneration"
    ],
    "table": {
     "headers": [
@@ -1270,6 +1708,14 @@
      [
       "Somatic embryos",
       "Embryos formed from somatic cells without pollination, fertilization or zygote"
+     ],
+     [
+      "Organogenesis",
+      "Unipolar bud or root"
+     ],
+     [
+      "Somatic embryo",
+      "Shoot and root apices together"
      ]
     ]
    },
@@ -1305,12 +1751,22 @@
     [
      "Microtubers",
      "Small tubers formed by potato in vitro for vegetative propagation"
+    ],
+    [
+     "Friable callus",
+     "Callus that crumbles easily to start a cell suspension"
+    ],
+    [
+     "Calcium alginate",
+     "Gel encapsulating somatic embryos in synthetic seeds"
     ]
    ],
    "mistakes": [
     "A somatic embryo does not result from fertilization nor carry a new genotype from two parents.",
     "Indirect formation through callus is more prone to somaclonal variation than direct.",
-    "Somatic embryo stages: globular, then heart, then torpedo."
+    "Somatic embryo stages: globular, then heart, then torpedo.",
+    "Heart and torpedo stages are clearest in dicots; monocots look different.",
+    "A synthetic seed has no natural endosperm; its food is in the capsule."
    ],
    "summary": "Understand callus formation, organogenesis, direct and indirect somatic embryogenesis and synthetic seeds. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1321,6 +1777,10 @@
     [
      "Give an example or function linked to Dedifferentiation.",
      "Return of differentiated parenchyma cells to division to form callus."
+    ],
+    [
+     "How do you distinguish a somatic embryo from an adventitious bud?",
+     "The embryo is bipolar with two apices; the bud is unipolar and needs rooting."
     ]
    ],
    "keywords": "callus organogenesis embryogenesis Callus Dedifferentiation Organogenesis Somatic embryos Direct embryogenesis Indirect embryogenesis Synthetic seeds Microtubers Callus, Organogenesis, Somatic Embryogenesis and Synthetic Seeds",
@@ -1362,6 +1822,26 @@
     [
      "Physical factors",
      "Third, physical factors: many affect cultured tissues such as vessel size and type, available air amount, temperature, humidity, oxygen nutrition and carbon dioxide, together causing culture success or failure. Growth room temperature is usually 24-28 degrees Celsius, photoperiod 14-16 hours for most explants, suitable light intensity for incubating cultures 3000-5000 lux, and humidity inside tubes 90-100% causing stomatal malfunction."
+    ],
+    [
+     "Genotype and recalcitrance",
+     "The strongest factor is often genotype: one cultivar responds easily, another is recalcitrant on the same medium. Protocols are therefore built per species and cultivar, and model tobacco success does not generalise to woody plants or legumes. Recalcitrance may be in callus induction, regeneration, rooting or acclimatisation, and locating its stage directs the solution. Introducing a gene or changing explant can change response. Note: failure of one cultivar does not mean technique failure for the whole species."
+    ],
+    [
+     "Explant: age, position and size",
+     "Young meristematic tissues divide most; explant position on the plant matters through internal hormones and physiological age; larger size carries more food and buds but contaminates more, smaller is cleaner but starves. Wounding stimulates division, phenolics and ethylene together. Explant polarity and orientation on medium affect roots and buds. Season of taking explants and mother-plant nutrition and light precede the medium. Note: two identical-looking explants from different positions are not true replicates."
+    ],
+    [
+     "Medium as interaction, not separate parts",
+     "Explant response is the product of salts, nitrogen forms, sugar, pH, hormones and gelling agent interacting. Raising cytokinin may be offset by lowering ammonium or changing pH, charcoal changes effective hormone, and hard agar reduces available water. One-factor experiments holding the rest fixed, or a planned factorial design, are truer than simultaneous changes. Record medium, water and hormone batches. Note: the best medium for callus may be the worst for rooting in the same plant."
+    ],
+    [
+     "Physical factors and vessel",
+     "Temperature usually 24-28°C, photoperiod 14-16 hours, light 3000-5000 lux, vessel humidity 90-100%. Vessel volume and lid determine gas exchange: tight sealing raises humidity, ethylene and daytime CO2 and lowers oxygen; a permeable lid improves ventilation and increases drying and possible contamination. Suspension shaking and aeration determine dissolved oxygen and cell shear. Shelf position changes light and heat. Note: the vessel is part of the medium, not a neutral container."
+    ],
+    [
+     "Systematic failure diagnosis",
+     "Classify the symptom: early contamination means disinfection or transfer, late contamination means latent microbes, rapid death means disinfectant or osmosis, browning means phenolics, callus without organs means hormones or genotype, glassy shoots mean cytokinin and humidity, roots without survival means acclimatisation. Change one factor, replicate enough, randomise vessels on shelves, and calculate rates not impressions. Note: without replicates and a control you cannot tell improvement from chance."
     ]
    ],
    "key": [
@@ -1369,7 +1849,9 @@
     "Explant age: Young meristematic tissues have higher division and response ability",
     "Physiological state: Health state of mother plant and explant affects culture success",
     "Photoperiod: Length of light period in 24 hours, 14-16 hours for most explants",
-    "Light intensity: Suitable for incubating tissue cultures ranges 3000-5000 lux"
+    "Light intensity: Suitable for incubating tissue cultures ranges 3000-5000 lux",
+    "Genotype is often the strongest factor; protocol is built per cultivar",
+    "Vessel and lid change gases and humidity, so they are part of treatment"
    ],
    "table": {
     "headers": [
@@ -1392,6 +1874,18 @@
      [
       "Photoperiod",
       "Length of light period in 24 hours, 14-16 hours for most explants"
+     ],
+     [
+      "Early contamination",
+      "Disinfection or transfer"
+     ],
+     [
+      "Late contamination",
+      "Usually latent microbes"
+     ],
+     [
+      "Glassy shoots",
+      "Excess cytokinin and humidity"
      ]
     ]
    },
@@ -1427,12 +1921,22 @@
     [
      "Blue and red light",
      "Blue 420 nm stimulates callus and shoots; red 660 nm promotes buds and roots"
+    ],
+    [
+     "Factorial design",
+     "Testing factor combinations together to measure interactions"
+    ],
+    [
+     "Control",
+     "A reference treatment without the tested factor, for comparison"
     ]
    ],
    "mistakes": [
     "Explant source does affect callus formation; saying it does not is an exam trap.",
     "Growth room temperature is 24-28 degrees, not a wide 15-36 range.",
-    "High humidity inside tubes is a main reason plantlets need acclimatization."
+    "High humidity inside tubes is a main reason plantlets need acclimatization.",
+    "Changing medium, hormone and explant together prevents knowing the cause of improvement.",
+    "Model tobacco success does not guarantee a recalcitrant woody cultivar."
    ],
    "summary": "Analyse plant material, medium and physical factors affecting culture success or failure. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1443,6 +1947,10 @@
     [
      "Give an example or function linked to Explant age.",
      "Young meristematic tissues have higher division and response ability."
+    ],
+    [
+     "Callus grows but forms no organs: what do you check first?",
+     "Hormone ratio and concentration, genotype, and callus age."
     ]
    ],
    "keywords": "factors affecting culture Genotype Explant age Physiological state Photoperiod Light intensity Growth room temperature Tube humidity Blue and red light Factors Affecting Explant Response to Culture",
@@ -1477,6 +1985,26 @@
     [
      "Limits and risks",
      "Exploiting variation is not limited to breeding plants with desirable traits; pure cells can also be selected in tissue cultures to obtain cell lines synthesizing secondary metabolites with specific physiological activity. But variation itself is a defect in commercial propagation demanding complete genetic uniformity, so axillary bud and nodal methods are preferred over callus in large-scale micropropagation."
+    ],
+    [
+     "Sources and mechanisms of variation",
+     "Somaclonal variation is differences appearing in plants regenerated from tissue culture, from variation already present in mother-plant cells or induced during culture: point mutations, changed chromosome number or structure, DNA deletions or duplications, transposon activity, and epigenetic changes such as DNA methylation. Some is genetically stable, some temporary and lost in progeny. Note: every shape difference in the tube is not a stable genetic mutation."
+    ],
+    [
+     "Factors raising or lowering it",
+     "Variation increases with callus, suspension or protoplast passage, long culture duration and many subcultures, high 2,4-D, explants from differentiated tissues, and chromosomally unstable species. It decreases with axillary buds, nodal segments and meristems, short duration, milder hormones, and renewing the line from a documented mother. Propagation method is therefore a genetic-risk decision. Note: lowering variation for commercial propagation and raising it for improvement are opposite goals with opposite tools."
+    ],
+    [
+     "Selection inside the tube",
+     "Resistant cells can be selected by exposing callus or suspension to a selective agent: salt for salinity, herbicide, fungal toxin, heavy metal, or osmotic drought, then regenerating survivors. Its advantage is testing millions of cells in small space without a season; its limits are that cell resistance does not equal whole-plant resistance, survivors may be temporarily adapted not genetically resistant, and complex traits such as yield do not select easily at cell level. Note: cell selection is the start of screening, not proof of a cultivar."
+    ],
+    [
+     "Examples and field confirmation",
+     "Book examples: sugarcane resistant to Fiji disease and downy mildew (Krishnamurthi, 1974), high-sugar sugarcane (Liu and Chen, 1977), and potato resistant to late blight (Marten, 1978). Confirmation needs propagating selected plants, field testing over seasons and sites, checking trait stability in progeny or tubers, comparing with the mother in yield and quality, and excluding accompanying harmful changes. Note: resistance in a dish is not announced as a cultivar before field and stability."
+    ],
+    [
+     "Related terms and limits",
+     "Gametoclonal variation comes from gametic cultures such as anthers, protoclonal from protoplasts. Variation is useful to generate diversity without crossing, especially in sterile or long-generation plants such as sugarcane, banana and potato, but it is mostly random, mostly harmful or neutral, and needs large screening. In commercial micropropagation it is a defect threatening cultivar fidelity and nursery reputation. Note: the value of variation is set by screening and stability, not merely its occurrence."
     ]
    ],
    "key": [
@@ -1484,7 +2012,9 @@
     "Regeneration: Re-forming complete plants from cultured cells or tissues",
     "Fiji disease: Sugarcane disease for which resistant plants were bred by tissue culture",
     "Downy mildew: Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation",
-    "Late blight: Potato disease for which somaclonal variants more resistant than mother plants were isolated"
+    "Late blight: Potato disease for which somaclonal variants more resistant than mother plants were isolated",
+    "Long callus and high 2,4-D raise variation; axillary buds lower it",
+    "Cell resistance in a dish does not equal plant resistance in the field"
    ],
    "table": {
     "headers": [
@@ -1507,6 +2037,18 @@
      [
       "Downy mildew",
       "Disease caused by a fungus-like oomycete whose resistance in sugarcane was bred through somaclonal variation"
+     ],
+     [
+      "Somaclonal",
+      "From somatic tissues and callus"
+     ],
+     [
+      "Gametoclonal",
+      "From gametic cultures such as anthers"
+     ],
+     [
+      "Protoclonal",
+      "From protoplasts"
      ]
     ]
    },
@@ -1542,12 +2084,22 @@
     [
      "Cell selection",
      "Selecting cells tolerant to salinity or drought within cell cultures"
+    ],
+    [
+     "Epigenetic change",
+     "Changed gene expression such as DNA methylation without sequence change"
+    ],
+    [
+     "Transposon",
+     "A DNA segment moving position and causing mutations"
     ]
    ],
    "mistakes": [
     "Somaclonal variation is an advantage for improvement and a defect for uniform commercial propagation at once.",
     "Passing through callus and long culture increase variation, not decrease it.",
-    "Variation is originally hidden in somatic cells and cultures reveal it, not always create it from nothing."
+    "Variation is originally hidden in somatic cells and cultures reveal it, not always create it from nothing.",
+    "Not all somaclonal variation is useful; most is neutral or harmful and needs screening.",
+    "Trait stability in progeny is required before calling it genetic improvement."
    ],
    "summary": "Understand the origin of somaclonal variation in tissue cultures and its importance in breeding resistant, improved plants. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1558,6 +2110,10 @@
     [
      "Give an example or function linked to Regeneration.",
      "Re-forming complete plants from cultured cells or tissues."
+    ],
+    [
+     "Why does a commercial nursery prefer nodal segments over callus?",
+     "Cultivar fidelity is higher and somaclonal variation lower."
     ]
    ],
    "keywords": "somaclonal variation Somaclonal variation Regeneration Fiji disease Downy mildew Late blight Pure cell lines Genetic uniformity Cell selection Somaclonal Variation and Its Use in Improvement",
@@ -1592,6 +2148,26 @@
     [
      "Fusion and somatic hybridization",
      "Protoplasts of two different species are fused with fusogens such as polyethylene glycol PEG or by electrofusion, forming a somatic hybrid carrying both genomes without sexual crossing, then cultured to rebuild its wall, divide forming callus, then a hybrid plant. This overcomes sexual incompatibility barriers between distant species and genera and transfers traits such as disease resistance, with problems such as hybrid instability and chromosome loss."
+    ],
+    [
+     "Protoplast sources and enzymes",
+     "Protoplasts are isolated from surface-sterilised leaf with epidermis removed or scratched, or from callus and cell suspension. Wall enzymes: cellulase digests cellulose, pectinase or macerozyme pectin and middle lamella, sometimes hemicellulase added. Digestion is at 22-25°C, often in darkness, for the shortest sufficient time, because prolonging harms membrane and viability. Young leaf from a sterile plant is cleaner and more viable than field leaf. Note: one enzyme is usually not enough because the wall is a cellulose and pectin network together."
+    ],
+    [
+     "Osmoticum and viability",
+     "A protoplast has no wall and bursts in water or low-osmotic medium, so it is digested, washed and cultured in an osmotic solution such as mannitol or sorbitol, often 0.4-0.6 M, with salts and calcium stabilising the membrane. Osmolarity is lowered gradually after wall regeneration. Viability is tested with fluorescein diacetate FDA, converted to fluorescence in living cells, or exclusion dyes. Note: many isolated protoplasts are worthless if dead."
+    ],
+    [
+     "Purification, culture and density",
+     "Suspension is purified by nylon filtration 45-55 micrometres to remove tissue lumps and walls, then gentle centrifugation and washing, or density gradient with sugar or Percoll to separate living protoplasts from debris. Culture density is often 10^4-10^5 protoplasts/mL in B5 or modified MS, possibly needing conditioned medium, feeder cells, droplet culture or alginate beads. Wall regenerates within days, then division to colonies and callus. Note: too low density prevents division for lack of conditioning factors secreted by cells."
+    ],
+    [
+     "Fusion, somatic hybrid and cybrid",
+     "Protoplasts of two species fuse with PEG, which brings membranes together and dehydrates them locally, or electric pulses in electrofusion aligning cells then fusing membranes. A symmetric somatic hybrid carries both complete genomes; an asymmetric hybrid loses part of one parent's chromosomes; a cybrid carries one species' nucleus and another's cytoplasm, plastids or mitochondria. Hybrids are selected by resistance markers, growth differences or fluorescence. Note: two cells fusing does not mean a hybrid plant until it regenerates and its composition is proven."
+    ],
+    [
+     "Verification, limits and applications",
+     "Hybrids are proven by chromosome number and form, DNA markers, parental traits, and plastid and mitochondria analysis for cybrids. Applications: bypassing sterility or sexual incompatibility, transferring disease resistance or tolerance, and combining male-sterility cytoplasm. Limits: difficult plant regeneration from protoplasts in cereals and woody plants, chromosome instability, hybrid sterility, and protoclonal variation. The first famous somatic hybrid was between two tobaccos (Carlson, 1972). Note: somatic hybridisation bypasses sex but not genome incompatibility inside the cell."
     ]
    ],
    "key": [
@@ -1599,7 +2175,9 @@
     "Cellulase and pectinase: Wall-degrading enzymes used to isolate protoplasts",
     "Osmotic solution: Osmotically suitable solution protecting naked protoplasts from bursting",
     "Somatic hybridization: Fusing protoplasts of two species to produce a hybrid without sexual crossing",
-    "Polyethylene glycol: Fusogen used to fuse protoplasts together"
+    "Polyethylene glycol: Fusogen used to fuse protoplasts together",
+    "Mannitol 0.4-0.6 M protects protoplasts from osmotic bursting",
+    "Cybrid: nucleus of one species, cytoplasm of another"
    ],
    "table": {
     "headers": [
@@ -1622,6 +2200,18 @@
      [
       "Somatic hybridization",
       "Fusing protoplasts of two species to produce a hybrid without sexual crossing"
+     ],
+     [
+      "PEG fusion",
+      "Chemical, brings membranes together"
+     ],
+     [
+      "Electrofusion",
+      "Pulses fuse membranes"
+     ],
+     [
+      "Cybrid",
+      "Nucleus and cytoplasm from two species"
      ]
     ]
    },
@@ -1657,12 +2247,22 @@
     [
      "Sexual incompatibility",
      "Barrier preventing crossing between species, overcome by somatic hybridization"
+    ],
+    [
+     "Feeder cells",
+     "Living cells secreting factors helping few protoplasts divide"
+    ],
+    [
+     "Asymmetric hybrid",
+     "A hybrid that lost part of one parent's chromosomes"
     ]
    ],
    "mistakes": [
     "The protoplast has no wall and is osmotically sensitive; distilled water alone bursts it.",
     "Somatic hybridization needs neither fertilization nor seeds.",
-    "Enzyme treatment time is kept as short as possible to protect protoplast viability."
+    "Enzyme treatment time is kept as short as possible to protect protoplast viability.",
+    "A protoplast lacks a wall but keeps plasma membrane, nucleus and organelles.",
+    "FDA tests viability; it does not prove a protoplast is hybrid."
    ],
    "summary": "Know protoplast isolation, purification and fusion to produce somatic hybrids between sexually incompatible species. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1673,6 +2273,10 @@
     [
      "Give an example or function linked to Cellulase and pectinase.",
      "Wall-degrading enzymes used to isolate protoplasts."
+    ],
+    [
+     "Why add mannitol to protoplast medium?",
+     "To prevent water entry and osmotic bursting of the wall-less cell."
     ]
    ],
    "keywords": "protoplast hybridization Protoplast Cellulase and pectinase Osmotic solution Somatic hybridization Polyethylene glycol (PEG) Electrofusion Somatic hybrid Sexual incompatibility Protoplast Culture and Somatic Hybridization",
@@ -1707,6 +2311,26 @@
     [
      "Factors and treatments",
      "Anther response depends on genotype and pollen developmental stage, with late uninucleate stage usually most suitable, and on stress treatments such as cold or heat shock, starvation or colchicine that trigger switching to the embryogenic programme. Haploid, diploid or mixoploid plants may form, and chromosome number must be checked before doubling."
+    ],
+    [
+     "Anther or isolated pollen",
+     "Whole-anther culture is easier, but somatic anther-wall tissue may form diploid callus contaminating haploid plants. Isolated microspore culture is genetically purer and allows treating huge numbers and selection, but is harder and needs separation and purification. The best stage is usually late uninucleate to early binucleate before starch accumulates. Stage is set by staining a sample anther from the same bud. Note: bud size is an approximate indicator; cell examination is decisive."
+    ],
+    [
+     "Stress pretreatments that induce",
+     "Before or at the start of culture, buds or anthers are treated with cold (about 4°C for days) or heat, starvation in sugar- or nitrogen-free medium, or colchicine, depending on species. Stress stops the gametophytic programme for mature pollen and redirects the microspore to embryogenic divisions. Switch signs: central nucleus, clear starry cytoplasm, small peripheral vacuoles, pH toward alkaline, heat-shock proteins, symmetric division. Note: inducing stress in excess kills microspores instead of switching them."
+    ],
+    [
+     "Two routes: direct embryo or callus",
+     "The microspore may divide directly to a haploid embryo then plant, best for stability, or form haploid callus regenerating buds, with more variation and mixed ploidy. In cereals such as barley and wheat, albinism is a problem: white plantlets without chlorophyll from plastid defects, reduced by improving stage, pretreatment and medium. Not all resulting plants are haploid; some are spontaneously diploid or mixoploid. Note: green colour does not prove haploidy; chromosome counting or DNA measurement is required."
+    ],
+    [
+     "Chromosome doubling",
+     "Haploids are doubled with colchicine, which blocks spindle fibres so chromosome number doubles without cell division, or agents such as oryzalin, producing a homozygous doubled haploid in one generation. Plantlets, roots or anthers are treated at controlled concentration and time because colchicine is toxic to people and plants. Spontaneous doubling sometimes occurs by nuclear fusion. Fertility and chromosome number are checked afterwards. Note: complete homozygosity is a breeding advantage but also exposes all harmful recessive genes."
+    ],
+    [
+     "Breeding value and limits",
+     "Doubled haploidy shortens years of selfing to fix pure lines, exposes recessive mutations, and eases genetic mapping and selection. Limits: strongly genotype-dependent response, cereal albinism, distortion and sterility, and ploidy-checking cost. Alternatives when anther culture fails: unfertilised ovary or ovule culture (gynogenesis), or wide pollination then chromosome elimination such as the bulbosum technique in barley. Note: a pure line quickly does not mean a good line; field selection is still required."
     ]
    ],
    "key": [
@@ -1714,7 +2338,9 @@
     "Anther culture: Culturing the whole anther to induce embryos from its pollen",
     "Pollen/microspore culture: Culturing isolated microspores to produce haploid plants",
     "Gametophytic programme: Normal pollen development path toward forming male gametes",
-    "Embryogenic programme: Microspore switching to form an embryo instead of a pollen grain"
+    "Embryogenic programme: Microspore switching to form an embryo instead of a pollen grain",
+    "Late uninucleate stage is usually best for anther and microspore culture",
+    "Colchicine doubles a haploid to a homozygous diploid in one generation"
    ],
    "table": {
     "headers": [
@@ -1737,6 +2363,14 @@
      [
       "Gametophytic programme",
       "Normal pollen development path toward forming male gametes"
+     ],
+     [
+      "Anther culture",
+      "Easier, risk of somatic diploid callus"
+     ],
+     [
+      "Isolated microspores",
+      "Purer, technically harder"
      ]
     ]
    },
@@ -1772,12 +2406,22 @@
     [
      "Heat shock proteins",
      "Their synthesis increases when pollen switches to the embryogenic programme"
+    ],
+    [
+     "Albino plantlet",
+     "White plantlet without chlorophyll from plastid defects in cereal cultures"
+    ],
+    [
+     "Flow cytometry",
+     "Measuring DNA amount to determine ploidy rapidly"
     ]
    ],
    "mistakes": [
     "The haploid plant is usually sterile until its chromosomes are doubled with colchicine.",
     "The suitable pollen stage is usually late uninucleate, not fully mature.",
-    "Haploidy shortens years of selfing breeding to one generation after doubling."
+    "Haploidy shortens years of selfing breeding to one generation after doubling.",
+    "The anther wall is somatic diploid; its plants are not necessarily haploid.",
+    "Colchicine is a chromosome doubler and toxic, not a growth hormone."
    ],
    "summary": "Understand switching pollen from gametophytic to embryogenic programme and producing pure lines by chromosome doubling. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1788,6 +2432,10 @@
     [
      "Give an example or function linked to Anther culture.",
      "Culturing the whole anther to induce embryos from its pollen."
+    ],
+    [
+     "Why check pollen stage before anther culture?",
+     "Embryogenic response usually depends on the late uninucleate stage."
     ]
    ],
    "keywords": "haploid anther culture Haploid plant Anther culture Pollen/microspore culture Gametophytic programme Embryogenic programme Colchicine Pure lines Heat shock proteins Haploid Production: Anther and Pollen Culture",
@@ -1834,6 +2482,26 @@
     [
      "Production without cloning",
      "Second, production without cloning plants: producing compounds such as berberine, an isoquinoline alkaloid with antibacterial activity used as berberine chloride for intestinal disorders, from cell cultures of plants such as Coptis japonica whose roots need 5 to 6 years to form berberine, so cell cultures shorten production time and space."
+    ],
+    [
+     "Pathways producing compounds",
+     "Secondary compounds do not build the cell directly but defend, attract and adapt: alkaloids, flavonoids and phenolics from the shikimate pathway and aromatic amino acids; terpenes and steroids from mevalonate in cytoplasm and MEP in plastids; glycosides and essential oils. Cultured cells carry the plant pathways, but expression depends on differentiation, hormones, light and elicitors. A root compound may not be produced in undifferentiated suspension. Note: presence of genes does not guarantee economic compound production."
+    ],
+    [
+     "Suspension, bioreactor and growth measurement",
+     "Suspension starts from friable callus in shaken or aerated liquid medium, passing lag, exponential and stationary phases. Bioreactors include stirred tank, bubble column, airlift and membrane types, controlling temperature, pH, dissolved oxygen and foam. Stirrer shear can damage large, slow-growing plant cell aggregates compared with bacteria. Growth is measured by fresh and dry weight, packed volume, cell number, conductivity, pH and residual sugar. Note: plant cells are larger, slower and more shear-sensitive than usual fermentation microbes."
+    ],
+    [
+     "Elicitation, selection and two-stage production",
+     "Production rises by selecting and cloning high-producing cell lines, adding precursors, elicitors fungal or jasmonate or stress, and changing hormones, light and pH. Two-stage strategy: growth medium multiplies biomass, then production medium slows growth and induces compound. Immobilising cells in alginate eases reuse and product separation. Limits: line instability, low production, and compounds needing differentiation. Note: maximum cell growth and maximum compound production are usually different goals."
+    ],
+    [
+     "Hairy roots and Ri",
+     "Agrobacterium rhizogenes (now Rhizobium rhizogenes) infects the plant and transfers T-DNA from the Ri plasmid carrying rol genes inducing dense, branched, fast-growing hairy roots, usually without external hormones. Being differentiated as roots, they produce original root compounds with higher genetic stability than undifferentiated suspension, and are grown in special reactors because they tangle. They may carry unwanted morphology if plants regenerate from them. Note: hairy roots are genetically transformed by nature, not merely ordinary roots in liquid."
+    ],
+    [
+     "Medicinal examples and germplasm conservation",
+     "Book examples: Dioscorea deltoidea for steroidal diosgenin, Solanum khasianum for solasodine, Podophyllum peltatum for anticancer podophyllotoxin, berberine from Coptis japonica shortening years of root growth, and shikonin from Lithospermum cells as an early commercial production example. Tissue culture also conserves rare germplasm by low-temperature slow growth or cryopreservation in liquid nitrogen at -196°C with protectants. Note: producing a compound in a reactor can protect a threatened medicinal plant from over-collection."
     ]
    ],
    "key": [
@@ -1841,7 +2509,9 @@
     "Shikimate pathway: Pathway producing aromatic amino acids, phenols and flavonoids",
     "Mevalonate pathway: Cytosolic pathway producing terpenes and steroids, while carotenoids are made mainly by the plastid MEP pathway",
     "Suspension culture: Cells or small aggregates suspended in agitated liquid medium",
-    "Bioreactor: Large-scale production device controlling temperature, pH and dissolved oxygen"
+    "Bioreactor: Large-scale production device controlling temperature, pH and dissolved oxygen",
+    "Two-stage production: biomass first, compound induction second",
+    "Differentiated hairy roots produce root compounds more stably than undifferentiated suspension"
    ],
    "table": {
     "headers": [
@@ -1864,6 +2534,14 @@
      [
       "Suspension culture",
       "Cells or small aggregates suspended in agitated liquid medium"
+     ],
+     [
+      "Cell suspension",
+      "Fast growth, low differentiation"
+     ],
+     [
+      "Hairy roots",
+      "Root differentiation, higher stability"
      ]
     ]
    },
@@ -1931,6 +2609,14 @@
     [
      "Cloning",
      "Producing genetically identical copies of a medicinal plant high in active content"
+    ],
+    [
+     "Elicitor",
+     "A stress or microbial factor activating cell defence and compound production"
+    ],
+    [
+     "Cryopreservation",
+     "Storing tissues in liquid nitrogen at -196°C for long periods"
     ]
    ],
    "mistakes": [
@@ -1939,7 +2625,9 @@
     "The bioreactor controls oxygen, pH and temperature together for large-scale production.",
     "Hairy roots usually grow without external hormones and are more genetically stable than suspensions.",
     "Ri plasmid is for hairy roots and Ti plasmid for crown gall tumours; do not confuse them.",
-    "Cloning a medicinal plant aims at high stable active content, not merely plant number."
+    "Cloning a medicinal plant aims at high stable active content, not merely plant number.",
+    "An elicitor may raise compound and lower cell growth at the same time.",
+    "Slow-growth storage is not cryopreservation; the latter is about -196°C."
    ],
    "summary": "Link secondary compound synthesis pathways to suspension cultures and bioreactors for pharmaceutical production. Know hairy root cultures by Agrobacterium rhizogenes infection and cloning medicinal plants producing active compounds. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1950,6 +2638,10 @@
     [
      "Give an example or function linked to Shikimate pathway.",
      "Pathway producing aromatic amino acids, phenols and flavonoids."
+    ],
+    [
+     "Why use two-stage production?",
+     "Conditions for multiplying biomass differ from those inducing secondary compound."
     ]
    ],
    "keywords": "secondary metabolites suspension Secondary metabolites Shikimate pathway Mevalonate pathway Suspension culture Bioreactor Elicitors Dry weight Packed cell volume Hairy roots Agrobacterium rhizogenes Ri plasmid Diosgenin Solasodine Podophyllotoxin Berberine Cloning Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
@@ -1991,6 +2683,26 @@
     [
      "Therapeutic proteins",
      "Genetically engineered plant cells produce human therapeutic proteins such as interferon, monoclonal antibodies, human haemoglobin, hormones and vaccine antigens, at lower cost and higher safety than animal systems as they carry no human viruses. Book tables compare large non-circular nuclear chromosomal DNA with small circular supercoiled plasmid DNA whose strands separate at pH 12 and renature on neutralisation."
+    ],
+    [
+     "Agrobacterium and Ti plasmid",
+     "Agrobacterium tumefaciens causes crown gall by transferring a T-DNA segment from the Ti plasmid into the plant cell genome at a wound. Right and left T-DNA borders define the transferred segment, and virulence vir genes outside it are activated by wound phenolics such as acetosyringone, cutting and transferring T-DNA. In the engineered plasmid, tumour genes (auxin, cytokinin and opine) are removed and the desired gene and selectable marker placed between the borders. Note: only T-DNA transfers, not the whole plasmid or the bacterium."
+    ],
+    [
+     "Binary vector, selection and reporter",
+     "A small binary vector carries T-DNA with the desired gene and a helper plasmid carries vir, easing construction in E. coli then transfer to Agrobacterium. A selectable marker such as kanamycin resistance (nptII), hygromycin or herbicide resistance kills untransformed cells; a reporter gene such as GUS or GFP reveals transient or stable transformation. Co-cultivation keeps wounded explants with bacteria for days, then an antibiotic such as cefotaxime kills the bacteria. Note: growth on selective antibiotic may be an escape, not stable transformation."
+    ],
+    [
+     "Direct alternative methods",
+     "Biolistics shoots gold or tungsten particles coated with DNA into cells or embryos, suiting cereals and plastids but possibly inserting many fragmented copies. Electroporation opens temporary pores in protoplasts or cells, PEG introduces DNA into protoplasts, and microinjection is precise but slow. Plastid transformation inserts a gene into the plastid genome with high expression and usually maternal inheritance. Note: delivery method does not guarantee clean integration or stable expression."
+    ],
+    [
+     "Regeneration, confirmation and chimerism",
+     "After selection, plants regenerate from transformed cells and may be chimeric if arising from mixed transformed and untransformed cells, requiring repeated selection, shoot separation and progeny testing. Confirmation levels: PCR for gene presence, Southern or sequencing for copy number and integration site, RT-PCR or protein for expression, trait testing in the field, and stability across generations. DNA presence alone does not mean expression, and leaf expression does not mean progeny stability. Note: a green plant on kanamycin is the start of evidence, not a full transformation certificate."
+    ],
+    [
+     "Therapeutic proteins and molecular farming",
+     "Molecular farming produces in engineered plants or cells interferon, monoclonal antibodies, hormones, vaccine antigens, albumin and human haemoglobin, following book examples. Advantages are low scale-up cost, eukaryotic protein folding, absence of human viruses, and production in storable seeds. Limits: glycosylation differing from humans, purification from plant compounds, dose consistency, and environmental containment preventing pollen spread. Note: safety from human viruses does not mean a ready drug without purification and testing."
     ]
    ],
    "key": [
@@ -1998,7 +2710,9 @@
     "T-DNA region: Plasmid part integrating into plant cell genome carrying the desired gene",
     "Virulence: Plasmid genes needed to transfer T-DNA into the plant cell",
     "Selectable marker: Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells",
-    "Transformation: Introducing a foreign gene into plant cells and integrating it into their genome"
+    "Transformation: Introducing a foreign gene into plant cells and integrating it into their genome",
+    "T-DNA between borders transfers; vir is outside and wound/acetosyringone activated",
+    "PCR shows gene presence only; expression, progeny stability and trait testing are required"
    ],
    "table": {
     "headers": [
@@ -2021,6 +2735,14 @@
      [
       "Selectable marker",
       "Gene (e.g. antibiotic or herbicide resistance) allowing selection of genetically transformed cells"
+     ],
+     [
+      "Agrobacterium",
+      "Usually cleaner integration, fewer copies"
+     ],
+     [
+      "Biolistics",
+      "Suits cereals and plastids, more copies"
      ]
     ]
    },
@@ -2056,12 +2778,22 @@
     [
      "Supercoiled plasmid DNA",
      "Small circular supercoiled DNA whose strands separate at pH 12 and renature on neutralisation"
+    ],
+    [
+     "Escape",
+     "Untransformed tissue surviving selection and appearing transformed"
+    ],
+    [
+     "Chimeric",
+     "A plant of genetically different cells, some transformed and some not"
     ]
    ],
    "mistakes": [
     "The T-DNA region is what transfers to the plant genome, not the whole plasmid.",
     "Wild plasmid hormone-production genes are replaced by the desired gene so no tumour forms.",
-    "Engineered plant cells are safer for human protein production as they carry no human viruses."
+    "Engineered plant cells are safer for human protein production as they carry no human viruses.",
+    "vir genes do not transfer to the plant; they act in the bacterium to transfer T-DNA.",
+    "GUS or GFP is a detection reporter, not a selectable marker killing untransformed cells."
    ],
    "summary": "Understand gene transfer by Agrobacterium and Ti plasmid and producing engineered plants and human therapeutic proteins. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -2072,6 +2804,10 @@
     [
      "Give an example or function linked to T-DNA region.",
      "Plasmid part integrating into plant cell genome carrying the desired gene."
+    ],
+    [
+     "Why remove tumour genes from engineered Ti plasmid?",
+     "So it does not form tumours and excess hormones; the desired gene replaces them."
     ]
    ],
    "keywords": "genetic engineering proteins Ti plasmid T-DNA region Virulence (vir) region Selectable marker Transformation Monoclonal antibodies Interferon Supercoiled plasmid DNA Producing Genetically Engineered Plants and Therapeutic Proteins",
@@ -8406,6 +9142,520 @@
    "choices": [],
    "correctIndex": null,
    "answer": "Organized: seed, embryo, ovary, pollen/anther, meristem and shoot tip, and nodal cultures, and the organized regeneration pathways: organogenesis (organ formation) and somatic embryogenesis. Unorganized: callus culture, cell suspension culture and protoplast culture. Endosperm culture is culture of triploid nutritive tissue, usually beginning with callus formation from which buds or embryos may then be regenerated."
+  },
+  {
+   "id": "tc-q369",
+   "lessonId": "history-concepts",
+   "topic": "Concept, History, Importance and Applications",
+   "question": "A dead xylem vessel cell and a living meristem cell are placed on ideal medium. Why does totipotency not apply practically to the first?",
+   "choices": [
+    "It is dead and highly specialised, so it cannot divide",
+    "The medium lacks sugar",
+    "It is only larger",
+    "It has no cell wall"
+   ],
+   "correctIndex": 0,
+   "explanation": "Totipotency is a living-cell potential; dead vessels cannot divide whatever the medium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q370",
+   "lessonId": "history-concepts",
+   "topic": "Concept, History, Importance and Applications",
+   "question": "True or false: MS medium is older than Skoog and Miller's hormone-ratio rule.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Skoog and Miller 1957; MS medium 1962.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q371",
+   "lessonId": "lab-departments",
+   "topic": "The Laboratory, Its Departments and Safety Rules",
+   "question": "Contamination recurs despite a sound HEPA cabinet, with field explants. Most likely explanation?",
+   "choices": [
+    "HEPA always sterilises inside tissue",
+    "Latent microbes inside tissue unreachable by surface disinfection",
+    "The cabinet raises medium pH",
+    "Parafilm produces bacteria"
+   ],
+   "correctIndex": 1,
+   "explanation": "The cabinet protects from room air; it does not kill latent internal microbes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q372",
+   "lessonId": "lab-departments",
+   "topic": "The Laboratory, Its Departments and Safety Rules",
+   "question": "A HEPA filter retains 99.97% of particles at ____ micrometres.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "0.3",
+   "explanation": "HEPA efficiency is rated at 0.3 micrometres, about the hardest size to retain.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q373",
+   "lessonId": "media-components",
+   "topic": "Medium Components: Macro and Micronutrients",
+   "question": "Distorted young tips with interveinal yellowing of old leaves. Which two elements, in order?",
+   "choices": [
+    "Iron then boron",
+    "Magnesium then calcium",
+    "Calcium then magnesium",
+    "Potassium then zinc"
+   ],
+   "correctIndex": 2,
+   "explanation": "Calcium moves poorly so deficiency shows young; magnesium is mobile so shows in old leaves.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q374",
+   "lessonId": "media-components",
+   "topic": "Medium Components: Macro and Micronutrients",
+   "question": "Why is B5 sometimes preferred over MS for protoplasts?",
+   "choices": [
+    "It has no nitrogen",
+    "It sterilises itself",
+    "It contains more agar",
+    "Lower ammonium and gentler composition for some cells"
+   ],
+   "correctIndex": 3,
+   "explanation": "B5 has less ammonium than MS and suits many protoplasts and legumes.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q375",
+   "lessonId": "media-additives",
+   "topic": "Medium Additives: Sugars, Vitamins, Agar and pH",
+   "question": "Medium has 3% sucrose, 7 g/L agar, pH 5.8 before autoclaving. Sucrose per litre?",
+   "choices": [
+    "30 g",
+    "7 g",
+    "3 g",
+    "300 g"
+   ],
+   "correctIndex": 0,
+   "explanation": "3% w/v means 30 g/L.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q376",
+   "lessonId": "media-additives",
+   "topic": "Medium Additives: Sugars, Vitamins, Agar and pH",
+   "question": "True or false: activated charcoal adsorbs only phenolics and does not affect effective hormone concentration.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Charcoal adsorbs many organics including hormones, changing effective concentration.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q377",
+   "lessonId": "growth-regulators",
+   "topic": "Plant Growth Regulators: Auxins, Cytokinins and Others",
+   "question": "Callus formed on high 2,4-D is moved to rooting medium with the same 2,4-D. Expected?",
+   "choices": [
+    "Faster rooting",
+    "Continued callus and poor rooting",
+    "Only glassy shoots",
+    "Always immediate death"
+   ],
+   "correctIndex": 1,
+   "explanation": "Strong 2,4-D induces callus and blocks root organisation if continued.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q378",
+   "lessonId": "growth-regulators",
+   "topic": "Plant Growth Regulators: Auxins, Cytokinins and Others",
+   "question": "BA, BAP and 6-BA are names for one cytokinin: ____.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "6-benzylaminopurine",
+   "explanation": "The three names are the same compound, not three compounds.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q379",
+   "lessonId": "sterilization-methods",
+   "topic": "Sterilization Methods in Tissue Cultures",
+   "question": "Heat-sensitive IAA and antibiotic will be added to medium. Correct method?",
+   "choices": [
+    "Autoclave with medium",
+    "Dry oven 180°C",
+    "0.22 micrometre filtration into cooled medium",
+    "UV inside the tube"
+   ],
+   "correctIndex": 2,
+   "explanation": "Heat-sensitive substances are fine-filtered into cooled sterile medium.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q380",
+   "lessonId": "sterilization-methods",
+   "topic": "Sterilization Methods in Tissue Cultures",
+   "question": "Very prolonged autoclaving as a precaution weakens growth. Likely cause?",
+   "choices": [
+    "More sterilisation is always beneficial",
+    "Medium nitrogen increases",
+    "Agar becomes a hormone",
+    "Sugar and agar breakdown, pH fall and inhibitor formation"
+   ],
+   "correctIndex": 3,
+   "explanation": "Excess heat sterilisation damages medium components and lowers pH.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q381",
+   "lessonId": "surface-sterilization",
+   "topic": "Surface Sterilization of Explants and Seeds, and Insect Control",
+   "question": "A protocol kills all contamination and 90% of meristem tips. Evaluation?",
+   "choices": [
+    "Failed; balance between microbial kill and explant viability is lost",
+    "Excellent for zero contamination",
+    "Needs longer time",
+    "Needs more mercuric chloride"
+   ],
+   "correctIndex": 0,
+   "explanation": "Protocols are judged by contamination and explant survival together.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q382",
+   "lessonId": "surface-sterilization",
+   "topic": "Surface Sterilization of Explants and Seeds, and Insect Control",
+   "question": "True or false: Tween 20 is a main disinfectant replacing sodium hypochlorite.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tween 20 is a wetting agent lowering surface tension, helping the main disinfectant.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q383",
+   "lessonId": "micropropagation-stages",
+   "topic": "Propagation Stages, Rooting and Acclimatization",
+   "question": "A nursery wants exact cultivar fidelity and moderate numbers. Best multiplication route?",
+   "choices": [
+    "Long callus",
+    "Axillary buds from nodal segments",
+    "Cell suspension",
+    "Protoplasts"
+   ],
+   "correctIndex": 1,
+   "explanation": "Organised axillary buds give highest fidelity and least variation.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q384",
+   "lessonId": "micropropagation-stages",
+   "topic": "Propagation Stages, Rooting and Acclimatization",
+   "question": "A plantlet wilts immediately in the field despite many roots. Most likely physiological explanation?",
+   "choices": [
+    "Its roots lack cuticle",
+    "Medium sugar increased chromosome number",
+    "Stomata close poorly and cuticle is thin after tube humidity",
+    "Parafilm blocked photosynthesis"
+   ],
+   "correctIndex": 2,
+   "explanation": "Gradual acclimatisation treats weak stomata, thin cuticle and high-humidity habit.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q385",
+   "lessonId": "culture-types",
+   "topic": "Types of Tissue Cultures: Seed, Embryo, Endosperm and Meristem",
+   "question": "A 0.2 mm tip and 2 mm shoot tip from a virus-infected plant. Which has higher virus freedom and lower survival?",
+   "choices": [
+    "The large",
+    "Size is unrelated",
+    "Always equal",
+    "The small"
+   ],
+   "correctIndex": 3,
+   "explanation": "The small tip is farther from vessels and virus but weaker; indexing is required.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q386",
+   "lessonId": "culture-types",
+   "topic": "Types of Tissue Cultures: Seed, Embryo, Endosperm and Meristem",
+   "question": "A plant regenerated from endosperm is usually ____ in chromosome set.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "triploid",
+   "explanation": "Endosperm is 3n tissue; its plant is triploid and usually sterile.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q387",
+   "lessonId": "callus-organogenesis-embryogenesis",
+   "topic": "Callus, Organogenesis, Somatic Embryogenesis and Synthetic Seeds",
+   "question": "A structure has shoot and root apices and passed globular and heart stages. What is it?",
+   "choices": [
+    "Somatic embryo",
+    "Adventitious bud",
+    "Friable callus",
+    "Nodal segment"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bipolarity and embryo stages mark a somatic embryo.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q388",
+   "lessonId": "callus-organogenesis-embryogenesis",
+   "topic": "Callus, Organogenesis, Somatic Embryogenesis and Synthetic Seeds",
+   "question": "True or false: a synthetic seed contains natural endosperm like a true seed.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "It is an encapsulated somatic embryo; food is in the capsule, not natural endosperm.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q389",
+   "lessonId": "factors-affecting-culture",
+   "topic": "Factors Affecting Explant Response to Culture",
+   "question": "A researcher changes medium, hormone and explant together and growth improves. Inference flaw?",
+   "choices": [
+    "No flaw",
+    "Cannot know which factor caused improvement without controlling variables",
+    "Improvement is impossible",
+    "Replicates are forbidden"
+   ],
+   "correctIndex": 1,
+   "explanation": "Simultaneous changes prevent attributing effect to a specific cause.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q390",
+   "lessonId": "factors-affecting-culture",
+   "topic": "Factors Affecting Explant Response to Culture",
+   "question": "Identical replicates grow faster on an upper shelf. Factor to record and control?",
+   "choices": [
+    "Label colour",
+    "Operator name only",
+    "Shelf position, as heat and light differ",
+    "Font size"
+   ],
+   "correctIndex": 2,
+   "explanation": "Shelves differ in heat and light; randomisation and position records are essential.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q391",
+   "lessonId": "somaclonal-variation",
+   "topic": "Somaclonal Variation and Its Use in Improvement",
+   "question": "Cells survive salty medium but their plants die in salty soil. Correct conclusion?",
+   "choices": [
+    "A resistant cultivar is proven",
+    "Plants are certainly haploid",
+    "Salt does not affect cells",
+    "Cell resistance does not equal whole-plant resistance; field testing required"
+   ],
+   "correctIndex": 3,
+   "explanation": "Cell selection is preliminary screening; confirmation is plant, field and progeny stability.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q392",
+   "lessonId": "somaclonal-variation",
+   "topic": "Somaclonal Variation and Its Use in Improvement",
+   "question": "Variation in plants regenerated from anther cultures is called ____ variation.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "gametoclonal",
+   "explanation": "Gametoclonal from gametic cultures; protoclonal from protoplasts.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q393",
+   "lessonId": "protoplast-hybridization",
+   "topic": "Protoplast Culture and Somatic Hybridization",
+   "question": "Protoplasts placed in distilled water burst. What was missing?",
+   "choices": [
+    "Osmoticum such as mannitol",
+    "Cytokinin hormone",
+    "Agar",
+    "Strong light"
+   ],
+   "correctIndex": 0,
+   "explanation": "Without a wall, protoplasts need balanced external osmolarity such as 0.4-0.6 M mannitol.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q394",
+   "lessonId": "protoplast-hybridization",
+   "topic": "Protoplast Culture and Somatic Hybridization",
+   "question": "A plant has nucleus of one species and plastids of another after protoplast fusion. Name?",
+   "choices": [
+    "Symmetric hybrid",
+    "Cybrid",
+    "Doubled haploid",
+    "Nodal chimera"
+   ],
+   "correctIndex": 1,
+   "explanation": "A cybrid combines one species' nucleus with another's cytoplasm or organelles.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q395",
+   "lessonId": "haploid-anther-culture",
+   "topic": "Haploid Production: Anther and Pollen Culture",
+   "question": "Green plants from cereal anthers: does that prove haploidy?",
+   "choices": [
+    "Yes, by colour",
+    "Yes if large",
+    "No; they may be diploid from anther wall or spontaneous doubling, ploidy check required",
+    "No, they are always triploid"
+   ],
+   "correctIndex": 2,
+   "explanation": "Anther wall is somatic diploid and spontaneous doubling occurs; DNA or chromosomes must be checked.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q396",
+   "lessonId": "haploid-anther-culture",
+   "topic": "Haploid Production: Anther and Pollen Culture",
+   "question": "True or false: colchicine is a growth hormone doubling chromosomes by feeding the cell.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "Colchicine blocks spindle fibres so number doubles; it is toxic, not a hormone.",
+   "tag": "exam-style",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q397",
+   "lessonId": "secondary-metabolites-suspension",
+   "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
+   "question": "A fungal elicitor raises alkaloid and lowers cell growth. Best production design?",
+   "choices": [
+    "Elicitor from day one always",
+    "Raise agar",
+    "Remove sugar",
+    "Two stages: biomass multiplication then production induction"
+   ],
+   "correctIndex": 3,
+   "explanation": "Growth and production conditions differ; staging combines biomass and compound.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q398",
+   "lessonId": "secondary-metabolites-suspension",
+   "topic": "Active Compounds, Suspensions, Hairy Roots and Medicinal Plants",
+   "question": "Storing tissues in liquid nitrogen at -196°C is called ____.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "cryopreservation",
+   "explanation": "It differs from low-temperature slow-growth storage above zero.",
+   "tag": "exam-style",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q399",
+   "lessonId": "genetic-engineering-proteins",
+   "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
+   "question": "A plant is green on kanamycin and PCR-positive, but progeny lose the trait. Possible explanation?",
+   "choices": [
+    "Escape, chimerism or unstable integration; expression and progeny stability required",
+    "Stable transformation proven",
+    "Kanamycin is a reporter gene",
+    "PCR measures protein"
+   ],
+   "correctIndex": 0,
+   "explanation": "Selection and DNA presence do not prove stable expressed integration in progeny.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "tc-q400",
+   "lessonId": "genetic-engineering-proteins",
+   "topic": "Producing Genetically Engineered Plants and Therapeutic Proteins",
+   "question": "Which part transfers from Ti plasmid to plant genome?",
+   "choices": [
+    "Whole plasmid",
+    "Only T-DNA between borders",
+    "Only vir genes",
+    "Whole bacterium"
+   ],
+   "correctIndex": 1,
+   "explanation": "vir acts in the bacterium to transfer T-DNA and does not itself transfer.",
+   "tag": "exam-style",
+   "type": "mcq",
+   "difficulty": "hard"
   }
  ],
  "flashcards": [
