@@ -300,6 +300,21 @@
         toggle.setAttribute("aria-expanded", "false");
       }
     });
+    var more = nav.querySelector(".nav-more");
+    var moreBtn = nav.querySelector(".nav-more-btn");
+    if (more && moreBtn) {
+      moreBtn.addEventListener("click", function (event) {
+        event.stopPropagation();
+        var open = more.classList.toggle("open");
+        moreBtn.setAttribute("aria-expanded", String(open));
+      });
+      document.addEventListener("click", function (event) {
+        if (!more.contains(event.target)) {
+          more.classList.remove("open");
+          moreBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
   }
 
 

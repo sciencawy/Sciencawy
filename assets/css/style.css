@@ -1465,3 +1465,45 @@ label{font-weight:700}
 .student-badge{display:inline-block;border-radius:999px;padding:2px 12px;font-size:.84rem;
   font-weight:800;background:var(--brand-soft);color:var(--brand-dark)}
 .student-badge.incomplete{background:#fbf0d5;color:#6b551f}
+
+/* هيدر منسق 2026-12-28: روابط أساسية قليلة وأدوات في قائمة */
+.site-header .container{width:min(1240px,calc(100% - 48px))}
+.header-inner{min-height:66px;gap:18px;justify-content:flex-start}
+.site-header .brand{flex:0 0 auto;font-size:1.24rem}
+.main-nav{margin-inline:auto;display:flex;align-items:center;gap:4px}
+.main-nav>a,.nav-more-btn{padding:9px 14px;font-size:.96rem;font-weight:650;color:var(--ink-2);
+  border-radius:11px;white-space:nowrap;line-height:1.35}
+.nav-more-btn{border:0;background:transparent;font-family:inherit;cursor:pointer}
+.main-nav>a:hover,.nav-more-btn:hover{background:var(--surface-soft);color:var(--ink)}
+.main-nav>a[aria-current="page"],.nav-more-current .nav-more-btn{
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800}
+.main-nav>a.nav-login{background:var(--brand);color:#fff;font-weight:800;padding-inline:18px;margin-inline-start:8px}
+.main-nav>a.nav-login:hover{background:var(--brand-dark);color:#fff}
+.main-nav>a.nav-login[aria-current="page"]{background:var(--brand-dark);color:#fff}
+.nav-more{position:relative}
+.nav-dropdown{position:absolute;top:calc(100% + 10px);inset-inline-start:0;min-width:220px;
+  background:var(--surface);border:1px solid var(--border);border-radius:16px;
+  box-shadow:var(--shadow);padding:8px;display:none;z-index:60}
+.nav-more:hover .nav-dropdown,.nav-more:focus-within .nav-dropdown,.nav-more.open .nav-dropdown{display:block}
+.nav-dropdown a{display:block;padding:10px 13px;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;white-space:nowrap}
+.nav-dropdown a:hover{background:var(--surface-soft);color:var(--ink);text-decoration:none}
+.nav-dropdown a[aria-current="page"]{background:var(--brand-soft);color:var(--brand-dark);font-weight:800}
+.header-tools{margin-inline-start:0}
+@media(max-width:1180px){
+  .main-nav{margin-inline:0;display:none;position:absolute;top:calc(100% + 8px);
+    inset-inline:16px;flex-direction:column;align-items:stretch;gap:2px;padding:10px}
+  .main-nav.open{display:flex}
+  .main-nav>a,.nav-more-btn{width:100%;text-align:start;padding:12px 14px;font-size:1rem}
+  .main-nav>a.nav-login{margin:8px 0 0;text-align:center}
+  .nav-dropdown{position:static;box-shadow:none;border:0;background:var(--surface-soft);
+    margin:2px 0 6px;padding:6px;min-width:0}
+  .nav-more:hover .nav-dropdown{display:none}
+  .nav-more.open .nav-dropdown,.nav-more:focus-within .nav-dropdown{display:block}
+  .header-tools{margin-inline-start:auto}
+}
+@media(max-width:760px){
+  .site-header .container{width:calc(100% - 28px)}
+  .header-inner{min-height:58px;gap:8px}
+  .site-header .brand{font-size:1.12rem}
+}

@@ -2,6 +2,8 @@
 // المحتوى التعليمي نفسه مترجم في data/molecular-biology.en.json،
 // ونظام تبديل اللغة في assets/js/app.js.
 window.SCIENCAWY_I18N = {
+  "أدوات المذاكرة": "Study Tools",
+  "تقويم الامتحانات": "Exam Calendar",
   "التحدي اليومي": "Daily Challenge",
   "أدوات شغالة في المقررات، بنفس الطريقة.": "Tools that work across the courses, the same way.",
   "جلسة تركيز": "Focus Session",
