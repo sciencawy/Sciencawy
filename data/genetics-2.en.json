@@ -29,6 +29,22 @@
     [
      "Hershey–Chase and tobacco mosaic virus",
      "In 1952 Hershey and Chase used bacteriophage T2, which consists of DNA inside a protein coat. They labelled DNA with radioactive phosphorus P32, since DNA contains phosphorus and protein normally does not, and labelled protein with radioactive sulphur S35, since protein contains sulphur and DNA does not. After infecting E. coli and separating the coats by blending and centrifugation, P32 was found inside the cells and in the new viruses, while S35 stayed outside the cells in the liquid. DNA alone had entered the cell carrying the instructions for building new viruses. The rare exception is some simple plant viruses such as tobacco mosaic virus TMV, whose genetic material is RNA; when a hybrid virus was rebuilt from the RNA of one strain and the protein of another, the progeny resembled the RNA donor strain."
+    ],
+    [
+     "Reading Griffith's experiment as a control table",
+     "The strength of Griffith's experiment lies in its four controls: live S kills, live R does not, heat-killed S does not, and live R mixed with heat-killed S kills and live S is recovered. The third control rules out the capsule or a ready-made toxin as the killer, since dead S alone did not kill; something must have passed into live R and changed it genetically, proved by the recovered S inheriting the capsule in later generations. Worked example: had only R been recovered from the dead mouse, transformation would collapse, since death could have another cause; recovering live S is the decisive evidence. Note: Griffith proved transformation happens but did not identify the transforming material."
+    ],
+    [
+     "Avery: the logic of elimination by enzymes",
+     "Avery, MacLeod and McCarty did not stop at showing the DNA-containing fraction transforms; they treated the extract with digesting enzymes: protease digested protein and transformation remained, RNase digested RNA and it remained, DNase digested DNA and transformation vanished. This is elimination logic: the responsible material is the one whose removal alone removes the effect. Had a trace contaminating protein been responsible, protease would have abolished the effect. Worked example: an extract transforming after protease and RNase but not after DNase means the transforming material is DNA, not protein or RNA. Note: the historical objection was extract purity, settled by Hershey–Chase with a wholly independent method."
+    ],
+    [
+     "Hershey–Chase: why P32 and S35 exactly?",
+     "The isotope choice rests on chemical composition: DNA contains phosphorus in its sugar–phosphate backbone and no sulphur, while protein contains sulphur in amino acids such as methionine and cysteine and normally no phosphorus. After infection, blending and centrifugation, most P32 was in the pellet (cells) and most S35 in the supernatant (empty coats), and P32 appeared in the new viruses. Worked example: had protein entered the cell, S35 would be in the pellet and in viral progeny, the opposite of what was seen. Note: the blender shears coats stuck to the cell surface without breaking the cells, which is why centrifugal separation works."
+    ],
+    [
+     "Bacterial and viral genetics: transformation, conjugation, transduction and hybrid viruses",
+     "Gene transfer between bacteria takes three routes distinguished by the DNA source: transformation is uptake of free DNA from the medium as in Griffith, conjugation is direct transfer from donor to recipient cell through a conjugation bridge, often a plasmid, and transduction is a bacteriophage carrying a piece of bacterial DNA into a new cell. In viruses, if two different types infect the same cell, hybrid viruses may emerge carrying parts of both nucleic acids and a mixed coat, producing new genetic combinations, as the book notes at its close. Worked example: resistance transferred by a cell-free extract and abolished by DNase is transformation, not conjugation. Note: TMV is an exception because its material is RNA; it does not negate DNA as the genetic material in bacteria, animals and plants."
     ]
    ],
    "key": [
@@ -36,7 +52,9 @@
     "Smooth: Capsulated bacterium that causes disease and forms large smooth colonies",
     "Rough: Non-capsulated bacterium that does not cause disease and forms small rough colonies",
     "DNase: Enzyme that breaks down DNA, abolishing its transforming ability",
-    "Bacteriophage T2: Virus infecting bacteria, made of DNA inside a protein coat"
+    "Bacteriophage T2: Virus infecting bacteria, made of DNA inside a protein coat",
+    "Bacterial conjugation: Direct DNA transfer from a donor to a recipient bacterial cell through a conjugation bridge",
+    "Transduction: A bacteriophage carrying a piece of DNA from one bacterium to another, transferring its traits"
    ],
    "table": {
     "headers": [
@@ -59,6 +77,14 @@
      [
       "DNase",
       "Enzyme that breaks down DNA, abolishing its transforming ability"
+     ],
+     [
+      "Bacterial conjugation",
+      "Direct DNA transfer from a donor to a recipient bacterial cell through a conjugation bridge"
+     ],
+     [
+      "Transduction",
+      "A bacteriophage carrying a piece of DNA from one bacterium to another, transferring its traits"
      ]
     ]
    },
@@ -94,12 +120,22 @@
     [
      "Indirect evidence",
      "Observations favouring DNA, such as its constant amount and composition in cells of one species"
+    ],
+    [
+     "Bacterial conjugation",
+     "Direct DNA transfer from a donor to a recipient bacterial cell through a conjugation bridge"
+    ],
+    [
+     "Transduction",
+     "A bacteriophage carrying a piece of DNA from one bacterium to another, transferring its traits"
     ]
    ],
    "mistakes": [
     "Griffith proved transformation occurred but did not identify the material; Avery identified it as DNA.",
     "P32 labels DNA because of phosphorus and S35 labels protein because of sulphur; reversing them is a common error.",
-    "RNA is the genetic material only in some viruses, not in higher organisms."
+    "RNA is the genetic material only in some viruses, not in higher organisms.",
+    "Transformation is free DNA from the medium, conjugation is direct cell contact, transduction is via a phage; do not mix the three routes.",
+    "Avery's proof is transformation surviving protease and RNase but vanishing after DNase, not merely DNA being present in the extract."
    ],
    "summary": "Trace the indirect and direct evidence that DNA is the genetic material, distinguishing the Griffith, Avery, Hershey–Chase and tobacco mosaic virus experiments. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -110,6 +146,10 @@
     [
      "Give an example or function related to Smooth.",
      "Capsulated bacterium that causes disease and forms large smooth colonies."
+    ],
+    [
+     "An extract transforms R to S, and after DNase treatment it loses that power. What is the transforming material?",
+     "DNA, because the effect vanishing only when DNA is removed identifies it as responsible."
     ]
    ],
    "keywords": "Griffith Avery Hershey Chase transformation DNA genetic material TMV جريفيث التحول البكتيري المادة الوراثية",
@@ -151,6 +191,22 @@
     [
      "RNA types and the function of DNA",
      "RNA is usually a single strand and has three types: ribosomal RNA rRNA, part of the ribosomes that make protein; transfer RNA tRNA, which carries amino acids to the ribosome; and messenger RNA mRNA, which carries the message or code from DNA in the nucleus to the ribosome in the cytoplasm. DNA functions as the genetic material: it directs the building of the RNA types and orders the making of proteins and enzymes, each enzyme arising from a particular gene. DNA occurs in the nuclear chromosomes and in small amounts in mitochondria and plastids, winding around histone proteins to form nucleosomes, then chromatin, then the chromosome."
+    ],
+    [
+     "Chargaff's rule and calculating base percentages",
+     "In double-stranded DNA adenine equals thymine and guanine equals cytosine because A pairs with T and G with C, and total purines equal total pyrimidines. Worked example: if adenine is 30% of DNA bases, thymine is 30%, and the remaining 40% splits into guanine 20% and cytosine 20%. In single-stranded RNA this equality need not hold. Hydrogen bonds number two between A and T and three between G and C, so higher G+C content strengthens strand binding and raises the temperature needed to separate them. Note: A equalling T is evidence of pairing in the helix, not a compositional coincidence."
+    ],
+    [
+     "Strand direction and phosphodiester bonds",
+     "Nucleotides in one strand link by phosphodiester bonds between carbon 3 of one sugar and carbon 5 of the next, giving the strand a 5-to-3 direction. The two strands are antiparallel: if one runs 5→3 left to right, its partner runs 3→5. Worked example: a strand 5-ATGC-3 pairs with a complementary strand 3-TACG-5, written in 5-to-3 direction as 5-GCAT-3. Note: writing the complementary strand without reversing direction is a common error; always reverse the order when writing it 5→3."
+    ],
+    [
+     "Meselson and Stahl: counting generations with heavy nitrogen",
+     "Bacteria grown in heavy nitrogen N15 medium made all-heavy DNA, then were moved to light N14 medium. After one generation all DNA was hybrid of intermediate density, refuting conservative replication, which would give half heavy and half light. After two generations half was hybrid and half light. Worked example: after three generations in light medium, hybrid molecules are 2 of 8, i.e. 25%, and light 75%, because the two original heavy strands remain in only two molecules however many generations pass. Note: the number of hybrid molecules stays at two while their proportion halves each generation."
+    ],
+    [
+     "Replication enzymes and Okazaki fragments",
+     "Replication needs unwinding by helicase, a short RNA primer laid by primase, and DNA polymerase building the new strand only in the 5→3 direction, adding nucleotides to the free OH at carbon 3. So one strand is built continuously toward the replication fork, while the opposite is built in short Okazaki fragments later sealed by ligase. Worked example: if ligase were disabled, the lagging strand would remain separate fragments despite complete nucleotide building. Note: polymerase cannot start from scratch; it needs a primer with a free 3-OH, which is why primase exists."
     ]
    ],
    "key": [
@@ -158,7 +214,9 @@
     "Purines: Two-ring bases: adenine and guanine",
     "Pyrimidines: One-ring bases: thymine, cytosine and uracil",
     "Double helix: Two wound strands with bases paired by hydrogen bonds, A with T and G with C",
-    "Semiconservative replication: Each new molecule contains one old strand and one new complementary strand"
+    "Semiconservative replication: Each new molecule contains one old strand and one new complementary strand",
+    "Chargaff's rule: In double-stranded DNA: A equals T, G equals C, and purines equal pyrimidines",
+    "Okazaki fragments: Short pieces building the lagging strand in replication, later sealed by ligase"
    ],
    "table": {
     "headers": [
@@ -181,6 +239,14 @@
      [
       "Double helix",
       "Two wound strands with bases paired by hydrogen bonds, A with T and G with C"
+     ],
+     [
+      "Chargaff's rule",
+      "In double-stranded DNA: A equals T, G equals C, and purines equal pyrimidines"
+     ],
+     [
+      "Okazaki fragments",
+      "Short pieces building the lagging strand in replication, later sealed by ligase"
      ]
     ]
    },
@@ -216,12 +282,22 @@
     [
      "Nucleosome",
      "Unit of DNA wound around histone proteins in chromatin"
+    ],
+    [
+     "Chargaff's rule",
+     "In double-stranded DNA: A equals T, G equals C, and purines equal pyrimidines"
+    ],
+    [
+     "Okazaki fragments",
+     "Short pieces building the lagging strand in replication, later sealed by ligase"
     ]
    ],
    "mistakes": [
     "Thymine is in DNA only and uracil in RNA only, not the reverse.",
     "The base attaches to sugar carbon 1, phosphate to carbon 5, and the free OH is at carbon 3.",
-    "Bacterial transformation does not prove the replication method; the semiconservative evidence is Meselson and Stahl's heavy-nitrogen experiment."
+    "Bacterial transformation does not prove the replication method; the semiconservative evidence is Meselson and Stahl's heavy-nitrogen experiment.",
+    "The complementary strand is written in reverse order when written 5 to 3, not in the original order.",
+    "In Meselson–Stahl the hybrid proportion falls each generation, but its molecule count stays at two."
    ],
    "summary": "Describe the nucleotide, bases and double helix, distinguish the RNA types, and explain semiconservative replication with the Meselson and Stahl evidence. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -232,6 +308,10 @@
     [
      "Give an example or function related to Purines.",
      "Two-ring bases: adenine and guanine."
+    ],
+    [
+     "If guanine is 25% in double-stranded DNA, how much adenine is there?",
+     "Also 25%: G=C=25%, leaving 50% split as A=T=25% each."
     ]
    ],
    "keywords": "DNA RNA nucleotide double helix replication Meselson Stahl semiconservative النيوكليوتيد اللولب المزدوج التضاعف",
@@ -280,6 +360,22 @@
     [
      "The test cross",
      "To learn whether a dominant-looking individual is pure or hybrid, a test cross is made with a double recessive rr. If it is pure RR all offspring show the dominant trait Rr; if hybrid Rr the offspring segregate dominant and recessive 1:1. The test cross thus reveals the genotype and the purity of a trait, and confirms allele segregation in hybrids as in pure lines. A cross differing in one trait is a monohybrid cross, and in two traits a dihybrid cross."
+    ],
+    [
+     "Why peas? Conditions for a successful genetic experiment",
+     "Mendel's success was not luck: he chose few sharply contrasting traits without gradation, pure lines breeding true by selfing for generations, controlled cross-pollination by removing stamens before maturity, and counted large numbers so statistical ratios emerged. Worked example: a graded trait like continuous plant height gives no clear 3:1, which is why Mendel began with sharp qualitative traits. Practical rule: before any cross, confirm parental purity by selfing, or ratios blur. Note: Mendel's laws are statistical, appearing in large numbers, and a small progeny does not guarantee them."
+    ],
+    [
+     "Probability: the multiplication and addition rules",
+     "The probability of two independent events together is the product of their probabilities, and of either of two mutually exclusive events is their sum. Worked example: in Rr × Rr the probability of rr offspring is a half times a half, a quarter, and of dominant phenotype RR or Rr is a quarter plus a half, three quarters. Among dominant-phenotype individuals only, the probability of being pure RR is one third, because Rr is twice as numerous as RR; this repeated exam question traps those answering a quarter. Note: first fix whether the probability is among all offspring or a subset such as dominants only, since the denominator changes."
+    ],
+    [
+     "Test cross and the progeny size needed to judge",
+     "A test cross with the double recessive reveals the tested individual's gametes directly because the recessive hides nothing. But judging purity from a small all-dominant progeny is probabilistic: if the individual is heterozygous Rr, the chance five offspring are all dominant by luck is a half to the fifth, about 3%, and seven offspring about 0.8%. Worked example: five dominant offspring from a test cross favour purity without proving it absolutely. Note: one recessive offspring in a test cross proves the parent heterozygous with certainty, while its absence only favours purity."
+    ],
+    [
+     "Segregation and meiosis: the cellular basis",
+     "Segregation's cellular explanation is that the two alleles sit on homologous chromosomes separating in the first meiotic division, so one copy goes to each gamete. Hence a gamete never carries both alleles of one trait normally, the exception being non-disjunction giving gametes with no chromosome or two. Worked example: an Rr individual produces R and r gametes equally because orientation of the homologues at separation is random. Note: segregation happens at gamete formation, and the alleles reunite at fertilisation."
     ]
    ],
    "key": [
@@ -287,7 +383,9 @@
     "Alleles: Different forms of the same gene occupying the same locus on homologous chromosomes",
     "Genotype: The set of alleles an individual carries, such as AA, Aa or aa",
     "Phenotype: The visible trait resulting from genotype and environmental influence",
-    "Homozygous: Individual whose two alleles are identical, such as AA or aa"
+    "Homozygous: Individual whose two alleles are identical, such as AA or aa",
+    "Multiplication rule: The probability of two independent events together equals the product of their probabilities",
+    "Pure line: A line breeding true by selfing for generations because it is homozygous for its traits"
    ],
    "table": {
     "headers": [
@@ -310,6 +408,14 @@
      [
       "Phenotype",
       "The visible trait resulting from genotype and environmental influence"
+     ],
+     [
+      "Multiplication rule",
+      "The probability of two independent events together equals the product of their probabilities"
+     ],
+     [
+      "Pure line",
+      "A line breeding true by selfing for generations because it is homozygous for its traits"
      ]
     ]
    },
@@ -345,12 +451,22 @@
     [
      "Test cross",
      "Crossing a dominant-looking individual with a double recessive to reveal its genotype"
+    ],
+    [
+     "Multiplication rule",
+     "The probability of two independent events together equals the product of their probabilities"
+    ],
+    [
+     "Pure line",
+     "A line breeding true by selfing for generations because it is homozygous for its traits"
     ]
    ],
    "mistakes": [
     "The recessive trait disappears in F1 and returns in about a quarter of F2; it does not vanish permanently.",
     "The 3:1 ratio is phenotypic; the genotypic ratio is 1:2:1.",
-    "Mendel reached his laws by cross-pollination then selfing, not selfing then crossing."
+    "Mendel reached his laws by cross-pollination then selfing, not selfing then crossing.",
+    "The chance of pure among dominant phenotypes is one third, not a quarter, because heterozygotes double homozygotes in F2.",
+    "A small all-dominant test progeny favours purity without proving it; one recessive proves heterozygosity."
    ],
    "summary": "Define gene, allele, genotype, phenotype, dominance and recessiveness, and follow a monohybrid cross, its ratios and the test cross. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -361,6 +477,10 @@
     [
      "Give an example or function related to Alleles.",
      "Different forms of the same gene occupying the same locus on homologous chromosomes."
+    ],
+    [
+     "In Rr × Rr, what is the chance a dominant-phenotype child is heterozygous?",
+     "Two thirds: among dominants RR is a quarter and Rr a half, so heterozygotes are two thirds of dominants."
     ]
    ],
    "keywords": "Mendel segregation monohybrid test cross genotype phenotype allele مندل الانعزال التلقيح الاختباري",
@@ -395,6 +515,22 @@
     [
      "Counting gametes from a given genotype",
      "The number of gamete types depends only on the number of heterozygous pairs, not on homozygous pairs. AaBbEE is heterozygous at two pairs and produces 4 gamete types, and an individual heterozygous at two pairs and homozygous at four others also produces 4 types. The number of genotypes from parents such as AABbCcDd is found by multiplying the possibilities at each locus: AA gives one type and each heterozygous locus gives three, so 1×3×3×3 = 27 genotypes, and phenotypes 1×2×2×2 = 8. These calculations are among the most repeated in examinations."
+    ],
+    [
+     "Cellular basis of independent assortment and its limits",
+     "Independent assortment arises because homologous chromosome pairs orient randomly at separation in the first meiotic division, each pair segregating independently of the others. Its condition is genes on different chromosomes, or far apart on the same chromosome until crossing over approaches 50%. Worked example: two close genes on one chromosome do not give 9:3:3:1 but linkage ratios with parentals exceeding recombinants. Note: the second law is not absolute; linkage is the exception Morgan revealed and built chromosome maps upon."
+    ],
+    [
+     "The forked-line method instead of a huge Punnett square",
+     "With many traits the Punnett square becomes huge, so use the forked-line method: compute each trait's probability alone, then multiply. Worked example: in AaBbCc × AaBbCc, the probability of AabbCC equals Aa at a half, times bb at a quarter, times CC at a quarter, giving 1/32. The probability of dominant in all three traits is three quarters cubed, 27/64, matching the 27 term of the trihybrid ratio. Note: the method works because traits are independent; with linkage direct multiplication fails."
+    ],
+    [
+     "General counting rules: gametes, genotypes and phenotypes",
+     "With n heterozygous pairs, gamete types equal 2 to the n, distinct F2 genotypes 3 to the n, phenotypes 2 to the n under complete dominance, and Punnett cells 4 to the n. Worked example: a heterozygote at five pairs makes 32 gamete types, and its F2 has 243 distinct genotypes and 32 phenotypes among 1024 combinations. Homozygous pairs increase no count. Note: distinguish all possible combinations, 4 to the n, from distinct genotypes, 3 to the n."
+    ],
+    [
+     "Chi-square test: does the observed ratio fit the expected?",
+     "Mendelian ratios are statistical expectations, and deviation is tested by chi-square: the sum over classes of squared observed-minus-expected divided by expected. Worked example: 90 dominant and 30 recessive from Rr × Rr exactly matches expectation, chi-square zero. But 100 and 20 differ by 10 in each class, chi-square equals 100/90 plus 100/30, about 4.44, above the critical 3.84 at one degree of freedom, so fit to 3:1 is usually rejected. Note: degrees of freedom equal classes minus one."
     ]
    ],
    "key": [
@@ -402,7 +538,9 @@
     "Dihybrid cross: Cross differing in two traits, with a 9:3:3:1 phenotypic ratio",
     "Trihybrid cross: Cross differing in three traits, with a 27:9:9:9:3:3:3:1 ratio",
     "Gamete types: Equal 2 to the power n, where n is the number of heterozygous pairs",
-    "Distinct genotypes: Equal 3 to the power n in the offspring of an n-pair heterozygote"
+    "Distinct genotypes: Equal 3 to the power n in the offspring of an n-pair heterozygote",
+    "Forked-line method: Computing each trait's probability alone then multiplying, instead of a huge Punnett square",
+    "Chi-square test: Statistical test of deviation of an observed ratio from the Mendelian expectation"
    ],
    "table": {
     "headers": [
@@ -425,6 +563,14 @@
      [
       "Gamete types",
       "Equal 2 to the power n, where n is the number of heterozygous pairs"
+     ],
+     [
+      "Forked-line method",
+      "Computing each trait's probability alone then multiplying, instead of a huge Punnett square"
+     ],
+     [
+      "Chi-square test",
+      "Statistical test of deviation of an observed ratio from the Mendelian expectation"
      ]
     ]
    },
@@ -460,12 +606,22 @@
     [
      "Natural selection",
      "Survival of the genetic combinations best suited to environmental conditions"
+    ],
+    [
+     "Forked-line method",
+     "Computing each trait's probability alone then multiplying, instead of a huge Punnett square"
+    ],
+    [
+     "Chi-square test",
+     "Statistical test of deviation of an observed ratio from the Mendelian expectation"
     ]
    ],
    "mistakes": [
     "The 9:3:3:1 ratio is phenotypic; its genotypic forms are nine, in proportions 1:2:2:4:1:2:1:2:1.",
     "Homozygous pairs do not increase gamete types; only heterozygous pairs count.",
-    "Independent assortment does not apply to genes linked on one chromosome."
+    "Independent assortment does not apply to genes linked on one chromosome.",
+    "Independent assortment requires genes on different chromosomes or very far apart; close genes are linked.",
+    "Distinct genotypes are 3 to the n, while all Punnett cells are 4 to the n."
    ],
    "summary": "Follow dihybrid and trihybrid crosses and their phenotypic and genotypic ratios, using the 2-to-the-n rules for gametes and combinations. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -476,6 +632,10 @@
     [
      "Give an example or function related to Dihybrid cross.",
      "Cross differing in two traits, with a 9:3:3:1 phenotypic ratio."
+    ],
+    [
+     "A heterozygote at four pairs: how many gamete types does it make?",
+     "16 types, 2 to the fourth; homozygous pairs add nothing."
     ]
    ],
    "keywords": "independent assortment dihybrid trihybrid Punnett gametes التوزيع المستقل التهجين الثنائي الجاميطات",
@@ -510,6 +670,22 @@
     [
      "Penetrance and expressivity",
      "A dominant gene does not always show in every carrier. Penetrance is the proportion of individuals carrying the genotype who show the expected phenotype; in human short fingers a person may carry the dominant allele without showing shortness, so penetrance is below 100%. Expressivity is the degree to which the trait shows in one individual, as in polydactyly, extra fingers, which may be a complete extra finger or a small bud. Penetrance asks whether the trait appears at all in the group, expressivity how much it appears in the individual."
+    ],
+    [
+     "Distinguishing incomplete from codominance by appearance and cross",
+     "The practical difference: in incomplete dominance the heterozygote looks a uniform intermediate like pink, while in codominance both alleles' effects appear separately, like red and white hairs together or A and B antigens on one cell. Both give F2 1:2:1 phenotypically because the heterozygote is distinct from both homozygotes. Worked example: a pink flower from red × white is incomplete dominance, while a roan cow with red and white hairs is codominance though the numerical ratio is the same. Note: the ratio alone does not distinguish them; the heterozygote's appearance decides."
+    ],
+    [
+     "Lethal genes: counting ratios among the living only",
+     "With a lethal gene, ratios are counted among living offspring, not all zygotes. Worked example: yellow mice Yy × Yy give zygotes a quarter YY dying, a half Yy yellow, a quarter yy black, so among the living yellow to black is 2:1, and a living yellow mouse is certainly heterozygous because the homozygote died. Hence no pure yellow strain ever exists. The recessive lethal in white maize dies after germination when seed food runs out, so 3 green to 1 white that dies is seen. Note: timing of death decides whether the lethal class appears in the count or vanishes from it."
+    ],
+    [
+     "Penetrance and expressivity with numbers",
+     "Penetrance is a percentage in a group: if 100 people carry the dominant brachydactyly allele and short fingers appear in 80, penetrance is 80%. Expressivity is the degree in one individual: polydactyly may be a full extra finger on one hand and a small nub on the other in the same person. Worked example: a carrier parent not showing the trait having a child who shows it is incomplete penetrance, not necessarily a new mutation. Both are affected by environment and modifier genes. Note: penetrance asks did it appear? Expressivity asks how much did it appear?"
+    ],
+    [
+     "Dominance at the molecular level: sickle-cell example",
+     "Dominance describes the level examined: the sickle haemoglobin allele is recessive at disease level, the heterozygote usually healthy, but codominant at protein level since the heterozygote makes both normal and sickle haemoglobin, and incompletely dominant at cell level since some of its red cells sickle under low oxygen. Worked example: two heterozygotes have a quarter chance of a child with the disease and a half chance of a carrier. Note: calling an allele dominant or recessive without stating the level examined is incomplete; one gene can be described all three ways."
     ]
    ],
    "key": [
@@ -517,7 +693,9 @@
     "Codominance: Both alleles express independently together in the heterozygote, as in blood group AB",
     "Lethal gene: Gene causing the death of its carrier at some stage of life",
     "Yellow mouse: Always heterozygous Yy because homozygous YY dies as an embryo",
-    "Creeper chicken: Always heterozygous Cc because homozygous CC dies before hatching"
+    "Creeper chicken: Always heterozygous Cc because homozygous CC dies before hatching",
+    "Lethal gene: A gene causing its carrier's death at some stage, modifying the Mendelian ratio among the living",
+    "Modifier genes: Other genes altering a trait's penetrance or expressivity without being its main gene"
    ],
    "table": {
     "headers": [
@@ -540,6 +718,14 @@
      [
       "Yellow mouse",
       "Always heterozygous Yy because homozygous YY dies as an embryo"
+     ],
+     [
+      "Lethal gene",
+      "A gene causing its carrier's death at some stage, modifying the Mendelian ratio among the living"
+     ],
+     [
+      "Modifier genes",
+      "Other genes altering a trait's penetrance or expressivity without being its main gene"
      ]
     ]
    },
@@ -575,12 +761,22 @@
     [
      "Polydactyly",
      "Dominant trait whose expressivity ranges from a small bud to a complete finger"
+    ],
+    [
+     "Lethal gene",
+     "A gene causing its carrier's death at some stage, modifying the Mendelian ratio among the living"
+    ],
+    [
+     "Modifier genes",
+     "Other genes altering a trait's penetrance or expressivity without being its main gene"
     ]
    ],
    "mistakes": [
     "A 2:1 ratio signals a lethal gene killing the dominant homozygote, not a counting error.",
     "Penetrance is a proportion in a group and expressivity a degree in one individual; confusing them is the commonest exam error.",
-    "The pink heterozygote in incomplete dominance is not blending that prevents segregation; F2 returns to 1:2:1."
+    "The pink heterozygote in incomplete dominance is not blending that prevents segregation; F2 returns to 1:2:1.",
+    "No pure yellow mice exist because YY dies; every living yellow is certainly Yy.",
+    "Incomplete penetrance can let a healthy-looking carrier parent have a child showing the trait without a new mutation."
    ],
    "summary": "Distinguish incomplete dominance, codominance, dominant and recessive lethal genes, and penetrance from expressivity. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -591,6 +787,10 @@
     [
      "Give an example or function related to Codominance.",
      "Both alleles express independently together in the heterozygote, as in blood group AB."
+    ],
+    [
+     "Two yellow mice produced a black mouse. What are the parents' genotypes?",
+     "Both Yy heterozygous, since the black yy took the recessive from each."
     ]
    ],
    "keywords": "incomplete dominance codominance lethal penetrance expressivity السيادة غير التامة الجينات المميتة النفاذية",
@@ -625,6 +825,22 @@
     [
      "Duplicate genes with cumulative effect 9:6:1",
      "Pig coat colour is controlled by two genes R and S: both dominants together R-S- give a light brown colour, only one dominant R-ss or rrS- gives sandy, and neither rrss gives white, a 9:6:1 ratio. This is a cumulative effect because each dominant allele adds an amount of pigment. Wheat grain colour is a similar example of cumulative multiple-gene effect, the grain reddening as the number of dominant alleles increases. Remember the ratios in order: complementary 9:7, duplicate 15:1, cumulative 9:6:1."
+    ],
+    [
+     "Where do modified ratios come from? Regrouping 9:3:3:1",
+     "All gene-interaction ratios are different regroupings of the dihybrid four classes 9, 3, 3 and 1. Complementary genes group 3+3+1 as white giving 9:7, duplicate genes group 9+3+3 giving 15:1, and cumulative action groups 3+3 giving 9:6:1. Worked example: seeing 9:7, look for a requirement of both dominants together; seeing 15:1, look for either dominant sufficing. Thus ratios are derived, not memorised separately. Note: parts always total 16 in a dihybrid F2 however classes regroup."
+    ],
+    [
+     "The test cross reveals the interaction type",
+     "Crossing the double heterozygote with the double recessive gives four equal genotypic classes, and their phenotypic grouping reveals the interaction: complementary gives 1 coloured to 3 white because colour needs both dominants, duplicate gives 3 coloured to 1 white because either dominant suffices, and cumulative gives 1 strong to 2 intermediate to 1 white. Worked example: a test progeny of 25 coloured and 75 white indicates complementary, not duplicate, genes. Note: test-cross ratios are near mirror images of F2 ratios for complementary and duplicate genes; do not confuse them."
+    ],
+    [
+     "The biochemical pathway behind complementation and duplication",
+     "Complementation means two enzymes in sequence in one pathway: absence of either stops pigment production, as in Lathyrus flower colour. Duplication means two alternative routes to the same product, so losing one is compensated by the other and white appears only when both are lost. Worked example: two white strains give coloured offspring if each is defective at a different step, and do not if the defect is at the same step. Note: this is the basis of the complementation test deciding whether two mutations lie in the same gene or different genes."
+    ],
+    [
+     "Quantitative inheritance: many genes, continuous distribution",
+     "Wheat grain colour models quantitative inheritance: many genes, each dominant allele adding an amount of pigment, so grains grade from white to deep red in a near-normal distribution, widened by environment. Worked example: with three heterozygous gene pairs, dominant allele count runs zero to six, most offspring are intermediate with three, and the extremes, fully white and fully red, are rarest at 1/64 each. Note: a quantitative trait gives no sharp 3:1 classes but gradation, so it is studied statistically, not by counting classes."
     ]
    ],
    "key": [
@@ -632,7 +848,9 @@
     "Walnut comb: Produced by the two dominant alleles R and P together in chickens",
     "Complementary genes: Trait appears only with both dominants together; ratio 9:7",
     "Duplicate genes: Either gene's dominant suffices to show the trait; ratio 15:1",
-    "Cumulative effect: Each dominant allele adds an amount of the trait; ratio 9:6:1"
+    "Cumulative effect: Each dominant allele adds an amount of the trait; ratio 9:6:1",
+    "Complementation test: Crossing two mutants to learn whether they lie in the same gene or different genes",
+    "Quantitative inheritance: Graded traits controlled by many genes with cumulative effect plus environment"
    ],
    "table": {
     "headers": [
@@ -655,6 +873,14 @@
      [
       "Duplicate genes",
       "Either gene's dominant suffices to show the trait; ratio 15:1"
+     ],
+     [
+      "Complementation test",
+      "Crossing two mutants to learn whether they lie in the same gene or different genes"
+     ],
+     [
+      "Quantitative inheritance",
+      "Graded traits controlled by many genes with cumulative effect plus environment"
      ]
     ]
    },
@@ -690,12 +916,22 @@
     [
      "Enzyme chain",
      "Successive steps in which each enzyme converts one compound to the next until the final product"
+    ],
+    [
+     "Complementation test",
+     "Crossing two mutants to learn whether they lie in the same gene or different genes"
+    ],
+    [
+     "Quantitative inheritance",
+     "Graded traits controlled by many genes with cumulative effect plus environment"
     ]
    ],
    "mistakes": [
     "9:7 complementary needs both, 15:1 duplicate needs one; reversing the ratios is a repeated error.",
     "Comb shape is gene interaction although the 9:3:3:1 ratio stays unchanged.",
-    "Wheat grain colour is a cumulative multiple-gene effect, not complementary genes."
+    "Wheat grain colour is a cumulative multiple-gene effect, not complementary genes.",
+    "Test cross 1:3 is complementary and 3:1 duplicate, near reversals of F2 ratios, so watch the question's direction.",
+    "A quantitative trait grades in a normal distribution, not sharp classes like Mendelian qualitative traits."
    ],
    "summary": "Understand how interaction of two different genes modifies 9:3:3:1 into 9:7, 15:1 and 9:6:1, with comb, flower colour and fruit shape examples. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -706,6 +942,10 @@
     [
      "Give an example or function related to Walnut comb.",
      "Produced by the two dominant alleles R and P together in chickens."
+    ],
+    [
+     "Two white strains gave all coloured offspring. What do you conclude?",
+     "Each strain is defective in a different gene, so they complemented in the heterozygote and made pigment; complementary genes."
     ]
    ],
    "keywords": "gene interaction complementary duplicate cumulative comb epistasis التفاعل الجيني المتكاملة المكررة العرف",
@@ -747,6 +987,22 @@
     [
      "Map of the modified ratios",
      "Gather the ratios in one picture: 9:3:3:1 interaction without masking as in chicken comb, 9:7 complementary, 15:1 duplicate, 9:6:1 cumulative, 9:3:4 recessive epistasis, 12:3:1 dominant epistasis, and 13:3 dominant and recessive interaction. All are modifications of the 16 parts of a dihybrid cross, differing only in how phenotypic groups are combined. When solving a problem, first decide which genotype gives which phenotype, then add the parts with the same appearance."
+    ],
+    [
+     "Epistasis versus dominance: a difference of locus",
+     "Dominance is a relation between alleles of one gene on homologous chromosomes; epistasis is a relation between two different genes at different loci, one hiding the other's effect. Worked example: in coat colour, C and c are alleles of one gene with dominance between them, but cc hides the whole effect of gene R, which is recessive epistasis. Hence a white individual may carry a complete colour gene unseen. Note: asked whether a relation is dominance or epistasis, ask: are the parties alleles of one gene or two genes?"
+    ],
+    [
+     "Deriving 9:3:4, 12:3:1 and 13:3 by regrouping",
+     "Recessive epistasis groups ccR- and ccrr into one white class: 9 first colour, 3 second colour, 4 white. Dominant epistasis in summer squash groups all W-- as white: 12 white, 3 yellow, 1 green. Dominant–recessive interaction groups everything except C-ii as white: 13 white, 3 coloured. Worked example: a 12:3:1 ratio means one dominant hides, and 9:3:4 means a double recessive hides. Note: the position of the large number in the ratio signals the hiding type before memorising examples."
+    ],
+    [
+     "Test crosses in epistasis",
+     "In recessive epistasis, CcRr crossed with ccrr gives four equal genotypic classes grouping phenotypically as 1 first colour to 1 second colour to 2 white, because half the offspring are cc white whatever R they carry. In dominant–recessive interaction, CcIi with ccii gives one coloured Ccii of four, i.e. 1 coloured to 3 white. Worked example: a test progeny half white despite differing colour genes indicates recessive epistasis. Note: the white class in a test cross may be genotypically mixed; do not treat it as one genotype."
+    ],
+    [
+     "Two white parents, coloured offspring: competing explanations",
+     "Coloured offspring from two whites has two explanations: complementary genes with each parent defective at a different step, or epistasis with different hiding causes, as in Leghorn CCII and Wyandotte ccii chickens. F2 ratio distinguishes: complementary 9 coloured to 7 white, dominant–recessive interaction 3 coloured to 13 white. Worked example: white F1 with few coloured in F2 at 3/16 indicates dominant–recessive interaction, not complementation. Note: F1 colour itself is a sign: coloured in complementation, white in dominant–recessive interaction."
     ]
    ],
    "key": [
@@ -754,7 +1010,9 @@
     "Recessive epistasis: The double recessive masks the other gene; ratio 9:3:4",
     "Dominant epistasis: A dominant allele masks the other gene; ratio 12:3:1",
     "Dominant-recessive interaction: Masking by one gene's dominant and another's recessive; ratio 13:3",
-    "Inhibitor gene I: Its dominant allele prevents feather pigment formation in chickens"
+    "Inhibitor gene I: Its dominant allele prevents feather pigment formation in chickens",
+    "Epistatic gene: The gene hiding the effect of another, non-allelic gene",
+    "Hypostatic gene: The gene whose effect is hidden by an epistatic gene at another locus"
    ],
    "table": {
     "headers": [
@@ -777,6 +1035,14 @@
      [
       "Dominant-recessive interaction",
       "Masking by one gene's dominant and another's recessive; ratio 13:3"
+     ],
+     [
+      "Epistatic gene",
+      "The gene hiding the effect of another, non-allelic gene"
+     ],
+     [
+      "Hypostatic gene",
+      "The gene whose effect is hidden by an epistatic gene at another locus"
      ]
     ]
    },
@@ -812,12 +1078,22 @@
     [
      "Mouse coat colour",
      "Example of recessive epistasis where cc always gives white"
+    ],
+    [
+     "Epistatic gene",
+     "The gene hiding the effect of another, non-allelic gene"
+    ],
+    [
+     "Hypostatic gene",
+     "The gene whose effect is hidden by an epistatic gene at another locus"
     ]
    ],
    "mistakes": [
     "9:3:4 is recessive epistasis and 12:3:1 dominant epistasis; remember the four in the first is cc-- combined.",
     "Two white parents can produce coloured offspring if the cause of whiteness differs genetically.",
-    "Epistasis is between different genes, dominance between alleles of one gene."
+    "Epistasis is between different genes, dominance between alleles of one gene.",
+    "Coloured F1 from two whites is complementation; white F1 with few coloured F2 is dominant–recessive interaction.",
+    "The white class in epistasis ratios is usually genotypically mixed, not one uniform genotype."
    ],
    "summary": "Distinguish recessive epistasis 9:3:4, dominant epistasis 12:3:1 and dominant–recessive interaction 13:3 with coat, feather and fruit colour examples. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -828,6 +1104,10 @@
     [
      "Give an example or function related to Recessive epistasis.",
      "The double recessive masks the other gene; ratio 9:3:4."
+    ],
+    [
+     "F2 ratio is 12 white : 3 yellow : 1 green. What interaction is this?",
+     "Dominant epistasis, because one dominant allele groups 12 parts into a single hidden phenotype."
     ]
    ],
    "keywords": "epistasis dominant recessive inhibitor squash Leghorn التفوق السائد المتنحي المانع",
@@ -862,6 +1142,22 @@
     [
      "Calculating offspring groups and social importance",
      "Two O parents have only O children, an AB father with an O mother have A or B children and never AB or O, and two heterozygous A parents IAi may have an O child with one-quarter probability. Blood groups are thus used to exclude paternity, not prove it: an O child of a parent who is AB is impossible, and an AB child of two O parents is impossible. The repeated exam example: four siblings, two O and the third AB, so the parents must be IAi and IBi, and the probability the fourth is A is 25%. Genotypes from 3 alleles equal 6 and from 4 equal 10, by the rule n(n+1)/2."
+    ],
+    [
+     "Counting genotypes in an allele series",
+     "With n alleles in a series, distinct genotypes number n(n+1)/2, of which n are homozygous and the rest heterozygous. Worked example: rabbit alleles are four, so genotypes are ten, four homozygous and six heterozygous, but phenotypes only four due to complete dominance order. In ABO, three alleles give six genotypes and four phenotypes because IA and IB are codominant. Note: phenotype count depends on dominance relations, genotype count only on allele number."
+    ],
+    [
+     "Dominance order in rabbits and cross problems",
+     "Rabbit coat dominance order: wild C, then chinchilla Cch, then Himalayan Ch, then albino c, each dominant over all below it. Worked example: chinchilla heterozygote Cch c crossed with Himalayan heterozygote Ch c gives a quarter chinchilla Cch Ch, a quarter chinchilla Cch c, a quarter Himalayan Ch c and a quarter albino cc, i.e. 2 chinchilla : 1 Himalayan : 1 albino. Himalayan is temperature-sensitive: cold extremities dark, warm body white, because the pigment enzyme works in the cold. Note: an albino in the offspring proves both parents secretly carry c."
+    ],
+    [
+     "ABO: antigens, antibodies and transfusion",
+     "The transfusion rule is that recipient serum antibodies must not attack donor red-cell antigens. Group O has no antigens, so it is the universal red-cell donor; AB has no antibodies, so it is the universal recipient, with Rh and full compatibility checked in practice. Worked example: a group A patient has anti-B antibody, so cannot receive B or AB blood with B antigen, and receives A or O. The rare Bombay phenotype is an exception where another gene hides ABO antigens so the person appears O. Note: universal donor O and recipient AB describe red cells, not plasma, where the reverse holds."
+    ],
+    [
+     "Hardy–Weinberg equilibrium and allele frequency calculation",
+     "In a large population with random mating and no selection, migration or effective mutation, allele frequencies stay constant and genotype frequencies are p squared, 2pq and q squared, with p plus q equal to one. Worked example: if group O, ii, is 4% in an equilibrium population, i frequency is the square root of 0.04, 0.2; and carriers of another recessive allele at q equals 0.1 are 2pq, 18%, far more than the 1% affected. Note: hidden carriers always outnumber affected in rare recessive traits, which is why recessive alleles do not easily disappear."
     ]
    ],
    "key": [
@@ -869,7 +1165,9 @@
     "Agouti C: Highest in dominance among rabbit coat alleles, the mixed wild colour",
     "Chinchilla Cch: Silvery grey coat allele dominant over Himalayan and albino",
     "Himalayan Ch: White coat with black extremities, ears and nose, dominant only over albino",
-    "Albino c: Lowest allele in dominance, all-white coat with red eyes"
+    "Albino c: Lowest allele in dominance, all-white coat with red eyes",
+    "Hardy–Weinberg equilibrium: Constant allele and genotype frequencies p², 2pq, q² in a large randomly mating population without selection",
+    "Bombay phenotype: Rare case where another gene hides ABO antigens so the person appears group O"
    ],
    "table": {
     "headers": [
@@ -892,6 +1190,14 @@
      [
       "Himalayan Ch",
       "White coat with black extremities, ears and nose, dominant only over albino"
+     ],
+     [
+      "Hardy–Weinberg equilibrium",
+      "Constant allele and genotype frequencies p², 2pq, q² in a large randomly mating population without selection"
+     ],
+     [
+      "Bombay phenotype",
+      "Rare case where another gene hides ABO antigens so the person appears group O"
      ]
     ]
    },
@@ -927,12 +1233,22 @@
     [
      "Genotype rule",
      "Number of genotypes from n alleles equals n(n+1)/2"
+    ],
+    [
+     "Hardy–Weinberg equilibrium",
+     "Constant allele and genotype frequencies p², 2pq, q² in a large randomly mating population without selection"
+    ],
+    [
+     "Bombay phenotype",
+     "Rare case where another gene hides ABO antigens so the person appears group O"
     ]
    ],
    "mistakes": [
     "An individual carries at most two alleles however many the series has in the population.",
     "An AB parent cannot have an O child, and two O parents have only O children.",
-    "Rabbit alleles are four, not three, with ten genotypes."
+    "Rabbit alleles are four, not three, with ten genotypes.",
+    "Universal donor O and recipient AB apply to red cells; for plasma transfusion the descriptions reverse.",
+    "Carrier frequency 2pq exceeds affected q² in rare recessives, so do not underestimate hidden carriers."
    ],
    "summary": "Understand a multiple-allele series at one locus and its dominance order, and calculate genotypes and possible blood groups in offspring. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -943,6 +1259,10 @@
     [
      "Give an example or function related to Agouti C.",
      "Highest in dominance among rabbit coat alleles, the mixed wild colour."
+    ],
+    [
+     "An equilibrium population has 9% recessive affected. What is the carrier frequency?",
+     "q is 0.3 and p 0.7, so carriers 2pq equal 42%."
     ]
    ],
    "keywords": "multiple alleles rabbit coat ABO blood groups antigen الأليلات المتعددة فراء الأرانب فصائل الدم",
@@ -984,6 +1304,22 @@
     [
      "Multiple alleles in one picture",
      "All examples in this chapter are allele series at one locus: rabbit coat with four alleles in ranked dominance, ABO groups with three alleles and codominance, the Rh factor with two alleles and complete dominance but studied with blood groups for its medical importance, and self-incompatibility with a long series showing no dominance among its alleles. The common thread is that an individual carries only two alleles and genotype numbers follow the n(n+1)/2 rule."
+    ],
+    [
+     "Haemolytic disease of the newborn: sensitisation sequence and prevention",
+     "A negative rr mother carrying a positive Rr foetus: at birth positive foetal cells leak into her blood and she forms anti-Rh antibodies, the first pregnancy usually escaping because sensitisation happens at its end. In a later positive pregnancy antibodies cross the placenta and destroy foetal red cells, causing anaemia, jaundice and possibly death. Prevention is injecting the mother with ready anti-Rh antibody immediately after birth, destroying leaked foetal cells before she sensitises. Worked example: negative mother and pure positive RR father, all foetuses positive, risk in every pregnancy after the first; a heterozygous Rr father, half the foetuses negative and safe. Note: prevention works before sensitisation; once antibodies form, the injection is useless."
+    ],
+    [
+     "Calculating Rh probabilities in a family",
+     "Rh is a simple dominant trait: positive RR or Rr, negative rr. Worked example: negative rr mother and heterozygous positive Rr father, each child half positive, half negative, and two successive positive children a quarter. Two heterozygous positive parents may have a negative child at a quarter, and a negative child proves both heterozygous. By Hardy–Weinberg: if negatives rr are 16% in a population, r frequency is 0.4 and Rr carriers are 48%. Note: a positive phenotype may be heterozygous; do not judge genotype from appearance alone."
+    ],
+    [
+     "Self-incompatibility: calculating possible offspring",
+     "The incompatibility rule: pollen fails if it carries an S allele present in the mother's genotype, and succeeds if it carries an allele absent from her. Worked example: female S1S2 pollinated by male S3S4, all his pollen succeeds since S3 and S4 are absent from her, and offspring are four genotypes S1S3, S1S4, S2S3, S2S4 equally. A male S1S3 succeeds only with S3 pollen, offspring S1S3 and S2S3 only. Selfing or identical genotypes fail completely. Note: no S homozygote is ever produced; all individuals are necessarily heterozygous."
+    ],
+    [
+     "Value of self-incompatibility and S allele number in a population",
+     "Self-incompatibility forces cross-pollination, preserving genetic diversity and preventing inbreeding depression, and the more S alleles in a population, the greater the chance pollination between individuals succeeds. Worked example: a population with only S1 and S2 alleles, everyone S1S2, no pollination succeeds among them and it dies out, which is why natural populations keep dozens of alleles by balancing selection favouring the rare allele. Note: this is frequency-dependent selection: a rare allele's pollen succeeds on more mothers and increases until balanced."
     ]
    ],
    "key": [
@@ -991,7 +1327,9 @@
     "Rh positive: Carries the antigen, genotype RR or Rr",
     "Rh negative: Lacks the antigen, genotype rr only",
     "Haemolytic disease of the newborn: Destruction of a positive foetus's red cells by a negative mother's antibodies",
-    "Sensitisation: Formation of antibodies after first exposure to a foreign antigen"
+    "Sensitisation: Formation of antibodies after first exposure to a foreign antigen",
+    "Haemolytic disease of the newborn: Destruction of a positive foetus's red cells by a sensitised negative mother's anti-Rh antibodies",
+    "Balancing selection: Selection maintaining multiple alleles in a population, such as favouring a rare S allele"
    ],
    "table": {
     "headers": [
@@ -1014,6 +1352,14 @@
      [
       "Haemolytic disease of the newborn",
       "Destruction of a positive foetus's red cells by a negative mother's antibodies"
+     ],
+     [
+      "Haemolytic disease of the newborn",
+      "Destruction of a positive foetus's red cells by a sensitised negative mother's anti-Rh antibodies"
+     ],
+     [
+      "Balancing selection",
+      "Selection maintaining multiple alleles in a population, such as favouring a rare S allele"
      ]
     ]
    },
@@ -1049,12 +1395,22 @@
     [
      "Inbreeding",
      "Mating of relatives or self-pollination, reducing genetic diversity"
+    ],
+    [
+     "Haemolytic disease of the newborn",
+     "Destruction of a positive foetus's red cells by a sensitised negative mother's anti-Rh antibodies"
+    ],
+    [
+     "Balancing selection",
+     "Selection maintaining multiple alleles in a population, such as favouring a rare S allele"
     ]
    ],
    "mistakes": [
     "The danger is a negative mother carrying a positive foetus, not the reverse.",
     "The first pregnancy is usually safe and danger increases in later pregnancies after sensitisation.",
-    "In self-incompatibility pollen carrying the mother's allele fails, not pollen differing from her."
+    "In self-incompatibility pollen carrying the mother's allele fails, not pollen differing from her.",
+    "The Rh prevention injection works only before antibody formation, not after sensitisation.",
+    "No homozygote for self-incompatibility S alleles ever exists; all are necessarily heterozygous."
    ],
    "summary": "Explain Rh factor inheritance and the risk of incompatibility in pregnancy and transfusion, and the self-incompatibility allele series in plant pollination. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1065,6 +1421,10 @@
     [
      "Give an example or function related to Rh positive.",
      "Carries the antigen, genotype RR or Rr."
+    ],
+    [
+     "Female S2S3 pollinated by male S3S4. What are the offspring genotypes?",
+     "Only S4 pollen succeeds, so offspring are S2S4 and S3S4 equally."
     ]
    ],
    "keywords": "Rh factor rhesus self incompatibility Nicotiana عامل الريسوس عدم التوافق الذاتي",
@@ -1099,6 +1459,22 @@
     [
      "The X-to-A ratio and gynandromorphs",
      "Sex in Drosophila is determined by the ratio of X chromosome number to autosome sets A. A ratio of 1.0 is a normal female XX with two autosome sets, 0.5 a normal male XY, above 1.0 a weak sterile metafemale such as XXX, between 0.5 and 1.0 an intersex such as XX with three autosome sets, and below 0.5 a sterile metamale. Gynandromorphs carry male and female parts in one body through loss of an X chromosome in an early division, making XO cells male while the rest of the body stays XX female, with marker genes on X used to distinguish the parts."
+    ],
+    [
+     "Comparing the three sex-determination systems in a table",
+     "Compare: XX-XY, female homogametic and male heterogametic, as in humans and Drosophila. XX-XO, the male lacks a partner sex chromosome as in some insects, his sperm of two types, with X and without. ZZ-ZW in birds and butterflies, the female heterogametic ZW and male ZZ, so the sex-determining factor is in the egg, not the sperm. Worked example: in chickens, a Z egg gives a male and a W egg a female after fertilisation by an always-Z sperm. Note: the sex ratio is 1:1 in all systems because the heterogametic sex makes two gamete types equally."
+    ],
+    [
+     "Bridges: the complete table of exceptions",
+     "White female XwXw crossed with red male X+Y: expected red heterozygous daughters and white sons. X non-disjunction in the mother gives XwXw eggs and eggs without X. Fertilising XwXw by a Y sperm gives XXY, a female carrying only white alleles, so white-eyed though female; by an X+ sperm gives XXX, usually dying. An egg without X plus X+ gives XO, a red sterile male; plus Y gives YO, which dies. Worked example: exceptional white females and red males are the fingerprint of non-disjunction. Note: these rare exceptions proved the eye gene is on X and sex is by X-to-A ratio, not Y presence."
+    ],
+    [
+     "X-to-A ratio with numerical calculations",
+     "The ratio equals X chromosome number divided by autosome set number A. Normal female 2X and 2A ratio 1.0, normal male X and 2A ratio 0.5, XX with 3A ratio 0.67 an intersex, XXX with 2A ratio 1.5 a weak sterile metafemale, X with 3A ratio 0.33 a sterile metamale. Worked example: XXY with 2A has ratio 1.0, so a fertile female in Drosophila despite Y, because Y carries male fertility genes, not the sex determiner. Note: in Drosophila Y is for fertility; in humans Y determines sex via SRY."
+    ],
+    [
+     "Gynandromorphs and sexual mosaics",
+     "A gynandromorph is a mosaic of male and female parts in one body, usually arising by X chromosome loss in an early embryonic division: XX cells female and XO cells male, so half the body shows male traits and half female if loss occurs at the first division. Worked example: a Drosophila with right eye white, left red, and abdomen differing side to side evidences mosaicism, not an ordinary mutation. Note: a mosaic differs from an intersex, whose every cell has one constitution and an intermediate ratio."
     ]
    ],
    "key": [
@@ -1106,7 +1482,9 @@
     "Homogametic sex: Produces one gamete type, such as XX in humans and ZZ in birds",
     "Heterogametic sex: Produces two gamete types, such as XY in humans and ZW in birds",
     "ZZ-ZW system: System of birds and butterflies in which the female is heterogametic",
-    "Non-disjunction: Failure of a chromosome pair to separate in meiosis, giving a gamete an extra or missing chromosome"
+    "Non-disjunction: Failure of a chromosome pair to separate in meiosis, giving a gamete an extra or missing chromosome",
+    "Homogametic: The sex producing one gamete type for the sex chromosome, like an XX female",
+    "Intersex: An individual with X-to-A ratio between 0.5 and 1.0 in Drosophila, with traits between the sexes"
    ],
    "table": {
     "headers": [
@@ -1129,6 +1507,14 @@
      [
       "ZZ-ZW system",
       "System of birds and butterflies in which the female is heterogametic"
+     ],
+     [
+      "Homogametic",
+      "The sex producing one gamete type for the sex chromosome, like an XX female"
+     ],
+     [
+      "Intersex",
+      "An individual with X-to-A ratio between 0.5 and 1.0 in Drosophila, with traits between the sexes"
      ]
     ]
    },
@@ -1164,12 +1550,22 @@
     [
      "Gynandromorph",
      "Body with male and female parts through early loss of an X chromosome"
+    ],
+    [
+     "Homogametic",
+     "The sex producing one gamete type for the sex chromosome, like an XX female"
+    ],
+    [
+     "Intersex",
+     "An individual with X-to-A ratio between 0.5 and 1.0 in Drosophila, with traits between the sexes"
     ]
    ],
    "mistakes": [
     "In Drosophila XXY is female and XO male; Y presence does not determine sex there, the X/A ratio does.",
     "In birds the female is the heterogametic sex ZW, opposite to humans.",
-    "Sex chromosomes carry genes for traits other than sex determination."
+    "Sex chromosomes carry genes for traits other than sex determination.",
+    "XXY is a white-eyed exceptional female in Bridges' cross, not red; its alleles come from the mother only.",
+    "In birds the egg determines sex because the female is ZW, exactly opposite to humans."
    ],
    "summary": "Distinguish the XX-XY, XX-XO and ZZ-ZW systems and homogametic and heterogametic sexes, and explain Bridges' experiment and the X-to-A ratio. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1180,6 +1576,10 @@
     [
      "Give an example or function related to Homogametic sex.",
      "Produces one gamete type, such as XX in humans and ZZ in birds."
+    ],
+    [
+     "XX with three autosome sets in Drosophila: what sex is it?",
+     "An intersex, because the X-to-A ratio is 0.67, between male and female."
     ]
    ],
    "keywords": "sex determination XX XY ZW nondisjunction Bridges X A ratio تحديد الجنس عدم الانفصال",
@@ -1221,6 +1621,22 @@
     [
      "Barr bodies and X inactivation",
      "In the nucleus of a normal XX female cell a small body attached to the nuclear membrane is seen, the Barr body, which is one X chromosome condensed and inactive. Murray Barr and Mary Lyon proposed that one X chromosome is randomly inactivated in each early embryonic cell and the inactivation is fixed in its descendants, making the female a mosaic of cells in some of which the paternal X works and in others the maternal X, equalising X gene activity between the sexes. The number of Barr bodies equals the number of X chromosomes minus one: XX female has one, XY male none, Klinefelter XXY one, and Turner XO none."
+    ],
+    [
+     "Sex reversal: SRY decides, not X number",
+     "Sex-reversal cases prove SRY is the determiner: XX carrying SRY translocated from her father's Y develops as a phenotypic male, usually sterile, and XY lacking SRY or with defective androgen receptor develops as a phenotypic female. Worked example: an XX phenotypic male is checked for translocated SRY, and an XY phenotypic female for absent SRY or androgen insensitivity. Note: a Y without SRY makes no male, and SRY alone on an X makes a testis."
+    ],
+    [
+     "Table of human sex-chromosome number conditions",
+     "Compare: Turner XO, 45 chromosomes, short sterile female with no Barr body; Klinefelter XXY, 47, tall sterile male with one Barr body; superfemale XXX, 47, usually fertile female with two Barr bodies; XYY, usually normal-looking male with no Barr body. Worked example: Barr bodies always equal X number minus one, so an XXXY cell has two. Note: Klinefelter is male despite a Barr body, because Y and SRY settle sex before X inactivation."
+    ],
+    [
+     "X inactivation and mosaicism in the carrier female",
+     "Random inactivation of one X in each embryonic cell makes the female a mosaic: about half her cells use the paternal X, half the maternal. Hence a haemophilia carrier may show mild symptoms if the healthy X is inactivated in most liver cells making clotting factor, skewed inactivation. Worked example: a calico tortoiseshell cat is almost necessarily female because its two colours sit on different X chromosomes; a rare calico male is XXY. Note: the XIST gene on the inactivated chromosome itself starts the process and fixes it in the cell's descendants."
+    ],
+    [
+     "Non-disjunction: which division, which parent?",
+     "Sex-chromosome non-disjunction may occur in the first meiotic division, homologues going together, or the second, sister chromatids together, in mother or father. Worked example: an XXY child may come from an XX egg fertilised by a Y sperm, or an X egg fertilised by an XY sperm from paternal non-disjunction. An XO child may come from an egg without X or a sperm without a sex chromosome. Non-disjunction rises with maternal age. Note: most Turner cases lose the father's sex chromosome, leaving the mother's X alone."
     ]
    ],
    "key": [
@@ -1228,7 +1644,9 @@
     "Testis-determining factor: Factor released by SRY converting the gonad into a testis",
     "Sex reversal: Phenotypic sex differing from chromosomal constitution through absence or transfer of SRY",
     "Turner syndrome: XO short sterile female with 45 chromosomes",
-    "Klinefelter syndrome: XXY tall sterile male with 47 chromosomes"
+    "Klinefelter syndrome: XXY tall sterile male with 47 chromosomes",
+    "Sex reversal: Development of a phenotypic sex opposite to chromosome constitution through absent or translocated SRY",
+    "Skewed X inactivation: Inactivation of one X in most cells, revealing the other X allele's effect in a carrier female"
    ],
    "table": {
     "headers": [
@@ -1251,6 +1669,14 @@
      [
       "Turner syndrome",
       "XO short sterile female with 45 chromosomes"
+     ],
+     [
+      "Sex reversal",
+      "Development of a phenotypic sex opposite to chromosome constitution through absent or translocated SRY"
+     ],
+     [
+      "Skewed X inactivation",
+      "Inactivation of one X in most cells, revealing the other X allele's effect in a carrier female"
      ]
     ]
    },
@@ -1286,12 +1712,22 @@
     [
      "Mosaicism",
      "Presence of two different cell populations in one body"
+    ],
+    [
+     "Sex reversal",
+     "Development of a phenotypic sex opposite to chromosome constitution through absent or translocated SRY"
+    ],
+    [
+     "Skewed X inactivation",
+     "Inactivation of one X in most cells, revealing the other X allele's effect in a carrier female"
     ]
    ],
    "mistakes": [
     "XXY is male in humans and female in Drosophila; do not confuse the two systems.",
     "Barr bodies equal X number minus one, so Turner XO has none.",
-    "The sex-deciding factor is in the sperm because the egg always carries X."
+    "The sex-deciding factor is in the sperm because the egg always carries X.",
+    "Klinefelter XXY is a male with one Barr body; a Barr body means X number minus one, not female.",
+    "A calico male is rare and usually XXY, because calico's two colours lie on two X chromosomes."
    ],
    "summary": "Explain the role of the SRY gene on the Y chromosome, the XO and XXY conditions, and inactivation of one X chromosome forming the Barr body. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1302,6 +1738,10 @@
     [
      "Give an example or function related to Testis-determining factor.",
      "Factor released by SRY converting the gonad into a testis."
+    ],
+    [
+     "A cell has four X chromosomes and a Y. How many Barr bodies, and what sex?",
+     "Three Barr bodies, and male sex because of Y and the SRY gene."
     ]
    ],
    "keywords": "SRY Turner Klinefelter Barr body X inactivation تحديد الجنس الإنسان تيرنر كلاينفلتر بار",
@@ -1328,6 +1768,22 @@
     [
      "Partial linkage and fish",
      "Some genes lie on the homologous part of both X and Y, inherited almost as if autosomal, called partially sex-linked. In fish such as the genus Platypoecilus, black body colour is linked to genes on the sex chromosomes, so its inheritance differs with the sex of the carrier parent. The practical rule in any sex-linked problem is to write the full chromosomes XX and XY with the alleles above them, and not treat the trait as autosomal."
+    ],
+    [
+     "Criss-cross inheritance and reading a pedigree",
+     "An X-linked recessive trait's pedigree fingerprint: mostly affected males, a carrier mother transmitting to her son, and never father-to-son transmission. Worked example: a colour-blind man has all daughters certainly carriers because each takes his affected X, and his sons are clear from his side because they take Y. An affected woman XcXc has all sons affected and all daughters at least carriers. Note: an affected daughter means her father is affected and her mother carrier or affected, necessarily."
+    ],
+    [
+     "Probability calculations in colour blindness and haemophilia",
+     "Carrier mother and healthy father: each son has a half chance of being affected, each daughter a half chance of being a carrier and none affected. Worked example: the chance a newborn is an affected male among all births is a quarter, but if known male, his chance of being affected is a half; confusing the denominators is a famous exam error. Carrier mother with affected father: daughters half affected, half carriers; sons half affected. Note: fix whether the question concerns all children or one sex before calculating."
+    ],
+    [
+     "X-linked dominant: the reversed pattern",
+     "An X-linked dominant trait such as vitamin-D-resistant rickets appears more in females; an affected father passes it to all daughters and no sons, and a heterozygous affected mother to half her children of either sex. Worked example: affected father with X-linked dominant and healthy mother, all daughters affected and all sons healthy, a pattern impossible for autosomal traits. Note: father to all daughters and zero sons is the fingerprint of X-linked dominant."
+    ],
+    [
+     "Partial linkage and the pseudoautosomal region",
+     "The tips of X and Y carry pseudoautosomal regions that exchange by crossing over, their genes behaving as autosomal because the male has two copies. The book's partially sex-linked genes lie on the homologous part, inherited quasi-autosomally with slight sex bias. Worked example: a trait in the pseudoautosomal region can pass from father to son via Y, impossible for pure X genes. Note: father never passes X to son holds for the non-homologous part; the pseudoautosomal region is a counted exception."
     ]
    ],
    "key": [
@@ -1335,7 +1791,9 @@
     "Criss-cross inheritance: Passage of the mother's trait to sons and the father's to daughters in X-linked traits",
     "Hemizygous: Male carrying one allele on X with no counterpart on Y, so its effect always shows",
     "Colour blindness: Recessive X-linked trait appearing more in males than females",
-    "Haemophilia: Recessive X-linked disease preventing blood clotting at wounds"
+    "Haemophilia: Recessive X-linked disease preventing blood clotting at wounds",
+    "Carrier: A female heterozygous for an X-linked recessive trait, healthy in appearance, passing the allele to half her sons",
+    "Pseudoautosomal region: Homologous tips of X and Y whose genes exchange by crossing over and inherit as autosomal"
    ],
    "table": {
     "headers": [
@@ -1358,6 +1816,14 @@
      [
       "Colour blindness",
       "Recessive X-linked trait appearing more in males than females"
+     ],
+     [
+      "Carrier",
+      "A female heterozygous for an X-linked recessive trait, healthy in appearance, passing the allele to half her sons"
+     ],
+     [
+      "Pseudoautosomal region",
+      "Homologous tips of X and Y whose genes exchange by crossing over and inherit as autosomal"
      ]
     ]
    },
@@ -1393,12 +1859,22 @@
     [
      "Partial sex linkage",
      "Genes on the homologous part of X and Y, inherited almost as autosomal"
+    ],
+    [
+     "Carrier",
+     "A female heterozygous for an X-linked recessive trait, healthy in appearance, passing the allele to half her sons"
+    ],
+    [
+     "Pseudoautosomal region",
+     "Homologous tips of X and Y whose genes exchange by crossing over and inherit as autosomal"
     ]
    ],
    "mistakes": [
     "A father never passes an X gene to his sons, only to his daughters.",
     "A carrier mother's son has a 50% chance of being affected, not 25%, once the child is specified male.",
-    "In chickens the female is ZW, so criss-cross inheritance reverses compared with Drosophila."
+    "In chickens the female is ZW, so criss-cross inheritance reverses compared with Drosophila.",
+    "A carrier mother's son has a half chance affected if known male, a quarter among all births.",
+    "A daughter affected by an X-linked recessive means an affected father and carrier or affected mother, necessarily."
    ],
    "summary": "Follow criss-cross inheritance in Drosophila and chickens, and calculate colour blindness and haemophilia probabilities in sons and daughters. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1409,6 +1885,10 @@
     [
      "Give an example or function related to Criss-cross inheritance.",
      "Passage of the mother's trait to sons and the father's to daughters in X-linked traits."
+    ],
+    [
+     "A haemophiliac father and healthy non-carrier mother. What of daughters and sons?",
+     "All daughters certainly carriers, all sons healthy because they take Y from the father."
     ]
    ],
    "keywords": "sex linked criss cross colour blindness haemophilia barred chicken مرتبطة بالجنس عمى الألوان سيولة الدم",
@@ -1457,6 +1937,22 @@
     [
      "Y-chromosome-only genes",
      "Genes on the non-homologous part of Y are called holandric and pass from father to all his sons only, never appearing in females, such as ear hair growth, scaly skin and webbed toes. A man carrying the ear-hair gene passes it to all sons and to no daughters. Compare the four kinds: sex-linked genes lie on X or Z, sex-limited genes are autosomal showing in one sex, sex-influenced genes are autosomal with reversed dominance, and holandric genes lie on Y alone."
+    ],
+    [
+     "Comparison table of the four sex-associated types broadly",
+     "Compare: sex-linked, gene on X or Z, appearing in both sexes at different frequencies. Sex-limited, autosomal gene carried by both sexes, appearing in one sex, like milk yield and chicken feathering. Sex-influenced, autosomal gene appearing in both sexes with reversed dominance, like baldness. Holandric, gene on Y, passing father to son only. Worked example: a bull carries high milk-yield genes and passes them to daughters though he gives no milk, so the trait is limited, not linked. Note: gene location is the first classification question, not sex of appearance alone."
+    ],
+    [
+     "Calculating baldness in a family",
+     "The baldness allele B is dominant in males, recessive in females. Worked example: two heterozygotes Bb × Bb, sons three quarters bald BB and Bb, daughters only a quarter bald BB and half non-bald carriers. A bald BB mother has all sons bald whatever the father, taking B from her, and daughters bald if they also take B from the father. Note: a bald woman is certainly BB; a bald man may be BB or Bb."
+    ],
+    [
+     "Chicken feathering and hormones: experimental evidence",
+     "In Sebright breed the dominant F gene makes both sexes hen-feathered, and ff makes male feathers long and pointed, female short. Hormonal evidence: castrating an ff male makes his feathering hen-like, and injecting a female with male hormone makes hers cock-like, so the gene is autosomal and expression hormonal. Worked example: FF × ff gives all hen-feathered F1 of both sexes, and F2 three quarters hen-feathered and a quarter ff showing cock feathering in males only. Note: the trait is limited because the gene is in both sexes and expression in one."
+    ],
+    [
+     "Y genes: paternal fingerprint and strict transmission",
+     "A holandric gene passes from father to all his sons and never through a female, which is why Y markers trace paternal lineages. Worked example: a man with dense ear hair from a Y gene, all his sons carry it and no daughters carry or pass it to their sons, so if it appears in a daughter's son it is not this gene. Important correction: many traits once attributed to Y, like ear hair, have weaker evidence than being autosomal sex-influenced, so claim holandric only with a strict father-to-son pattern. Note: appearance in one female refutes holandric inheritance."
     ]
    ],
    "key": [
@@ -1464,7 +1960,9 @@
     "Sex-influenced trait: Autosomal gene whose dominance reverses between males and females",
     "Baldness: Sex-influenced trait dominant in males and recessive in females",
     "Sheep horns: Sex-influenced trait appearing in males in greater proportion than females",
-    "Hen feathering: Female feather shape in Sebright bantam males through dominant gene F"
+    "Hen feathering: Female feather shape in Sebright bantam males through dominant gene F",
+    "Sex-limited trait: Autosomal gene carried by both sexes but appearing in one sex only through hormones",
+    "Sex-influenced trait: Autosomal gene appearing in both sexes but with dominance reversed between them through hormones"
    ],
    "table": {
     "headers": [
@@ -1487,6 +1985,14 @@
      [
       "Sheep horns",
       "Sex-influenced trait appearing in males in greater proportion than females"
+     ],
+     [
+      "Sex-limited trait",
+      "Autosomal gene carried by both sexes but appearing in one sex only through hormones"
+     ],
+     [
+      "Sex-influenced trait",
+      "Autosomal gene appearing in both sexes but with dominance reversed between them through hormones"
      ]
     ]
    },
@@ -1522,12 +2028,22 @@
     [
      "Mahogany coat",
      "Sex-influenced trait in Ayrshire cattle whose heterozygote differs between sexes"
+    ],
+    [
+     "Sex-limited trait",
+     "Autosomal gene carried by both sexes but appearing in one sex only through hormones"
+    ],
+    [
+     "Sex-influenced trait",
+     "Autosomal gene appearing in both sexes but with dominance reversed between them through hormones"
     ]
    ],
    "mistakes": [
     "Baldness is sex-influenced, not sex-linked; its gene is autosomal.",
     "Sex-limited traits show in one sex; sex-influenced show in both with reversed dominance.",
-    "Ear hair passes to all sons and no daughters because it is on Y."
+    "Ear hair passes to all sons and no daughters because it is on Y.",
+    "A bull carries milk genes and passes them to daughters; a limited trait's gene is in both sexes.",
+    "Appearance of a trait in one female refutes holandric Y inheritance."
    ],
    "summary": "Distinguish sex-linked from sex-limited and sex-influenced traits and Y-only genes, with feather, baldness, horn and ear-hair examples. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1538,6 +2054,10 @@
     [
      "Give an example or function related to Sex-influenced trait.",
      "Autosomal gene whose dominance reverses between males and females."
+    ],
+    [
+     "A bald woman married a non-bald bb man. What of sons and daughters?",
+     "All sons bald as Bb dominant in males, all daughters non-bald as Bb recessive in females."
     ]
    ],
    "keywords": "sex limited sex influenced baldness holandric ear hair محدودة بالجنس متأثرة بالجنس الصلع",
@@ -1572,6 +2092,22 @@
     [
      "Calculating recombination frequency and genetic distance",
      "Recombination frequency is measured from the test-cross offspring of a double heterozygote with a double recessive: parental offspring resemble the parents and recombinant offspring carry a new combination. The book's example: a heterozygous brown winged fly with a black wingless male gave 712 resembling the mother, 728 resembling the father, 85 with both dominant traits and 75 with both recessive traits, so recombination equals (85+75) divided by the total 1600, which is 10%, meaning the genes are 10 map units apart. One map unit, a centimorgan, equals 1% recombination. The smaller the percentage, the closer the genes and the stronger their linkage."
+    ],
+    [
+     "Coupling and repulsion: linkage phase decides the parental types",
+     "A double heterozygote may be in coupling phase AB with ab on the homologues, or repulsion phase Ab with aB, according to the original parents' constitutions. Parental offspring are always the most numerous, but their form differs by phase. Worked example: AABB × aabb gives a coupling heterozygote whose test progeny are mostly AB and ab, while AAbb × aaBB gives a repulsion heterozygote mostly Ab and aB though recombination percentage is the same. Note: do not identify parentals by dominant and recessive, but by numerical majority and parental constitution."
+    ],
+    [
+     "Calculating recombination frequency from full progeny data",
+     "Recombination frequency equals recombinant offspring divided by total, times a hundred, measured purest from a test cross because each class reveals the heterozygote's gamete. Worked example: test progeny 420 first parental, 380 second parental, 110 first recombinant, 90 second recombinant, total 1000 and recombinants 200, so recombination is 20% and distance 20 map units. If four classes are near equal, frequency is 50% and genes are practically independent. Note: the two large classes are parental, the two small recombinant, each pair near equal."
+    ],
+    [
+     "Why is recombination capped at 50%? Why no crossing over in male Drosophila?",
+     "One crossover involves two non-sister chromatids of four in the tetrad, yielding two recombinant and two parental gametes, so even if crossing over occurred in every meiosis, recombinant gametes would not exceed half. As genes grow farther apart, crossovers multiply and frequency approaches 50% without exceeding it. In male Drosophila no crossing over occurs at all, so a test cross with a heterozygous male gives only two parental classes, which is why maps are measured from females. Female silkworms also lack crossing over. Note: 50% means apparent independence, not necessarily different chromosomes."
+    ],
+    [
+     "Factors modifying recombination and number of linkage groups",
+     "Recombination rises with distance between genes and distance from the centromere, and is affected by temperature, age, sex and chromosome structures like inversions suppressing apparent crossing over. Linkage group number equals the haploid chromosome number: Drosophila four groups, humans 23. Worked example: genes 5 map units apart inside an inversion may show under 5% recombination because crossover products within the inversion are unbalanced and die. Note: a map unit is observed recombination percentage, not a fixed physical length in all conditions."
     ]
    ],
    "key": [
@@ -1579,7 +2115,9 @@
     "Crossing over: Exchange of segments between non-sister chromatids in meiosis",
     "Recombinants: Offspring carrying a gene combination different from both parents",
     "Linkage group: Genes of one chromosome, their number equalling the haploid number",
-    "Map unit: Genetic distance equalling 1% recombination, called a centimorgan"
+    "Map unit: Genetic distance equalling 1% recombination, called a centimorgan",
+    "Coupling phase: Both dominant alleles on one chromosome and both recessives on its homologue in the double heterozygote",
+    "Linkage group: Genes of one chromosome transmitted together; their number equals the haploid chromosome number"
    ],
    "table": {
     "headers": [
@@ -1602,6 +2140,14 @@
      [
       "Linkage group",
       "Genes of one chromosome, their number equalling the haploid number"
+     ],
+     [
+      "Coupling phase",
+      "Both dominant alleles on one chromosome and both recessives on its homologue in the double heterozygote"
+     ],
+     [
+      "Linkage group",
+      "Genes of one chromosome transmitted together; their number equals the haploid chromosome number"
      ]
     ]
    },
@@ -1637,12 +2183,22 @@
     [
      "Recombination frequency",
      "Number of recombinant offspring divided by total offspring, as a percentage"
+    ],
+    [
+     "Coupling phase",
+     "Both dominant alleles on one chromosome and both recessives on its homologue in the double heterozygote"
+    ],
+    [
+     "Linkage group",
+     "Genes of one chromosome transmitted together; their number equals the haploid chromosome number"
     ]
    ],
    "mistakes": [
     "Maximum recombination is 50%, at which genes behave as independent.",
     "Crossing over does not occur in Drosophila males or in silkworm females.",
-    "Parental offspring always outnumber recombinants for linked genes."
+    "Parental offspring always outnumber recombinants for linked genes.",
+    "Parental means most numerous, not dominant-looking; in repulsion phase parentals mix dominant and recessive.",
+    "Drosophila maps are measured from females because males have no crossing over."
    ],
    "summary": "Understand why linked genes depart from independent assortment, factors affecting crossing over, and calculating genetic distance from test-cross offspring. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1653,6 +2209,10 @@
     [
      "Give an example or function related to Crossing over.",
      "Exchange of segments between non-sister chromatids in meiosis."
+    ],
+    [
+     "Test progeny: 460 and 440 parental, 60 and 40 recombinant. What is recombination frequency?",
+     "Recombinants 100 of 1000, i.e. 10%, distance 10 map units."
     ]
    ],
    "keywords": "linkage crossing over recombination map unit centimorgan الارتباط العبور المسافة الجينية",
@@ -1687,6 +2247,22 @@
     [
      "Interference and the coefficient of coincidence",
      "A crossover in one region reduces the chance of a second nearby crossover, a phenomenon called interference. It is measured by the coefficient of coincidence: observed double crossovers divided by those expected from multiplying the two single crossover frequencies. In the book's example the expected was 2.2% and observed 0.7%, giving a coefficient near 0.3, and interference equals one minus the coefficient, about 0.7. A coefficient of one means no interference, and zero means complete interference."
+    ],
+    [
+     "Building a map from pairwise recombination percentages",
+     "To map three genes compare the three percentages: the largest lies between the outer genes, and the two smaller sum near the largest. Worked example: A-B recombination 6%, B-C 10%, A-C 16%, so order is A then B then C, total distance 16 units. If A-C were only 4%, order is A then C then B because C lies between. Note: the middle gene is the one not an endpoint of the largest percentage."
+    ],
+    [
+     "Three-point test cross step by step",
+     "In a test cross of a triple heterozygote eight classes appear: two large parental, four medium single-crossover, two small double-crossover. Steps: identify the two largest parentals, identify the two smallest double crossovers, compare them with parentals so the sole differing gene is the middle one, then compute each region's recombination by summing its singles and doubles over total. Worked example: parentals ABC and abc, double crossovers AbC and aBc, only B differs, so B is middle and order A-B-C. Note: double crossovers count in both regions because they occurred in both."
+    ],
+    [
+     "Interference and coefficient of coincidence with full calculation",
+     "Expected double crossovers equal the product of the two regions' recombination frequencies, coefficient of coincidence equals observed over expected, and interference equals one minus coincidence. Worked example: regions recombining 20% and 10%, expected doubles 2%; if 1% observed, coincidence is 0.5 and interference 0.5, half the expected doubles prevented. Coincidence one means no interference, zero complete interference. Note: interference is strongest in short nearby regions and weakens with distance."
+    ],
+    [
+     "Limits of the genetic map versus the physical map",
+     "A genetic map is order and relative distances in recombination units, not true DNA lengths; regions near the centromere have suppressed crossing over and look shorter than their physical length, hot regions recombine highly and look longer. A double crossover between distant genes may restore the parental combination, understating true distance, so long maps are built by summing short adjacent regions. Worked example: genes at chromosome ends showing 48% does not mean near the chromosome's end, but recombination saturating at the 50% ceiling. Note: summing small units is more accurate than measuring endpoints directly."
     ]
    ],
    "key": [
@@ -1694,7 +2270,9 @@
     "Three-point cross: Test cross of a triple heterozygote to map three genes at once",
     "Single crossover: One crossover in a region between two genes giving one new combination",
     "Double crossover: Two simultaneous crossovers in two regions, the smallest offspring class",
-    "Middle gene: The gene that alone switches position when double crossovers are compared with parentals"
+    "Middle gene: The gene that alone switches position when double crossovers are compared with parentals",
+    "Coefficient of coincidence: Observed double crossovers divided by expected from multiplying the two regions' frequencies",
+    "Interference: Reduction by a crossover in one region of a second nearby crossover; one minus coincidence"
    ],
    "table": {
     "headers": [
@@ -1717,6 +2295,14 @@
      [
       "Double crossover",
       "Two simultaneous crossovers in two regions, the smallest offspring class"
+     ],
+     [
+      "Coefficient of coincidence",
+      "Observed double crossovers divided by expected from multiplying the two regions' frequencies"
+     ],
+     [
+      "Interference",
+      "Reduction by a crossover in one region of a second nearby crossover; one minus coincidence"
      ]
     ]
    },
@@ -1752,12 +2338,22 @@
     [
      "Parental offspring",
      "Largest test-cross offspring class, resembling the parental combinations"
+    ],
+    [
+     "Coefficient of coincidence",
+     "Observed double crossovers divided by expected from multiplying the two regions' frequencies"
+    ],
+    [
+     "Interference",
+     "Reduction by a crossover in one region of a second nearby crossover; one minus coincidence"
     ]
    ],
    "mistakes": [
     "The largest offspring class is parental and smallest double crossover; this identifies the middle gene.",
     "The sum of the two region frequencies exceeds the outer pair frequency because of double crossing over.",
-    "Interference equals one minus the coefficient of coincidence, not the coefficient itself."
+    "Interference equals one minus the coefficient of coincidence, not the coefficient itself.",
+    "Double crossovers are added to both regions' calculations, not one region.",
+    "Endpoint 48% is recombination saturation, not physical closeness; sum short regions to build the map."
    ],
    "summary": "Build a genetic map from a three-point cross, distinguish single and double crossovers, and calculate coincidence and interference. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1768,6 +2364,10 @@
     [
      "Give an example or function related to Three-point cross.",
      "Test cross of a triple heterozygote to map three genes at once."
+    ],
+    [
+     "A-B recombination 8%, A-C 3%, B-C 11%. What is the order?",
+     "A is middle: order B then A then C, since the largest percentage is B-C and the two smaller sum to it."
     ]
    ],
    "keywords": "chromosome map three point cross double crossover interference coincidence الخريطة الكروموسومية التداخل",
@@ -1802,6 +2402,22 @@
     [
      "Gene mutations and their mutagens",
      "A gene or point mutation is a change in one gene through alteration of a nitrogenous base in DNA, changing the base sequence and the resulting amino acid, or not changing it if silent. Mutations occur naturally at a very small rate near one in a million, and are increased by mutagens: ultraviolet and ionising radiation such as gamma and X-rays, radioactive isotopes such as P32 and S35, and chemicals such as mustard gas, nitrous acid and 5-bromouracil. Mutations are the primary source of genetic variation on which selection acts; most are recessive and harmful, but some are beneficial in a given environment."
+    ],
+    [
+     "Autopolyploidy and allopolyploidy: fertility and pairing",
+     "An autotriploid 3n is sterile because its three homologues cannot distribute regularly in meiosis, yielding unbalanced gametes, hence seedless triploid watermelon. An autotetraploid 4n may be fertile, four distributing two and two, with larger cells and fruit. Allopolyploidy combines sets from two species then doubles, restoring fertility, as in hexaploid wheat and tetraploid cotton. Worked example: a species hybrid sterile from non-homologous chromosomes regains fertility when doubled, each chromosome gaining a homologous partner. Note: colchicine creates polyploidy by blocking the spindle after chromosome doubling."
+    ],
+    [
+     "The four structural aberrations and their crossover effects",
+     "Deletion loses a segment, exposing recessive alleles on its homologue and often lethal if large. Segment duplication repeats a part, like Bar eye. Inversion flips a segment's direction, suppressing apparent crossing over inside it because products are unbalanced. Translocation exchanges parts between non-homologous chromosomes, causing semisterility from unbalanced gametes. Worked example: a balanced translocation carrier looks healthy but has much miscarriage and abnormal offspring from unbalanced gametes. Note: translocation changes linkage, making genes of two chromosomes appear linked."
+    ],
+    [
+     "Point mutations: types at protein level",
+     "A single base substitution may be silent, not changing the amino acid due to code redundancy; missense, replacing one amino acid with another as in sickle cell; or nonsense, creating an early stop codon shortening the protein. Adding or deleting a base shifts the reading frame, changing every following amino acid and usually disabling the protein wholly. Worked example: deleting three consecutive bases removes one amino acid without frameshift, usually milder than deleting one base. Note: a mutation in a somatic cell is not inherited; in gametes it is."
+    ],
+    [
+     "Mutation rate, mutagens and hybrid viruses at the book's close",
+     "Spontaneous mutation rate is small, about one in a million per gene per generation, raised by ultraviolet light making thymine dimers, ionising radiation breaking DNA, and chemicals like nitrous acid and mustard gas modifying bases. The book closes with hybrid viruses: infecting a cell with two virus types may yield viruses carrying nucleic acid parts from both and a mixed coat, forming new genetic combinations rapidly. Worked example: a hybrid virus with traits from one parent and coat from another evidences genetic exchange, not mere mixing. Note: mutation is the primary source of variation; crossing over rearranges it, does not create it."
     ]
    ],
    "key": [
@@ -1809,7 +2425,9 @@
     "Autopolyploidy: Doubling of sets within one species, such as triploids and tetraploids",
     "Allopolyploidy: Doubling of a hybrid between two species making it fertile, as in cultivated wheat",
     "Colchicine: Substance preventing spindle formation, doubling the chromosome number in the cell",
-    "Aneuploidy: Gain or loss of one chromosome from the normal number"
+    "Aneuploidy: Gain or loss of one chromosome from the normal number",
+    "Chromosomal translocation: Exchange of parts between non-homologous chromosomes causing semisterility from unbalanced gametes",
+    "Frameshift: Adding or deleting a base so the whole following amino-acid sequence changes"
    ],
    "table": {
     "headers": [
@@ -1832,6 +2450,14 @@
      [
       "Colchicine",
       "Substance preventing spindle formation, doubling the chromosome number in the cell"
+     ],
+     [
+      "Chromosomal translocation",
+      "Exchange of parts between non-homologous chromosomes causing semisterility from unbalanced gametes"
+     ],
+     [
+      "Frameshift",
+      "Adding or deleting a base so the whole following amino-acid sequence changes"
      ]
     ]
    },
@@ -1867,12 +2493,22 @@
     [
      "Point mutation",
      "Change of one nitrogenous base in a gene, altering its product"
+    ],
+    [
+     "Chromosomal translocation",
+     "Exchange of parts between non-homologous chromosomes causing semisterility from unbalanced gametes"
+    ],
+    [
+     "Frameshift",
+     "Adding or deleting a base so the whole following amino-acid sequence changes"
     ]
    ],
    "mistakes": [
     "Triploids 3n are usually sterile, while tetraploids 4n may be fertile with large fruits.",
     "Down syndrome is trisomic 2n+1 and Turner monosomic 2n-1; do not reverse the symbols.",
-    "A silent mutation changes the base without changing the amino acid."
+    "A silent mutation changes the base without changing the amino acid.",
+    "A balanced translocation carrier looks healthy but unbalanced gametes cause miscarriage and abnormalities.",
+    "Deleting three bases does not frameshift; deleting one base shifts the whole frame."
    ],
    "summary": "Distinguish autopolyploidy, allopolyploidy, numerical and structural aberrations, and the causes and mutagens of point mutations. Review the terms, table and figures, then solve the lesson questions.",
    "quick": [
@@ -1883,6 +2519,10 @@
     [
      "Give an example or function related to Autopolyploidy.",
      "Doubling of sets within one species, such as triploids and tetraploids."
+    ],
+    [
+     "Why is triploid watermelon seedless?",
+     "It is sterile: its three homologues cannot distribute regularly in meiosis, so no mature seeds form."
     ]
    ],
    "keywords": "polyploidy aneuploidy inversion translocation point mutation mutagen التضاعف الكروموسومي الطفرات",
@@ -10346,6 +10986,538 @@
    "explanation": "A silent mutation changes the base without changing the amino acid.",
    "tag": "course",
    "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q545",
+   "lessonId": "genetic-material",
+   "topic": "The Genetic Material: Griffith, Bacterial Transformation and Hershey–Chase",
+   "question": "An S extract transforms R to S; after protease and RNase transformation remains, after DNase it vanishes. The precise conclusion:",
+   "choices": [
+    "The transforming material is DNA, since the effect vanishes only with it",
+    "The transforming material is a contaminating protein",
+    "The transforming material is RNA",
+    "Transformation needs no genetic material"
+   ],
+   "correctIndex": 0,
+   "explanation": "The effect vanishing only when DNA is digested, surviving protein and RNA digestion, identifies DNA.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q546",
+   "lessonId": "genetic-material",
+   "topic": "The Genetic Material: Griffith, Bacterial Transformation and Hershey–Chase",
+   "question": "Resistance passed between bacteria by a cell-free extract, abolished by DNase. The transfer type:",
+   "choices": [
+    "Conjugation",
+    "Bacterial transformation",
+    "Transduction",
+    "Meiosis"
+   ],
+   "correctIndex": 1,
+   "explanation": "Free DNA from the medium abolished by DNase is transformation, not cell contact or phage.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q547",
+   "lessonId": "dna-rna-replication",
+   "topic": "DNA and RNA Structure and Semiconservative DNA Replication",
+   "question": "If adenine is 18% in double-stranded DNA, guanine percentage is:",
+   "choices": [
+    "18%",
+    "36%",
+    "32%",
+    "64%"
+   ],
+   "correctIndex": 2,
+   "explanation": "A=T=18%, leaving 64% split as G=C=32% each.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q548",
+   "lessonId": "dna-rna-replication",
+   "topic": "DNA and RNA Structure and Semiconservative DNA Replication",
+   "question": "Bacteria with heavy N15 DNA moved to light medium; after three generations the hybrid molecule percentage is:",
+   "choices": [
+    "50%",
+    "12.5%",
+    "75%",
+    "25%"
+   ],
+   "correctIndex": 3,
+   "explanation": "Hybrids are a constant two molecules of eight after three generations, 25%.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q549",
+   "lessonId": "mendel-segregation",
+   "topic": "Mendel, Terminology and the Law of Segregation",
+   "question": "From Rr × Rr we pick a dominant-phenotype individual at random. Chance it is pure RR:",
+   "choices": [
+    "A third",
+    "A quarter",
+    "A half",
+    "Two thirds"
+   ],
+   "correctIndex": 0,
+   "explanation": "Among dominants RR is a quarter and Rr a half, so pure is a third of dominants.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q550",
+   "lessonId": "mendel-segregation",
+   "topic": "Mendel, Terminology and the Law of Segregation",
+   "question": "A test cross of a dominant individual gave 6 offspring all dominant. The correct judgement:",
+   "choices": [
+    "Certainly pure",
+    "Probably pure, not proved absolutely",
+    "Certainly heterozygous",
+    "The ratio indicates linkage"
+   ],
+   "correctIndex": 1,
+   "explanation": "If heterozygous, six dominants by chance is about 1.6%, favouring purity without certainty.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q551",
+   "lessonId": "independent-assortment",
+   "topic": "Independent Assortment of Genes and Cross Calculations",
+   "question": "In AaBbCc × AaBbCc the probability of AabbCC offspring equals:",
+   "choices": [
+    "1/64",
+    "1/16",
+    "1/32",
+    "3/64"
+   ],
+   "correctIndex": 2,
+   "explanation": "A half times a quarter times a quarter equals 1/32 by the forked-line method.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q552",
+   "lessonId": "independent-assortment",
+   "topic": "Independent Assortment of Genes and Cross Calculations",
+   "question": "Rr × Rr offspring were 100 dominant and 20 recessive of 120. Chi-square against 3:1 is about:",
+   "choices": [
+    "0",
+    "1.33",
+    "10",
+    "4.44"
+   ],
+   "correctIndex": 3,
+   "explanation": "Expected 90 and 30; chi-square 100/90 plus 100/30 is about 4.44, usually rejecting fit.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q553",
+   "lessonId": "dominance-lethal",
+   "topic": "Modified Ratios: Incomplete Dominance, Lethal Genes and Penetrance",
+   "question": "Two yellow mice Yy × Yy; chance a living newborn is yellow:",
+   "choices": [
+    "Two thirds",
+    "A quarter",
+    "A half",
+    "Three quarters"
+   ],
+   "correctIndex": 0,
+   "explanation": "Among the living yellow to black is 2:1 because YY dies, so yellow is two thirds.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q554",
+   "lessonId": "dominance-lethal",
+   "topic": "Modified Ratios: Incomplete Dominance, Lethal Genes and Penetrance",
+   "question": "Complete: if a trait appears in 60 of 100 carriers of its dominant allele, penetrance equals ......%.",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "60",
+   "explanation": "Penetrance is the appearance proportion among carriers: 60 of 100, 60%.",
+   "tag": "course",
+   "type": "completion",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q555",
+   "lessonId": "gene-interaction",
+   "topic": "Gene Interaction: Chicken Comb, Complementary and Duplicate Genes",
+   "question": "A test cross of a double heterozygote gave 1 coloured to 3 white. The interaction type:",
+   "choices": [
+    "Duplicate genes",
+    "Complementary genes",
+    "Dominant epistasis",
+    "Incomplete dominance"
+   ],
+   "correctIndex": 1,
+   "explanation": "Colour needs both dominants, appearing in only a quarter of test progeny: complementary, 9:7 in F2.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q556",
+   "lessonId": "gene-interaction",
+   "topic": "Gene Interaction: Chicken Comb, Complementary and Duplicate Genes",
+   "question": "With three heterozygous quantitative gene pairs, the proportion of fully white offspring with no dominant allele:",
+   "choices": [
+    "1/8",
+    "1/16",
+    "1/64",
+    "27/64"
+   ],
+   "correctIndex": 2,
+   "explanation": "Chance of no dominant at each pair is a quarter; a quarter cubed is 1/64.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q557",
+   "lessonId": "epistasis",
+   "topic": "Dominant and Recessive Epistasis and Dominant–Recessive Interaction",
+   "question": "CcRr × ccrr in recessive epistasis gives phenotypically:",
+   "choices": [
+    "1:1:1:1",
+    "3 coloured : 1 white",
+    "9:3:4",
+    "1 first colour : 1 second colour : 2 white"
+   ],
+   "correctIndex": 3,
+   "explanation": "Half the offspring are cc white whatever R they carry; the rest split into two equal colours.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q558",
+   "lessonId": "epistasis",
+   "topic": "Dominant and Recessive Epistasis and Dominant–Recessive Interaction",
+   "question": "Two white parents gave white F1 and F2 coloured at 3/16; this is gene complementation (true / false).",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "explanation": "False: white F1 and 3/16 coloured is dominant–recessive interaction 13:3; complementation has coloured F1 and 9:7 F2.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q559",
+   "lessonId": "multiple-alleles",
+   "topic": "Multiple Alleles: Rabbit Coat Colour and ABO Blood Groups",
+   "question": "A Hardy–Weinberg population has group O at 9%. Allele i frequency:",
+   "choices": [
+    "0.3",
+    "0.09",
+    "0.45",
+    "0.7"
+   ],
+   "correctIndex": 0,
+   "explanation": "O is ii with frequency q squared 0.09, so i frequency is 0.3.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q560",
+   "lessonId": "multiple-alleles",
+   "topic": "Multiple Alleles: Rabbit Coat Colour and ABO Blood Groups",
+   "question": "Chinchilla heterozygote Cch c crossed with Himalayan heterozygote Ch c. Albino proportion in offspring:",
+   "choices": [
+    "Zero",
+    "A quarter",
+    "A half",
+    "Three quarters"
+   ],
+   "correctIndex": 1,
+   "explanation": "Both parents carry c, so cc albino appears at a quarter.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q561",
+   "lessonId": "rh-self-incompatibility",
+   "topic": "The Rh Factor and Self-Incompatibility in Plants",
+   "question": "Rh-negative mother and heterozygous positive Rr father had two children. Chance both are positive:",
+   "choices": [
+    "A half",
+    "Three quarters",
+    "A quarter",
+    "Certain"
+   ],
+   "correctIndex": 2,
+   "explanation": "Each child half positive; two positives a half times a half, a quarter.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q562",
+   "lessonId": "rh-self-incompatibility",
+   "topic": "The Rh Factor and Self-Incompatibility in Plants",
+   "question": "Female S1S2 pollinated by male S2S3. Possible offspring genotypes:",
+   "choices": [
+    "S1S2 and S2S3",
+    "S1S2 and S1S3",
+    "No offspring ever",
+    "S1S3 and S2S3"
+   ],
+   "correctIndex": 3,
+   "explanation": "Only S3 pollen succeeds, absent from the mother, giving S1S3 and S2S3.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q563",
+   "lessonId": "sex-determination",
+   "topic": "Sex Determination Systems and X Non-Disjunction in Drosophila",
+   "question": "A Drosophila XXX with two autosome sets is described as:",
+   "choices": [
+    "Weak sterile metafemale",
+    "Normal male",
+    "Normal female",
+    "Intersex"
+   ],
+   "correctIndex": 0,
+   "explanation": "X-to-A ratio 1.5, above one, so a weak sterile metafemale.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q564",
+   "lessonId": "sex-determination",
+   "topic": "Sex Determination Systems and X Non-Disjunction in Drosophila",
+   "question": "In Bridges' cross an exceptional white-eyed female appeared. Her constitution and explanation:",
+   "choices": [
+    "XX by paternal non-disjunction",
+    "XXY by maternal non-disjunction",
+    "XO by maternal non-disjunction",
+    "XXX normal fertile"
+   ],
+   "correctIndex": 1,
+   "explanation": "An XX egg from the mother plus Y sperm gives XXY, a white female since both alleles are maternal.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q565",
+   "lessonId": "human-sex-determination",
+   "topic": "Human Sex Determination: SRY, Turner, Klinefelter and Barr Bodies",
+   "question": "A human cell XXXY. Barr body number and sex:",
+   "choices": [
+    "One body, female",
+    "Three bodies, male",
+    "Two bodies, male",
+    "Two bodies, female"
+   ],
+   "correctIndex": 2,
+   "explanation": "Barr bodies equal X number minus one, two; sex is male due to Y and SRY.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q566",
+   "lessonId": "human-sex-determination",
+   "topic": "Human Sex Determination: SRY, Turner, Klinefelter and Barr Bodies",
+   "question": "An XX phenotypic male must usually carry translocated SRY (true / false).",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "explanation": "True: SRY determines the testis, and its translocation to X makes XX a phenotypic male.",
+   "tag": "course",
+   "type": "true-false",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q567",
+   "lessonId": "sex-linked",
+   "topic": "Sex-Linked Traits: Drosophila Eye, Colour Blindness and Haemophilia",
+   "question": "Colour-blindness carrier mother and healthy father had a son. Chance he is affected:",
+   "choices": [
+    "A quarter",
+    "Three quarters",
+    "Certainly healthy",
+    "A half"
+   ],
+   "correctIndex": 3,
+   "explanation": "The son takes X from his carrier mother; chance of the affected X is a half given his sex.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q568",
+   "lessonId": "sex-linked",
+   "topic": "Sex-Linked Traits: Drosophila Eye, Colour Blindness and Haemophilia",
+   "question": "A father affected by an X-linked dominant trait and a healthy mother. Expected offspring:",
+   "choices": [
+    "All daughters affected, all sons healthy",
+    "Half the daughters affected",
+    "All sons affected",
+    "All children affected"
+   ],
+   "correctIndex": 0,
+   "explanation": "Daughters take the father's affected X and show the dominant; sons take Y and are healthy.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q569",
+   "lessonId": "sex-limited-influenced",
+   "topic": "Sex-Limited and Sex-Influenced Traits and Y-Chromosome Genes",
+   "question": "Two heterozygotes Bb × Bb for baldness. Proportion of bald daughters:",
+   "choices": [
+    "Three quarters",
+    "A quarter",
+    "A half",
+    "Zero"
+   ],
+   "correctIndex": 1,
+   "explanation": "Baldness is recessive in females, so only BB at a quarter are bald; sons are three quarters bald.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q570",
+   "lessonId": "sex-limited-influenced",
+   "topic": "Sex-Limited and Sex-Influenced Traits and Y-Chromosome Genes",
+   "question": "Explain briefly: why does a bull pass high milk-yield genes to his daughters though he gives no milk?",
+   "choices": [],
+   "correctIndex": null,
+   "answer": "Milk-yield genes are autosomal, carried by both sexes, but expression is limited to females through hormones and mammary glands, so the bull carries them silently and passes half to his daughters, in whom they appear.",
+   "explanation": "Autosomal genes with female-limited expression, carried and transmitted by the male without appearing in him.",
+   "tag": "course",
+   "type": "short-answer",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q571",
+   "lessonId": "linkage-crossing-over",
+   "topic": "Genetic Linkage, Crossing Over and Calculating Recombination Frequency",
+   "question": "Test progeny of a repulsion-phase heterozygote Ab/aB had largest classes Ab and aB. Recombinant classes are:",
+   "choices": [
+    "Ab and aB",
+    "All classes",
+    "AB and ab",
+    "No recombinants"
+   ],
+   "correctIndex": 2,
+   "explanation": "Parentals are the most numerous, Ab and aB, so recombinants are the new combinations AB and ab.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q572",
+   "lessonId": "linkage-crossing-over",
+   "topic": "Genetic Linkage, Crossing Over and Calculating Recombination Frequency",
+   "question": "Test progeny of 1000 with 180 recombinants. Distance between the genes:",
+   "choices": [
+    "9 units",
+    "36 units",
+    "50 units",
+    "18 units"
+   ],
+   "correctIndex": 3,
+   "explanation": "Recombination 180 of 1000 is 18%, so distance is 18 map units.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q573",
+   "lessonId": "linkage-maps",
+   "topic": "Chromosome Maps, Double Crossing Over and Interference",
+   "question": "Parentals ABC and abc, double crossovers AbC and aBc. The middle gene:",
+   "choices": [
+    "B",
+    "A",
+    "C",
+    "Cannot be determined"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only B differs between parental and double crossover, so B is the middle gene.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q574",
+   "lessonId": "linkage-maps",
+   "topic": "Chromosome Maps, Double Crossing Over and Interference",
+   "question": "Two regions recombining 10% and 20%, observed doubles 1%. Coincidence and interference:",
+   "choices": [
+    "2 and 1",
+    "0.5 and 0.5",
+    "0.02 and 0.98",
+    "1 and zero"
+   ],
+   "correctIndex": 1,
+   "explanation": "Expected 2%, observed 1%, so coincidence a half and interference one minus a half, a half.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q575",
+   "lessonId": "polyploidy-mutations",
+   "topic": "Polyploidy, Chromosomal Aberrations and Gene Mutations",
+   "question": "A sterile species hybrid became fertile after chromosome doubling. The explanation:",
+   "choices": [
+    "Autotriploidy",
+    "Silent point mutation",
+    "Allopolyploidy giving each chromosome a homologous partner",
+    "Sex non-disjunction"
+   ],
+   "correctIndex": 2,
+   "explanation": "Allopolyploid doubling gives each chromosome a homologous partner, regularising pairing and restoring fertility.",
+   "tag": "course",
+   "type": "mcq",
+   "difficulty": "hard"
+  },
+  {
+   "id": "gen-q576",
+   "lessonId": "polyploidy-mutations",
+   "topic": "Polyploidy, Chromosomal Aberrations and Gene Mutations",
+   "question": "Deleting one base from a gene compared with deleting three consecutive bases:",
+   "choices": [
+    "Both silent",
+    "Three-base deletion always worse",
+    "Neither has any effect",
+    "One-base deletion frameshifts; three-base deletion removes one amino acid"
+   ],
+   "correctIndex": 3,
+   "explanation": "One-base deletion shifts the frame changing all downstream; three-base deletion removes one amino acid without shift.",
+   "tag": "course",
+   "type": "mcq",
    "difficulty": "hard"
   },
   {
