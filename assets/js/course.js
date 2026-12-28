@@ -12,7 +12,7 @@
   var searchEl = document.querySelector("#lesson-search");
   var progressEl = document.querySelector("[data-lesson-progress]");
   var allLessons = [];
-  try { localStorage.setItem("sciencawy_last_course", JSON.stringify({ slug: slug, at: Date.now() })); localStorage.setItem("sciencawy_dashboard_course", JSON.stringify({ slug: slug, at: Date.now() })); } catch (e) {}
+  try { localStorage.setItem("sciencawy_last_course", JSON.stringify({ slug: slug, at: Date.now() })); } catch (e) {}
   var allQuestions = [];
   document.body.classList.add(slug === "entomology-2" ? "course-theme-entomology" : slug === "invertebrates-2" ? "course-theme-invertebrates" : slug === "plant-physiology-2" ? "course-theme-plant" : slug === "tissue-culture-2" ? "course-theme-tissue" : slug === "genetics-2" ? "course-theme-genetics" : slug === "vertebrates-2" ? "course-theme-vertebrates" : "course-theme-molecular");
 

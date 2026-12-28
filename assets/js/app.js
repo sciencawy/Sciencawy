@@ -570,11 +570,84 @@
     var shown = 0;
     rows.forEach(function (row) {
       var hit = !q || row.textContent.toLowerCase().indexOf(q) !== -1;
-      row.style.display = hit ? "" : "none";
+      (row.closest(".course-row-wrap") || row).style.display = hit ? "" : "none";
       if (hit) shown++;
     });
     if (status) status.textContent = q && !shown
       ? (window.Sciencawy && window.Sciencawy.lang() === "en" ? "No course matches your search." : "مفيش مقرر مطابق لبحثك.")
       : "";
   });
+})();
+
+/* زر «أضفها للوحتي» جنب كل مقرر في الرئيسية وصفحة المقررات:
+   بيخلي المادة هي اللي تظهر في لوحة الطالب، ولو مضافة يبان «في لوحتي». */
+(function () {
+  var S = window.Sciencawy;
+  if (!S) return;
+  function dashboardSlug() {
+    try {
+      var v = JSON.parse(localStorage.getItem("sciencawy_dashboard_course") || "null");
+      return v && v.slug ? v.slug : null;
+    } catch (e) { return null; }
+  }
+  function label(btn) {
+    var added = dashboardSlug() === btn.dataset.addDashboard;
+    btn.classList.toggle("is-added", added);
+    btn.setAttribute("aria-pressed", added ? "true" : "false");
+    btn.textContent = added ? S.t("✓ في لوحتي", "✓ On my dashboard")
+      : S.t("＋ أضفها للوحتي", "＋ Add to my dashboard");
+    btn.title = added ? S.t("المادة دي في لوحتك، دوس عشان تفتح اللوحة", "This course is on your dashboard — tap to open it")
+      : S.t("خلي المادة دي تظهر في لوحة الطالب", "Show this course on your student dashboard");
+  }
+  function makeBtn(slug) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "btn btn-secondary add-dashboard-btn";
+    btn.dataset.addDashboard = slug;
+    label(btn);
+    return btn;
+  }
+  function slugOf(a) {
+    var m = /[?&]slug=([^&#]+)/.exec(a.getAttribute("href") || "");
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  function decorate() {
+    document.querySelectorAll('.index-row[href*="course.html?slug="]').forEach(function (row) {
+      if (row.parentElement.classList.contains("course-row-wrap")) return;
+      var slug = slugOf(row); if (!slug) return;
+      var wrap = document.createElement("div");
+      wrap.className = "course-row-wrap";
+      row.parentNode.insertBefore(wrap, row);
+      wrap.appendChild(row);
+      wrap.appendChild(makeBtn(slug));
+    });
+    document.querySelectorAll('.course-card a.btn[href*="course.html?slug="]').forEach(function (a) {
+      if (a.parentElement.classList.contains("course-card-actions")) return;
+      var slug = slugOf(a); if (!slug) return;
+      var actions = document.createElement("div");
+      actions.className = "course-card-actions";
+      a.parentNode.insertBefore(actions, a);
+      actions.appendChild(a);
+      actions.appendChild(makeBtn(slug));
+    });
+    document.querySelectorAll("[data-add-dashboard]").forEach(label);
+  }
+  document.addEventListener("click", function (event) {
+    var btn = event.target.closest("[data-add-dashboard]");
+    if (!btn) return;
+    var slug = btn.dataset.addDashboard;
+    if (dashboardSlug() === slug) { location.href = "progress.html?slug=" + slug; return; }
+    try { localStorage.setItem("sciencawy_dashboard_course",
+      JSON.stringify({ slug: slug, at: Date.now() })); } catch (e) {}
+    document.querySelectorAll("[data-add-dashboard]").forEach(label);
+  });
+  decorate();
+  document.addEventListener("sciencawy:langchange", decorate);
+  // كروت المقررات الديناميكية بتوصل بعد التحميل
+  if (window.MutationObserver) {
+    var timer;
+    new MutationObserver(function () {
+      clearTimeout(timer); timer = setTimeout(decorate, 60);
+    }).observe(document.body, { childList: true, subtree: true });
+  }
 })();

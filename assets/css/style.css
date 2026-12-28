@@ -1647,3 +1647,27 @@ label{font-weight:700}
 }
 [data-theme="dark"] .index-row{background:linear-gradient(-90deg,var(--course-soft),transparent 80%)}
 [data-theme="dark"] .course-card{background:linear-gradient(120deg,var(--course-soft),var(--surface) 65%)}
+
+/* زر «أضفها للوحتي» جنب كل مقرر + أقسام لوحة الطالب المقفولة */
+.course-row-wrap{display:flex;align-items:center;gap:8px}
+.course-row-wrap .index-row{flex:1;min-width:0}
+.add-dashboard-btn{flex:0 0 auto;min-height:40px;padding:6px 14px;font-size:.86rem;font-weight:800;border-radius:999px;white-space:nowrap}
+.add-dashboard-btn.is-added{background:var(--brand);border-color:var(--brand);color:#fff}
+.course-card-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch;flex:0 0 auto}
+.course-card-actions .btn{justify-content:center;text-align:center}
+.remove-dashboard-btn{color:#a33;border-color:#e3c2c2}
+.dash-section{margin-bottom:14px;padding:0;overflow:hidden}
+.dash-section>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:16px 20px;font-weight:800;font-size:1.08rem;color:var(--ink)}
+.dash-section>summary::-webkit-details-marker{display:none}
+.dash-section>summary:hover{background:var(--brand-soft)}
+.dash-chevron{flex:0 0 auto;color:var(--brand);transition:transform .18s ease}
+.dash-section[open] .dash-chevron{transform:rotate(180deg)}
+.dash-section-body{padding:4px 20px 20px;border-top:1px solid var(--border)}
+@media(max-width:760px){
+  .course-row-wrap{gap:6px}
+  .add-dashboard-btn{padding:6px 10px;font-size:.8rem}
+  .course-card-actions{flex-direction:row;flex-wrap:wrap;width:100%}
+  .course-card-actions .btn{flex:1;width:auto}
+  .dash-section>summary{padding:14px 16px;font-size:1rem}
+  .dash-section-body{padding:4px 16px 16px}
+}
