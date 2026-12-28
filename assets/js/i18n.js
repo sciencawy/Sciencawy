@@ -426,11 +426,11 @@ window.SCIENCAWY_I18N = {
   "03 — طريقة المذاكرة": "03 — How to study",
   "04 — أسئلة شائعة": "04 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
-  "المقررات العشرة متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، ومدخل علم البكتيريا، والكيمياء الفيزيائية، والكيمياء العضوية الأليفاتية، وفي سبعة منها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "All ten courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry and Aliphatic Organic Chemistry, including 883 documented actual-exam questions in seven of them. Any later paid course will have its price announced before payment.",
+  "المقررات الأحد عشر متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، ومدخل علم البكتيريا، والكيمياء الفيزيائية، والكيمياء العضوية الأليفاتية، والسموم الميكروبية، وفي سبعة منها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "All eleven courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins, including 883 documented actual-exam questions in seven of them. Any later paid course will have its price announced before payment.",
   "05 — اطلب مقررك": "05 — Request your course",
-  "مقررات ساينساوي العشرة: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "Sciencawy's ten courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry and Aliphatic Organic Chemistry — lessons, questions, flashcards and a study assistant.",
+  "مقررات ساينساوي الأحد عشر: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية والسموم الميكروبية، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "Sciencawy's eleven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و628 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 628 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و529 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
@@ -444,15 +444,17 @@ window.SCIENCAWY_I18N = {
   "مدخل علم البكتيريا": "Introduction to Bacteriology",
   "الكيمياء الفيزيائية": "Physical Chemistry",
   "الكيمياء العضوية الأليفاتية": "Aliphatic Organic Chemistry",
+  "السموم الميكروبية": "Microbial Toxins",
   "17 درسًا · 408 سؤالًا · 102 بطاقة": "17 lessons · 408 questions · 102 cards",
   "14 درسًا · 336 سؤالًا · 84 بطاقة": "14 lessons · 336 questions · 84 cards",
   "22 درسًا · 484 سؤالًا · 132 بطاقة": "22 lessons · 484 questions · 132 cards",
   "22 درسًا": "22 lessons",
   "865 سؤالًا": "865 questions",
   "132 بطاقة": "132 cards",
+  "138 بطاقة": "138 cards",
   "مقرر تاني؟": "Another course?",
-  "المقررات العشرة جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
-    "All ten courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
+  "المقررات الأحد عشر جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
+    "All eleven courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 

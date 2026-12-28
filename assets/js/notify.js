@@ -26,7 +26,8 @@
     "vertebrates-2": ["الفقاريات 2", "Vertebrates 2"],
     "bacteriology-2": ["مدخل علم البكتيريا", "Introduction to Bacteriology"],
     "physical-chemistry-2": ["الكيمياء الفيزيائية", "Physical Chemistry"],
-    "organic-chemistry-2": ["الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry"]
+    "organic-chemistry-2": ["الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry"],
+    "microbial-toxins": ["السموم الميكروبية", "Microbial Toxins"]
   };
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------

@@ -159,6 +159,22 @@
    "access_en": "Open to students",
    "description_en": "Focused lessons, questions, flashcards and a study assistant from the course material.",
    "data_en": "data/organic-chemistry-2.en.json"
+  },
+  {
+   "slug": "microbial-toxins",
+   "title": "السموم الميكروبية",
+   "status": "متاح الآن",
+   "access": "متاح للطلاب",
+   "description": "دروس مركزة وصور تعليمية وأسئلة تدريبية صعبة وبطاقات ومساعد مذاكرة من مادة المقرر.",
+   "lessons": 18,
+   "questions": 540,
+   "flashcards": 108,
+   "data": "data/microbial-toxins.json",
+   "title_en": "Microbial Toxins",
+   "status_en": "Available now",
+   "access_en": "Open to students",
+   "description_en": "Focused lessons, educational figures, hard training questions, flashcards and a study assistant from the course material.",
+   "data_en": "data/microbial-toxins.en.json"
   }
  ],
  "upcoming": []

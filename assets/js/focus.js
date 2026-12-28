@@ -11,7 +11,7 @@
   var SESSIONS_KEY = "sciencawy_focus_sessions";
   var DURATIONS = [15, 25, 50];
   var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2",
-    "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2"];
+    "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins"];
   var FALLBACK_COURSES = [
     { slug: "molecular-biology", title: "البيولوجيا الجزيئية", title_en: "Molecular Biology", lessons: 18 },
     { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2", lessons: 17 },
@@ -22,7 +22,8 @@
     { slug: "vertebrates-2", title: "الفقاريات 2", title_en: "Vertebrates 2", lessons: 16 },
     { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology", lessons: 17 },
     { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry", lessons: 14 },
-    { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry", lessons: 23 }
+    { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry", lessons: 22 },
+    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins", lessons: 18 }
   ];
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------

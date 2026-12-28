@@ -41,7 +41,8 @@
       { href: "course.html?slug=vertebrates-2", ar: "مقرر الفقاريات 2", en: "Vertebrates 2 course" },
       { href: "course.html?slug=bacteriology-2", ar: "مقرر مدخل علم البكتيريا", en: "Introduction to Bacteriology course" },
       { href: "course.html?slug=physical-chemistry-2", ar: "مقرر الكيمياء الفيزيائية", en: "Physical Chemistry course" },
-      { href: "course.html?slug=organic-chemistry-2", ar: "مقرر الكيمياء العضوية الأليفاتية", en: "Aliphatic Organic Chemistry course" }
+      { href: "course.html?slug=organic-chemistry-2", ar: "مقرر الكيمياء العضوية الأليفاتية", en: "Aliphatic Organic Chemistry course" },
+      { href: "course.html?slug=microbial-toxins", ar: "مقرر السموم الميكروبية", en: "Microbial Toxins course" }
     ];
     // رابط مشروع Supabase مشتق من عنوانه العام في الإعدادات (مش سر).
     var ref = String((S.config && S.config.SUPABASE_URL) || "")
