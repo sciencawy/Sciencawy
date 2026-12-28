@@ -229,7 +229,8 @@
     }
     req("email", "البريد الإلكتروني مطلوب.", "Email is required.");
     req("whatsapp", "اكتب رقم الواتساب.", "Enter your WhatsApp number.");
-    if (data.whatsapp && G.isValidEgyptianMobile && !G.isValidEgyptianMobile(data.whatsapp)) {
+    if (data.whatsapp && ((G.isValidEgyptianMobile && !G.isValidEgyptianMobile(data.whatsapp)) ||
+        (G.normalizePhone && G.normalizePhone(data.whatsapp) === "01000000000"))) {
       errors.whatsapp = S.t("رقم الواتساب لازم يكون موبايل مصري صحيح: 01xxxxxxxxx",
                             "WhatsApp must be a valid Egyptian mobile: 01xxxxxxxxx");
     }
@@ -348,6 +349,10 @@
     if (!values.name_ar && profile.full_name) values.name_ar = profile.full_name;
     if (!values.academic_year && profile.cohort) values.academic_year = profile.cohort;
     if (!values.email && profile.email) values.email = profile.email;
+    if (/تجريبي|اختبار/.test(values.name_ar || "")) values.name_ar = "";
+    if (/test/i.test(values.name_en || "")) values.name_en = "";
+    if (G.normalizePhone && G.normalizePhone(values.whatsapp || "") === "01000000000") values.whatsapp = "";
+    if (/اختبار|تجريبي/.test(values.how_heard_other || "")) { values.how_heard = ""; values.how_heard_other = ""; }
   }
 
   function loadRemote() {
@@ -392,7 +397,7 @@
       esc(S.t("تسجيل الدخول", "Log in")) + "</a></p></div>";
     return;
   }
-  if (!isAdmin && !(G.isGoogleUser && G.isGoogleUser(user))) {
+  if (!(G.isGoogleUser && G.isGoogleUser(user))) {
     root.innerHTML = '<div class="feedback-form"><p>' + esc(S.t(
       "قبل ما تملأ بياناتك لازم تسجل دخولك بحساب جوجل الأول.",
       "Before filling in your profile, you must sign in with your Google account first.")) +

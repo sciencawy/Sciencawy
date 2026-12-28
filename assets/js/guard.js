@@ -55,7 +55,10 @@
     return REQUIRED_PROFILE_FIELDS.filter(function (field) {
       var v = fieldValue(profile, field);
       if (!v) return true;
-      if (field === "whatsapp" && !isValidEgyptianMobile(v)) return true;
+      if (field === "whatsapp" && (!isValidEgyptianMobile(v) || normalizePhone(v) === "01000000000")) return true;
+      if (field === "name_ar" && /تجريبي|اختبار/.test(v)) return true;
+      if (field === "name_en" && /test/i.test(v)) return true;
+      if (field === "how_heard" && /اختبار|تجريبي/.test(fieldValue(profile, "how_heard_other"))) return true;
       if (["university","faculty","academic_year","department","program_type","how_heard"].indexOf(field) !== -1 &&
           v === "أخرى" && !fieldValue(profile, field + "_other")) return true;
       return false;
@@ -130,7 +133,7 @@
   var email = user.email || "";
   var admin = isAdminEmail(email);
   // إكمال البيانات والمقررات للطالب بعد دخول جوجل تحديدًا (الإدارة مستثناة).
-  if (!admin && !isGoogleUser(user)) { toLogin(); return; }
+  if (!isGoogleUser(user)) { toLogin(); return; }
 
   // لوحة الإدارة للإيميلين فقط في الواجهة، وRLS بيمنع قراءة بيانات غيرهم فعليًا.
   if (page === "admin.html" && !admin) {
@@ -140,8 +143,6 @@
   var cfg = window.SCIENCAWY_CONFIG || {};
   var expiresAt = Number(session.expires_at || 0);
   var sessionFresh = !expiresAt || expiresAt * 1000 > Date.now() + 60000;
-  // الأدمن الكامل لا يقف عند إكمال بيانات الطالب (لكن الجلسة المنتهية تتجدد أولًا).
-  if (admin && sessionFresh) return;
   var localProfile = cachedProfile(userId);
 
   // بيانات مكتملة محفوظة محليًا (سحابيًا أو احتياطيًا معلنًا): ادخل فورًا،
@@ -192,7 +193,6 @@
   }
 
   function checkProfile(token) {
-    if (admin) { show(); return; }
     if (!userId || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) {
       decideFromProfile(localProfile, false);
       return;
@@ -223,7 +223,7 @@
     if (expiresAt * 1000 <= Date.now()) {
       try { localStorage.removeItem("sciencawy_session"); } catch (e) {}
       toLogin();
-    } else if (admin || isProfileComplete(localProfile)) show();
+    } else if (isProfileComplete(localProfile)) show();
     else toProfile();
     return;
   }
@@ -245,9 +245,8 @@
               (data.expires_in ? Math.floor(Date.now() / 1000) + Number(data.expires_in) : null)
           }));
         } catch (e) {}
-        if (freshUser && isAdminEmail(freshUser.email)) { show(); return; }
         if (!isGoogleUser(freshUser)) { toLogin(); return; }
-        if (page === "admin.html") { window.location.replace("courses.html"); return; }
+        if (page === "admin.html" && !isAdminEmail(freshUser && freshUser.email)) { window.location.replace("courses.html"); return; }
         userId = (freshUser && freshUser.id) || userId;
         localProfile = cachedProfile(userId);
         checkProfile(data.access_token);
@@ -258,9 +257,9 @@
         toLogin();
         return;
       }
-      if (admin || isProfileComplete(localProfile)) show(); else toProfile();
+      if (isProfileComplete(localProfile)) show(); else toProfile();
     });
   }).catch(function () {
-    if (admin || isProfileComplete(localProfile)) show(); else toProfile();
+    if (isProfileComplete(localProfile)) show(); else toProfile();
   });
 })();

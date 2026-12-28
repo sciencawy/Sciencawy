@@ -35,20 +35,15 @@
     showAccountActions(session);
     if (message) status.textContent = message;
     var user = (session && session.user) || {};
-    if (!(G.isAdminEmail && G.isAdminEmail(user.email)) &&
-        !(G.isGoogleUser && G.isGoogleUser(user))) {
+    if (!(G.isGoogleUser && G.isGoogleUser(user))) {
       status.textContent = S.t(
         "قبل ما تملأ بياناتك وتدخل المقررات لازم تسجل دخولك بحساب جوجل. اضغط زر تسجيل الدخول بحساب جوجل فوق.",
         "Before completing your profile and opening courses, sign in with your Google account using the Google button above.");
       return;
     }
-    if (G.isAdminEmail && G.isAdminEmail(user.email)) {
-      window.location.replace(returnTo || "admin.html");
-      return;
-    }
     var local = G.cachedProfile ? G.cachedProfile(user.id) : null;
     if (G.isProfileComplete && G.isProfileComplete(local)) {
-      window.location.replace(returnTo || "courses.html");
+      window.location.replace(returnTo || (G.isAdminEmail && G.isAdminEmail(user.email) ? "admin.html" : "courses.html"));
       return;
     }
     if (!user.id || !S.supabaseReady) {
@@ -69,7 +64,7 @@
         var remote = r.ok && Array.isArray(rows) ? rows[0] : null;
         if (remote && G.isProfileComplete && G.isProfileComplete(remote)) {
           if (G.writeProfileCache) G.writeProfileCache(user.id, remote, true);
-          window.location.replace(returnTo || "courses.html");
+          window.location.replace(returnTo || (G.isAdminEmail && G.isAdminEmail(user.email) ? "admin.html" : "courses.html"));
           return;
         }
         if (remote && G.writeProfileCache) G.writeProfileCache(user.id, remote, true);
