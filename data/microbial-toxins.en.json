@@ -283,10 +283,6 @@
     [
      "Phagocytic cell",
      "An immune cell that engulfs microbes and digests them with lysosomal enzymes"
-    ],
-    [
-     "Bacteriocin",
-     "A substance a bacterium produces to kill competing bacteria"
     ]
    ],
    "mistakes": [
@@ -445,10 +441,6 @@
     [
      "Lysis",
      "Disintegration of the bacterium releasing components including endotoxin"
-    ],
-    [
-     "Sepsis",
-     "A severe systemic inflammatory response to infection threatening organs and circulation"
     ]
    ],
    "mistakes": [
@@ -531,7 +523,7 @@
     ],
     [
      "Pore-forming toxins: a channel that ruins selectivity",
-     "Pore-forming toxins do not digest the membrane; they insert into it forming a transmembrane pore, disrupting the selective influx and efflux of ions and water across the plasma membrane, so the cell swells or loses ionic balance and dies. Book examples include RTX toxins from Gram-negative bacteria, streptolysin O from Streptococcus pyogenes, and Staphylococcus aureus alpha toxin. Many such toxins first bind a membrane component such as cholesterol, then their subunits assemble into a perforating ring. The essential contrast with lytic enzymes: a pore is physical structural damage to the barrier, while phospholipase chemically cuts the membrane molecules themselves."
+     "Pore-forming toxins do not digest the membrane; they insert into it forming a transmembrane pore, disrupting the selective influx and efflux of ions and water across the plasma membrane, so the cell swells or loses ionic balance and dies. Book examples include RTX toxins from Gram-negative bacteria, streptolysin O from Streptococcus pyogenes, and Staphylococcus aureus alpha toxin. Some of these toxins — the cholesterol-dependent family such as streptolysin O, perfringolysin O, listeriolysin and pneumolysin — first bind cholesterol, then their subunits assemble into a perforating ring; RTX toxins and staphylococcal alpha toxin are not cholesterol-dependent in this sense and target the cell membrane by other mechanisms. The essential contrast with lytic enzymes: a pore is physical structural damage to the barrier, while phospholipase chemically cuts the membrane molecules themselves."
     ],
     [
      "Non-membrane-damaging enzymes: opening the road, not killing the cell",
@@ -591,7 +583,7 @@
      ],
      [
       "RTX toxin / streptolysin O",
-      "Membrane (often cholesterol)",
+      "Cell membrane; cholesterol for streptolysin O only",
       "Pore and ion imbalance"
      ]
     ]
@@ -790,10 +782,6 @@
     [
      "Ganglioside",
      "Surface molecule serving as receptor for toxins such as cholera and tetanus"
-    ],
-    [
-     "Minimum lethal dose (M.L.D)",
-     "Smallest dose killing an animal of known weight in a set time"
     ]
    ],
    "mistakes": [
@@ -811,10 +799,6 @@
     [
      "What does the fall in endosomal pH achieve?",
      "It separates subunits A and B and helps release A into the cytoplasm while B returns to the surface."
-    ],
-    [
-     "Why does isolated subunit A not kill a cell?",
-     "It is enzymatically active but without B cannot bind the cell receptor or cross its membrane."
     ]
    ],
    "keywords": [
@@ -841,7 +825,7 @@
    "sections": [
     [
      "Toxins interfering with cell metabolism: diphtheria and cholera",
-     "Diphtheria toxin binds a membrane receptor, enters by endocytosis, and blocks protein synthesis by inactivating elongation factor EF-2, needed to grow the polypeptide chain, so the cell dies. The bacterium stays localised in the throat while secreted toxin is absorbed into the bloodstream, damaging mucosal cells and forming a pseudomembrane of fibrin, bacteria and inflammatory cells; cardiac effects can cause irregular heartbeat, coma and death. Cholera exotoxin binds intestinal epithelial cells via GM1, enters, and ADP-ribosylates the Gs protein, over-activating adenylate cyclase so cAMP rises about a hundredfold; chloride and bicarbonate are secreted without control, water floods into the intestinal lumen, and profuse rice-water diarrhoea (10–20 litres a day) with vomiting of clear fluid begins one to five days after ingestion, killing by dehydration unless fluids and electrolytes are replaced. Diphtheria toxin is a single polypeptide chain of about 60,000 daltons: subunit A (about 21,000) carries the EF-2-inactivating enzymatic activity, and subunit B (about 39,000) binds the cell and its T domain inserts into the endosome membrane to release A into the cytoplasm."
+     "Diphtheria toxin binds a membrane receptor, enters by endocytosis, and blocks protein synthesis by inactivating elongation factor EF-2, needed to grow the polypeptide chain, so the cell dies. The bacterium stays localised in the throat; secreted toxin causes local mucosal necrosis, over which a fibrinous exudate — the pseudomembrane of fibrin, bacteria and inflammatory cells — forms, and toxin is then absorbed into the bloodstream causing distant systemic effects; cardiac effects can cause irregular heartbeat, coma and death. Cholera exotoxin binds intestinal epithelial cells via GM1, enters, and ADP-ribosylates the Gs protein, over-activating adenylate cyclase so cAMP rises about a hundredfold; chloride and bicarbonate are secreted without control, water floods into the intestinal lumen, and profuse rice-water diarrhoea (10–20 litres a day) with vomiting of clear fluid begins one to five days after ingestion, killing by dehydration unless fluids and electrolytes are replaced. Diphtheria toxin is a single polypeptide chain of about 60,000 daltons: subunit A (about 21,000) carries the EF-2-inactivating enzymatic activity, and subunit B (about 39,000) binds the cell and its T domain inserts into the endosome membrane to release A into the cytoplasm."
     ],
     [
      "Neurotoxins: tetanus and botulism",
@@ -861,7 +845,7 @@
     ],
     [
      "Diphtheria, tetanus and botulism: three contrasting mechanisms",
-     "Diphtheria toxin inactivates elongation factor EF-2, stopping protein synthesis so the cell dies; the bacterium remains localised in the throat while secreted toxin is absorbed into blood, damaging mucosal cells and forming a pseudomembrane of fibrin, bacteria and inflammatory cells, and may affect the heart with irregular heartbeat, coma and death. Tetanus toxin travels from a deep necrotic anaerobic puncture wound — the bacterium itself does not spread far — to the central nervous system, binds nerve cells, is internalised and transported to the spinal cord, fixes at synapses and interferes with inhibitory transmitter release from inhibitory interneurons, unbalancing excitation and inhibition so uncontrolled rigid contractions occur: spastic paralysis including lockjaw from powerful jaw muscles and backward arching of the back that can crush spinal processes in severe cases. Botulism occurs by ingesting preformed toxin in contaminated food, often inadequately home-canned; the organism itself normally causes no problem if ingested because it cannot compete successfully with normal gut microbes, and its toxin blocks acetylcholine release peripherally causing flaccid paralysis. Contrast: spastic from lost central inhibition, flaccid from lost peripheral excitation."
+     "Diphtheria toxin inactivates elongation factor EF-2, stopping protein synthesis so the cell dies; the bacterium remains localised in the throat; toxin causes local necrosis with a fibrinous pseudomembrane of fibrin, bacteria and inflammatory cells over it, and absorbed toxin then causes distant systemic effects and may affect the heart with irregular heartbeat, coma and death. Tetanus toxin travels from a deep necrotic anaerobic puncture wound — the bacterium itself does not spread far — to the central nervous system, binds nerve cells, is internalised and transported to the spinal cord, fixes at synapses and interferes with inhibitory transmitter release from inhibitory interneurons, unbalancing excitation and inhibition so uncontrolled rigid contractions occur: spastic paralysis including lockjaw from powerful jaw muscles and backward arching of the back that can crush spinal processes in severe cases. Botulism occurs by ingesting preformed toxin in contaminated food, often inadequately home-canned; the organism itself normally causes no problem if ingested because it cannot compete successfully with normal gut microbes, and its toxin blocks acetylcholine release peripherally causing flaccid paralysis. Contrast: spastic from lost central inhibition, flaccid from lost peripheral excitation."
     ],
     [
      "Classification by site of action, and toxoids in detail",
@@ -963,10 +947,6 @@
     [
      "Iron repression",
      "Shutdown of diphtheria toxin production when iron is adequate"
-    ],
-    [
-     "Superantigen",
-     "A toxin eliciting massive non-specific immune activation"
     ]
    ],
    "mistakes": [
@@ -1028,7 +1008,7 @@
     ],
     [
      "The disease: pseudomembrane and systemic toxemia",
-     "The causative agent is a toxigenic strain of C. diphtheriae; the reservoir is man, transmission is by contact and direct droplet infection, and the incubation period is 1–7 days. Communicability lasts until virulent bacilli have disappeared from discharges and lesions; recovery is usually within two weeks or less and seldom more than four weeks, effective antibiotic therapy terminates shedding, and the rare chronic carrier may shed the organism for six months. The clinical picture depends on the site of infection, the immunization state of the host, and whether toxin has escaped into the systemic circulation; the disease is classified by membrane location as tonsillar, pharyngeal, conjunctival or cutaneous. The bacilli remain confined at the site of entry, where they multiply and produce the soluble protein toxin; the toxin produces an area of necrosis, and the resulting fibrinous exudate together with epithelial cells, leukocytes, erythrocytes and bacteria forms the pseudomembrane. Tonsillar and pharyngeal disease begins with anorexia, malaise and low-grade fever (38.5°C); within 1–2 days a white membrane appears, at first thin and gray like a spider web, then extending into the larynx and trachea, and attempting to remove it is followed by bleeding. Intense local inflammation shows coagulation necrosis and fibrinous exudate. The remote effect of the toxin is toxemia causing acute degenerative changes in cells of various organs, and paralysis may affect the soft palate, extraocular muscles, pharynx or diaphragm. Death may result from toxemia, laryngeal stenosis, bronchopneumonia or late myocardial failure."
+     "The causative agent is a toxigenic strain of C. diphtheriae; the reservoir is man, transmission is by contact and direct droplet infection, and the incubation period is 1–7 days. Communicability lasts until virulent bacilli have disappeared from discharges and lesions; recovery is usually within two weeks or less and seldom more than four weeks, effective antibiotic therapy terminates shedding, and the rare chronic carrier may shed the organism for six months. The clinical picture depends on the site of infection, the immunization state of the host, and whether toxin has escaped into the systemic circulation; the disease is classified by membrane location as tonsillar, pharyngeal, conjunctival or cutaneous. The bacilli remain confined at the site of entry, where they multiply and produce the soluble protein toxin; the toxin produces an area of necrosis, and the resulting fibrinous exudate together with epithelial cells, leukocytes, erythrocytes and bacteria forms the pseudomembrane. Tonsillar and pharyngeal disease begins with anorexia, malaise and low-grade fever (38.5°C); within 1–2 days a white membrane appears, at first thin and gray like a spider web, then extending into the larynx and trachea, and attempting to remove it is followed by bleeding. Intense local inflammation shows coagulation necrosis and fibrinous exudate. The remote effect of the toxin is toxemia causing acute degenerative changes in cells of various organs, and paralysis may affect the soft palate, extraocular muscles, pharynx or diaphragm. Death may result from toxemia, laryngeal stenosis, bronchopneumonia or late myocardial failure. The book lists 'Age > 15 years' in the disease data as stated, without epidemiological generalisation. It also calls subunit B a 'spreading factor', but functionally B binds the receptor and translocates A across the membrane; it is not a spreading enzyme like hyaluronidase."
     ],
     [
      "Morphology, culture and laboratory diagnosis",
@@ -1044,7 +1024,7 @@
     ],
     [
      "The disease in stages: local then systemic",
-     "The causative agent is toxigenic strains of Corynebacterium diphtheriae, reservoir man, transmission by contact and direct droplet infection, incubation 1–7 days. The clinical picture depends on three factors: site of infection, immunisation state of the host, and whether toxin has escaped into the systemic circulation. Disease is classified by membrane location: tonsillar, pharyngeal, conjunctival or skin, hence respiratory and cutaneous diphtheria in the book's figures. Tonsillar-pharyngeal disease begins with anorexia, malaise and low-grade fever 38.5°C; within 1–2 days a thin grey-white membrane resembling a spider web appears, gradually extending to larynx and trachea, and attempting to remove it is followed by bleeding because it adheres to necrotic tissue, not mere surface secretion. Intense local inflammation is coagulation necrosis with fibrinous exudate, the pseudomembrane being fibrinous exudate with epithelial cells, leukocytes, erythrocytes and bacteria over the necrotic area. Then the remote effect: toxaemia causing acute degenerative changes in various organs, paralysis possibly of soft palate, extraocular, pharyngeal or diaphragm muscles, death from toxaemia, laryngeal stenosis, bronchopneumonia or late myocardial failure. Communicability lasts until virulent bacilli disappear from discharges and lesions; recovery usually two weeks or less, seldom more than four, effective antibiotics terminate shedding, and the rare chronic carrier may shed for six months."
+     "The causative agent is toxigenic strains of Corynebacterium diphtheriae, reservoir man, transmission by contact and direct droplet infection, incubation 1–7 days. The clinical picture depends on three factors: site of infection, immunisation state of the host, and whether toxin has escaped into the systemic circulation. Disease is classified by membrane location: tonsillar, pharyngeal, conjunctival or skin, hence respiratory and cutaneous diphtheria in the book's figures. Tonsillar-pharyngeal disease begins with anorexia, malaise and low-grade fever 38.5°C; within 1–2 days a thin grey-white membrane resembling a spider web appears, gradually extending to larynx and trachea, and attempting to remove it is followed by bleeding because it adheres to necrotic tissue, not mere surface secretion. Intense local inflammation is coagulation necrosis with fibrinous exudate, the pseudomembrane being fibrinous exudate with epithelial cells, leukocytes, erythrocytes and bacteria over the necrotic area. Then the remote effect: toxaemia causing acute degenerative changes in various organs, paralysis possibly of soft palate, extraocular, pharyngeal or diaphragm muscles, death from toxaemia, laryngeal stenosis, bronchopneumonia or late myocardial failure. Communicability lasts until virulent bacilli disappear from discharges and lesions; recovery usually two weeks or less, seldom more than four, effective antibiotics terminate shedding, and the rare chronic carrier may shed for six months. The book lists 'Age > 15 years' as stated without generalisation, and calls B a spreading factor whereas its function is binding and translocation across the membrane, not digesting intercellular material like hyaluronidase."
     ],
     [
      "Morphology, culture, iron, toxoid and animals",
@@ -1190,7 +1170,7 @@
     ],
     [
      "The toxins: tetanolysin and tetanospasmin",
-     "C. tetani produces an extremely potent toxin in forms: (1) a hemolysin, tetanolysin, causing hemolysis of erythrocytes; (2) a neurotoxin, tetanospasmin, causing muscle contraction; and (3) a non-spasmogenic peripherally active neurotoxin. Tetanolysin is heat-labile and oxygen-labile, active against the red cells of many animals such as rabbit and horse, and also acts as a leukotoxin. Tetanospasmin is a neurotoxin that is oxygen-stable but inactivated at 66°C in 5 minutes (heat-labile); it has been crystallized, the horse is the most susceptible animal, and birds and reptiles are highly resistant. It can be converted to toxoid in the presence of a low concentration of formaldehyde. In vitro it is produced up to 5–10% of the bacterial weight, the lethal human dose is 2.5 nanograms per kilogram of body weight, it is a good antigen neutralized by antitoxin, and its molecular weight is about 67,000. Its mode of action: once bound to cell membranes it is internalized by receptor-mediated endocytosis and transported through axonal processes to the spinal cord, where it preferentially inhibits release of inhibitory neurotransmitters such as glycine from inhibitory interneurons. Excitatory and inhibitory effects on motor neurons thus become increasingly unbalanced, causing rigid muscle contractions, generalized spasms and hyper-reflexia. In other words, the problem is loss of inhibitory braking, not direct excitation of muscle."
+     "C. tetani produces an extremely potent toxin in forms: (1) a hemolysin, tetanolysin, causing hemolysis of erythrocytes; (2) a neurotoxin, tetanospasmin, causing muscle contraction; and (3) a non-spasmogenic peripherally active neurotoxin. Tetanolysin is heat-labile and oxygen-labile, active against the red cells of many animals such as rabbit and horse, and also acts as a leukotoxin. Tetanospasmin is a neurotoxin that is oxygen-stable but inactivated at 66°C in 5 minutes (heat-labile); it has been crystallized, the horse is the most susceptible animal, and birds and reptiles are highly resistant. It can be converted to toxoid in the presence of a low concentration of formaldehyde. In vitro it is produced up to 5–10% of the bacterial weight, the lethal human dose is 2.5 nanograms per kilogram of body weight, it is a good antigen neutralized by antitoxin, and its molecular weight is about 150,000 daltons (correcting the book's 67,000). Its mode of action: once bound to cell membranes it is internalized by receptor-mediated endocytosis and transported through axonal processes to the spinal cord, where it preferentially inhibits release of inhibitory neurotransmitters such as glycine from inhibitory interneurons. Excitatory and inhibitory effects on motor neurons thus become increasingly unbalanced, causing rigid muscle contractions, generalized spasms and hyper-reflexia. In other words, the problem is loss of inhibitory braking, not direct excitation of muscle."
     ],
     [
      "Tetanus: occurrence, clinical types and diagnosis",
@@ -1289,10 +1269,6 @@
     [
      "Tetanus neonatorum",
      "Entry of the bacillus through the contaminated umbilical cord, with high fatality"
-    ],
-    [
-     "Opisthotonus",
-     "Backward arching because back muscles are stronger in spasm"
     ]
    ],
    "mistakes": [
@@ -1341,7 +1317,7 @@
    "chapter": "Bacterial and fungal toxins",
    "pages": "pp. 34–37",
    "priority": "Core",
-   "objective": "Describe C. perfringens, its culture and six types, distinguish alpha, beta, theta, epsilon and iota toxins, the enterotoxin and its enzymes, and explain the Nagler reaction and the mechanism and diagnosis of gas gangrene.",
+   "objective": "Describe C. perfringens, its culture and types (six in the book, seven A–G modern), distinguish alpha, beta, theta, epsilon and iota toxins, the enterotoxin and its enzymes, and explain the Nagler reaction and the mechanism and diagnosis of gas gangrene.",
    "sections": [
     [
      "Description, culture and resistance",
@@ -1349,7 +1325,7 @@
     ],
     [
      "Types and cytotoxic toxins",
-     "C. perfringens is differentiated into six types (A, B, C, D, E and F) on the basis of the toxins produced by the strains; the toxins are antigenic and antitoxic sera are used in routine typing of strains. The organism produces at least 12 distinct toxins besides many other enzymes and biologically active soluble substances, and the picture differs according to the kind and quantity of toxins produced. (1) Alpha toxin is a lecithinase, lethal and the most important, produced by all strains of C. perfringens; it attacks connective tissue materials and is responsible for the toxemia of gas gangrene. (2) Theta toxin is a hemolytic and necrotizing agent. (3) DNase, hyaluronidase and collagenase cause destruction of cell membranes and collagen in animal tissue. (4) Enterotoxin is responsible for food poisoning in contaminated warmed meat dishes, causing marked hypersecretion of water and electrolytes into the intestinal lumen so diarrhea occurs. Beta, epsilon and iota toxins have lethal and necrotizing properties. Besides toxins, C. perfringens also produces soluble substances with enzymatic properties, such as neuraminidase, hemagglutinin, fibrinolysin, hemolysin and histamine."
+     "C. perfringens is differentiated into six types (A, B, C, D, E and F) on the basis of the toxins produced by the strains; the toxins are antigenic and antitoxic sera are used in routine typing of strains. The organism produces at least 12 distinct toxins besides many other enzymes and biologically active soluble substances, and the picture differs according to the kind and quantity of toxins produced. (1) Alpha toxin is a lecithinase, lethal and the most important, produced by all strains of C. perfringens; it attacks connective tissue materials and is responsible for the toxemia of gas gangrene. (2) Theta toxin is a hemolytic and necrotizing agent. (3) DNase, hyaluronidase and collagenase cause destruction of cell membranes and collagen in animal tissue. (4) Enterotoxin CPE is responsible for food poisoning in contaminated warmed meat dishes: it binds claudins in tight junctions and forms pores admitting calcium, damaging intestinal cells so water and electrolytes are lost and diarrhea occurs. Beta, epsilon and iota toxins have lethal and necrotizing properties. Besides toxins, C. perfringens also produces soluble substances with enzymatic properties, such as neuraminidase, hemagglutinin, fibrinolysin, hemolysin and histamine."
     ],
     [
      "Nagler's reaction: detecting alpha toxin",
@@ -1365,7 +1341,7 @@
     ],
     [
      "Six types, twelve toxins and helper enzymes",
-     "It is differentiated into six types A–F in the book on the basis of toxins produced — modern schemes add type G producing enterotoxin — toxins being antigenic with antitoxic sera used in routine typing. It produces at least twelve distinct toxins plus many enzymes and biologically active soluble substances, the picture varying with kind and quantity of toxins. Alpha toxin, a lecithinase, is lethal and most important, produced by all strains, degrading connective-tissue materials and responsible for gas-gangrene toxaemia. Theta toxin is haemolytic and necrotising, owner of the inner complete haemolysis. Beta, epsilon and iota toxins are lethal and necrotising and define types. Enterotoxin from contaminated warmed meat dishes causes marked hypersecretion of water and electrolytes into the intestinal lumen with diarrhoea, released when the bacterium sporulates in the gut. DNase, hyaluronidase and collagenase destroy cell membranes and collagen; other substances include neuraminidase, haemagglutinin, fibrinolysin, haemolysin and histamine. Note the division of labour: alpha kills and poisons, spreading enzymes open tissue, enterotoxin alone is the foodborne intestinal story."
+     "It is differentiated into six types A–F in the book on the basis of toxins produced — modern schemes have seven types A–G: type F is the one mainly linked to enterotoxin CPE, and type G to NetB toxin — toxins being antigenic with antitoxic sera used in routine typing. It produces at least twelve distinct toxins plus many enzymes and biologically active soluble substances, the picture varying with kind and quantity of toxins. Alpha toxin, a lecithinase, is lethal and most important, produced by all strains, degrading connective-tissue materials and responsible for gas-gangrene toxaemia. Theta toxin is haemolytic and necrotising, owner of the inner complete haemolysis. Beta, epsilon and iota toxins are lethal and necrotising and define types. Enterotoxin CPE from contaminated warmed meat dishes binds claudins and forms pores admitting calcium, damaging intestinal cells with water/electrolyte loss and diarrhoea; it is released when the bacterium sporulates in the gut. DNase, hyaluronidase and collagenase destroy cell membranes and collagen; other substances include neuraminidase, haemagglutinin, fibrinolysin, haemolysin and histamine. Note the division of labour: alpha kills and poisons, spreading enzymes open tissue, enterotoxin alone is the foodborne intestinal story."
     ],
     [
      "Nagler and gangrene: test logic and a vicious circle",
@@ -1383,7 +1359,7 @@
     "Helper enzymes — collagenase, hyaluronidase, DNase, neuraminidase, fibrinolysin — spread infection and destroy tissue.",
     "Nagler's reaction: opalescence on 20% serum/egg-yolk medium from alpha lecithinase, inhibited by alpha antitoxin.",
     "Gas gangrene: spores in a low-oxygen wound, gas obstructs blood flow, extending necrosis, death by circulatory failure.",
-    "Modern type G joins the book's six and is linked to enterotoxin",
+    "Modern seven types A–G: F for enterotoxin CPE, G for NetB",
     "Alpha kills, spreading enzymes open, enterotoxin is the food story"
    ],
    "table": {
@@ -1411,10 +1387,6 @@
      [
       "Collagenase and hyaluronidase",
       "Destroy collagen barriers and intercellular substances, spreading lesion and necrosis"
-     ],
-     [
-      "Enterotoxin",
-      "Released on sporulation in the gut, watery diarrhoea after warmed meat"
      ]
     ]
    },
@@ -1450,10 +1422,6 @@
     [
      "Crepitation",
      "Palpable/audible gas in tissues affected by gas gangrene"
-    ],
-    [
-     "Crepitation",
-     "The crackling feel of gas bubbles in gangrenous tissue on palpation"
     ]
    ],
    "mistakes": [
@@ -1529,7 +1497,7 @@
     ],
     [
      "Diagnosis, treatment and medical uses",
-     "Diagnosis rests on demonstrating bacillus or toxin in food or faeces; early, toxin may be detected in patient blood. Isolating a toxigenic organism from vomit, food or faeces without toxin has no significance alone, because spores are widespread. Active immunisation with toxoid is effective preventively. Antitoxin is useless against toxin already fixed to nervous tissue by the time disease appears, but early potent intravenous trivalent antitoxin against A, B and E with guanidine hydrochloride as adjunct and artificial respiration reduced fatality from 65% to 25% as stated — a race for free toxin before fixation. Medically the toxin in precise doses is useful in strabismus, blepharospasm, hemifacial spasm, dystonic tremors, spasmodic torticollis, vocal muscle spasm, stuttering, spasticity and writer's cramp, because locally paralysing an overactive muscle is itself the treatment."
+     "Diagnosis rests on demonstrating bacillus or toxin in food or faeces; early, toxin may be detected in patient blood. Isolating a toxigenic organism from vomit, food or faeces without toxin has no significance alone, because spores are widespread. Active immunisation with toxoid is effective preventively. Antitoxin is useless against toxin already fixed to nervous tissue by the time disease appears, but early potent intravenous trivalent antitoxin against A, B and E with guanidine hydrochloride as adjunct and artificial respiration reduced fatality from 65% to 25% as stated in the book — dated contextual figures, not a current protocol — a race for free toxin before fixation, with respiratory support. Medically the toxin in precise doses is useful in strabismus, blepharospasm, hemifacial spasm, dystonic tremors, spasmodic torticollis, vocal muscle spasm, stuttering, spasticity and writer's cramp, because locally paralysing an overactive muscle is itself the treatment."
     ],
     [
      "Staphylococci: TSST-1, enterotoxins, colitis and scalded skin",
@@ -1576,7 +1544,7 @@
      [
       "Biochemical types",
       "Proteolytic A/B/F, saccharolytic C/D/E",
-      ""
+      "Not applicable to tetanus"
      ]
     ]
    },
@@ -1621,8 +1589,7 @@
    "mistakes": [
     "The spore is heat-resistant and the toxin heat-labile; boiling destroys toxin but not spores.",
     "Isolating C. botulinum from food or feces without demonstrating toxin does not by itself prove botulism.",
-    "TSST-1 is not a food-poisoning enterotoxin; it is a superantigen, while enterotoxins A–E are the food toxins.",
-    "TSST-1 is a shock-causing superantigen, not a foodborne enterotoxin in the strict sense."
+    "TSST-1 is not a food-poisoning enterotoxin; it is a superantigen, while enterotoxins A–E are the food toxins."
    ],
    "summary": "C. botulinum spores are environmental and highly resistant, and its toxin preformed in cans resists digestion and blocks acetylcholine peripherally, causing afebrile descending flaccid paralysis — the opposite of central tetanus spasm. Diagnosis is by demonstrating toxin, treatment is early antitoxin plus respiratory support, and the toxin itself is a local drug for muscle spasm. Among staphylococcal toxins, TSST-1 the superantigen differs from heat-stable enterotoxins; enterotoxin B causes colitis after antibiotics and exfoliatin causes scalded skin.",
    "quick": [
@@ -1666,11 +1633,11 @@
     ],
     [
      "Stopping protein synthesis by cutting RNA, and zinc protease neurotoxins",
-     "Shiga toxin (A/5B) does not ribosylate; it acts as a glycosidase, cleaving a single adenine base from 28S rRNA and inactivating the mammalian 60S ribosomal subunit, so protein synthesis stops and susceptible cells die; its pathology is diarrhea, hemorrhagic colitis (HC) and/or hemolytic uremic syndrome (HUS), and it is produced by Shigella dysenteriae and E. coli O157:H7. Compare diphtheria toxin: both stop protein synthesis by different mechanisms — EF-2 ribosylation versus rRNA cleavage. The clostridial neurotoxins are Zn++-dependent proteases acting on synaptobrevin, needed for synaptic vesicle fusion: botulinum toxin (A/B) acts at peripheral motor nerve endings, inhibiting presynaptic acetylcholine release from peripheral cholinergic neurons and causing flaccid paralysis, while tetanus toxin (A/B) acts in the central nervous system, inhibiting neurotransmitter release from inhibitory neurons and causing spastic paralysis. Enzyme and substrate are nearly the same; the decisive difference is the site of action. Anthrax lethal factor LF (A2+B arrangement with PA) is a metalloprotease that cleaves MAPKK (mitogen-activated protein kinase kinase); combined with the B subunit (PA), LF induces cytokine release and death of target cells or experimental animals."
+     "Shiga toxin (A/5B) does not ribosylate; it acts as a glycosidase, cleaving a single adenine base from 28S rRNA and inactivating the mammalian 60S ribosomal subunit, so protein synthesis stops and susceptible cells die; its pathology is diarrhea, hemorrhagic colitis (HC) and/or hemolytic uremic syndrome (HUS), and it is produced by Shigella dysenteriae and E. coli O157:H7. Compare diphtheria toxin: both stop protein synthesis by different mechanisms — EF-2 ribosylation versus rRNA cleavage. The clostridial neurotoxins are Zn++-dependent proteases cleaving SNARE proteins needed for synaptic vesicle fusion, the substrate varying by type: botulinum types A and E cleave SNAP-25, type C cleaves syntaxin, other types such as B, D, F and G cleave synaptobrevin (VAMP), and tetanospasmin cleaves synaptobrevin. Botulinum toxin (A/B) acts at peripheral motor nerve endings, inhibiting presynaptic acetylcholine release from peripheral cholinergic neurons and causing flaccid paralysis, while tetanus toxin (A/B) acts in the central nervous system, inhibiting neurotransmitter release from inhibitory neurons and causing spastic paralysis. The enzyme activity is the same and the substrate varies by type; the decisive clinical difference is the site of action. Anthrax lethal factor LF (A2+B arrangement with PA) is a metalloprotease that cleaves MAPKK (mitogen-activated protein kinase kinase); combined with the B subunit (PA), LF induces cytokine release and death of target cells or experimental animals."
     ],
     [
      "Direct cAMP-raising toxins, exfoliatin and superantigens",
-     "Some toxins are themselves adenylate cyclase enzymes: Bordetella pertussis adenylate cyclase toxin (A/B) and Bacillus anthracis edema factor EF (A1+B) are calmodulin-regulated adenylate cyclases catalyzing formation of cyclic AMP from ATP in susceptible cells; cAMP rises in phagocytes, inhibiting phagocytosis by neutrophils and macrophages, and EF also causes hemolysis and leukolysis and forms ion-permeable pores in cell membranes, leading to edema and decreased phagocytic responses. C. perfringens enterotoxin promotes secretion of water and electrolytes from intestinal epithelium, resulting in diarrhea. C. difficile toxins A and B modify Rho, a subfamily of small GTP-binding proteins regulating the actin cytoskeleton, disabling its function; the pathological result is cell necrosis and bloody diarrhea associated with colitis. Staphylococcus aureus exfoliatin B cleaves desmoglein 1, a cadherin found in desmosomes in the epidermis, separating the stratum granulosum between the living layers and the superficial dead layers — the basis of scalded skin syndrome. Superantigens are not enzymes: staphylococcal enterotoxins, TSST-1 and the erythrogenic (streptococcal pyrogenic) toxin of Streptococcus pyogenes massively activate the immune system including lymphocytes and macrophages; TSST-1 acts on the vascular system causing inflammation, fever and shock, and erythrogenic toxin is similar and can cause localized rash."
+     "Some toxins are themselves adenylate cyclase enzymes: Bordetella pertussis adenylate cyclase toxin (A/B) and Bacillus anthracis edema factor EF (A1+B) are calmodulin-regulated adenylate cyclases catalyzing formation of cyclic AMP from ATP in susceptible cells; cAMP rises in phagocytes, inhibiting phagocytosis by neutrophils and macrophages, leading to edema and decreased phagocytic responses. Note: pore formation and membrane translocation are the job of protective antigen PA, which delivers EF and LF into the cell, not of EF alone; EF itself is only an adenylate cyclase (unlike pertussis CyaA, which does have pore activity). C. perfringens enterotoxin CPE binds claudins in intestinal tight junctions and forms pores admitting calcium, damaging the cell so water and electrolytes are lost, resulting in diarrhea. C. difficile toxins A and B modify Rho, a subfamily of small GTP-binding proteins regulating the actin cytoskeleton, disabling its function; the pathological result is cell necrosis and bloody diarrhea associated with colitis. Staphylococcus aureus exfoliatin B cleaves desmoglein 1, a cadherin found in desmosomes in the epidermis, separating the stratum granulosum between the living layers and the superficial dead layers — the basis of scalded skin syndrome. Superantigens are not enzymes: staphylococcal enterotoxins, TSST-1 and the erythrogenic (streptococcal pyrogenic) toxin of Streptococcus pyogenes massively activate the immune system including lymphocytes and macrophages; TSST-1 acts on the vascular system causing inflammation, fever and shock, and erythrogenic toxin is similar and can cause localized rash."
     ],
     [
      "Pore-forming toxins and summary of exotoxin activities",
@@ -1682,21 +1649,21 @@
     ],
     [
      "RNA cleavage, zinc proteases and exfoliatin",
-     "Shiga toxin A/5B is a glycosidase cleaving a single adenine from 28S rRNA, inactivating the mammalian 60S ribosomal subunit, inhibiting protein synthesis and death of susceptible cells; pathology diarrhoea, haemorrhagic colitis (HC) and/or haemolytic uraemic syndrome (HUS), from Shigella dysenteriae and E. coli O157:H7. Zinc proteases: botulinum toxin A/B cleaves synaptobrevin at motor endings, inhibiting peripheral acetylcholine release and flaccid paralysis; tetanus toxin A/B cleaves it in the central nervous system, inhibiting inhibitory transmitter release and spastic paralysis; anthrax lethal factor LF, A2+B with PA, is a metalloprotease cleaving MAPKK, inducing cytokine release and death of target cells or experimental animals. Staphylococcus aureus exfoliatin B cleaves desmoglein 1, a desmosomal cadherin in epidermis, separating the stratum granulosum between living and superficial dead layers — listed also as a superantigen in the book table though its exfoliating activity is the clinical basis. Compare stopping protein synthesis two ways: EF-2 ribosylation versus rRNA cleavage, both cell death by different mechanism."
+     "Shiga toxin A/5B is a glycosidase cleaving a single adenine from 28S rRNA, inactivating the mammalian 60S ribosomal subunit, inhibiting protein synthesis and death of susceptible cells; pathology diarrhoea, haemorrhagic colitis (HC) and/or haemolytic uraemic syndrome (HUS), from Shigella dysenteriae and E. coli O157:H7. Zinc proteases: botulinum toxin cleaves SNARE proteins by type (A/E on SNAP-25, C on syntaxin, others on synaptobrevin) at motor endings, inhibiting peripheral acetylcholine release and flaccid paralysis; tetanus toxin cleaves synaptobrevin in the central nervous system, inhibiting inhibitory transmitter release and spastic paralysis; anthrax lethal factor LF, A2+B with PA, is a metalloprotease cleaving MAPKK, inducing cytokine release and death of target cells or experimental animals. Staphylococcus aureus exfoliatin B cleaves desmoglein 1, a desmosomal cadherin in epidermis, separating the stratum granulosum between living and superficial dead layers — listed also as a superantigen in the book table though its exfoliating activity is the clinical basis. Compare stopping protein synthesis two ways: EF-2 ribosylation versus rRNA cleavage, both cell death by different mechanism."
     ],
     [
      "Direct cAMP raising and the extracellular activities summary",
-     "Bordetella pertussis adenylate cyclase toxin A/B and anthrax oedema factor EF A1+B are calmodulin-regulated adenylate cyclases making cAMP from ATP in susceptible cells, raising it in phagocytes and inhibiting neutrophil and macrophage phagocytosis; EF also causes haemolysis, leukolysis and ion-permeable pores, leading to oedema and decreased phagocytic responses. Activities summary: anthrax EF cAMP, pores, oedema; pertussis adenylate cyclase local cAMP and pores; staphylococcal alpha subunits assembling an oligomeric ion-channel pore; cholera ADP-ribosylation of G proteins stimulating cyclase and intestinal cAMP; LT similar; E. coli heat-stable ST toxins binding a guanylate cyclase receptor raising cGMP, adversely affecting electrolyte flux and promoting water/electrolyte secretion and diarrhoea — note cGMP, not cAMP; Shiga cleaving 28S rRNA; C. perfringens enterotoxin stimulating cyclase and epithelial cAMP with diarrhoea; C. difficile toxins A/B modifying Rho, small GTP-binding actin regulators, deamidating glutamine 63 to glutamic acid producing dominant active Rho unable to hydrolyse GTP, with cell necrosis and bloody diarrhoea of colitis; botulinum and tetanus zinc proteases; diphtheria and Pseudomonas EF-2 ribosylation; anthrax LF zinc protease, cytokines and cytotoxicity; pertussis G-protein ribosylation blocking cyclase inhibition; exfoliatin intraepidermal separation and superantigen; staphylococcal enterotoxins superantigen activating lymphocytes and macrophages, exact role in emesis unknown; TSST-1 vascular superantigen with inflammation, fever and shock; streptococcal pyrogenic erythrogenic toxin superantigen like TSST with inflammation, fever, shock and possible localised effects."
+     "Bordetella pertussis adenylate cyclase toxin A/B and anthrax oedema factor EF A1+B are calmodulin-regulated adenylate cyclases making cAMP from ATP in susceptible cells, raising it in phagocytes and inhibiting neutrophil and macrophage phagocytosis; raised cAMP from EF leads to oedema and decreased phagocytic responses; pores and translocation belong to PA, not EF alone. Activities summary: anthrax EF cAMP and oedema (pores/translocation by PA); pertussis adenylate cyclase local cAMP and pores; staphylococcal alpha subunits assembling an oligomeric ion-channel pore; cholera ADP-ribosylation of G proteins stimulating cyclase and intestinal cAMP; LT similar; E. coli heat-stable ST toxins binding a guanylate cyclase receptor raising cGMP, adversely affecting electrolyte flux and promoting water/electrolyte secretion and diarrhoea — note cGMP, not cAMP; Shiga cleaving 28S rRNA; C. perfringens enterotoxin CPE binding claudins and forming pores admitting calcium, damaging intestinal cells with diarrhoea (not raising cAMP); C. difficile toxins A/B modifying Rho, small GTP-binding actin regulators, by adding glucose (glucosylation) that inactivates Rho, collapsing actin regulation with cell necrosis and bloody diarrhoea of colitis; botulinum and tetanus zinc proteases; diphtheria and Pseudomonas EF-2 ribosylation; anthrax LF zinc protease, cytokines and cytotoxicity; pertussis G-protein ribosylation blocking cyclase inhibition; exfoliatin intraepidermal separation and superantigen; staphylococcal enterotoxins superantigen activating lymphocytes and macrophages, exact role in emesis unknown; TSST-1 vascular superantigen with inflammation, fever and shock; streptococcal pyrogenic erythrogenic toxin superantigen like TSST with inflammation, fever, shock and possible localised effects."
     ],
     [
      "Pore-forming table: toxin, source, target, disease",
-     "Perfringiolysin O from C. perfringens targets cholesterol, disease gas gangrene. E. coli haemolysin, cell membrane, urinary tract infection. Listeriolysin from Listeria monocytogenes, cholesterol, systemic disease and meningitis. Anthrax EF from Bacillus anthracis, cell membrane, anthrax with oedema. Staphylococcal alpha toxin, membrane, abscesses. Pneumolysin from Streptococcus pneumoniae, cholesterol, pneumonia and otitis media. Streptolysin O from S. pyogenes, cholesterol, strep throat. Staphylococcal leukocidin, phagocyte membrane, pyogenic infections. The pattern: cholesterol-dependent toxins bind cholesterol then perforate; leukocidin is phagocyte-specific, disabling defence itself; EF has dual cyclase and pore activity. Link each toxin to its disease, not only its name — this table is ready-made comparison questions."
+     "Perfringiolysin O from C. perfringens targets cholesterol, disease gas gangrene. E. coli haemolysin, cell membrane, urinary tract infection. Listeriolysin from Listeria monocytogenes, cholesterol, systemic disease and meningitis. Anthrax EF from Bacillus anthracis is an adenylate cyclase raising cAMP (pores/translocation by PA), anthrax with oedema. Staphylococcal alpha toxin, membrane, abscesses. Pneumolysin from Streptococcus pneumoniae, cholesterol, pneumonia and otitis media. Streptolysin O from S. pyogenes, cholesterol, strep throat. Staphylococcal leukocidin, phagocyte membrane, pyogenic infections. The pattern: cholesterol-dependent toxins bind cholesterol then perforate; leukocidin is phagocyte-specific, disabling defence itself; EF is not a pore toxin but an adenylate cyclase delivered through PA pores. Link each toxin to its disease, not only its name — this table is ready-made comparison questions."
     ]
    ],
    "key": [
     "ADP-ribosylation: cholera/LT on Gs (diarrhea), diphtheria/Pseudomonas A on EF-2 (cell death), pertussis on Gi (raised cAMP).",
     "Shiga toxin is a glycosidase cleaving adenine from 28S rRNA, disabling 60S; disease is hemorrhagic colitis and HUS.",
-    "Botulinum and tetanus toxins are zinc proteases cleaving synaptobrevin; site decides peripheral flaccid versus central spastic.",
+    "Botulinum and tetanus toxins are zinc proteases cleaving SNARE proteins; botulinum substrate varies by type (A/E: SNAP-25, C: syntaxin, others: synaptobrevin) and tetanus acts on synaptobrevin; site decides peripheral flaccid versus central spastic.",
     "Anthrax LF is a metalloprotease cleaving MAPKK; EF is a calmodulin-regulated adenylate cyclase raising cAMP and causing edema.",
     "Exfoliatin B cleaves desmoglein 1 separating skin; superantigens TSST-1 and erythrogenic toxin cause fever and shock.",
     "Pores: perfringolysin, listeriolysin, pneumolysin and streptolysin O target cholesterol; staphylococcal alpha forms an ion channel.",
@@ -1732,7 +1699,7 @@
      ],
      [
       "Botulinum / Tetanus",
-      "Zinc protease cleaving synaptobrevin",
+      "Zinc protease cleaving SNARE proteins (varies by type)",
       "Peripheral flaccid / central spastic paralysis"
      ],
      [
@@ -1743,7 +1710,7 @@
      [
       "Leukocidin",
       "Staphylococcal, phagocyte membrane, pyogenic infections",
-      ""
+      "Pyogenic infections by disabling phagocytes"
      ]
     ]
    },
@@ -1762,7 +1729,7 @@
     ],
     [
      "Synaptobrevin",
-     "Synaptic vesicle protein cleaved by botulinum and tetanus toxins, stopping transmitter release"
+     "Synaptic vesicle protein (VAMP) cleaved by tetanospasmin and some botulinum types, while A/E cleave SNAP-25 and C cleaves syntaxin; cleaving any of them stops transmitter release"
     ],
     [
      "Anthrax lethal factor (LF)",
@@ -1791,7 +1758,7 @@
     "Superantigens are not enzymes; their harm comes from immune over-activation, not substrate cleavage.",
     "Heat-stable ST raises cGMP via guanylate cyclase, while heat-labile LT raises cAMP like cholera toxin."
    ],
-   "summary": "Exotoxins classify by activity: ADP-ribosylators on Gs, Gi and EF-2; Shiga cleaving rRNA; zinc protease neurotoxins cutting synaptobrevin; direct adenylate cyclases raising cAMP; exfoliatin cleaving desmoglein 1; pore-formers targeting cholesterol or membrane; and non-enzymatic superantigens. Target and site determine the disease more than the activity name alone.",
+   "summary": "Exotoxins classify by activity: ADP-ribosylators on Gs, Gi and EF-2; Shiga cleaving rRNA; zinc protease neurotoxins cutting SNARE proteins by type; direct adenylate cyclases raising cAMP; exfoliatin cleaving desmoglein 1; pore-formers targeting cholesterol or membrane; and non-enzymatic superantigens. Target and site determine the disease more than the activity name alone.",
    "quick": [
     [
      "Why do cholera and diphtheria toxins cause different diseases though both ADP-ribosylate?",
@@ -1803,7 +1770,7 @@
     ],
     [
      "How do C. difficile toxins disrupt actin?",
-     "They modify Rho by deamidating glutamine 63, leaving it active and unable to hydrolyse GTP, collapsing actin regulation."
+     "They add glucose to Rho (glucosylation), inactivating it and collapsing actin regulation so colon cells die."
     ]
    ],
    "keywords": [
@@ -1829,15 +1796,15 @@
    "sections": [
     [
      "Definition of mycotoxins and the aflatoxin group",
-     "Mycotoxins are fungal secondary metabolites; the name combines the Greek mykes for fungus and the Latin toxicum for poison. They are formed in field crops as a result of growth of toxigenic fungi, and contaminated commodities include cereals such as corn, wheat, barley and oats, susceptible to fungal attack either in the field or during storage. Mycotoxin levels in foods depend on many factors such as drought, insect damage and sub-optimal storage conditions, and many mycotoxins have caused a variety of sub-acute health problems in livestock and humans. Aflatoxins are among the most potent hepatocarcinogens known, mutagenic and hepatotoxic agents, and bis-furanocoumarin secondary metabolites produced primarily by some strains of Aspergillus flavus and A. parasiticus. There are four main aflatoxins, B1, B2, G1 and G2: 'B' and 'G' refer to the blue and green fluorescent colors produced under UV light on thin-layer chromatography plates, while subscripts 1 and 2 indicate major and minor compounds respectively. M1 and M2, found in milk or milk products, come from livestock consuming contaminated food, and are also detected in urine of animals and humans. Aflatoxins are potent liver toxins and potent carcinogens, aflatoxin B1 is the most toxic of the group, and they are intensively investigated worldwide especially in warm temperature and humidity. They have been found in many products, particularly oil seeds — peanuts, sunflower, cotton seeds and yellow corn; in Egypt aflatoxins were widely detected in foods with contaminated samples ranging 7–44.5%, oil seeds including peanuts and sunflower being most contaminated at 27.5% and 44.5% respectively."
+     "Mycotoxins are fungal secondary metabolites; the name combines the Greek mykes for fungus and the Latin toxicum for poison. They are formed in field crops as a result of growth of toxigenic fungi, and contaminated commodities include cereals such as corn, wheat, barley and oats, susceptible to fungal attack either in the field or during storage. Mycotoxin levels in foods depend on many factors such as drought, insect damage and sub-optimal storage conditions, and many mycotoxins have caused a variety of sub-acute health problems in livestock and humans. Aflatoxins are among the most potent hepatocarcinogens known, mutagenic and hepatotoxic agents, and bis-furanocoumarin secondary metabolites produced primarily by some strains of Aspergillus flavus and A. parasiticus. There are four main aflatoxins, B1, B2, G1 and G2: 'B' and 'G' refer to the blue and green fluorescent colors produced under UV light on thin-layer chromatography plates, while subscripts 1 and 2 indicate major and minor compounds respectively. M1 and M2, found in milk or milk products, come from livestock consuming contaminated food, and are also detected in urine of animals and humans. Aflatoxins are potent liver toxins and potent carcinogens, aflatoxin B1 is the most toxic of the group, and they are intensively investigated worldwide especially in warm temperature and humidity. They have been found in many products, particularly oil seeds — peanuts, sunflower, cotton seeds and yellow corn; in Egypt aflatoxins were widely detected in foods with contaminated samples ranging 7–44.5%, oil seeds including peanuts and sunflower being most contaminated at 27.5% and 44.5% respectively — undated figures from the course material, not to be generalised to today."
     ],
     [
      "Environmental production factors: moisture, temperature and storage",
-     "Several factors affect aflatoxin production on foods: moisture content, temperature, incubation period, darkness, pH, trace elements and sodium chloride. Yellow-green spore masses may be visible at sites of kernel damage or following an insect feeding path; heavily damaged kernels examined under long-wave black light (365 nm) may fluoresce bright greenish-yellow (BGYF) because of a kojic acid derivative formed by the aflatoxin-producing organism, and individual corn kernels may contain as high as 400,000 ppb of aflatoxin. Grains stored under high moisture/humidity (above 14%) at warm temperatures (above 20°C) and inadequately dried can become contaminated; grains must be kept dry, free of damage and free of insects, which can cause mold 'hot spots', and initial fungal growth can form sufficient moisture from metabolism to allow further growth and mycotoxin formation. Aflatoxin production on any substrate varies quantitatively with fungal strain, temperature, substrate moisture and surrounding relative humidity, aeration and length of incubation. The most important factor in growth and aflatoxin production by A. flavus is moisture or relative humidity around the natural substrate; safe storage without mold growth is at substrate moistures in equilibrium with 70 percent relative humidity. A. flavus and A. parasiticus can produce aflatoxin on pea seeds at moisture contents of 14–25%; production regularly increases as moisture rises from 14% to 40%, strongly decreases from 50% to 90%, and sharply decreases at 100%, so 14% is the lower limit and 40% the best moisture for producing B1, B2, G1 and G2. A. flavus growth temperatures are minimum 6–8°C, optimum 36–38°C and maximum 44–46°C, the minima and maxima being affected by moisture, oxygen concentration and nutrient availability, with a higher maximum on natural substrates than synthetic media. Grain-borne fungi fall into field fungi such as Alternaria, Fusarium and Cladosporium, invading grains during plant development or after maturity before harvest at about 25% moisture, and storage fungi, mainly Aspergillus species such as the A. glaucus group, A. candidus, A. ochraceus and A. flavus, which do not invade grain before harvest and require moisture equivalent to 13–18%. On corn, A. flavus produces aflatoxin on corn, peanut and cotton with a yellow-green appearance on kernels; high temperature and humidity favor infection, contamination is greater in corn under drought, heat, insect, nematode and fertilizer stress, and irrigation, good insect control and timely fertilization may reduce plant stress and aflatoxin levels. The Food and Drug Administration (FDA) regulates aflatoxin at 20 ppb (parts per billion) in food and feed, and the allowable limit in milk is 0.5 ppb."
+     "Several factors affect aflatoxin production on foods: moisture content, temperature, incubation period, darkness, pH, trace elements and sodium chloride. Yellow-green spore masses may be visible at sites of kernel damage or following an insect feeding path; heavily damaged kernels examined under long-wave black light (365 nm) may fluoresce bright greenish-yellow (BGYF) because of a kojic acid derivative formed by the aflatoxin-producing organism, and individual corn kernels may contain as high as 400,000 ppb of aflatoxin. Grains stored under high moisture/humidity (above 14%) at warm temperatures (above 20°C) and inadequately dried can become contaminated; grains must be kept dry, free of damage and free of insects, which can cause mold 'hot spots', and initial fungal growth can form sufficient moisture from metabolism to allow further growth and mycotoxin formation. Aflatoxin production on any substrate varies quantitatively with fungal strain, temperature, substrate moisture and surrounding relative humidity, aeration and length of incubation. The most important factor in growth and aflatoxin production by A. flavus is moisture or relative humidity around the natural substrate; safe storage without mold growth is at substrate moistures in equilibrium with 70 percent relative humidity. A. flavus and A. parasiticus can produce aflatoxin on pea seeds at moisture contents of 14–25%; production regularly increases as moisture rises from 14% to 40%, strongly decreases from 50% to 90%, and sharply decreases at 100%, so 14% is the lower limit and 40% the best moisture for producing B1, B2, G1 and G2. A. flavus growth temperatures are minimum 6–8°C, optimum 36–38°C and maximum 44–46°C, the minima and maxima being affected by moisture, oxygen concentration and nutrient availability, with a higher maximum on natural substrates than synthetic media. Grain-borne fungi fall into field fungi such as Alternaria, Fusarium and Cladosporium, invading grains during plant development or after maturity before harvest at about 25% moisture, and storage fungi, mainly Aspergillus species such as the A. glaucus group, A. candidus, A. ochraceus and A. flavus, which do not invade grain before harvest and require moisture equivalent to 13–18%. On corn, A. flavus produces aflatoxin on corn, peanut and cotton with a yellow-green appearance on kernels; high temperature and humidity favor infection, contamination is greater in corn under drought, heat, insect, nematode and fertilizer stress, and irrigation, good insect control and timely fertilization may reduce plant stress and aflatoxin levels. The course material gives FDA limits of 20 ppb (parts per billion) in food and feed and 0.5 ppb in milk; these are the material's figures, may change, and are not necessarily current limits in every country."
     ],
     [
      "Toxicity and health impact",
-     "Aflatoxins can cause liver disease in animals, and aflatoxin B1 is the most toxic of the aflatoxins, a potent naturally occurring chemical liver carcinogen; susceptibility varies with species, age, dose, length of exposure and nutritional status. Aflatoxins may cause decreased production of milk, eggs and weight gains, are immunosuppressive, carcinogenic and mutagenic, but may be only part of human liver cancer. Toxic effects include difficulty in breathing, diarrhea and dry gangrene, and reproductive effects such as reduced lactation, reduced feed intake and weight gain. Note the nature of the risk: not only acute poisoning but chronic low-dose exposure through contaminated food, feed and milk, with cumulative carcinogenic and immunosuppressive effects and production losses in livestock — hence strict regulatory limits in parts per billion and prevention of warm moist storage conditions in the first place."
+     "Aflatoxins can cause liver disease in animals, and aflatoxin B1 is the most toxic of the aflatoxins, a potent naturally occurring chemical liver carcinogen; susceptibility varies with species, age, dose, length of exposure and nutritional status. Aflatoxins may cause decreased production of milk, eggs and weight gains, are immunosuppressive, carcinogenic and mutagenic, but may be only part of human liver cancer. Toxic effects include difficulty in breathing, diarrhea, and reproductive effects such as reduced lactation, reduced feed intake and weight gain. The book also lists 'dry gangrene', but that is not a distinctive or confirmed aflatoxin fingerprint; dry gangrene is linked mainly to vasoconstricting ergot alkaloids. Note the nature of the risk: not only acute poisoning but chronic low-dose exposure through contaminated food, feed and milk, with cumulative carcinogenic and immunosuppressive effects and production losses in livestock — hence strict regulatory limits in parts per billion and prevention of warm moist storage conditions in the first place."
     ],
     [
      "Chemical properties",
@@ -1849,15 +1816,15 @@
     ],
     [
      "The aflatoxin group: B, G, M and where they occur",
-     "Aflatoxins are among the most hepatocarcinogenic known, mutagenic and hepatotoxic agents, bis-furanocoumarin secondary metabolites produced primarily by some strains of Aspergillus flavus and A. parasiticus. Four main aflatoxins B1, B2, G1 and G2: B and G refer to blue and green fluorescent colours under UV on thin-layer chromatography plates, subscripts 1 and 2 to major and minor compounds. M1 and M2 in milk or milk products come from livestock consuming contaminated feed — metabolic products of B1 and B2 in the animal — also detected in urine of animals and humans. Potent liver toxins and carcinogens, B1 most toxic, intensively investigated worldwide especially in warm temperature and humidity. Found in oil seeds such as peanuts, sunflower, cotton seed and yellow corn. In Egypt widely detected in foods with contaminated samples 7–44.5%, oil seeds including peanuts and sunflower most contaminated at 27.5% and 44.5% respectively as stated. Production factors: food moisture, temperature, incubation period, darkness, pH, trace elements and sodium chloride."
+     "Aflatoxins are among the most hepatocarcinogenic known, mutagenic and hepatotoxic agents, bis-furanocoumarin secondary metabolites produced primarily by some strains of Aspergillus flavus and A. parasiticus. Four main aflatoxins B1, B2, G1 and G2: B and G refer to blue and green fluorescent colours under UV on thin-layer chromatography plates, subscripts 1 and 2 to major and minor compounds. M1 and M2 in milk or milk products come from livestock consuming contaminated feed — metabolic products of B1 and B2 in the animal — also detected in urine of animals and humans. Potent liver toxins and carcinogens, B1 most toxic, intensively investigated worldwide especially in warm temperature and humidity. Found in oil seeds such as peanuts, sunflower, cotton seed and yellow corn. In Egypt widely detected in foods with contaminated samples 7–44.5%, oil seeds including peanuts and sunflower most contaminated at 27.5% and 44.5% respectively as stated — undated material figures, not generalisable to today. Production factors: food moisture, temperature, incubation period, darkness, pH, trace elements and sodium chloride."
     ],
     [
      "Visible signs, fluorescence and regulatory limits",
-     "Yellow-green spore masses may be visible at kernel damage sites or follow an insect feeding path. Heavily damaged kernels under long-wave black light 365 nm may fluoresce bright greenish-yellow (BGYF) due to a kojic acid derivative formed by the aflatoxin-producing organism — note fluorescence is an accompanying indicator, not the toxin itself. Individual corn kernels may contain as high as 400,000 ppb, so a small sample can hide a severe hotspot. Book figures show A. flavus on artificial media with yellow-blue appearance growing on corn ear tip, and contaminated peanut and corn grains. Aflatoxin levels are regulated by the FDA at 20 ppb in food and feed; in milk of lactating animals fed contaminated feed the allowable limit is 0.5 ppb. The difference reflects children's exposure and milk as a daily food."
+     "Yellow-green spore masses may be visible at kernel damage sites or follow an insect feeding path. Heavily damaged kernels under long-wave black light 365 nm may fluoresce bright greenish-yellow (BGYF) due to a kojic acid derivative formed by the aflatoxin-producing organism — note fluorescence is an accompanying indicator, not the toxin itself. Individual corn kernels may contain as high as 400,000 ppb, so a small sample can hide a severe hotspot. Book figures show A. flavus on artificial media with yellow-blue appearance growing on corn ear tip, and contaminated peanut and corn grains. The course material gives FDA limits of 20 ppb in food and feed and 0.5 ppb in milk of lactating animals fed contaminated feed; the material's figures, which may change and are not necessarily current everywhere. The difference reflects children's exposure and milk as a daily food."
     ],
     [
      "Production ecology, toxicity and chemical properties",
-     "Grains stored at high moisture above 14% and warm temperatures above 20°C, inadequately dried, can become contaminated; keep them dry, undamaged and insect-free, since insects cause mould hot spots, and initial fungal growth can form enough metabolic moisture for further growth and toxin formation. Production on any substrate varies with fungal strain, temperature, substrate moisture and surrounding relative humidity, aeration and incubation length. Moisture is the most important factor: safe storage with no mould growth at substrate moisture in equilibrium with 70% relative humidity. A. flavus and A. parasiticus produce on pea seeds at 14–25% moisture; production regularly increases from 14% to 40%, strongly decreases 50% to 90%, then sharply at 100%, so 14% is the lower limit and 40% best for B1, B2, G1, G2. A. flavus growth temperatures minimum 6–8°C, optimum 36–38, maximum 44–46, minima and maxima affected by moisture, oxygen and nutrients, maximum higher on natural substrates than synthetic media. Field fungi Alternaria, Fusarium, Cladosporium and Pullularia invade during plant development or after maturation before harvest around 25% moisture; storage fungi, mainly Aspergillus including A. glaucus group, A. candidus, A. ochraceus and A. flavus, do not invade before harvest and require moisture equivalent to 13–18%. On corn, yellow-green appearance on kernels, high temperature and humidity favour infection, the fungus common and increasing in hot dry weather, contamination greater under drought, heat, insect, nematode and fertiliser stress, hybrids differing in levels, and irrigation, insect control and timely fertilisation reducing stress and toxin. Toxicity: animal liver disease, B1 most toxic natural chemical liver carcinogen, susceptibility varying with species, age, dose, exposure length and nutritional status; decreased milk, egg and weight production, immunosuppression, carcinogenicity and mutagenicity, only part of human liver cancer, difficulty breathing, diarrhoea and dry gangrene, reproductively reduced lactation, feed intake and weight gain. Chemically crystalline, soluble in moderately polar chloroform, methanol and dimethylsulphoxide, fluorescing under UV, dissolving in water 10–20 mg/litre, stable without light even above 100°C, chloroform or benzene solutions stable cold and dark, and the lactone ring — correction, not lactose — making them susceptible to alkaline hydrolysis with ammonia or hypochlorite for removal."
+     "Grains stored at high moisture above 14% and warm temperatures above 20°C, inadequately dried, can become contaminated; keep them dry, undamaged and insect-free, since insects cause mould hot spots, and initial fungal growth can form enough metabolic moisture for further growth and toxin formation. Production on any substrate varies with fungal strain, temperature, substrate moisture and surrounding relative humidity, aeration and incubation length. Moisture is the most important factor: safe storage with no mould growth at substrate moisture in equilibrium with 70% relative humidity. A. flavus and A. parasiticus produce on pea seeds at 14–25% moisture; production regularly increases from 14% to 40%, strongly decreases 50% to 90%, then sharply at 100%, so 14% is the lower limit and 40% best for B1, B2, G1, G2. A. flavus growth temperatures minimum 6–8°C, optimum 36–38, maximum 44–46, minima and maxima affected by moisture, oxygen and nutrients, maximum higher on natural substrates than synthetic media. Field fungi Alternaria, Fusarium, Cladosporium and Pullularia invade during plant development or after maturation before harvest around 25% moisture; storage fungi, mainly Aspergillus including A. glaucus group, A. candidus, A. ochraceus and A. flavus, do not invade before harvest and require moisture equivalent to 13–18%. On corn, yellow-green appearance on kernels, high temperature and humidity favour infection, the fungus common and increasing in hot dry weather, contamination greater under drought, heat, insect, nematode and fertiliser stress, hybrids differing in levels, and irrigation, insect control and timely fertilisation reducing stress and toxin. Toxicity: animal liver disease, B1 most toxic natural chemical liver carcinogen, susceptibility varying with species, age, dose, exposure length and nutritional status; decreased milk, egg and weight production, immunosuppression, carcinogenicity and mutagenicity, only part of human liver cancer, difficulty breathing and diarrhoea (the book's 'dry gangrene' is not a confirmed aflatoxin fingerprint; dry gangrene belongs mainly to ergot), reproductively reduced lactation, feed intake and weight gain. Chemically crystalline, soluble in moderately polar chloroform, methanol and dimethylsulphoxide, fluorescing under UV, dissolving in water 10–20 mg/litre, stable without light even above 100°C, chloroform or benzene solutions stable cold and dark, and the lactone ring — correction, not lactose — making them susceptible to alkaline hydrolysis with ammonia or hypochlorite for removal."
     ]
    ],
    "key": [
@@ -1868,7 +1835,7 @@
     "Toxicity is hepatic, carcinogenic, mutagenic and immunosuppressive, reducing milk, egg and weight production.",
     "Crystalline, UV-fluorescent, stable above 100°C without light; the lactone ring hydrolyzes in alkali with ammonia or hypochlorite.",
     "BGYF fluorescence is a kojic-acid-derivative indicator, not the toxin itself",
-    "FDA limits are 20 ppb in food and 0.5 ppb in milk"
+    "FDA limits in the course material: 20 ppb in food, 0.5 ppb in milk (may change)"
    ],
    "table": {
     "headers": [
@@ -1899,11 +1866,6 @@
      [
       "Chemical removal",
       "Alkaline hydrolysis of the lactone ring with ammonia or hypochlorite"
-     ],
-     [
-      "M1 and M2",
-      "Milk and urine",
-      "Animal metabolites of B1 and B2"
      ]
     ]
    },
@@ -2012,11 +1974,11 @@
     ],
     [
      "Fumonisin poisoning patterns and infection factors",
-     "Effects are varied: neurotoxicity, liver and kidney toxicity, carcinogenicity and immunosuppression. In horses it causes ELEM (equine leukoencephalomalacia) and liver toxicity, in pigs pulmonary oedema (PE), in rats liver cirrhosis and nodular hyperplasia, in sheep kidney and liver toxicity, and it is associated with human oesophageal cancer. General signs include hoof sloughing in cattle and horses, loss of bristles in pigs, loss of feathers in poultry, convulsions and death in a high percentage of affected animals. Dry weather early in the season followed by wet weather at silking, plus insect infestation, increases kernel infection, because insects open an entry route for both Fusarium and Aspergillus; insect-resistant hybrids may lower fumonisin levels."
+     "Effects are varied: neurotoxicity, liver and kidney toxicity, carcinogenicity and immunosuppression. In horses it causes ELEM (equine leukoencephalomalacia) and liver toxicity, in pigs pulmonary oedema (PE), in rats liver cirrhosis and nodular hyperplasia, in sheep kidney and liver toxicity, and it is associated with human oesophageal cancer. General signs include convulsions and death in a high percentage of affected animals. Hoof sloughing and loss of bristles or feathers are not a fumonisin fingerprint; they fit ergot and trichothecenes better. Dry weather early in the season followed by wet weather at silking, plus insect infestation, increases kernel infection, because insects open an entry route for both Fusarium and Aspergillus; insect-resistant hybrids may lower fumonisin levels."
     ],
     [
      "Ochratoxin and citrinin: two kidney toxins",
-     "Ochratoxin has three forms, A, B and C, produced by Penicillium and Aspergillus species. Form B is the non-chlorinated form of A, and form C is an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine, while A. carbonarius is the main species on vine fruit and releases its toxin during juice making. Ochratoxin A (OTA) is a possible human carcinogen and a nephrotoxin linked to urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus and occurs mainly in stored grains, and also in rice, maize, oats, peanuts, meat products and fruit; other producing fungi enter foods such as cheese, miso, soy sauce, sake and red pigments. Citrinin is nephrotoxic in all species tested: it causes mycotoxic nephropathy in livestock and yellow rice fever in humans, and can cause fatal kidney and liver damage; it reduces glomerular blood flow, induces pro-inflammatory genes such as COX2a, TNF-alpha and IL-1beta, opens the mitochondrial permeability pore and inhibits respiration by interfering with respiratory chain complexes, and it is a powerful antibacterial agent used as a research reagent. The book gives a level of no concern for nephrotoxicity of 0.2 microgram/kg body weight per day."
+     "Ochratoxin has three forms, A, B and C, produced by Penicillium and Aspergillus species. Form B is the non-chlorinated form of A, and form C is an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine, while A. carbonarius is the main species on vine fruit and releases its toxin during juice making. Ochratoxin A (OTA) is a possible human carcinogen and a nephrotoxin linked to urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus and occurs mainly in stored grains, and also in rice, maize, oats, peanuts, meat products and fruit; other producing fungi enter foods such as cheese, miso, soy sauce, sake and red pigments. Citrinin is nephrotoxic in all species tested: it causes mycotoxic nephropathy in livestock and yellow rice fever in humans, and can cause fatal kidney and liver damage; it reduces glomerular blood flow, induces pro-inflammatory genes such as COX2a, TNF-alpha and IL-1beta, opens the mitochondrial permeability pore and inhibits respiration by interfering with respiratory chain complexes, and it is a powerful antibacterial agent used as a research reagent. The book gives a health-based guidance value for nephrotoxicity of 0.2 microgram/kg body weight per day, given database limitations; it is not a final regulatory limit. Structurally, OTA is chlorinated, OTB is its dechlorinated form and OTC its ethyl ester; citrinin is a small polycyclic polyketide compound."
     ],
     [
      "Fumonisins: group, source and the starburst sign",
@@ -2032,7 +1994,7 @@
     ],
     [
      "Ochratoxin and citrinin: kidneys and embryonic evidence",
-     "Ochratoxin comes in three secondary-metabolite forms A, B and C produced by Penicillium and Aspergillus species: B is the non-chlorinated form of A, C an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine; A. carbonarius is the main species on vine fruit, releasing toxin during juice making. OTA is labelled a carcinogen and nephrotoxin linked to human urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine, a possible human carcinogen causing acute mammalian kidney toxicity, with acute poultry toxicity pictured in the book. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus, occurring mainly in stored grains, and by other fungi used in human foods such as grain, cheese, miso, soy sauce, sake and red pigments; natural occurrence in rice, maize, oats, peanuts, meat products and fruit. Citrinin and patulin cause histological impairment of embryonic kidneys, zebrafish embryos losing renal filtration; citrinin is nephrotoxic, reduced glomerular blood flow contributing to renal dysfunction, inducing pro-inflammatory genes COX2a, TNF-α and IL-1β, with a health-based guidance value for nephrotoxicity of 0.2 microgram/kg body weight per day given database limitations. A nephrotoxin in all species tested, causing mycotoxic nephropathy in livestock and yellow rice fever in humans and fatal kidney and liver damage, suggested as a powerful antibacterial agent and biological research reagent inducing mitochondrial permeability pore opening and inhibiting respiration by interfering with a respiratory-chain complex."
+     "Ochratoxin comes in three secondary-metabolite forms A, B and C produced by Penicillium and Aspergillus species: B is the non-chlorinated form of A, C an ethyl ester of A. Aspergillus ochraceus contaminates a wide range of commodities including beer and wine; A. carbonarius is the main species on vine fruit, releasing toxin during juice making. OTA is labelled a carcinogen and nephrotoxin linked to human urinary tract tumours, occurring in cereals, coffee, dried fruit and red wine, a possible human carcinogen causing acute mammalian kidney toxicity, with acute poultry toxicity pictured in the book. Citrinin is produced by Penicillium citrinum, P. chrysogenum, Aspergillus terreus and A. candidus, occurring mainly in stored grains, and by other fungi used in human foods such as grain, cheese, miso, soy sauce, sake and red pigments; natural occurrence in rice, maize, oats, peanuts, meat products and fruit. Citrinin and patulin cause histological impairment of embryonic kidneys, zebrafish embryos losing renal filtration; citrinin is nephrotoxic, reduced glomerular blood flow contributing to renal dysfunction, inducing pro-inflammatory genes COX2a, TNF-α and IL-1β, with a health-based guidance value for nephrotoxicity of 0.2 microgram/kg body weight per day given database limitations, not a final regulatory limit. A nephrotoxin in all species tested, causing mycotoxic nephropathy in livestock and yellow rice fever in humans and fatal kidney and liver damage, suggested as a powerful antibacterial agent and biological research reagent inducing mitochondrial permeability pore opening and inhibiting respiration by interfering with a respiratory-chain complex. Structurally OTA is chlorinated, OTB dechlorinated and OTC an ethyl ester, and citrinin is a small polycyclic polyketide."
     ]
    ],
    "key": [
@@ -2070,12 +2032,6 @@
       "P. citrinum and others",
       "Stored grains, rice",
       "Kidney (and liver)"
-     ],
-     [
-      "Citrinin",
-      "Kidney",
-      "Yellow rice fever and mycotoxic nephropathy",
-      ""
      ]
     ]
    },
@@ -2168,11 +2124,11 @@
     ],
     [
      "Patulin: the rotting-apple toxin",
-     "Patulin is a mycotoxin produced by many moulds, especially Aspergillus and Penicillium, found particularly in rotting apples and figs and in fruits such as pears and grapes; its amount in apple products measures the quality of the apples used. It is not a potent toxin, but some studies show genotoxicity that could lead to cancer, while it has not been shown to be carcinogenic, and it is reported to damage the immune system in animals. It is also a broad-spectrum antibiotic suggested for common colds, yet it causes nausea, vomiting, gastrointestinal congestion and ulceration, and is immunotoxic and neurotoxic, damaging lung, liver and kidney. It is destroyed by fermentation, so it is absent from fermented apple drinks. WHO 2004 maximum levels: 50 microgram/kg in fruit juice, 25 in solid apple products for direct consumption, and 10 in children's apple products including juice. The same pages cover penicillic acid from Penicillium and Aspergillus species, especially the A. ochraceus group, isolated from maize, beans, peanuts, tree nuts and animal feeds; it is a small lactone C8H10O4, a white water-soluble powder, antibacterial against Gram-positive and Gram-negative bacteria and antiviral and antitumour, yet carcinogenic and mutagenic, causing single-strand DNA breaks, inhibiting DNA synthesis, and damaging liver and heart."
+     "Patulin is a mycotoxin produced by many moulds, especially Aspergillus and Penicillium, found particularly in rotting apples and figs and in fruits such as pears and grapes; its amount in apple products measures the quality of the apples used. It is not a potent toxin, but some studies show genotoxicity that could lead to cancer, while it has not been shown to be carcinogenic, and it is reported to damage the immune system in animals. It is also a broad-spectrum antibiotic suggested for common colds, yet it causes nausea, vomiting, gastrointestinal congestion and ulceration, and is immunotoxic and neurotoxic, damaging lung, liver and kidney. It is destroyed by fermentation, so it is absent from fermented apple drinks. WHO maximum levels as given in the course material, attributed to 2004: 50 microgram/kg in fruit juice, 25 in solid apple products for direct consumption, and 10 in children's apple products including juice; the material's figures, which may change. The same pages cover penicillic acid from Penicillium and Aspergillus species, especially the A. ochraceus group, isolated from maize, beans, peanuts, tree nuts and animal feeds; it is a small lactone C8H10O4, a white water-soluble powder, antibacterial against Gram-positive and Gram-negative bacteria and antiviral and antitumour, yet carcinogenic and mutagenic, causing single-strand DNA breaks, inhibiting DNA synthesis, and damaging liver and heart."
     ],
     [
      "Deoxynivalenol and maize ear rots",
-     "Deoxynivalenol, DON or vomitoxin, is a mycotoxin from Fusarium species, most importantly F. graminearum (Gibberella zeae), causing Gibberella or red ear rot and stalk rot in maize and head scab in wheat, appearing reddish-pink and discolouring cob and kernels. DON reduces weight gain and suppresses feeding, especially in swine, and above 10 ppm causes vomiting and total feed refusal; FDA recommendations are at most 5 ppm in cattle and chicken feed, 1 ppm for swine, and under 1 ppm in human food, and even 1 ppm in feed can impair pig growth and cause refusal. Red ear rot favours warm wet weather after silking, is worse without rotation, after infected wheat, or with reduced tillage, and starts at the ear tip progressing to the base with husks adhering tightly. By contrast Fusarium-infected kernels are scattered among healthy-looking or insect- or bird-damaged kernels, with white to pink-salmon mould and white starburst streaking. Diplodia ear rot, from Stenocarpella maydis, has white-grey mould starting at the ear base toward the tip and bleached husks; it is not known to produce harmful mycotoxins but reduces grain test weight, yield and nutritional value. Maize is its only known host, it overwinters on maize residue, dry weather before silking followed by wet conditions at and after silking favours it, and ears are most susceptible in the first three weeks after silking."
+     "Deoxynivalenol, DON or vomitoxin, is a mycotoxin from Fusarium species, most importantly F. graminearum (Gibberella zeae), causing Gibberella or red ear rot and stalk rot in maize and head scab in wheat, appearing reddish-pink and discolouring cob and kernels. DON reduces weight gain and suppresses feeding, especially in swine, and above 10 ppm causes vomiting and total feed refusal; FDA recommendations as given in the course material are at most 5 ppm in cattle and chicken feed, 1 ppm for swine, and under 1 ppm in human food; the material's figures, which may change and are not necessarily current in every country, and even 1 ppm in feed can impair pig growth and cause refusal. Red ear rot favours warm wet weather after silking, is worse without rotation, after infected wheat, or with reduced tillage, and starts at the ear tip progressing to the base with husks adhering tightly. By contrast Fusarium-infected kernels are scattered among healthy-looking or insect- or bird-damaged kernels, with white to pink-salmon mould and white starburst streaking. Diplodia ear rot, from Stenocarpella maydis, has white-grey mould starting at the ear base toward the tip and bleached husks; it is not known to produce harmful mycotoxins but reduces grain test weight, yield and nutritional value. Maize is its only known host, it overwinters on maize residue, dry weather before silking followed by wet conditions at and after silking favours it, and ears are most susceptible in the first three weeks after silking."
     ],
     [
      "Managing maize spoilage and reducing toxins",
@@ -2184,11 +2140,11 @@
     ],
     [
      "Patulin: apple quality, limits and carcinogenicity debate",
-     "Patulin is a mycotoxin produced by a variety of moulds, particularly Aspergillus and Penicillium, commonly found in rotting apples and figs, its amount in apple products generally a measure of apple quality in production. Not a potent toxin; some studies showed genotoxicity which could lead to carcinogenicity, but it has not been shown carcinogenic and was reported to damage the immune system in animals — the debate itself is an exam point: possibly genotoxic, not confirmed carcinogen. Also an antibiotic, suggested for common colds. Destroyed by fermentation, so not found in fermented apple beverages such as cider; several countries instituted restrictions in apple products. WHO in 2004 recommended maximum 50 microgram/kg in all fruit juice, 25 in solid apple products for direct consumption, 10 for children's apple products including apple juice. Natural occurrence in apples, pears and grapes. Toxicity nausea and vomiting, gastrointestinal hyperaemia and ulceration, immunotoxic and neurotoxic, lung, liver and kidney damage, with wide-spectrum antibiotic properties."
+     "Patulin is a mycotoxin produced by a variety of moulds, particularly Aspergillus and Penicillium, commonly found in rotting apples and figs, its amount in apple products generally a measure of apple quality in production. Not a potent toxin; some studies showed genotoxicity which could lead to carcinogenicity, but it has not been shown carcinogenic and was reported to damage the immune system in animals — the debate itself is an exam point: possibly genotoxic, not confirmed carcinogen. Also an antibiotic, suggested for common colds. Destroyed by fermentation, so not found in fermented apple beverages such as cider; several countries instituted restrictions in apple products. WHO, as given in the course material and attributed to 2004, recommended maximum 50 microgram/kg in all fruit juice, 25 in solid apple products for direct consumption, 10 for children's apple products including apple juice; the material's figures, which may change. Natural occurrence in apples, pears and grapes. Toxicity nausea and vomiting, gastrointestinal hyperaemia and ulceration, immunotoxic and neurotoxic, lung, liver and kidney damage, with wide-spectrum antibiotic properties."
     ],
     [
      "Penicillic acid, DON and the three ear rots",
-     "Penicillic acid is produced by many Penicillium and Aspergillus species, particularly the Aspergillus ochraceus group, isolated from commercial maize and beans, peanuts, tree nuts, corn and animal feeds, with hepatotoxicity in experimental animals and malignant transplantable tumours in rats and mice, activity against Gram-negative bacteria such as E. coli and Gram-positive bacteria, and antiviral, antitumour and cytotoxic effects; occurrence on starchy grain corn, rice, wheat and dried beans. Formula C8H10O4, a small lactone mycotoxin, white water-soluble powder pure, hepatocarcinogen in some animal species affecting the heart, mutagenic and cytotoxic inducing single-strand DNA breaks and inhibiting DNA synthesis, irreversibly inactivating GDP-mannose dehydrogenase interrupting the committed step in alginate biosynthesis. Deoxynivalenol (DON, vomitoxin) is produced by Fusarium, most importantly F. graminearum (Gibberella zeae), causing Gibberella or red ear rot and stalk rot on corn and head scab in wheat, a reddish-pink fungus discolouring cob and kernels. It reduces weight gain and suppresses feeding especially in swine; above 10 ppm vomiting and total feed refusal; FDA recommended total feed not exceed 5 ppm for cattle and chickens, 1 ppm for swine, human food below 1 ppm. Red ear rot is favoured by warm wet weather after silking, worse without rotation, after infected wheat, and in reduced tillage. Ear picture: white mouldy Diplodia, green middle Penicillium, bottom red/pink Gibberella which can produce mycotoxins. Fusarium kernels are scattered among healthy or borer/bird-damaged kernels, white to pink/salmon mould, white streaking or star-bursting. Gibberella mould is pink, red or deep red from ear tip toward base, husks adhering tightly with mould between husk and ear, corn residue the main inoculum source, infection via silks, severe with cool wet weather in the first 21 days after silking, DON its most common toxin, swine and monogastrics most sensitive. Diplodia ear rot, Stenocarpella maydis, white to grey mould from ear base toward tip becoming light grey or brown over husks and kernels, bleached straw husks, severe in heavy corn residue and cool wet weather within 21 days after silking, ears most susceptible three weeks after silking as silks die, insect/bird damage predisposing, not known to produce harmful mycotoxins. Its sign is early bleached straw husk with raised black fruiting bodies late season if infection was early; corn its only known host, overwintering on residue, so corn-on-corn and reduced/no-till acres are at greater risk; infection enhanced by dry weather before silking then wet at and just after, insect damage from corn borer, earworm and western bean cutworm allowing entry; damage reduces test weight, yield and nutritional value. Feed with low vomitoxin 1 ppm can cause poor gain and refusal in swine; zearalenone is an oestrogen causing infertility and abortion in livestock, especially swine."
+     "Penicillic acid is produced by many Penicillium and Aspergillus species, particularly the Aspergillus ochraceus group, isolated from commercial maize and beans, peanuts, tree nuts, corn and animal feeds, with hepatotoxicity in experimental animals and malignant transplantable tumours in rats and mice, activity against Gram-negative bacteria such as E. coli and Gram-positive bacteria, and antiviral, antitumour and cytotoxic effects; occurrence on starchy grain corn, rice, wheat and dried beans. Formula C8H10O4, a small lactone mycotoxin, white water-soluble powder pure, hepatocarcinogen in some animal species affecting the heart, mutagenic and cytotoxic inducing single-strand DNA breaks and inhibiting DNA synthesis, irreversibly inactivating GDP-mannose dehydrogenase interrupting the committed step in alginate biosynthesis. Deoxynivalenol (DON, vomitoxin) is produced by Fusarium, most importantly F. graminearum (Gibberella zeae), causing Gibberella or red ear rot and stalk rot on corn and head scab in wheat, a reddish-pink fungus discolouring cob and kernels. It reduces weight gain and suppresses feeding especially in swine; above 10 ppm vomiting and total feed refusal; FDA, as in the course material, recommended total feed not exceed 5 ppm for cattle and chickens, 1 ppm for swine, human food below 1 ppm; the material's figures, which may change. Red ear rot is favoured by warm wet weather after silking, worse without rotation, after infected wheat, and in reduced tillage. Ear picture: white mouldy Diplodia, green middle Penicillium, bottom red/pink Gibberella which can produce mycotoxins. Fusarium kernels are scattered among healthy or borer/bird-damaged kernels, white to pink/salmon mould, white streaking or star-bursting. Gibberella mould is pink, red or deep red from ear tip toward base, husks adhering tightly with mould between husk and ear, corn residue the main inoculum source, infection via silks, severe with cool wet weather in the first 21 days after silking, DON its most common toxin, swine and monogastrics most sensitive. Diplodia ear rot, Stenocarpella maydis, white to grey mould from ear base toward tip becoming light grey or brown over husks and kernels, bleached straw husks, severe in heavy corn residue and cool wet weather within 21 days after silking, ears most susceptible three weeks after silking as silks die, insect/bird damage predisposing, not known to produce harmful mycotoxins. Its sign is early bleached straw husk with raised black fruiting bodies late season if infection was early; corn its only known host, overwintering on residue, so corn-on-corn and reduced/no-till acres are at greater risk; infection enhanced by dry weather before silking then wet at and just after, insect damage from corn borer, earworm and western bean cutworm allowing entry; damage reduces test weight, yield and nutritional value. Feed with low vomitoxin 1 ppm can cause poor gain and refusal in swine; zearalenone is an oestrogen causing infertility and abortion in livestock, especially swine."
     ],
     [
      "Maize management: from crop practice to 13% storage",
@@ -2241,7 +2197,7 @@
       "Penicillic acid",
       "C8H10O4",
       "Liver, heart, mutagenicity, DNA breaks",
-      ""
+      "Liver/heart toxicity and mutagenicity"
      ]
     ]
    },
@@ -2286,8 +2242,7 @@
    "mistakes": [
     "Patulin is destroyed by fermentation and absent from fermented drinks, not from fresh apple juice, which has maximum limits.",
     "Patulin and penicillic acid being antibiotics does not make them safe in food.",
-    "Diplodia cuts yield without a known toxin; do not confuse it with DON-producing Gibberella.",
-    "Diplodia ear rot is not known to produce harmful mycotoxins, unlike DON-producing Gibberella."
+    "Diplodia cuts yield without a known toxin; do not confuse it with DON-producing Gibberella."
    ],
    "summary": "Rye ergot strikes limbs or brain, rotting-apple patulin is tightly limited, and maize ear rots are read by colour and starting point and managed through moisture, insects and storage.",
    "quick": [
@@ -2336,7 +2291,7 @@
    "sections": [
     [
      "Zearalenone: a fungal oestrogen",
-     "Zearalenone is produced by numerous Fusarium species, occurs in cereal crops and derived products, and is implicated in many farm-animal mycotoxicoses, especially pigs. It is trans-zearalenone, a resorcylic acid lactone known as F-2 toxin, a non-steroidal oestrogenic molecule (phytoestrogen) owing to its complex structure. It causes reproductive disease in sexually mature sows by inhibiting follicle-stimulating hormone (FSH) secretion and release, altering oestrus cycle activity: decreased fertility, abnormal cycles, swollen vulvas and vaginitis, prolonged, skipped or irregular heats, and in cattle and swine reduced milk and mammary enlargement with skim-milk-like off-white secretion. In a reported case heifers were clinically normal seven weeks after removing affected maize. Chemically it is a white crystalline solid with blue-green fluorescence under long-wave UV at 360 nm and more intense green fluorescence, water solubility about 0.002 g/100 mL, slightly soluble in hexane and more in benzene, acetonitrile, methanol, ethanol, acetone and aqueous alkali. The pages also mention kojic acid from koji moulds such as A. oryzae and A. flavus in dried fruits like figs, antimicrobial and insecticidal yet a neurological and cardiac poison."
+     "Zearalenone is produced by numerous Fusarium species, occurs in cereal crops and derived products, and is implicated in many farm-animal mycotoxicoses, especially pigs. It is trans-zearalenone, a resorcylic acid lactone known as F-2 toxin, a non-steroidal fungal oestrogen (mycoestrogen, not a plant phytoestrogen) that binds oestrogen receptors and mimics oestrogen. It causes reproductive disease in sexually mature sows, one effect being inhibition of follicle-stimulating hormone (FSH) secretion and release, altering oestrus cycle activity: decreased fertility, abnormal cycles, swollen vulvas and vaginitis, prolonged, skipped or irregular heats, and in cattle and swine reduced milk and mammary enlargement with skim-milk-like off-white secretion. In a reported case heifers were clinically normal seven weeks after removing affected maize. Chemically it is a white crystalline solid with blue-green fluorescence under long-wave UV at 360 nm and more intense green fluorescence, water solubility about 0.002 g/100 mL, slightly soluble in hexane and more in benzene, acetonitrile, methanol, ethanol, acetone and aqueous alkali. The pages also mention kojic acid from koji moulds such as A. oryzae and A. flavus in dried fruits like figs, antimicrobial and insecticidal yet a neurological and cardiac poison."
     ],
     [
      "Sterigmatocystin and mycotoxicoses",
@@ -2352,7 +2307,7 @@
     ],
     [
      "Zearalenone, sterigmatocystin and kojic acid in detail",
-     "Zearalenone is naturally produced by Fusarium roseum and F. moniliforme; oestrogenic effect from its complex structure — terminology correction: a mycoestrogen, not a plant phytoestrogen — the primary toxin causing infertility, abortion or breeding problems, especially swine. It causes reproductive disease in sexually mature sows by inhibiting FSH secretion and release, altering normal oestrus cycle activity: decreased fertility, abnormal cycles, swollen vulvas, vaginitis; reduced milk production and mammary enlargement commonest in cattle and swine; prolonged, skipped or irregular heats; secretion like skim milk, off-white; found in corn, and seven weeks after removing affected corn all heifers were clinically normal. Properties: white crystalline solid, blue-green fluorescence under long-wave UV 360 nm and more intense green, water solubility about 0.002 g/100 ml, slightly soluble in hexane, more in benzene, acetonitrile, methylene chloride, methanol, ethanol and acetone, soluble in aqueous alkali. Trans-zearalenone, a resorcylic acid lactone also called F-2 toxin, is a nonsteroidal oestrogenic mycotoxin from numerous Fusarium species in cereal crops and derived products, implicated in farm-animal mycotoxicosis especially pigs. Sterigmatocystin is produced by A. versicolor, A. nidulans, A. sydowii and P. luteum — correcting book spellings — occurring in green coffee, beans and cheese; A. versicolor isolated from cereals and products, fruits, dried meat and grapefruit juice. Toxicity like aflatoxin B: chronic hepatic tumours in rats, pulmonary tumours in mice, laboratory animals kidney and liver damage and diarrhoea. Kojic acid from koji moulds A. oryzae and A. flavus in dried fruits like figs, antimicrobial against Gram-positive and negative, insecticide, neurological and cardiac toxic, with reproductive infertility in sheep, hyperoestrogenism and carcinogenicity as stated in an overlapping passage."
+     "Zearalenone is naturally produced by Fusarium roseum and F. moniliforme; oestrogenic because it is a mycoestrogen, not a plant phytoestrogen, binding oestrogen receptors and mimicking oestrogen — the primary toxin causing infertility, abortion or breeding problems, especially swine. It causes reproductive disease in sexually mature sows, one effect being inhibition of FSH secretion and release, altering normal oestrus cycle activity: decreased fertility, abnormal cycles, swollen vulvas, vaginitis; reduced milk production and mammary enlargement commonest in cattle and swine; prolonged, skipped or irregular heats; secretion like skim milk, off-white; found in corn, and seven weeks after removing affected corn all heifers were clinically normal. Properties: white crystalline solid, blue-green fluorescence under long-wave UV 360 nm and more intense green, water solubility about 0.002 g/100 ml, slightly soluble in hexane, more in benzene, acetonitrile, methylene chloride, methanol, ethanol and acetone, soluble in aqueous alkali. Trans-zearalenone, a resorcylic acid lactone also called F-2 toxin, is a nonsteroidal oestrogenic mycotoxin from numerous Fusarium species in cereal crops and derived products, implicated in farm-animal mycotoxicosis especially pigs. Sterigmatocystin is produced by A. versicolor, A. nidulans, A. sydowii and P. luteum — correcting book spellings — occurring in green coffee, beans and cheese; A. versicolor isolated from cereals and products, fruits, dried meat and grapefruit juice. Toxicity like aflatoxin B: chronic hepatic tumours in rats, pulmonary tumours in mice, laboratory animals kidney and liver damage and diarrhoea. Kojic acid from koji moulds A. oryzae and A. flavus in dried fruits like figs, antimicrobial against Gram-positive and negative, insecticide, neurological and cardiac toxic, The sheep-infertility, hyperoestrogenism and carcinogenicity block printed after kojic acid in the source belongs to zearalenone, not kojic acid."
     ],
     [
      "Acute and chronic mycotoxicoses by body system",
@@ -2368,7 +2323,7 @@
     ]
    ],
    "key": [
-    "Zearalenone (F-2) is a non-steroidal oestrogen inhibiting FSH, disturbing oestrus and fertility, especially in pigs.",
+    "Zearalenone (F-2) is a non-steroidal fungal oestrogen binding oestrogen receptors and mimicking oestrogen, disturbing oestrus and fertility (including FSH inhibition), especially in pigs.",
     "Sterigmatocystin resembles AFB: carcinogenic, mutagenic, liver and lung tumours in laboratory animals.",
     "Acute mycotoxicosis causes marked signs or death; chronic reduces weight, milk and eggs.",
     "Trichothecenes are not carcinogenic in the book's classification but are irritant dermal toxins.",
@@ -2447,8 +2402,7 @@
    "mistakes": [
     "Zearalenone is not a steroid hormone but a fungal molecule mimicking oestrogen.",
     "Removing fruit rot does not guarantee removing its toxin; toxin may remain in the fruit.",
-    "Insufficient fungicide can increase contamination instead of reducing it if infection is not quickly eliminated.",
-    "Insufficient fungicide can increase mycotoxins by stressing fungus without eliminating infection."
+    "Insufficient fungicide can increase contamination instead of reducing it if infection is not quickly eliminated."
    ],
    "summary": "Zearalenone strikes reproduction and sterigmatocystin resembles aflatoxin; mycotoxin effects run from carcinogenesis to skin, and control starts before contamination, not after.",
    "quick": [
@@ -2597,10 +2551,6 @@
     [
      "Okadaic acid",
      "C44H68O13 toxin accumulating in bivalves causing diarrhoea"
-    ],
-    [
-     "Ichthyotoxins",
-     "Prymnesium proteolipid toxins killing fish"
     ]
    ],
    "mistakes": [
@@ -2614,10 +2564,6 @@
     [
      "Why does cooking not protect against algal toxins?",
      "Because they are generally heat stable and not altered by cooking."
-    ],
-    [
-     "Order the death factors fastest to slowest.",
-     "VFDF, then FDF, then SDF."
     ],
     [
      "Order the three death factors by speed.",
@@ -2649,7 +2595,7 @@
    "sections": [
     [
      "PSP and NSP: sodium channels in opposite directions",
-     "Paralytic shellfish poisoning PSP comes from molluscan shellfish contaminated with saxitoxins STX, heterocyclic guanidines, about 2000 human cases yearly with 15% mortality, reported up to 15-50% by source, and implicated in bird and humpback whale deaths. STX inhibits sodium channel conductance, blocking neuronal activity mainly peripherally, so symptoms start rapidly in under an hour, elsewhere 5-30 minutes: tingling and numbness around mouth and extremities, loss of motor control, drowsiness, incoherence, and at high doses respiratory paralysis. No antidote is known; treatment is symptomatic with gastric lavage, activated charcoal and alkaline drinks favouring toxin inactivation and urinary elimination within about 24 hours, plus forced ventilation for respiratory paralysis. Neurotoxic NSP comes from brevetoxins PbTx, nine ladder-like polycyclic ether toxins binding sodium channels, altering voltage sensitivity, opening them where they should stay closed and inhibiting inactivation, so opening and activation persist. Symptoms are nausea, perioral tingling and numbness, loss of motor control and severe muscular ache; it is not documented as fatal in humans. Gymnodinium breve red tides kill many fish by cell lysis through gills and direct transfer across gill epithelium, and killed Florida manatees with possible immunosuppression."
+     "Paralytic shellfish poisoning PSP comes from molluscan shellfish contaminated with saxitoxins STX, heterocyclic guanidines, about 2000 human cases yearly with 15% mortality, reported up to 15-50% by source, and implicated in bird and humpback whale deaths. STX inhibits sodium channel conductance, blocking neuronal activity mainly peripherally, so symptoms start rapidly in under an hour, elsewhere 5-30 minutes: tingling and numbness around mouth and extremities, loss of motor control, drowsiness, incoherence, and at high doses respiratory paralysis. No antidote is known; treatment is symptomatic and the priority is emergency care with airway and breathing support and ventilation for respiratory paralysis. The book mentions gastric lavage, activated charcoal and alkaline drinks, but any lavage or charcoal is only early and under medical supervision, and alkaline drinks are not a home treatment or guaranteed measure; renal clearance is rapid, within about 24 hours. Neurotoxic NSP comes from brevetoxins PbTx, nine ladder-like polycyclic ether toxins binding sodium channels, altering voltage sensitivity, opening them where they should stay closed and inhibiting inactivation, so opening and activation persist. Symptoms are nausea, perioral tingling and numbness, loss of motor control and severe muscular ache; it is not documented as fatal in humans. Gymnodinium breve red tides kill many fish by cell lysis through gills and direct transfer across gill epithelium, and killed Florida manatees with possible immunosuppression."
     ],
     [
      "Ciguatera, DSP and ASP",
@@ -2677,7 +2623,7 @@
     ],
     [
      "Chemical, solubility and syndrome classifications, mechanisms and PSP treatment",
-     "Five chemical classes: amino-acid-like domoic acid and derivatives; purine derivatives saxitoxins; cyclic imines spirolides, gymnodimines and pinnatoxin A; linear and macrocyclic non-nitrogenous polyethers okadaic acid, pectenotoxins, azaspiracid and prymnesins; transfused polyethers brevetoxins, yessotoxins and ciguatoxins. Solubility: hydrophilic saxitoxins, domoic acid and tetrodotoxin; lipophilic okadaic acid, brevetoxins and ciguatoxins. Syndrome is the best-known classification, five: DSP okadaic acid gastrointestinal nausea, diarrhoea, vomiting, abdominal pain, chronic digestive tumours; PSP saxitoxins gastrointestinal and neurological nausea, vomiting, diarrhoea, lip tingling/numbness, gradual severe paralysis, respiratory difficulty, death by respiratory paralysis; ASP domoic acid short-term memory loss with gastrointestinal and neurological symptoms; NSP brevetoxin perioral tingling/numbness, loss of motor control, severe muscular ache and aerosol irritation; ciguatera ciguatoxin, with tetrodotoxin the only fish- rather than shellfish-transmitted toxins, diarrhoea, abdominal pain, nausea, vomiting and many neurological signs, rarely death. A syndrome group may include chemically similar toxins with different action, yessotoxins in diarrhetic group though mainly neurological. Other toxins tetrodotoxin, palytoxin and Pfiesteria toxins fit no precise syndrome. Ideal growth and production conditions studied with no clear scenario; whether phycotoxins are made by algae or symbiotic bacteria: Prorocentrum lima okadaic acid independent of bacteria, saxitoxin studies inconclusive across autotrophic dinoflagellates, freshwater cyanobacteria, macrophytes and bacteria, tetrodotoxin proved produced by symbiotic bacteria in aquatic and terrestrial organisms. Phycotoxins show antibacterial and antifungal activity inhibiting competitors. Okadaic acid inhibits protein phosphatases that dephosphorylate kinase-phosphorylated proteins; phosphorylated-protein accumulation leads to tumour promotion and smooth-muscle contraction causing diarrhoea and abdominal pain, alters morphology, induces apoptosis and cell death, modifies membrane ion currents, glucose balance, glucocorticoid-receptor resorption and T3 secretion; DSP diarrhoea from intestinal epithelial hyperphosphorylation, loss of structure and villi exposing upper crypt cells and important water loss. PSP saxitoxins about 20 molecules, among first marine toxins recognised in human intoxications, first report 1798, symptoms attributed only after 1920, name from mollusk Saxidomus giganteus where first identified, produced by temperate and tropical Alexandrium, Gymnodinium and Pyrodinium. Symptoms and treatment: oldest and most dangerous, high mortality; native Canadians knew it and prohibited mussels from contaminated areas as food taboo; worldwide North and South America, Europe, Africa and Asia, probably undetected elsewhere; characteristic symptoms not confusable with allergy or viral/bacterial pathology, first 5–30 minutes after mussels developing in precise sequence over hours, severity by dose and individual sensitivity, complete recovery in days usually, death by respiratory paralysis in severe cases, no antidote; most efficient symptomatic treatment gastric lavage, activated charcoal or alkaline drinks favouring inactivation and urinary elimination, renal clearance rapid close to 24 hours, forced ventilation counteracting respiratory paralysis."
+     "Five chemical classes: amino-acid-like domoic acid and derivatives; guanidine derivatives saxitoxins; cyclic imines spirolides, gymnodimines and pinnatoxin A; linear and macrocyclic non-nitrogenous polyethers okadaic acid, pectenotoxins, azaspiracid and prymnesins; transfused polyethers brevetoxins, yessotoxins and ciguatoxins. Solubility: hydrophilic saxitoxins, domoic acid and tetrodotoxin; lipophilic okadaic acid, brevetoxins and ciguatoxins. Syndrome is the best-known classification, five: DSP okadaic acid gastrointestinal nausea, diarrhoea, vomiting, abdominal pain, chronic digestive tumours; PSP saxitoxins gastrointestinal and neurological nausea, vomiting, diarrhoea, lip tingling/numbness, gradual severe paralysis, respiratory difficulty, death by respiratory paralysis; ASP domoic acid short-term memory loss with gastrointestinal and neurological symptoms; NSP brevetoxin perioral tingling/numbness, loss of motor control, severe muscular ache and aerosol irritation; ciguatera ciguatoxin, with tetrodotoxin the only fish- rather than shellfish-transmitted toxins, diarrhoea, abdominal pain, nausea, vomiting and many neurological signs, rarely death. A syndrome group may include chemically similar toxins with different action, yessotoxins in diarrhetic group though mainly neurological. Other toxins tetrodotoxin, palytoxin and Pfiesteria toxins fit no precise syndrome. Ideal growth and production conditions studied with no clear scenario; whether phycotoxins are made by algae or symbiotic bacteria: Prorocentrum lima okadaic acid independent of bacteria, saxitoxin studies inconclusive across autotrophic dinoflagellates, freshwater cyanobacteria, macrophytes and bacteria, tetrodotoxin proved produced by symbiotic bacteria in aquatic and terrestrial organisms. Phycotoxins show antibacterial and antifungal activity inhibiting competitors. Okadaic acid inhibits protein phosphatases that dephosphorylate kinase-phosphorylated proteins; phosphorylated-protein accumulation leads to tumour promotion and smooth-muscle contraction causing diarrhoea and abdominal pain, alters morphology, induces apoptosis and cell death, modifies membrane ion currents, glucose balance, glucocorticoid-receptor resorption and T3 secretion; DSP diarrhoea from intestinal epithelial hyperphosphorylation, loss of structure and villi exposing upper crypt cells and important water loss. PSP saxitoxins about 20 molecules, among first marine toxins recognised in human intoxications, first report 1798, symptoms attributed only after 1920, name from mollusk Saxidomus giganteus where first identified, produced by temperate and tropical Alexandrium, Gymnodinium and Pyrodinium. Symptoms and treatment: oldest and most dangerous, high mortality; native Canadians knew it and prohibited mussels from contaminated areas as food taboo; worldwide North and South America, Europe, Africa and Asia, probably undetected elsewhere; characteristic symptoms not confusable with allergy or viral/bacterial pathology, first 5–30 minutes after mussels developing in precise sequence over hours, severity by dose and individual sensitivity, complete recovery in days usually, death by respiratory paralysis in severe cases, no antidote; symptomatic treatment prioritising emergency airway/breathing support and ventilation for respiratory paralysis; the book's gastric lavage, activated charcoal and alkaline drinks are only early and under medical supervision, not home treatment, with rapid renal clearance close to 24 hours."
     ]
    ],
    "key": [
@@ -2688,7 +2634,7 @@
     "A harmful bloom needs no red water; harmful concentration is species-specific.",
     "Hydrophilic: saxitoxin and domoic acid; lipophilic: okadaic acid, brevetoxin, ciguatoxin.",
     "Saxitoxin closes sodium channels; brevetoxin opens them and blocks inactivation",
-    "No PSP antidote; symptomatic treatment, ventilation, 24-hour renal clearance"
+    "No PSP antidote: emergency breathing support and ventilation first, renal clearance about 24 hours"
    ],
    "table": {
     "headers": [
@@ -2732,7 +2678,7 @@
       "Tetrodotoxin",
       "Symbiotic bacteria",
       "Hydrophilic, fish-transmitted",
-      ""
+      "Paralysis by sodium-channel blockade"
      ]
     ]
    },
@@ -2892,7 +2838,7 @@
       "Anatoxin-a(s)",
       "Cholinesterase inhibition",
       "Organophosphate-like syndrome",
-      ""
+      "Cholinergic signs and paralysis"
      ]
     ]
    },
@@ -2928,17 +2874,12 @@
     [
      "Benthic mats",
      "Cyanobacterial growth on mud and rocks, possibly hidden in clear water"
-    ],
-    [
-     "Phycocyanin",
-     "Bluish accessory pigment characterising cyanobacteria"
     ]
    ],
    "mistakes": [
     "Clear water is not proof of safety; benthic mats may lie below the surface.",
     "A faded visible bloom does not mean toxin is gone; cell disintegration releases it dissolved.",
-    "Microcystin and okadaic acid both inhibit phosphatases but differ in environment and target.",
-    "Clear water without floating scum may hide toxic benthic mats."
+    "Microcystin and okadaic acid both inhibit phosphatases but differ in environment and target."
    ],
    "summary": "Freshwater toxins in three classes: hepatic microcystins, neurotoxic anatoxins and cytotoxin cylindrospermopsin, ignited by nutrient-rich warm blooms and curbed by cutting nutrients and exposure.",
    "quick": [
@@ -6023,8 +5964,11 @@
    "lessonId": "diphtheria",
    "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
    "question": "Subunit B of diphtheria toxin carries the enzymatic activity ribosylating EF-2. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Enzymatic activity is in A; B binds and translocates via the T domain.",
    "tag": "course",
@@ -6036,8 +5980,11 @@
    "lessonId": "diphtheria",
    "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
    "question": "Binding of subunit B's C-terminal portion to the cell receptor is irreversible. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Initial binding is irreversible, followed by receptor-mediated endocytosis.",
    "tag": "course",
@@ -6049,8 +5996,11 @@
    "lessonId": "diphtheria",
    "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
    "question": "The rare chronic diphtheria carrier may shed the organism for 6 months. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Recovery is usually within two weeks; the rare chronic carrier sheds up to 6 months.",
    "tag": "course",
@@ -6062,8 +6012,11 @@
    "lessonId": "diphtheria",
    "topic": "Diphtheria Toxin: A/B Structure, Mechanism, Disease and Diagnosis",
    "question": "C. diphtheriae is a spore-forming, capsulated rod motile by peritrichate flagella. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "It is non-sporing, non-capsulated and non-motile.",
    "tag": "course",
@@ -6361,11 +6314,11 @@
    "choices": [
     "0.0001 mg and about 60,000",
     "20 ppb and about 21,000",
-    "2.5 ng/kg and about 67,000",
-    "400,000 ppb and about 39,000"
+    "2.5 ng/kg and about 150,000 daltons",
+    "400,000 ppb and about 39,000 in a single contaminated corn kernel"
    ],
    "correctIndex": 2,
-   "explanation": "2.5 ng/kg and MW 67,000; diphtheria and aflatoxin numbers are distractors.",
+   "explanation": "2.5 ng/kg and MW about 150,000 daltons (the book's 67,000 is corrected); diphtheria and aflatoxin numbers are distractors.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -6479,8 +6432,11 @@
    "lessonId": "clostridium-tetani",
    "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
    "question": "C. tetani is capsulated and non-motile exactly like C. perfringens. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Tetani is motile non-capsulated; perfringens is the capsulated non-motile one.",
    "tag": "course",
@@ -6492,8 +6448,11 @@
    "lessonId": "clostridium-tetani",
    "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
    "question": "Tetanus is descending flaccid paralysis starting with cranial nerves. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Tetanus is rigid spasm; descending flaccid paralysis is botulism.",
    "tag": "course",
@@ -6505,8 +6464,11 @@
    "lessonId": "clostridium-tetani",
    "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
    "question": "Adding polymyxin B makes C. tetani culture medium selective because clostridia resist it. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Polymyxin B suppresses competitors while resistant clostridia grow.",
    "tag": "course",
@@ -6518,8 +6480,11 @@
    "lessonId": "clostridium-tetani",
    "topic": "Genus Clostridium and C. tetani: Tetanolysin, Tetanospasmin and Tetanus",
    "question": "Heating at 80°C for 10 minutes helps destroy non-sporing organisms before tetanus culture. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Heat kills non-sporers while resistant tetanus spores survive.",
    "tag": "course",
@@ -6560,7 +6525,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "10",
-   "explanation": "Two injections 6 weeks apart plus a third at 6–12 months give 10 years.",
+   "explanation": "Two injections 6 weeks apart plus a third at 6–12 months give 10 years as stated in the book; a dated simplified schedule, not a current vaccination protocol.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -6573,7 +6538,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "1800",
-   "explanation": "ATS is once-only emergency passive immunization, 1800 IU early after wounding.",
+   "explanation": "ATS is once-only emergency passive immunization, 1800 IU early after wounding as stated in the book; a contextual figure, not a current protocol.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -6728,7 +6693,7 @@
    "id": "tox-q245",
    "lessonId": "clostridium-perfringens",
    "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
-   "question": "Typing C. perfringens into six types A–F depends on:",
+   "question": "Typing C. perfringens into modern types A–G (six A–F in the book) depends on:",
    "choices": [
     "Spore shape and position only",
     "Colony color on tellurite",
@@ -6736,7 +6701,7 @@
     "Fluorescence under ultraviolet light"
    ],
    "correctIndex": 2,
-   "explanation": "Types are toxin-based and toxins are antigenic, typed with antitoxic sera.",
+   "explanation": "Types are toxin-based and toxins are antigenic, typed with antitoxic sera; modern F is for enterotoxin CPE and G for NetB.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -6782,12 +6747,12 @@
    "question": "C. perfringens enterotoxin causes food poisoning by:",
    "choices": [
     "Blocking acetylcholine paralyzing the gut flaccidly",
-    "Hypersecretion of water and electrolytes into the gut lumen causing diarrhea, often from warmed meat",
+    "Binding claudins and forming pores admitting calcium, damaging intestinal cells with water/electrolyte loss, often from warmed meat",
     "Cleaving desmoglein-1 separating the gut wall",
     "Activating T cells causing shock"
    ],
    "correctIndex": 1,
-   "explanation": "Secretory diarrhea from contaminated warmed meat dishes is the enterotoxin picture.",
+   "explanation": "CPE binds claudins, forms pores and admits calcium, damaging the cell; diarrhoea from contaminated warmed meat dishes, not raised cAMP.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -6935,8 +6900,11 @@
    "lessonId": "clostridium-perfringens",
    "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
    "question": "C. perfringens produces at least 12 distinct toxins besides many enzymes. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Richness of toxins and enzymes underlies its varied disease pictures.",
    "tag": "course",
@@ -6948,8 +6916,11 @@
    "lessonId": "clostridium-perfringens",
    "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
    "question": "Alpha toxin is produced by only some C. perfringens strains, not all. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Alpha toxin is produced by all strains and is the most important.",
    "tag": "course",
@@ -6961,8 +6932,11 @@
    "lessonId": "clostridium-perfringens",
    "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
    "question": "Gas gangrene incubation period is 7 hours to 6 weeks. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "A wide range depending on wound, spore load and oxygen conditions.",
    "tag": "course",
@@ -6974,8 +6948,11 @@
    "lessonId": "clostridium-perfringens",
    "topic": "Clostridium perfringens: Types, Toxins, Enzymes and Gas Gangrene",
    "question": "C. perfringens spores are sensitive to common disinfectants and easily destroyed by them. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Spores resist common disinfectants; autoclaving 121°C/18 min kills them.",
    "tag": "course",
@@ -7093,8 +7070,8 @@
    "question": "Briefly compare alpha toxin and enterotoxin in C. perfringens.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Alpha is a lethal lecithinase in all strains causing gangrene toxemia, detected by Nagler; enterotoxin causes water/electrolyte secretion and food-poisoning diarrhea from warmed meat.",
-   "explanation": "Alpha is a lethal lecithinase in all strains causing gangrene toxemia, detected by Nagler; enterotoxin causes water/electrolyte secretion and food-poisoning diarrhea from warmed meat.",
+   "answer": "Alpha is a lethal lecithinase in all strains causing gangrene toxemia, detected by Nagler; enterotoxin CPE binds claudins and forms pores admitting calcium, damaging intestinal cells and causing food-poisoning diarrhoea from warmed meat.",
+   "explanation": "Alpha is a lethal lecithinase in all strains causing gangrene toxemia, detected by Nagler; enterotoxin CPE binds claudins and forms pores admitting calcium, damaging intestinal cells and causing food-poisoning diarrhoea from warmed meat.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -7277,7 +7254,7 @@
     "Subcutaneously 1800 IU like ATS"
    ],
    "correctIndex": 2,
-   "explanation": "Timing is critical; with guanidine and artificial respiration fatality fell 65% to 25%.",
+   "explanation": "Timing is critical; with guanidine and artificial respiration fatality fell 65% to 25% as stated in the book, dated contextual figures, not a current protocol.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7391,8 +7368,11 @@
    "lessonId": "botulinum-staph",
    "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
    "question": "Botulinum toxin is heat-labile, destroyed by boiling 20 minutes, while its spore is resistant. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Resistant spore versus labile toxin is key to canning safety.",
    "tag": "course",
@@ -7404,8 +7384,11 @@
    "lessonId": "botulinum-staph",
    "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
    "question": "The botulism patient is usually febrile with early loss of sensation and cognition. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Usually afebrile with intact sensation and cognition.",
    "tag": "course",
@@ -7417,8 +7400,11 @@
    "lessonId": "botulinum-staph",
    "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
    "question": "All C. botulinum types are lactose-negative and produce H2S. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "They also ferment glucose and maltose with acid and gas.",
    "tag": "course",
@@ -7430,8 +7416,11 @@
    "lessonId": "botulinum-staph",
    "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
    "question": "Staphylococcal enterotoxins are destroyed by moderate cooking heat after forming in food. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Fairly heat-stable and remain active even if bacteria are killed.",
    "tag": "course",
@@ -7468,11 +7457,11 @@
    "id": "tox-q293",
    "lessonId": "botulinum-staph",
    "topic": "C. botulinum, Botulinum Toxin and Flaccid Paralysis, and Staphylococcal Toxins",
-   "question": "Complete: early antitoxin, guanidine and artificial respiration cut botulism fatality from 65% to ......%.",
+   "question": "Complete: early antitoxin, guanidine and artificial respiration cut botulism fatality as stated in the book from 65% to ......%.",
    "choices": [],
    "correctIndex": null,
    "answer": "25",
-   "explanation": "Fatality fell from 65% to 25%; respiratory support with early antitoxin drives the reduction.",
+   "explanation": "Fatality fell from 65% to 25% as stated in the book; dated contextual figures, the constants being early antitoxin and respiratory support.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -7679,10 +7668,10 @@
     "ADP-ribosylation of EF-2",
     "Calmodulin adenylate cyclase activity",
     "Desmoglein-1 cleavage",
-    "Zinc-dependent protease cleaving synaptobrevin"
+    "Zinc-dependent protease cleaving SNARE proteins, botulinum substrate varying by type"
    ],
    "correctIndex": 3,
-   "explanation": "Same substrate; site of action, peripheral versus central, differs.",
+   "explanation": "Both are zinc proteases on SNARE proteins: botulinum A/E on SNAP-25, C on syntaxin, other types on synaptobrevin, and tetanus on synaptobrevin; site of action, peripheral versus central, differs.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7801,7 +7790,7 @@
     "Synaptobrevin paralyzing colon"
    ],
    "correctIndex": 1,
-   "explanation": "Disabling Rho dismantles the cytoskeleton and kills colon cells.",
+   "explanation": "Glucosylating Rho inactivates it, dismantling the actin cytoskeleton and killing colon cells.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -7847,8 +7836,11 @@
    "lessonId": "enzymatic-toxins",
    "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
    "question": "Superantigens such as TSST-1 are enzymes cleaving specific cellular substrates. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Not enzymes; harm is immune over-activation of lymphocytes and macrophages.",
    "tag": "course",
@@ -7860,8 +7852,11 @@
    "lessonId": "enzymatic-toxins",
    "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
    "question": "Diphtheria and Shiga toxins both stop protein synthesis by different mechanisms. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "EF-2 ribosylation versus 28S rRNA adenine cleavage.",
    "tag": "course",
@@ -7873,8 +7868,11 @@
    "lessonId": "enzymatic-toxins",
    "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
    "question": "S. aureus leukocidin targets cholesterol and causes strep throat. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Leukocidin targets phagocyte membrane in pyogenic infections; strep throat is streptolysin O.",
    "tag": "course",
@@ -7886,8 +7884,11 @@
    "lessonId": "enzymatic-toxins",
    "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
    "question": "Staphylococcal alpha toxin subunits assemble an ion channel in the plasma membrane. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "An oligomeric pore-forming structure causing abscesses.",
    "tag": "course",
@@ -7911,11 +7912,11 @@
    "id": "tox-q322",
    "lessonId": "enzymatic-toxins",
    "topic": "Enzymatic Toxins: ADP-Ribosylation, Proteases and Pore-Forming Toxins",
-   "question": "Complete: the synaptic vesicle protein cleaved by botulinum and tetanus toxins is ......",
+   "question": "Complete: the synaptic vesicle protein cleaved by tetanospasmin and some botulinum types is ......",
    "choices": [],
    "correctIndex": null,
-   "answer": "synaptobrevin",
-   "explanation": "Synaptobrevin; its cleavage prevents vesicle fusion and transmitter release.",
+   "answer": "synaptobrevin (VAMP)",
+   "explanation": "Synaptobrevin (VAMP) for tetanus and some botulinum types; A/E cleave SNAP-25 and C cleaves syntaxin, and cleaving any prevents vesicle fusion and transmitter release.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -8121,7 +8122,7 @@
     "Washed leafy vegetables"
    ],
    "correctIndex": 0,
-   "explanation": "In Egypt sunflower 44.5% and peanut 27.5% of samples were contaminated.",
+   "explanation": "In Egypt sunflower 44.5% and peanut 27.5% of samples were contaminated — undated course-material figures, not generalisable to today.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -8232,7 +8233,7 @@
    "id": "tox-q343",
    "lessonId": "mycotoxins-aflatoxin",
    "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
-   "question": "FDA aflatoxin limits in food/feed and milk:",
+   "question": "FDA aflatoxin limits in food/feed and milk as given in the course material:",
    "choices": [
     "0.5 ppb and 20 ppb",
     "400,000 ppb and 20 ppb",
@@ -8240,7 +8241,7 @@
     "20 ppb and 0.5 ppb"
    ],
    "correctIndex": 3,
-   "explanation": "Milk is stricter at 0.5; 400,000 is the max found in one corn kernel.",
+   "explanation": "Milk is stricter at 0.5; 400,000 is the max found in one corn kernel. The material's figures, which may change and are not necessarily current in every country.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -8303,8 +8304,11 @@
    "lessonId": "mycotoxins-aflatoxin",
    "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
    "question": "Ordinary cooking above 100°C easily destroys aflatoxin. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Stable without light even above 100°C; dry-storage prevention is essential.",
    "tag": "course",
@@ -8316,8 +8320,11 @@
    "lessonId": "mycotoxins-aflatoxin",
    "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
    "question": "A single corn kernel may contain up to 400,000 ppb aflatoxin. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "Highly uneven contamination makes sorting and testing important.",
    "tag": "course",
@@ -8329,8 +8336,11 @@
    "lessonId": "mycotoxins-aflatoxin",
    "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
    "question": "Aflatoxins are immunosuppressive, mutagenic, carcinogenic and reduce milk, egg and weight production. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
    "answer": "True",
    "explanation": "A chronic production and health risk, not only acute poisoning.",
    "tag": "course",
@@ -8342,8 +8352,11 @@
    "lessonId": "mycotoxins-aflatoxin",
    "topic": "Mycotoxins and Aflatoxins: Sources, Toxicity and Chemical Properties",
    "question": "Aflatoxin water solubility is very high so it washes off grain with water. (True / False).",
-   "choices": [],
-   "correctIndex": null,
+   "choices": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
    "answer": "False",
    "explanation": "Aqueous solubility is limited, 10–20 mg/litre; it dissolves in moderately polar solvents.",
    "tag": "course",
@@ -8436,7 +8449,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "0.5",
-   "explanation": "Milk 0.5 ppb; food and feed 20 ppb.",
+   "explanation": "Milk 0.5 ppb; food and feed 20 ppb, as in the course material; limits may change.",
    "tag": "course",
    "type": "correct-word",
    "difficulty": "hard"
@@ -8538,7 +8551,7 @@
    "question": "A maize kernel shows no mark but comes from an F. verticillioides field; correct conclusion?",
    "choices": [
     "Certainly sound because starburst is absent",
-    "Certainly contaminated with ochratoxin not fumonisin as given in the context of these pages",
+    "Certainly contaminated with ochratoxin not fumonisin however heavily the field was infected",
     "It may be contaminated because the fungus can live endophytically without a mark",
     "Safe if washed with water before milling"
    ],
@@ -8588,9 +8601,9 @@
    "topic": "Fumonisins, Ochratoxin and Citrinin",
    "question": "The relation of OTB and OTC to OTA is:",
    "choices": [
-    "OTB is an ethyl ester and OTC is dechlorinated",
+    "OTB is an ethyl ester and OTC is dechlorinated in all three ochratoxin forms",
     "Both are more chlorinated forms than OTA",
-    "OTB is from Fusarium and OTC from Claviceps in the case described here",
+    "OTB is from Fusarium and OTC from Claviceps",
     "OTB is dechlorinated and OTC is an ethyl ester"
    ],
    "correctIndex": 3,
@@ -8605,7 +8618,7 @@
    "topic": "Fumonisins, Ochratoxin and Citrinin",
    "question": "Which commodity and fungus pair in grape ochratoxin contamination?",
    "choices": [
-    "Coffee with Fusarium verticillioides during roasting within the scope of this lesson",
+    "Coffee with Fusarium verticillioides during roasting during roasting of green coffee beans",
     "Vine fruit with Aspergillus carbonarius during juice making",
     "Rice with Penicillium citrinum during storage",
     "Apples with Claviceps purpurea during fermentation"
@@ -8622,9 +8635,9 @@
    "topic": "Fumonisins, Ochratoxin and Citrinin",
    "question": "Which description best fits OTA human hazard?",
    "choices": [
-    "Proven carcinogen and sodium-blocking neurotoxin when the signs are read together",
+    "Proven carcinogen and sodium-blocking neurotoxin",
     "Possible carcinogen and nephrotoxin linked to urinary tract tumours",
-    "Non-carcinogen and purely hepatic with no kidney effect when the signs are read together",
+    "Non-carcinogen and purely hepatic with no kidney effect with rapid respiratory paralysis like saxitoxin",
     "Oestrogen inhibiting FSH and disturbing oestrus"
    ],
    "correctIndex": 1,
@@ -8639,7 +8652,7 @@
    "topic": "Fumonisins, Ochratoxin and Citrinin",
    "question": "Citrinin occurs mainly in:",
    "choices": [
-    "Fresh vine fruit only during juicing as given in the context of these pages",
+    "Fresh vine fruit only during juicing fresh, when pressed for juice making",
     "Shellfish filtering seawater",
     "Stored grains such as rice, maize and oats",
     "Rye infected with sclerotia"
@@ -8708,12 +8721,12 @@
    "question": "The 0.2 microgram/kg/day level in the book concerns:",
    "choices": [
     "Patulin limit in children's juice",
-    "Level of no concern for citrinin nephrotoxicity",
+    "Health-based guidance value for citrinin nephrotoxicity",
     "Lethal DON dose for swine",
     "OTA limit in red wine"
    ],
    "correctIndex": 1,
-   "explanation": "The level of no concern for citrinin kidney toxicity.",
+   "explanation": "A health-based guidance value for citrinin kidney toxicity given database limitations, not a final regulatory limit.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -8725,7 +8738,7 @@
    "question": "Scenario: horses ate white-streaked maize and developed neurological signs and brain white-matter softening; toxin and mechanism?",
    "choices": [
     "Ochratoxin inhibiting liver phosphatases",
-    "Citrinin blocking sodium channels when the signs are read together",
+    "Citrinin blocking sodium channels",
     "Fumonisin inhibiting ceramide synthase",
     "Ergot constricting limb vessels"
    ],
@@ -8950,8 +8963,8 @@
    "choices": [
     "In rotting-apple moulds",
     "In the sclerotia of Claviceps species",
-    "In water-filtering shellfish in this type of exposure",
-    "In benthic cyanobacterial mats in this type of exposure"
+    "In water-filtering shellfish",
+    "In benthic cyanobacterial mats in rotting apples and figs in store"
    ],
    "correctIndex": 1,
    "explanation": "Sclerotia carry the alkaloids.",
@@ -8983,9 +8996,9 @@
    "question": "Gangrenous and convulsive ergotism target respectively:",
    "choices": [
     "Limb blood supply and central nervous system",
-    "Kidney and liver in the case described here within the scope of this lesson",
+    "Kidney and liver in the gangrenous form alone, without convulsions",
     "Gut and lung",
-    "Skin and eyes in the case described here within the scope of this lesson"
+    "Skin and eyes"
    ],
    "correctIndex": 0,
    "explanation": "The two classic ergotism forms.",
@@ -9000,7 +9013,7 @@
    "question": "St Anthony's Fire name came from:",
    "choices": [
     "Red bloom water",
-    "Red ear rot colour within the scope of this lesson",
+    "Red ear rot colour from red seawater during a bloom",
     "Burning sensation in victims' limbs",
     "Grain storage heat"
    ],
@@ -9065,7 +9078,7 @@
    "id": "tox-q398",
    "lessonId": "ergot-patulin",
    "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
-   "question": "WHO patulin limits juice/solid/children in microgram/kg:",
+   "question": "WHO patulin limits as given in the course material, attributed to 2004, juice/solid/children in microgram/kg:",
    "choices": [
     "10 / 25 / 50",
     "50 / 25 / 10",
@@ -9073,7 +9086,7 @@
     "50 / 10 / 25"
    ],
    "correctIndex": 1,
-   "explanation": "Children strictest at 10.",
+   "explanation": "Children strictest at 10; the material's figures attributed to 2004, which may change.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -9084,9 +9097,9 @@
    "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
    "question": "Which statement accurately gives patulin carcinogenicity in the book?",
    "choices": [
-    "Proven carcinogen exactly like aflatoxin in the case described here",
+    "Proven carcinogen exactly like aflatoxin exactly like aflatoxin B1 in the liver",
     "Genotoxic in some studies, not shown carcinogenic",
-    "No genotoxic or immune toxicity at all in the case described here",
+    "No genotoxic or immune toxicity at all",
     "Liver carcinogen via bile carrier"
    ],
    "correctIndex": 1,
@@ -9101,7 +9114,7 @@
    "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
    "question": "Penicillic acid combines:",
    "choices": [
-    "Oestrogenicity, FSH and oestrus disturbance within the scope of this lesson when the signs are read together",
+    "Oestrogenicity, FSH and oestrus disturbance with oestrogenic infertility in sows",
     "Sodium blockade and respiratory paralysis",
     "Broad antibacterial action with carcinogenic mutagenic liver and heart toxicity",
     "Ceramide synthase inhibition and ELEM"
@@ -9119,9 +9132,9 @@
    "question": "DON above 10 ppm in feed causes, especially in swine:",
    "choices": [
     "Vomiting and total feed refusal",
-    "Limb gangrene when the signs are read together",
+    "Limb gangrene",
     "Memory loss",
-    "Yellow rice fever when the signs are read together"
+    "Yellow rice fever with limb gangrene and hoof sloughing"
    ],
    "correctIndex": 0,
    "explanation": "Vomitoxin named for its effect.",
@@ -9133,15 +9146,15 @@
    "id": "tox-q402",
    "lessonId": "ergot-patulin",
    "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
-   "question": "FDA DON limits cattle-chicken/swine/human ppm:",
+   "question": "FDA DON limits as given in the course material, cattle-chicken/swine/human ppm:",
    "choices": [
-    "1 / 5 / 10 as given in the context of these pages",
+    "1 / 5 / 10 for cattle, chickens, swine and humans",
     "10 / 5 / 1",
     "5 / 10 / 1",
     "5 / 1 / under 1"
    ],
    "correctIndex": 3,
-   "explanation": "Swine and humans most sensitive.",
+   "explanation": "Swine and humans most sensitive; the material's figures, which may change and are not necessarily current in every country.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -9153,7 +9166,7 @@
    "question": "Gibberella red rot starts from:",
    "choices": [
     "Ear base toward tip with white-grey mould",
-    "Only scattered kernels with starburst in this type of exposure",
+    "Only scattered kernels with starburst",
     "Only bleached husks with black bodies",
     "Ear tip toward base with pink-red mould"
    ],
@@ -9172,7 +9185,7 @@
     "DON production and pig vomiting",
     "Reduced weight, yield and nutritional value with no known harmful toxin",
     "Fish ciguatoxin production",
-    "Nephropathy and yellow rice fever when close alternatives are compared in the case described here"
+    "Nephropathy and yellow rice fever with vomiting and total feed refusal"
    ],
    "correctIndex": 1,
    "explanation": "Crop harm, no known toxin.",
@@ -9209,7 +9222,7 @@
     "Ochratoxin, limit 5 ppm"
    ],
    "correctIndex": 0,
-   "explanation": "Pink tip mould and pig vomiting mean DON.",
+   "explanation": "Pink tip mould and pig vomiting mean DON, swine limit 1 ppm as in the course material.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -9248,7 +9261,7 @@
    "id": "tox-q409",
    "lessonId": "ergot-patulin",
    "topic": "Ergot, Patulin and Maize/Wheat Spoilage",
-   "question": "A. flavus and F. moniliforme do not grow in grain below 12-13% moisture (true / false).",
+   "question": "A. flavus and F. verticillioides (old name F. moniliforme) do not grow in grain below 12-13% moisture (true / false).",
    "choices": [
     "True",
     "False"
@@ -9347,7 +9360,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "10",
-   "explanation": "50 general juice, 10 children.",
+   "explanation": "50 general juice, 10 children, as in the course material attributed to WHO 2004.",
    "tag": "course",
    "type": "correct-word",
    "difficulty": "hard"
@@ -9411,12 +9424,12 @@
    "question": "Chemically and hormonally zearalenone is:",
    "choices": [
     "Gangrenous ergot alkaloid",
-    "Resorcylic acid lactone F-2, non-steroidal oestrogenic",
+    "Resorcylic acid lactone F-2, non-steroidal fungal oestrogen binding oestrogen receptors",
     "Sodium-blocking guanidine",
     "Ladder polyether reef-fish toxin"
    ],
    "correctIndex": 1,
-   "explanation": "F-2 is a non-steroidal fungal oestrogen.",
+   "explanation": "F-2 is a non-steroidal mycoestrogen mimicking oestrogen through its receptors, not a plant phytoestrogen.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -9429,11 +9442,11 @@
    "choices": [
     "Blocking peripheral sodium channels",
     "Inhibiting ceramide synthase",
-    "Hyperphosphorylating intestinal epithelium as given in the context of these pages",
-    "Inhibiting FSH secretion, altering oestrus cycle activity"
+    "Hyperphosphorylating intestinal epithelium at peripheral nerve endings with descending flaccid paralysis starting cranially",
+    "Mimicking oestrogen through its receptors, altering oestrus cycle activity, one effect being FSH inhibition"
    ],
    "correctIndex": 3,
-   "explanation": "FSH is the reproductive mechanism key.",
+   "explanation": "It binds oestrogen receptors and mimics oestrogen; FSH inhibition is one effect, not the sole mechanism.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -9445,9 +9458,9 @@
    "question": "Which sign does not fit zearalenone in cattle and swine?",
    "choices": [
     "Permanent short-term memory loss and hippocampal seizures",
-    "Reduced milk and mammary enlargement in this type of exposure",
+    "Reduced milk and mammary enlargement",
     "Swollen vulva and vaginitis",
-    "Prolonged, skipped or irregular heats in this type of exposure"
+    "Prolonged, skipped or irregular heats in sexually mature female swine"
    ],
    "correctIndex": 0,
    "explanation": "Memory loss marks ASP, not zearalenone.",
@@ -9478,10 +9491,10 @@
    "topic": "Zearalenone, Sterigmatocystin, Effects and Control",
    "question": "Sterigmatocystin producers and commodities:",
    "choices": [
-    "Claviceps in rye and bread in the case described here within the scope of this lesson",
+    "Claviceps in rye and bread",
     "Gambierdiscus in reef fish",
     "A. versicolor and others in green coffee, beans and cheese",
-    "Pseudo-nitzschia in shellfish in the case described here within the scope of this lesson"
+    "Pseudo-nitzschia in shellfish in rye infected with black sclerotia"
    ],
    "correctIndex": 2,
    "explanation": "Sterigmatocystin marks coffee and cheese.",
@@ -9497,7 +9510,7 @@
    "choices": [
     "Aflatoxin B: carcinogenic, mutagenic, liver and lung tumours",
     "Patulin as only a food limit",
-    "Saxitoxin respiratory paralysis within the scope of this lesson",
+    "Saxitoxin respiratory paralysis in shellfish concentrating saxitoxin",
     "Zearalenone oestrogenicity only"
    ],
    "correctIndex": 0,
@@ -9512,9 +9525,9 @@
    "topic": "Zearalenone, Sterigmatocystin, Effects and Control",
    "question": "Kojic acid combines:",
    "choices": [
-    "Oestrogen, FSH and pig infertility when the signs are read together as given in the context of these pages",
+    "Oestrogen, FSH and pig infertility with sheep infertility and clear hyperoestrogenism",
     "Sodium blockade and memory loss",
-    "Nephrotoxin and yellow rice fever when the signs are read together as given in the context of these pages",
+    "Nephrotoxin and yellow rice fever",
     "Antimicrobial and insecticidal with neurological and cardiac toxicity"
    ],
    "correctIndex": 3,
@@ -9598,7 +9611,7 @@
    "question": "Which elements stimulate and inhibit aflatoxin formation?",
    "choices": [
     "Cadmium stimulates, zinc inhibits",
-    "Phenols stimulate, carbohydrate inhibits within the scope of this lesson",
+    "Phenols stimulate, carbohydrate inhibits in the fungal growth medium on grain",
     "High protein always strongly stimulates",
     "Magnesium and zinc stimulate, cadmium inhibits"
    ],
@@ -9614,8 +9627,8 @@
    "topic": "Zearalenone, Sterigmatocystin, Effects and Control",
    "question": "Secondary prevention starts when:",
    "choices": [
-    "Before any infestation or contamination when the signs are read together",
-    "Heavy infestation where re-drying is useless when the signs are read together",
+    "Before any infestation or contamination",
+    "Heavy infestation where re-drying is useless after eating the contaminated product",
     "After eating contaminated product",
     "Early fungal invasion begins in the commodity"
    ],
@@ -9634,7 +9647,7 @@
     "Planting resistant variety before season",
     "Refining poor peanut oil by absorption and alkalinisation to remove aflatoxin",
     "Lowering seed moisture after harvest",
-    "Controlling store insects with approved insecticide as given in the context of these pages"
+    "Controlling store insects with approved insecticide before the planting season in the field"
    ],
    "correctIndex": 1,
    "explanation": "Tertiary treats heavily contaminated product or destroys it.",
@@ -9649,12 +9662,12 @@
    "question": "Scenario: sows with swollen vulvas, irregular heats and low fertility on maize; toxin and mechanism?",
    "choices": [
     "DON causing vomiting and feed refusal",
-    "Fumonisin inhibiting ceramide synthase",
-    "Zearalenone inhibiting FSH",
+    "Fumonisin inhibiting ceramide synthase with vomiting and feed refusal in swine",
+    "Zearalenone mimicking oestrogen through its receptors",
     "OTA poisoning kidney"
    ],
    "correctIndex": 2,
-   "explanation": "Oestrogenic reproductive fingerprint.",
+   "explanation": "Oestrogenic reproductive fingerprint: oestrogen-receptor binding and mimicry, one effect being FSH inhibition.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -9666,7 +9679,7 @@
    "question": "Scenario: damp store with early mould in grain not yet heavily infested; correct secondary action?",
    "choices": [
     "Re-dry, remove contaminated seeds and protect from continued growth",
-    "Immediate complete destruction as only option when close alternatives are compared",
+    "Immediate complete destruction as only option at once, without redrying or sorting",
     "Leave moisture so toxin balances out",
     "Mill all into pig feed"
    ],
@@ -9744,7 +9757,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "F-2",
-   "explanation": "F-2 fungal oestrogen.",
+   "explanation": "F-2 fungal oestrogen binding oestrogen receptors.",
    "tag": "course",
    "type": "completion",
    "difficulty": "hard"
@@ -9796,7 +9809,7 @@
    "choices": [],
    "correctIndex": null,
    "answer": "FSH",
-   "explanation": "FSH is the targeted oestrus hormone.",
+   "explanation": "FSH is affected within oestrogen mimicry through its receptors, disturbing oestrus.",
    "tag": "course",
    "type": "correct-word",
    "difficulty": "medium"
@@ -9872,10 +9885,10 @@
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
    "question": "The three algal toxin sources are:",
    "choices": [
-    "Claviceps, Fusarium and Penicillium in the case described here",
+    "Claviceps, Fusarium and Penicillium",
     "Cyanobacteria, dinoflagellates and diatoms",
     "Bacteria, protozoa and viruses",
-    "Yeasts, bread mould and only red algae in the case described here"
+    "Yeasts, bread mould and only red algae in damp stored grain in warehouses"
    ],
    "correctIndex": 1,
    "explanation": "Three main producers.",
@@ -9889,7 +9902,7 @@
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
    "question": "Why does cooking not protect from marine algal toxins?",
    "choices": [
-    "They dissolve in boiling water and concentrate within the scope of this lesson",
+    "They dissolve in boiling water and concentrate in shellfish cooking water, concentrating toxin",
     "Cooking heat itself produces them",
     "They convert to toxic proteins on boiling",
     "Generally heat stable and not altered by cooking"
@@ -9974,9 +9987,9 @@
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
    "question": "SDF is associated with:",
    "choices": [
-    "Anabaena and minute alkaloid in the case described here within the scope of this lesson",
+    "Anabaena and minute alkaloid",
     "Gonyaulax and PSP shellfish",
-    "Prymnesium and red-cell lysis in the case described here within the scope of this lesson",
+    "Prymnesium and red-cell lysis with an alkaloid killing mice in minutes",
     "Bacteria grown with blue-green algae, killing in 24-48 hours"
    ],
    "correctIndex": 3,
@@ -9991,7 +10004,7 @@
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
    "question": "VFDF from Anabaena flos-aquae is:",
    "choices": [
-    "Polypeptide 30-60 minutes within the scope of this lesson when the signs are read together",
+    "Polypeptide 30-60 minutes in early laboratory-grown cells",
     "Alkaloid killing mice in 2-10 minutes after purified injection",
     "Fish-only proteolipid",
     "Memory amino acid"
@@ -10008,9 +10021,9 @@
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
    "question": "Aphanizomenon in the book is:",
    "choices": [
-    "Weakest of all, kills no livestock when the signs are read together as given in the context of these pages",
+    "Weakest of all, kills no livestock and never kills cattle drinking the water",
     "More toxic than Microcystis and Anabaena, one fraction resembling saxitoxin",
-    "Apple patulin producer when the signs are read together as given in the context of these pages",
+    "Apple patulin producer",
     "The sole ASP diatom"
    ],
    "correctIndex": 1,
@@ -10026,12 +10039,12 @@
    "question": "Gonyaulax catenella causes PSP through:",
    "choices": [
     "High-level carnivorous reef fish",
-    "Only cyanobacterial scum drinking water as given in the context of these pages",
+    "Only cyanobacterial scum drinking water in high-level carnivorous reef fish",
     "Shellfish feeding on toxic algae and concentrating saxitoxin",
     "Contaminated flour bread"
    ],
    "correctIndex": 2,
-   "explanation": "Filtering concentrating shellfish.",
+   "explanation": "Filtering concentrating shellfish; Gonyaulax is the old name, now Alexandrium.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "medium"
@@ -10043,8 +10056,8 @@
    "question": "Correct PSP symptom sequence:",
    "choices": [
     "Numb lips, tongue and fingers, then limbs and neck, dizziness, respiratory failure",
-    "Three-day diarrhoea then permanent memory loss in this type of exposure when close alternatives are compared",
-    "Burning limbs and gangrene then convulsions in this type of exposure when close alternatives are compared",
+    "Three-day diarrhoea then permanent memory loss then permanent short-term memory loss",
+    "Burning limbs and gangrene then convulsions",
     "Swollen vulva and disturbed oestrus"
    ],
    "correctIndex": 0,
@@ -10172,7 +10185,7 @@
    "id": "tox-q469",
    "lessonId": "algal-toxins-intro",
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
-   "question": "Gymnodinium breve is a coastal dinoflagellate concentrating in fish tissues, intestine and muscles (true / false).",
+   "question": "Gymnodinium breve (modern name Karenia brevis) is a coastal dinoflagellate concentrating in fish tissues, intestine and muscles (true / false).",
    "choices": [
     "True",
     "False"
@@ -10215,7 +10228,7 @@
    "id": "tox-q472",
    "lessonId": "algal-toxins-intro",
    "topic": "Algal Toxins: Sources, Anabaena and Saxitoxin",
-   "question": "Complete: the heat-stable non-protein Gonyaulax toxin is ......",
+   "question": "Complete: the heat-stable non-protein Gonyaulax (now Alexandrium) toxin is ......",
    "choices": [],
    "correctIndex": null,
    "answer": "saxitoxin",
@@ -10296,7 +10309,7 @@
    "question": "Explain the PSP chain from algal bloom to respiratory death.",
    "choices": [],
    "correctIndex": null,
-   "answer": "Suitable conditions rapidly multiply Gonyaulax reddening water, shellfish filter water and feed on algae concentrating saxitoxin, humans eat them developing mouth and limb numbness, lost coordination and possible respiratory-failure death in 2-12 hours.",
+   "answer": "Suitable conditions rapidly multiply Gonyaulax (now Alexandrium) reddening water, shellfish filter water and feed on algae concentrating saxitoxin, humans eat them developing mouth and limb numbness, lost coordination and possible respiratory-failure death in 2-12 hours.",
    "explanation": "Bloom, filtration, concentration, paralysis.",
    "tag": "course",
    "type": "short-answer",
@@ -10336,8 +10349,8 @@
    "choices": [
     "Both fully close the channel",
     "PSP inhibits conductance, NSP opens and prevents inactivation",
-    "PSP opens prolonged, NSP closes in this type of exposure when close alternatives are compared",
-    "Both inhibit intestinal phosphatases in this type of exposure"
+    "PSP opens prolonged, NSP closes",
+    "Both inhibit intestinal phosphatases in peripheral nerve sodium channels"
    ],
    "correctIndex": 1,
    "explanation": "Opposite directions at one channel.",
@@ -10385,7 +10398,7 @@
    "topic": "The Five Marine Toxin Syndromes and Their Classification",
    "question": "Original ciguatoxin source and vehicle:",
    "choices": [
-    "Pseudo-nitzschia then shellfish within the scope of this lesson",
+    "Pseudo-nitzschia then shellfish then filtering shellfish concentrating toxin",
     "Claviceps then rye bread",
     "Gambierdiscus toxicus then carnivorous reef fish",
     "Microcystis then drinking water"
@@ -10490,7 +10503,7 @@
     "Only visual and auditory cortex",
     "Only cerebellum and brainstem",
     "CA1 and CA3, learning and memory centre",
-    "Spinal cord and peripheral nerves within the scope of this lesson"
+    "Spinal cord and peripheral nerves in visual and auditory cortex only"
    ],
    "correctIndex": 2,
    "explanation": "Short-term memory is lost.",
@@ -10505,8 +10518,8 @@
    "question": "Harmful bloom without redness is exemplified by:",
    "choices": [
     "Alexandrium tamarense PSP toxin below 10^3 cells/L",
-    "Gyrodinium above 10^7 with red tide when the signs are read together",
-    "Microcystis shore scum when the signs are read together",
+    "Gyrodinium above 10^7 with red tide with an obvious red tide colouring water",
+    "Microcystis shore scum",
     "Diplodia white mould"
    ],
    "correctIndex": 0,
@@ -10521,7 +10534,7 @@
    "topic": "The Five Marine Toxin Syndromes and Their Classification",
    "question": "Human causes of HAB spread:",
    "choices": [
-    "Only apple fermentation and grain drying as given in the context of these pages",
+    "Only apple fermentation and grain drying in dry grain stores after harvest",
     "Only rye growing and bread",
     "High zooplankton grazing and high CO2",
     "Ballast water, shellfish transfer, eutrophication, pollution and climate"
@@ -10538,8 +10551,8 @@
    "topic": "The Five Marine Toxin Syndromes and Their Classification",
    "question": "Hydrophilic versus lipophilic:",
    "choices": [
-    "Okadaic acid and brevetoxin versus saxitoxin and domoic acid in this type of exposure",
-    "All hydrophilic only in this type of exposure when close alternatives are compared",
+    "Okadaic acid and brevetoxin versus saxitoxin and domoic acid in all five marine toxins without exception",
+    "All hydrophilic only",
     "All lipophilic only",
     "Saxitoxin and domoic acid versus okadaic acid, brevetoxin and ciguatoxin"
    ],
@@ -10557,7 +10570,7 @@
    "choices": [
     "Hepatic biliary",
     "Neurological not diarrhetic",
-    "Oestrogenic reproductive when close alternatives are compared",
+    "Oestrogenic reproductive with temperature reversal and itching",
     "Peripheral gangrenous"
    ],
    "correctIndex": 1,
@@ -10572,8 +10585,8 @@
    "topic": "The Five Marine Toxin Syndromes and Their Classification",
    "question": "Scenario: reef barracuda eater with diarrhoea after 4 hours then temperature reversal and itching next day; diagnosis?",
    "choices": [
-    "DSP in the case described here",
-    "ASP in the case described here",
+    "DSP by okadaic acid from filtering shellfish",
+    "ASP",
     "Ciguatera",
     "NSP"
    ],
@@ -10591,7 +10604,7 @@
    "choices": [
     "DSP by okadaic acid",
     "PSP by saxitoxin",
-    "ASP by domoic acid within the scope of this lesson",
+    "ASP by domoic acid by saxitoxin blocking sodium channels",
     "Ciguatera by fish"
    ],
    "correctIndex": 0,
@@ -10610,7 +10623,7 @@
     "False"
    ],
    "correctIndex": 0,
-   "explanation": "True: lavage, charcoal, alkali and forced ventilation.",
+   "explanation": "True: no antidote; priority is emergency airway/breathing support and ventilation for respiratory paralysis, any lavage or charcoal only early and under medical supervision, no home alkaline drinks.",
    "tag": "course",
    "type": "true-false",
    "difficulty": "medium"
@@ -10847,7 +10860,7 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Cumulative nodularins mean:",
    "choices": [
-    "Single dose always kills in minutes when close alternatives are compared",
+    "Single dose always kills in minutes",
     "No liver effect at any repetition",
     "A single oral dose caused no liver damage, but the same dose daily injured the liver",
     "Fully destroyed by fermentation"
@@ -10864,8 +10877,8 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Anatoxin-a and a(s) respectively:",
    "choices": [
-    "Inhibits cholinesterase and mimics acetylcholine",
-    "Blocks sodium and inhibits phosphatase in the case described here",
+    "Inhibits cholinesterase and mimics acetylcholine at peripheral cholinergic synapses",
+    "Blocks sodium and inhibits phosphatase",
     "Mimics acetylcholine and inhibits cholinesterase",
     "Inhibits FSH and mimics oestrogen"
    ],
@@ -10883,7 +10896,7 @@
    "choices": [
     "Anatoxin-a(s) cholinesterase inhibitor",
     "Microcystin phosphatase inhibitor",
-    "Cylindrospermopsin protein blocker within the scope of this lesson",
+    "Cylindrospermopsin protein blocker in human liver via a bile transporter",
     "Zearalenone FSH inhibitor"
    ],
    "correctIndex": 0,
@@ -10898,8 +10911,8 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Cylindrospermopsin blocks:",
    "choices": [
-    "Only sphinganine acylation when the signs are read together",
-    "Only sodium channel opening when the signs are read together",
+    "Only sphinganine acylation",
+    "Only sodium channel opening in the cellular ceramide-building pathway",
     "Only FSH secretion",
     "Protein and glutathione synthesis, binding DNA/RNA"
    ],
@@ -10915,7 +10928,7 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Cylindrospermopsin genetic damage includes:",
    "choices": [
-    "Temperature reversal and itching as given in the context of these pages",
+    "Temperature reversal and itching with temperature-sensation reversal and itching",
     "DNA strand breaks and whole-chromosome loss",
     "Limb gangrene",
     "Swollen vulva"
@@ -10932,9 +10945,9 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Cyanobacteria are intermediate algae-bacteria because they are:",
    "choices": [
-    "Eukaryotic with cellulose wall and sexual reproduction in this type of exposure",
+    "Eukaryotic with cellulose wall and sexual reproduction with a cellulose wall and clear sexual reproduction",
     "Photosynthetic with bacterial structure, no membrane nucleus, blue phycocyanin",
-    "Non-photosynthetic with ergot alkaloids in this type of exposure when close alternatives are compared",
+    "Non-photosynthetic with ergot alkaloids",
     "Diatom-like with silica and domoic acid"
    ],
    "correctIndex": 1,
@@ -10949,7 +10962,7 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Optimal freshwater bloom conditions:",
    "choices": [
-    "Cold turbulent water, low nutrients, high grazing when close alternatives are compared",
+    "Cold turbulent water, low nutrients, high grazing with low nutrients and high zooplankton grazing",
     "Darkness, high CO2, no nutrients",
     "Stable warm water, high nutrients and pH, low CO2 and grazing",
     "Dry grain at 12% moisture"
@@ -11017,7 +11030,7 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Presence of a potentially toxic cyanobacterial species means:",
    "choices": [
-    "Certain toxin always without testing as given in the context of these pages",
+    "Certain toxin always without testing without any testing of actual toxin",
     "Toxin not proved because wild strains mix toxic and non-toxic",
     "Certain absence of toxin",
     "Only microcystin, never neurotoxin"
@@ -11034,10 +11047,10 @@
    "topic": "Freshwater Toxins, Microcystins and Blooms",
    "question": "Scenario: waterskier inhaled bloom aerosol with liver concern; toxin and route?",
    "choices": [
-    "Patulin apple fermentation in this type of exposure",
+    "Patulin apple fermentation from partly fermented rotting apples",
     "DON pig feed",
     "Microcystins, highly toxic intranasal exposure",
-    "Ciguatoxin reef fish in this type of exposure when close alternatives are compared"
+    "Ciguatoxin reef fish"
    ],
    "correctIndex": 2,
    "explanation": "Water aerosol and microcystin liver.",
@@ -11052,7 +11065,7 @@
    "question": "Scenario: clear lake without scum but dogs ate shore mats and were poisoned; explanation?",
    "choices": [
     "Benthic mats washed ashore and scavenged by animals",
-    "PSP filtering shellfish when close alternatives are compared",
+    "PSP filtering shellfish from filtering shellfish concentrating saxitoxin",
     "Ergot rye bread",
     "DSP okadaic acid"
    ],
@@ -11757,7 +11770,7 @@
     "A citrinin-like kidney toxin"
    ],
    "correctIndex": 2,
-   "explanation": "A resorcylic acid lactone from Fusarium.",
+   "explanation": "A resorcylic acid lactone from Fusarium, a mycoestrogen binding oestrogen receptors.",
    "tag": "course",
    "type": "mcq",
    "difficulty": "hard"
@@ -12187,7 +12200,7 @@
   {
    "id": "tox-c54",
    "front": "Enterotoxin",
-   "back": "Toxin causing hypersecretion of water and electrolytes in the intestine and food-poisoning diarrhea",
+   "back": "Toxin binding claudins and forming pores admitting calcium, damaging intestinal cells and causing food-poisoning diarrhea",
    "lessonId": "clostridium-perfringens"
   },
   {
@@ -12247,7 +12260,7 @@
   {
    "id": "tox-c64",
    "front": "Synaptobrevin",
-   "back": "Synaptic vesicle protein cleaved by botulinum and tetanus toxins, stopping transmitter release",
+   "back": "Synaptic vesicle protein (VAMP) cleaved by tetanospasmin and some botulinum types; A/E cleave SNAP-25 and C cleaves syntaxin",
    "lessonId": "enzymatic-toxins"
   },
   {
@@ -12373,7 +12386,7 @@
   {
    "id": "tox-c85",
    "front": "Zearalenone",
-   "back": "F-2 fungal oestrogen from Fusarium inhibiting FSH",
+   "back": "F-2 fungal oestrogen from Fusarium binding oestrogen receptors and mimicking oestrogen",
    "lessonId": "mycotoxin-effects-control"
   },
   {
@@ -12421,7 +12434,7 @@
   {
    "id": "tox-c93",
    "front": "FDF",
-   "back": "Fast Death Factor from Microcystis killing mice in 30-60 minutes",
+   "back": "Fast Death Factor, an acyclic polypeptide from Microcystis killing mice in 30-60 minutes",
    "lessonId": "algal-toxins-intro"
   },
   {
