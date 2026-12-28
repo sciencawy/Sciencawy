@@ -177,12 +177,13 @@
       esc(titleOfSlug(selectedSlug)) + " — " +
       S.t("ليلة الامتحان", "exam night") + "</h2>" +
       '<p class="form-status">' +
-      S.t("الدروس: " + lessons.length +
+      (pickedInfo.total ? S.t("الدروس: " + lessons.length +
           " • أسئلة فعلية موثقة من امتحانات سابقة في المقرر: " + pickedInfo.total +
           " • المعروض هنا أهم " + pickedInfo.picked.length + " منها موزعة على الدروس",
         "Lessons: " + lessons.length +
           " • Documented past-exam questions in this course: " + pickedInfo.total +
-          " • Showing the top " + pickedInfo.picked.length + " of them, spread across lessons") +
+          " • Showing the top " + pickedInfo.picked.length + " of them, spread across lessons")
+        : S.t("الدروس: " + lessons.length, "Lessons: " + lessons.length)) +
       "</p>" + linksHtml() + "</div>";
 
     // تركيز الامتحان
@@ -228,7 +229,7 @@
     var revealedCount = pickedInfo.picked.filter(function (q) {
       return revealed[q.id];
     }).length;
-    html += '<h2 style="margin:34px 0 6px">' +
+    if (pickedInfo.total) html += '<h2 style="margin:34px 0 6px">' +
       S.t("أهم أسئلة فعلية موثقة", "Top documented past-exam questions") + "</h2><p>" +
       S.t("أسئلة جت فعلًا في امتحانات سابقة ومذكور مصدر كل سؤال. فكّر في الإجابة الأول، وبعدين اضغط عشان تشوفها.",
         "Questions that really appeared in past exams, each with its source. Think of your answer first, then tap to reveal it.") +
@@ -243,14 +244,7 @@
         ? Math.round(revealedCount / pickedInfo.picked.length * 100) : 0) +
       '%"></span></div>';
 
-    if (!pickedInfo.picked.length) {
-      html += '<div class="empty-state"><h2>' +
-        S.t("لسه مفيش أسئلة فعلية موثقة للمقرر ده",
-          "No documented past-exam questions for this course yet") +
-        "</h2><p>" + S.t("راجع النقاط والأخطاء الشائعة فوق، ودرّب نفسك من بنك الأسئلة.",
-          "Review the key points and common mistakes above, and practise from the question bank.") +
-        "</p></div>";
-    } else {
+    if (pickedInfo.picked.length) {
       html += pickedInfo.picked.map(function (q, i) {
         var isOpen = Boolean(revealed[q.id]);
         var card = '<article class="card" style="margin-bottom:16px">' +

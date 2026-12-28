@@ -20,7 +20,9 @@
     { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins" }
   ];
 
+  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0};
   var courses = FALLBACK_COURSES.slice();
+  function hasActual(slug){var c=courses.filter(function(x){return x.slug===slug;})[0];var n=c&&typeof c.actualQuestions==="number"?c.actualQuestions:ACTUAL[slug];return n>0;}
   var slugParam = new URLSearchParams(location.search).get("slug");
   var phase = "setup"; // setup | running | done
   var selectedSlug = ALLOWED.indexOf(slugParam) !== -1 ? slugParam : "molecular-biology";
@@ -144,6 +146,7 @@
 
   // ---------- شاشة الإعداد ----------
   function renderSetup() {
+    if (selectedMode === "past" && !hasActual(selectedSlug)) selectedMode = "all";
     applyCourseTheme();
     var durationMin = selectedCount; // دقيقة لكل سؤال
     var html = '<div class="card"><h2 style="margin-top:0">' +
@@ -165,7 +168,7 @@
       '<select id="exam-mode">' +
       [["all", S.t("كل بنك الأسئلة", "Whole question bank")],
        ["past", S.t("امتحانات فعلية محفوظة بس", "Saved past-exam questions only")],
-       ["mistakes", S.t("أخطائي المحفوظة بس", "My saved mistakes only")]].map(function (pair) {
+       ["mistakes", S.t("أخطائي المحفوظة بس", "My saved mistakes only")]].filter(function(pair){return pair[0]!=="past"||hasActual(selectedSlug);}).map(function (pair) {
         return '<option value="' + pair[0] + '"' + (pair[0] === selectedMode ? " selected" : "") +
           ">" + esc(pair[1]) + "</option>";
       }).join("") + "</select></div></div>" +

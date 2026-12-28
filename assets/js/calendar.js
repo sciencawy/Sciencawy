@@ -103,7 +103,9 @@
   var root = document.querySelector("[data-calendar]");
   if (!root) return;
 
+  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0};
   var courses = FALLBACK_COURSES.slice();
+  function hasActual(course){var n=course&&typeof course.actualQuestions==="number"?course.actualQuestions:ACTUAL[course&&course.slug];return n>0;}
   var dates = loadDates();
   var savedOnce = hasSavedDates();
   var statusKind = ""; // "" | saved | invalid، وبتتعاد صياغتها مع اللغة
@@ -185,8 +187,8 @@
       S.t("افتح المقرر", "Open the course") + "</a>" +
       '<a class="btn btn-secondary" href="night.html?slug=' + esc(slug) + '">' +
       S.t("ليلة الامتحان", "Exam eve") + "</a>" +
-      '<a class="btn btn-secondary" href="exam.html?slug=' + esc(slug) + '&mode=past">' +
-      S.t("امتحان فعلي مؤقت", "Timed past-exam test") + "</a></div>";
+      (hasActual(course) ? '<a class="btn btn-secondary" href="exam.html?slug=' + esc(slug) + '&mode=past">' +
+      S.t("امتحان فعلي مؤقت", "Timed past-exam test") + "</a>" : "") + "</div>";
 
     if (plan.kind === "past") {
       return '<p class="notice">' + S.t(
@@ -202,8 +204,8 @@
     }
     if (plan.kind === "eve") {
       return "<p>" + S.t(
-        "النهاردة ليلة الامتحان. ما تبدأش دروس جديدة: راجع البطاقات، وحل امتحان فعلي مؤقت، ونام بدري.",
-        "Tonight is exam eve. Do not start new lessons: review the flashcards, take a timed past-exam test, and sleep early.") +
+        hasActual(course) ? "النهاردة ليلة الامتحان. ما تبدأش دروس جديدة: راجع البطاقات، وحل امتحان فعلي مؤقت، ونام بدري." : "النهاردة ليلة الامتحان. ما تبدأش دروس جديدة: راجع البطاقات وأخطائك، ونام بدري.",
+        hasActual(course) ? "Tonight is exam eve. Do not start new lessons: review the flashcards, take a timed past-exam test, and sleep early." : "Tonight is exam eve. Do not start new lessons: review the flashcards and your mistakes, and sleep early.") +
         "</p>" + links;
     }
     var perDayText = (Math.round(plan.perDay * 10) / 10).toString();
@@ -232,12 +234,12 @@
         daysWord(plan.contentDays) + " of studying: about " + perDayText +
         " lessons/day — " + distribution) + "</p>" +
       "<p>" + S.t(
-        "ليلة الامتحان (" + fmtDate(plan.eveDate) + ") مراجعة خفيفة بس: بطاقات وأخطاء وامتحان فعلي مؤقت، من غير دروس جديدة.",
-        "Exam eve (" + fmtDate(plan.eveDate) + ") is light review only: flashcards, mistakes and a timed past-exam test, with no new lessons.") + "</p>";
+        hasActual(course) ? "ليلة الامتحان (" + fmtDate(plan.eveDate) + ") مراجعة خفيفة بس: بطاقات وأخطاء وامتحان فعلي مؤقت، من غير دروس جديدة." : "ليلة الامتحان (" + fmtDate(plan.eveDate) + ") مراجعة خفيفة بس: بطاقات وأخطاء، من غير دروس جديدة.",
+        hasActual(course) ? "Exam eve (" + fmtDate(plan.eveDate) + ") is light review only: flashcards, mistakes and a timed past-exam test, with no new lessons." : "Exam eve (" + fmtDate(plan.eveDate) + ") is light review only: flashcards and mistakes, with no new lessons.") + "</p>";
     if (plan.intensive) {
       html += '<p class="notice">' + S.t(
-        "الحمل ده تقيل (" + perDayText + " درس/يوم). الخطة دي حسابية بس ومش وعد إنها تكفي؛ ركّز على الدروس الأعلى نقاطًا في الامتحانات الفعلية وافتح خطة المذاكرة اليومية للتفاصيل.",
-        "This load is heavy (" + perDayText + " lessons/day). This plan is only arithmetic, not a promise it will be enough; focus on the highest-scoring lessons in past exams and open the daily study plan for details.") + "</p>";
+        hasActual(course) ? "الحمل ده تقيل (" + perDayText + " درس/يوم). الخطة دي حسابية بس ومش وعد إنها تكفي؛ ركّز على الدروس الأعلى نقاطًا في الامتحانات الفعلية وافتح خطة المذاكرة اليومية للتفاصيل." : "الحمل ده تقيل (" + perDayText + " درس/يوم). الخطة دي حسابية بس ومش وعد إنها تكفي؛ ركّز على أهم نقاط كل درس وافتح خطة المذاكرة اليومية للتفاصيل.",
+        hasActual(course) ? "This load is heavy (" + perDayText + " lessons/day). This plan is only arithmetic, not a promise it will be enough; focus on the highest-scoring lessons in past exams and open the daily study plan for details." : "This load is heavy (" + perDayText + " lessons/day). This plan is only arithmetic, not a promise it will be enough; focus on each lesson's key points and open the daily study plan for details.") + "</p>";
     }
     return html + links;
   }

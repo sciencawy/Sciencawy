@@ -28,6 +28,7 @@
   }
   function guidanceHtml(data, slug) {
     var st = stats(data);
+    if (!st.past) return ""; // مفيش أسئلة فعلية: الجزئية كلها تتشال
     var max = st.rows.length ? st.rows[0].count : 1;
     var bars = st.rows.slice(0, 6).map(function (r) {
       return '<div class="train-bar-row"><a href="course.html?slug=' + esc(slug) + "#lesson-" +
