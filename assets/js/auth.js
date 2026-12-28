@@ -39,6 +39,13 @@
     showAccountActions(session);
     if (message) status.textContent = message;
     var user = (session && session.user) || {};
+    if (!(G.isAdminEmail && G.isAdminEmail(user.email)) &&
+        !(G.isGoogleUser && G.isGoogleUser(user))) {
+      status.textContent = S.t(
+        "قبل ما تملأ بياناتك وتدخل المقررات لازم تسجل دخولك بحساب جوجل. اضغط زر تسجيل الدخول بحساب جوجل فوق.",
+        "Before completing your profile and opening courses, sign in with your Google account using the Google button above.");
+      return;
+    }
     if (G.isAdminEmail && G.isAdminEmail(user.email)) {
       window.location.replace(returnTo || "admin.html");
       return;
@@ -55,7 +62,7 @@
     status.textContent = S.t("لحظة، بنراجع بياناتك…", "One moment, checking your profile…");
     var fields = (G.requiredProfileFields || []).concat([
       "id", "email", "full_name", "cohort", "university_other", "faculty_other",
-      "department_other", "profile_completed_at"
+      "academic_year_other", "department_other", "program_type_other", "how_heard_other", "profile_completed_at"
     ]).join(",");
     fetch(S.config.SUPABASE_URL.replace(/\/$/, "") +
       "/rest/v1/profiles?id=eq." + encodeURIComponent(user.id) +
@@ -109,15 +116,15 @@
                                      "Welcome, you are logged in with Google."));
           });
         }).catch(function () {
-          status.textContent = S.t("الدخول بجوجل ما كملش. جرّب تاني أو ادخل بالإيميل.",
-                                    "Google sign-in did not complete. Try again or log in with email.");
+          status.textContent = S.t("الدخول بجوجل ما كملش. جرّب تاني.",
+                                    "Google sign-in did not complete. Please try again.");
         });
       }
     }
     if (errorText) {
       status.textContent = S.t(
-        "الدخول بجوجل مش متاح دلوقتي من خدمة الحسابات. ادخل بالإيميل وكلمة المرور، أو جرّب جوجل تاني بعد شوية.",
-        "Google sign-in is not available from the accounts service right now. Log in with email and password, or try Google again later.");
+        "الدخول بجوجل لسه مش مفعّل من خدمة الحسابات، والتفعيل واقف على إعداد مزوّد جوجل من الإدارة.",
+        "Google sign-in is not enabled yet in the accounts service; activation depends on the admin configuring the Google provider.");
       try {
         window.history.replaceState(null, "", window.location.pathname +
           (returnTo ? "?return=" + encodeURIComponent(returnTo) : ""));

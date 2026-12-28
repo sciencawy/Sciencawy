@@ -392,6 +392,15 @@
       esc(S.t("تسجيل الدخول", "Log in")) + "</a></p></div>";
     return;
   }
+  if (!isAdmin && !(G.isGoogleUser && G.isGoogleUser(user))) {
+    root.innerHTML = '<div class="feedback-form"><p>' + esc(S.t(
+      "قبل ما تملأ بياناتك لازم تسجل دخولك بحساب جوجل الأول.",
+      "Before filling in your profile, you must sign in with your Google account first.")) +
+      '</p><p><a class="btn btn-primary" href="login.html' +
+      (returnTo ? "?return=" + encodeURIComponent(returnTo) : "") + '">' +
+      esc(S.t("تسجيل الدخول بحساب جوجل", "Sign in with Google")) + "</a></p></div>";
+    return;
+  }
   if (adminEditId && !isAdmin) {
     root.innerHTML = '<div class="feedback-form"><p>' + esc(S.t(
       "تعديل بيانات طالب تاني متاح لإدارة ساينساوي فقط.",

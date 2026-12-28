@@ -20,6 +20,15 @@
     "department", "program_type", "how_heard"
   ];
 
+  function isGoogleUser(user) {
+    if (!user) return false;
+    var meta = user.app_metadata || {};
+    if (meta.provider === "google") return true;
+    if (Array.isArray(meta.providers) && meta.providers.indexOf("google") !== -1) return true;
+    return Array.isArray(user.identities) && user.identities.some(function (i) {
+      return i && i.provider === "google";
+    });
+  }
   function isAdminEmail(email) {
     return ADMIN_EMAILS.indexOf(String(email || "").trim().toLowerCase()) !== -1;
   }
@@ -91,7 +100,7 @@
 
   window.SciencawyGuard = {
     guarded: GUARDED, safeReturn: safeReturn, adminEmails: ADMIN_EMAILS.slice(),
-    isAdminEmail: isAdminEmail, requiredProfileFields: REQUIRED_PROFILE_FIELDS.slice(),
+    isAdminEmail: isAdminEmail, isGoogleUser: isGoogleUser, requiredProfileFields: REQUIRED_PROFILE_FIELDS.slice(),
     missingProfileFields: missingProfileFields, isProfileComplete: isProfileComplete,
     normalizePhone: normalizePhone, isValidEgyptianMobile: isValidEgyptianMobile,
     readProfileCache: readProfileCache, writeProfileCache: writeProfileCache,
@@ -120,6 +129,8 @@
   var userId = user.id || null;
   var email = user.email || "";
   var admin = isAdminEmail(email);
+  // إكمال البيانات والمقررات للطالب بعد دخول جوجل تحديدًا (الإدارة مستثناة).
+  if (!admin && !isGoogleUser(user)) { toLogin(); return; }
 
   // لوحة الإدارة للإيميلين فقط في الواجهة، وRLS بيمنع قراءة بيانات غيرهم فعليًا.
   if (page === "admin.html" && !admin) {
@@ -235,6 +246,7 @@
           }));
         } catch (e) {}
         if (freshUser && isAdminEmail(freshUser.email)) { show(); return; }
+        if (!isGoogleUser(freshUser)) { toLogin(); return; }
         if (page === "admin.html") { window.location.replace("courses.html"); return; }
         userId = (freshUser && freshUser.id) || userId;
         localProfile = cachedProfile(userId);
