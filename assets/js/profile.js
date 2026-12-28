@@ -1,4 +1,4 @@
-// ساينساوي — إكمال بيانات الطالب وتعديلها (على غرار بيانات NGD Academy).
+// ساينساوي — إكمال بيانات الطالب الأساسية وتعديلها.
 // الحفظ الأساسي في جدول profiles في Supabase (RLS: الطالب لبياناته فقط،
 // والإيميلان الإداريان لكل الطلاب). لو أعمدة الترقية لسه مش موجودة في
 // القاعدة، بيتحفظ احتياطي محلي واضح الرسالة ولا يُدّعى الحفظ السحابي.
@@ -48,21 +48,12 @@
     "علم الحيوان والكيمياء", "علم النبات والكيمياء", "الكيمياء والفيزياء",
     "الرياضيات وعلوم الحاسب", "الجيولوجيا والكيمياء", "شعبة عامة", "أخرى"
   ];
-  var GOVERNORATES = [
-    "القاهرة", "الجيزة", "الإسكندرية", "الدقهلية", "البحر الأحمر", "البحيرة",
-    "الفيوم", "الغربية", "الإسماعيلية", "المنوفية", "المنيا", "القليوبية",
-    "الوادي الجديد", "السويس", "أسوان", "أسيوط", "بني سويف", "بورسعيد",
-    "دمياط", "الشرقية", "جنوب سيناء", "كفر الشيخ", "مطروح", "الأقصر",
-    "قنا", "شمال سيناء", "سوهاج", "خارج مصر"
-  ];
 
   function opts(list) { return list.map(function (v) { return [v, v]; }); }
   // [key, labelAr, labelEn, type, required, options, hintAr, hintEn, autocomplete]
   var FIELDS = [
-    ["name_ar", "الاسم بالعربي (رباعي لو أمكن)", "Full name in Arabic", "text", true, null,
+    ["name_ar", "الاسم بالعربي", "Full name in Arabic", "text", true, null,
       "زي ما هو مكتوب في الكارنيه.", "As written on your student ID.", "name"],
-    ["name_en", "الاسم بالإنجليزي (للشهادات)", "Name in English (for certificates)", "text", true, null,
-      "حروف إنجليزية بس.", "English letters only.", "name"],
     ["email", "البريد الإلكتروني", "Email", "email", true, null,
       "من حساب الدخول، ومش بيتعدل من هنا.", "From your login account; not editable here.", "email"],
     ["whatsapp", "رقم الواتساب", "WhatsApp number", "tel", true, null,
@@ -73,26 +64,7 @@
     ["faculty_other", "اسم الكلية (لو اخترت أخرى)", "Faculty name (if other)", "text", false, null, "", "", ""],
     ["academic_year", "الفرقة / السنة الدراسية", "Academic year", "select", true, opts(YEARS), "", "", ""],
     ["department", "القسم / الشعبة / التخصص", "Department / division / major", "select", true, opts(DEPARTMENTS), "", "", ""],
-    ["department_other", "اسم القسم (لو اخترت أخرى)", "Department name (if other)", "text", false, null, "", "", ""],
-    ["governorate", "المحافظة", "Governorate", "select", true, opts(GOVERNORATES), "", "", "address-level1"],
-    ["city", "المدينة / المركز", "City / district", "text", true, null, "", "", "address-level2"],
-    ["gender", "النوع", "Gender", "select", false,
-      [["ذكر", "ذكر / Male"], ["أنثى", "أنثى / Female"], ["أفضل عدم الذكر", "أفضل عدم الذكر / Prefer not to say"]], "", "", "sex"],
-    ["birth_date", "تاريخ الميلاد", "Date of birth", "date", false, null, "", "", "bday"],
-    ["program_type", "نوع البرنامج", "Program type", "select", false,
-      opts(["عام", "خاص / بمصروفات", "ساعات معتمدة", "مميز", "أخرى"]), "", "", ""],
-    ["study_language", "لغة الدراسة / الشعبة", "Study language / section", "select", false,
-      opts(["عربي", "إنجليزي", "عربي وإنجليزي"]), "", "", ""],
-    ["specialization", "تخصص دقيق / مسار", "Specialization / track", "text", false, null,
-      "مثال: كيمياء تحليلية، حشرات طبية…", "E.g. analytical chemistry, medical entomology…", ""],
-    ["second_department", "قسم ثانٍ / تخصص فرعي", "Second department / minor", "text", false, null, "", "", ""],
-    ["expected_graduation_year", "سنة التخرج المتوقعة", "Expected graduation year", "number", false, null, "", "", ""],
-    ["alt_phone", "رقم هاتف بديل", "Alternative phone", "tel", false, null, "", "", "tel"],
-    ["telegram", "حساب تيليجرام", "Telegram username", "text", false, null, "@username", "@username", ""],
-    ["how_heard", "عرفت ساينساوي منين؟", "How did you hear about Sciencawy?", "select", false,
-      opts(["زميل أو صديق", "جروب الكلية", "فيسبوك", "واتساب", "تيليجرام", "بحث جوجل", "أخرى"]), "", "", ""],
-    ["interests", "المهارات والاهتمامات والمقررات اللي محتاجها", "Skills, interests and courses you need", "textarea", false, null, "", "", ""],
-    ["notes", "ملاحظات إضافية", "Additional notes", "textarea", false, null, "", "", ""]
+    ["department_other", "اسم القسم (لو اخترت أخرى)", "Department name (if other)", "text", false, null, "", "", ""]
   ];
   var ALL_KEYS = FIELDS.map(function (f) { return f[0]; });
 
@@ -135,10 +107,9 @@
         html += '<input id="pf-' + key + '" name="' + key + '" type="' + type + '" value="' + esc(val) + '"' +
           (required ? " required" : "") +
           (key === "email" ? " readonly" : "") +
-          (key === "whatsapp" || key === "alt_phone" ? ' inputmode="tel" dir="ltr"' : "") +
-          (key === "name_en" || key === "telegram" ? ' dir="ltr"' : "") +
+          (key === "whatsapp" ? ' inputmode="tel" dir="ltr"' : "") +
           (f[8] ? ' autocomplete="' + f[8] + '"' : "") +
-          (type === "number" ? ' min="2024" max="2045" step="1"' : "") + ">";
+ ">";
       }
       var hint = S.t(f[6], f[7]);
       if (hint) html += '<p class="form-note">' + esc(hint) + "</p>";
@@ -182,7 +153,6 @@
       out[f[0]] = el ? String(el.value || "").trim() : "";
     });
     out.whatsapp = G.normalizePhone ? G.normalizePhone(out.whatsapp) : out.whatsapp;
-    if (out.alt_phone) out.alt_phone = G.normalizePhone ? G.normalizePhone(out.alt_phone) : out.alt_phone;
     return out;
   }
 
@@ -193,35 +163,19 @@
     if (data.name_ar && !/[\u0600-\u06FF]/.test(data.name_ar)) {
       errors.name_ar = S.t("الاسم بالعربي لازم يكون بحروف عربية.", "The Arabic name must use Arabic letters.");
     }
-    req("name_en", "اكتب اسمك بالإنجليزي.", "Enter your name in English.");
-    if (data.name_en && !/^[A-Za-z][A-Za-z .'-]*$/.test(data.name_en)) {
-      errors.name_en = S.t("الاسم بالإنجليزي بحروف إنجليزية بس.", "The English name must use English letters only.");
-    }
     req("email", "البريد الإلكتروني مطلوب.", "Email is required.");
     req("whatsapp", "اكتب رقم الواتساب.", "Enter your WhatsApp number.");
     if (data.whatsapp && G.isValidEgyptianMobile && !G.isValidEgyptianMobile(data.whatsapp)) {
       errors.whatsapp = S.t("رقم الواتساب لازم يكون موبايل مصري صحيح: 01xxxxxxxxx",
                             "WhatsApp must be a valid Egyptian mobile: 01xxxxxxxxx");
     }
-    ["university", "faculty", "academic_year", "department", "governorate", "city"]
+    ["university", "faculty", "academic_year", "department"]
       .forEach(function (key) { req(key, "الحقل ده مطلوب.", "This field is required."); });
     ["university", "faculty", "department"].forEach(function (key) {
       if (data[key] === "أخرى" && !data[key + "_other"]) {
         errors[key + "_other"] = S.t("اكتب الاسم لو اخترت أخرى.", "Type the name if you chose Other.");
       }
     });
-    if (data.alt_phone && G.isValidEgyptianMobile && !G.isValidEgyptianMobile(data.alt_phone)) {
-      errors.alt_phone = S.t("رقم الهاتف البديل مش صحيح.", "The alternative phone is not valid.");
-    }
-    if (data.expected_graduation_year) {
-      var y = Number(data.expected_graduation_year);
-      if (!Number.isInteger(y) || y < 2024 || y > 2045) {
-        errors.expected_graduation_year = S.t("اكتب سنة تخرج صحيحة.", "Enter a valid graduation year.");
-      }
-    }
-    if (data.birth_date && new Date(data.birth_date) > new Date()) {
-      errors.birth_date = S.t("تاريخ الميلاد مش صحيح.", "Date of birth is not valid.");
-    }
     return errors;
   }
 
@@ -245,9 +199,7 @@
     var payload = { id: targetId };
     ALL_KEYS.forEach(function (key) {
       var v = data[key];
-      if (key === "expected_graduation_year") payload[key] = v ? Number(v) : null;
-      else if (key === "birth_date") payload[key] = v || null;
-      else payload[key] = v || null;
+      payload[key] = v || null;
     });
     payload.full_name = data.name_ar;
     payload.cohort = data.academic_year;
@@ -388,8 +340,7 @@
   if (meta.full_name || meta.name) {
     // اسم جوجل ممكن يكون عربي أو إنجليزي؛ نحطه في مكانه المناسب كبداية بس.
     var googleName = String(meta.full_name || meta.name);
-    if (/[\u0600-\u06FF]/.test(googleName)) values.name_ar = googleName;
-    else values.name_en = googleName;
+if (/[\u0600-\u06FF]/.test(googleName)) values.name_ar = googleName;
   }
   if (!editingOther && G.cachedProfile) applyProfile(G.cachedProfile(targetId));
   render();

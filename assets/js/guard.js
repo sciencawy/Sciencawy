@@ -16,8 +16,7 @@
   };
   // الحقول المطلوبة لإكمال بيانات الطالب (نفس قائمة profile.js وSQL الترقية).
   var REQUIRED_PROFILE_FIELDS = [
-    "name_ar", "name_en", "university", "faculty", "academic_year",
-    "department", "governorate", "city", "whatsapp"
+    "name_ar", "whatsapp", "university", "faculty", "academic_year", "department"
   ];
 
   function isAdminEmail(email) {
