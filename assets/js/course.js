@@ -461,6 +461,9 @@
         if (qLink) qLink.href = "questions.html?slug=" + slug;
         var cLink = document.querySelector("[data-course-cards-link]");
         if (cLink) cLink.href = "flashcards.html?slug=" + slug;
+        document.querySelectorAll("[data-course-tool-link]").forEach(function (a) {
+          a.href = a.dataset.courseToolLink + "?slug=" + slug;
+        });
         allQuestions = data.questions || [];
         emptyEl.hidden = true;
         applySearch();

@@ -2,6 +2,23 @@
 // المحتوى التعليمي نفسه مترجم في data/molecular-biology.en.json،
 // ونظام تبديل اللغة في assets/js/app.js.
 window.SCIENCAWY_I18N = {
+  "امتحان مؤقت": "Timed Exam",
+  "امتحان بوقت ونتيجة ومراجعة فورية بعد التسليم.": "A timed exam with instant results and review after submitting.",
+  "ابدأ الامتحان": "Start the exam",
+  "مراجعة ليلة الامتحان": "Exam-Night Review",
+  "أهم النقاط والأخطاء الشائعة في صفحة واحدة.": "Key points and common mistakes on one page.",
+  "راجع ليلة الامتحان": "Review exam night",
+  "10 أسئلة كل يوم ونقاط وسلسلة أيام وشارات.": "10 questions a day, points, a day streak and badges.",
+  "العب تحدي النهارده": "Play today's challenge",
+  "خطة يومية موزعة على دروس مقررك لحد الامتحان.": "A daily plan spread over your course lessons until the exam.",
+  "شوف خطتك": "See your plan",
+  "حط تاريخ امتحانك وشوف العد التنازلي.": "Set your exam date and see the countdown.",
+  "شوف تقويمك": "See your calendar",
+  "ركّز دلوقتي": "Focus now",
+  "تقدمك وأخطاؤك اللي بترجع لك لحد ما تتقنها.": "Your progress and mistakes that return until you master them.",
+  "شوف تقدمك": "See your progress",
+  "40 سؤال في 60 دقيقة ونتيجة بمواضع ضعفك.": "40 questions in 60 minutes with results by weak area.",
+  "جرّب المحاكاة": "Try the simulation",
   "أدوات المذاكرة": "Study Tools",
   "تقويم الامتحانات": "Exam Calendar",
   "التحدي اليومي": "Daily Challenge",

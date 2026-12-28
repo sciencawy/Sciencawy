@@ -1507,3 +1507,11 @@ label{font-weight:700}
   .header-inner{min-height:58px;gap:8px}
   .site-header .brand{font-size:1.12rem}
 }
+
+/* كروت أدوات صفحة المقرر: أصغر ومتناسقة تلفون ولابتوب */
+.tools-cards{grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
+.tools-cards .card{padding:16px 16px 14px}
+.tools-cards .card h3{font-size:1.02rem;margin-bottom:4px}
+.tools-cards .card p{font-size:.88rem;line-height:1.55}
+.tools-cards .card .soon{margin-top:8px;font-size:.9rem}
+@media(max-width:640px){.tools-cards{grid-template-columns:repeat(2,1fr);gap:10px}.tools-cards .card{padding:13px 12px 11px}.tools-cards .card h3{font-size:.95rem}.tools-cards .card p{font-size:.82rem}}
