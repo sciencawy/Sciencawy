@@ -1515,3 +1515,104 @@ label{font-weight:700}
 .tools-cards .card p{font-size:.88rem;line-height:1.55}
 .tools-cards .card .soon{margin-top:8px;font-size:.9rem}
 @media(max-width:640px){.tools-cards{grid-template-columns:repeat(2,1fr);gap:10px}.tools-cards .card{padding:13px 12px 11px}.tools-cards .card h3{font-size:.95rem}.tools-cards .card p{font-size:.82rem}}
+
+/* ===== تحسينات شكلية 2026-12-28: سبع نقاط ===== */
+/* 1) رئيسية أخف: أول شاشة اسم وجملة وجوجل وبحث ثم المقررات */
+.hero{padding:44px 0 40px}
+.hero-grid{gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.2vw,2.9rem)}
+.hero .lead{font-size:1.05rem}
+.hero-actions{margin-top:22px}
+.hero-google{width:auto;text-decoration:none}
+.hero-search{margin-top:18px;max-width:420px}
+.hero-search label{font-size:.9rem;color:var(--muted)}
+.hero-search input{border-radius:999px;padding-inline:20px}
+#course-search-status{min-height:1.4em;margin:6px 0 0}
+.index-row{padding:13px 12px}
+.index-main strong{font-size:1.12rem}
+/* 2) كروت مقررات: لون هادي خاص لكل مقرر */
+.course-accent-molecular-biology{--course:#1d5f7a;--course-dark:#15465c;--course-soft:#dcecf2;--course-border:#b8d4df}
+.course-accent-entomology-2{--course:#8a5a12;--course-dark:#6d450d;--course-soft:#f6e7c8;--course-border:#e3c98f}
+.course-accent-invertebrates-2{--course:#146b6b;--course-dark:#0d4f50;--course-soft:#d9eeee;--course-border:#a9cfcf}
+.course-accent-plant-physiology-2{--course:#2f6b4f;--course-dark:#26573f;--course-soft:#e3efe4;--course-border:#b9d2bf}
+.course-accent-tissue-culture-2{--course:#6b4a6e;--course-dark:#533857;--course-soft:#eee3ef;--course-border:#d8c6df}
+.course-accent-genetics-2{--course:#9a4a42;--course-dark:#7c3a34;--course-soft:#f7e3df;--course-border:#e0bcb6}
+.course-accent-vertebrates-2{--course:#4a5d8a;--course-dark:#3a4a6e;--course-soft:#e2e7f2;--course-border:#bcc7de}
+.course-accent-bacteriology-2{--course:#7a5c1d;--course-dark:#5f4714;--course-soft:#f2ead2;--course-border:#ddd0a6}
+.course-accent-physical-chemistry-2{--course:#5d4a8a;--course-dark:#483a6e;--course-soft:#e8e2f2;--course-border:#c9bde0}
+.course-accent-organic-chemistry-2{--course:#8a4a6b;--course-dark:#6e3a55;--course-soft:#f2e2ea;--course-border:#dfbcd0}
+.course-accent-microbial-toxins{--course:#6e3a34;--course-dark:#57302b;--course-soft:#f0e0dc;--course-border:#d9b8b2}
+.course-index .index-row:nth-of-type(1){--course:#1d5f7a;--course-dark:#15465c;--course-soft:#dcecf2;--course-border:#b8d4df}
+.course-index .index-row:nth-of-type(2){--course:#8a5a12;--course-dark:#6d450d;--course-soft:#f6e7c8;--course-border:#e3c98f}
+.course-index .index-row:nth-of-type(3){--course:#146b6b;--course-dark:#0d4f50;--course-soft:#d9eeee;--course-border:#a9cfcf}
+.course-index .index-row:nth-of-type(4){--course:#2f6b4f;--course-dark:#26573f;--course-soft:#e3efe4;--course-border:#b9d2bf}
+.course-index .index-row:nth-of-type(5){--course:#6b4a6e;--course-dark:#533857;--course-soft:#eee3ef;--course-border:#d8c6df}
+.course-index .index-row:nth-of-type(6){--course:#9a4a42;--course-dark:#7c3a34;--course-soft:#f7e3df;--course-border:#e0bcb6}
+.course-index .index-row:nth-of-type(7){--course:#4a5d8a;--course-dark:#3a4a6e;--course-soft:#e2e7f2;--course-border:#bcc7de}
+.course-index .index-row:nth-of-type(8){--course:#7a5c1d;--course-dark:#5f4714;--course-soft:#f2ead2;--course-border:#ddd0a6}
+.course-index .index-row:nth-of-type(9){--course:#5d4a8a;--course-dark:#483a6e;--course-soft:#e8e2f2;--course-border:#c9bde0}
+.course-index .index-row:nth-of-type(10){--course:#8a4a6b;--course-dark:#6e3a55;--course-soft:#f2e2ea;--course-border:#dfbcd0}
+.course-index .index-row:nth-of-type(11){--course:#6e3a34;--course-dark:#57302b;--course-soft:#f0e0dc;--course-border:#d9b8b2}
+.course-card{padding:24px 26px}
+.course-card h2{font-size:1.45rem}
+/* 4) شريط تقدم بسيط لكل مقرر */
+.course-progress{margin-top:14px;max-width:420px}
+.course-progress-bar{height:8px;background:var(--surface-soft);border:1px solid var(--course-border);border-radius:999px;overflow:hidden}
+.course-progress-bar span{display:block;height:100%;background:var(--course);border-radius:999px;transition:width .3s ease}
+.course-progress small{color:var(--muted);font-size:.86rem;font-weight:650}
+[data-lesson-progress]{background:linear-gradient(90deg,var(--brand-soft) var(--progress),var(--surface) var(--progress));border:1px solid var(--border);border-radius:999px;padding:9px 18px;font-weight:750;color:var(--brand-dark)}
+[dir="rtl"] [data-lesson-progress]{background:linear-gradient(-90deg,var(--brand-soft) var(--progress),var(--surface) var(--progress))}
+/* 3) صفحة درس أهدى + زر مساعد ثابت على التلفون */
+.lesson-card{padding:4px 26px;margin-bottom:16px}
+.lesson-card summary{font-size:1.18rem;padding:19px 0}
+.lesson-body{line-height:1.95}
+.lesson-body h4{margin:26px 0 10px;font-size:1.12rem}
+.lesson-body p,.lesson-body li{margin-bottom:12px}
+.lesson-figure,.vd-fig{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px;box-shadow:var(--shadow-sm)}
+.lesson-table{border-radius:14px;overflow:hidden}
+.table-wrap{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.sticky-ask{display:none}
+@media(max-width:760px){
+  .lesson-card{padding:4px 18px}
+  .sticky-ask{display:flex;position:fixed;z-index:55;inset-inline:16px;
+    bottom:calc(84px + env(safe-area-inset-bottom));align-items:center;justify-content:center;
+    background:var(--brand);color:#fff;font-weight:800;border-radius:999px;min-height:50px;
+    box-shadow:0 12px 28px rgba(23,96,74,.32);text-decoration:none}
+  .hero{padding:30px 0 34px}
+  .hero-google{flex:1 1 100%}
+  .hero-search{max-width:none}
+}
+/* 5) أيقونات موحدة بسيطة لكل أداة */
+.tool-icon{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:14px;
+  background:var(--brand-soft);color:var(--brand-dark);flex:0 0 auto}
+.tool-icon svg{width:21px;height:21px}
+.card-tool-icon{margin-bottom:10px}
+.tool-row .tool-icon{width:42px;height:42px}
+/* 6) وضع ليلي مريح للعين: دافئ منخفض التباين */
+[data-theme="dark"]{
+  --paper:#141816;--surface:#1c2420;--surface-soft:#242e29;
+  --ink:#dde6df;--ink-2:#b8c6bc;--muted:#8fa398;
+  --brand:#4fae86;--brand-dark:#8fd3b2;--brand-soft:#22392e;
+  --border:#2c3831;--border-dark:#3a4a40;
+  --shadow:0 12px 32px rgba(0,0,0,.32);--shadow-sm:0 2px 10px rgba(0,0,0,.26);
+}
+[data-theme="dark"] body{background:var(--paper)}
+[data-theme="dark"] .lesson-figure,[data-theme="dark"] .vd-fig,
+[data-theme="dark"] .table-wrap{background:var(--surface);border-color:var(--border)}
+[data-theme="dark"] .course-progress-bar{background:var(--surface-soft)}
+[data-theme="dark"] [data-lesson-progress]{background:linear-gradient(90deg,var(--brand-soft) var(--progress),var(--surface) var(--progress));color:var(--brand-dark)}
+[dir="rtl"] [data-theme="dark"] [data-lesson-progress]{background:linear-gradient(-90deg,var(--brand-soft) var(--progress),var(--surface) var(--progress))}
+/* 7) صفحة دخول أبسط: شعار وزر جوجل وجملة */
+.login-simple .login-head{padding:52px 0 8px;text-align:center}
+.login-logo{display:inline-grid;place-items:center;width:68px;height:68px;border-radius:22px;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:14px}
+.login-simple .login-head h1{font-size:2rem;margin-bottom:4px}
+.login-simple .login-head p{color:var(--muted);margin:0}
+.login-simple .feedback-grid{grid-template-columns:minmax(0,460px);justify-content:center}
+.login-simple .feedback-copy{display:none}
+.login-simple .auth-card{text-align:center}
+.login-simple .section{padding-top:24px}
+@media(max-width:760px){
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{flex:none;width:100%}
+}

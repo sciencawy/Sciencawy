@@ -475,3 +475,23 @@
     } else fallback();
   }
 })();
+
+/* بحث المقررات في الرئيسية: يفلتر فهرس المقررات أثناء الكتابة */
+(function () {
+  var input = document.getElementById("course-search");
+  if (!input) return;
+  var rows = Array.prototype.slice.call(document.querySelectorAll(".course-index .index-row"));
+  var status = document.getElementById("course-search-status");
+  input.addEventListener("input", function () {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function (row) {
+      var hit = !q || row.textContent.toLowerCase().indexOf(q) !== -1;
+      row.style.display = hit ? "" : "none";
+      if (hit) shown++;
+    });
+    if (status) status.textContent = q && !shown
+      ? (window.Sciencawy && window.Sciencawy.lang() === "en" ? "No course matches your search." : "مفيش مقرر مطابق لبحثك.")
+      : "";
+  });
+})();

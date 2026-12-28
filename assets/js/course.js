@@ -20,10 +20,20 @@
   }
   function renderProgress() {
     if (!progressEl) return;
-    progressEl.style.setProperty("--progress", (allLessons.length ? Math.round(doneIds().length / allLessons.length * 100) : 0) + "%");
+    var done = doneIds();
+    var mine = allLessons.filter(function (l) {
+      return done.indexOf(l.id) !== -1 || done.indexOf(slug + ":" + l.id) !== -1;
+    }).length;
+    var pct = allLessons.length ? Math.round(mine / allLessons.length * 100) : 0;
+    progressEl.style.setProperty("--progress", pct + "%");
     progressEl.textContent = S.t(
-      "أنهيت " + doneIds().length + " من " + allLessons.length + " درسًا على هذا الجهاز.",
-      "You have finished " + doneIds().length + " of " + allLessons.length + " lessons on this device.");
+      "خلصت " + mine + " من " + allLessons.length + " درسًا (" + pct + "٪).",
+      "Finished " + mine + " of " + allLessons.length + " lessons (" + pct + "%).");
+    try {
+      var map = JSON.parse(localStorage.getItem("sciencawy_course_progress") || "{}");
+      map[slug] = { done: mine, total: allLessons.length };
+      localStorage.setItem("sciencawy_course_progress", JSON.stringify(map));
+    } catch (e) {}
   }
   function lessonText(lesson) {
     return lesson.title + ". " + lesson.objective + " " +
@@ -455,8 +465,9 @@
           el.dataset.levelTest = slug;
           if (window.Sciencawy.training) window.Sciencawy.training.mountLevelTest(el, slug);
         });
-        var aLink = document.querySelector("[data-course-assistant-link]");
-        if (aLink) aLink.href = "assistant.html?slug=" + slug;
+        document.querySelectorAll("[data-course-assistant-link]").forEach(function (a) {
+          a.href = "assistant.html?slug=" + slug;
+        });
         var qLink = document.querySelector("[data-course-questions-link]");
         if (qLink) qLink.href = "questions.html?slug=" + slug;
         var cLink = document.querySelector("[data-course-cards-link]");

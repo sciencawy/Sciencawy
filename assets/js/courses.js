@@ -10,19 +10,27 @@
     if (S.lang() === "en" && course[field + "_en"]) return course[field + "_en"];
     return course[field] || "";
   }
+  function progressHtml(c) {
+    var map = {};
+    try { map = JSON.parse(localStorage.getItem("sciencawy_course_progress") || "{}"); } catch (e) {}
+    var p = map[c.slug] || { done: 0, total: c.lessons };
+    var pct = p.total ? Math.round(p.done / p.total * 100) : 0;
+    return '<div class="course-progress"><div class="course-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></div><small>' +
+      S.t("خلصت " + p.done + " من " + p.total + " درسًا", "Finished " + p.done + " of " + p.total + " lessons") + "</small></div>";
+  }
   function render() {
     if (!published) return;
     var html = "";
     if (localCourses && localCourses.length) {
       html += localCourses.map(function (c) {
-        return '<article class="course-card course-accent-' + (c.slug === "entomology-2" ? "entomology" : c.slug === "invertebrates-2" ? "invertebrates" : c.slug === "plant-physiology-2" ? "plant" : c.slug === "tissue-culture-2" ? "tissue" : c.slug === "genetics-2" ? "genetics" : c.slug === "vertebrates-2" ? "vertebrates" : "molecular") + '"><div><span class="status-pill">' +
+        return '<article class="course-card course-accent-' + c.slug + '"><div><span class="status-pill">' +
           S.escapeHtml(pick(c, "status") || S.t("متاح الآن", "Available now")) +
           '</span><h2 style="margin-top:14px">' + S.escapeHtml(pick(c, "title")) + "</h2><p>" +
           S.escapeHtml(pick(c, "description")) + '</p><div class="course-meta"><span class="tag">' +
           S.escapeHtml(pick(c, "access")) + '</span><span class="tag">' +
           S.t(c.lessons + " درسًا", c.lessons + " lessons") + '</span><span class="tag">' +
           S.t(c.questions + " سؤالًا", c.questions + " questions") + '</span><span class="tag">' +
-          S.t(c.flashcards + " بطاقة", c.flashcards + " flashcards") + "</span></div></div>" +
+          S.t(c.flashcards + " بطاقة", c.flashcards + " flashcards") + "</span></div>" + progressHtml(c) + "</div>" +
           '<a class="btn btn-primary" href="course.html?slug=' + encodeURIComponent(c.slug) + '">' +
           S.t("افتح المقرر", "Open the course") + "</a></article>";
       }).join("");

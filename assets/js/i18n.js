@@ -136,6 +136,8 @@ window.SCIENCAWY_I18N = {
     "Tell us which course you need, your year and department, press send and your feedback will reach the team directly.",
   "المقرر اللي محتاجه": "The course you need",
   "اكتب اسم المقرر": "Type the course name",
+  "ابحث عن مقررك": "Search for your course",
+  "اكتب اسم المقرر…": "Type the course name…",
   "الفرقة / القسم": "Year / Department",
   "مثال: الفرقة التالتة - حيوان وكيمياء": "Example: Third year - Zoology and Chemistry",
   "لو المحتوى عجبك، تدفع مقابل مقررات تانية؟":
