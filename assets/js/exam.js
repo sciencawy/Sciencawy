@@ -5,7 +5,7 @@
   if (!S || !root) return;
 
   var ATTEMPTS_KEY = "sciencawy_exam_attempts";
-  var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins", "industrial-biotechnology"];
+  var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins"];
   var FALLBACK_COURSES = [
     { slug: "molecular-biology", title: "البيولوجيا الجزيئية", title_en: "Molecular Biology" },
     { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2" },
@@ -17,11 +17,10 @@
     { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology" },
     { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry" },
     { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry" },
-    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins" },
-    { slug: "industrial-biotechnology", title: "التكنولوجيا الحيوية الصناعية والتخمير", title_en: "Industrial Biotechnology and Fermentation" }
+    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins" }
   ];
 
-  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0,"industrial-biotechnology":78};
+  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0};
   var courses = FALLBACK_COURSES.slice();
   function hasActual(slug){var c=courses.filter(function(x){return x.slug===slug;})[0];var n=c&&typeof c.actualQuestions==="number"?c.actualQuestions:ACTUAL[slug];return n>0;}
   var slugParam = new URLSearchParams(location.search).get("slug");

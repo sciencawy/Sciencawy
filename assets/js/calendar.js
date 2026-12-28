@@ -10,7 +10,7 @@
   var DATES_KEY = "sciencawy_exam_dates";
   var DEFAULT_DATE = "2027-01-02";
   var ALLOWED = ["molecular-biology", "entomology-2", "invertebrates-2",
-    "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins", "industrial-biotechnology"];
+    "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins"];
   var FALLBACK_COURSES = [
     { slug: "molecular-biology", title: "البيولوجيا الجزيئية", title_en: "Molecular Biology", lessons: 18 },
     { slug: "entomology-2", title: "علم الحشرات 2", title_en: "Entomology 2", lessons: 17 },
@@ -22,8 +22,7 @@
     { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology", lessons: 17 },
     { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry", lessons: 14 },
     { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry", lessons: 22 },
-    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins", lessons: 18 },
-    { slug: "industrial-biotechnology", title: "التكنولوجيا الحيوية الصناعية والتخمير", title_en: "Industrial Biotechnology and Fermentation", lessons: 18 }
+    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins", lessons: 18 }
   ];
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------
@@ -104,7 +103,7 @@
   var root = document.querySelector("[data-calendar]");
   if (!root) return;
 
-  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0,"industrial-biotechnology":78};
+  var ACTUAL = {"molecular-biology":110,"entomology-2":67,"invertebrates-2":277,"plant-physiology-2":119,"tissue-culture-2":24,"genetics-2":90,"vertebrates-2":196,"bacteriology-2":0,"physical-chemistry-2":0,"organic-chemistry-2":0,"microbial-toxins":0};
   var courses = FALLBACK_COURSES.slice();
   function hasActual(course){var n=course&&typeof course.actualQuestions==="number"?course.actualQuestions:ACTUAL[course&&course.slug];return n>0;}
   var dates = loadDates();

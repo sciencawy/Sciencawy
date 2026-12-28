@@ -476,11 +476,11 @@ window.SCIENCAWY_I18N = {
   "03 — طريقة المذاكرة": "03 — How to study",
   "04 — أسئلة شائعة": "04 — FAQ",
   "المقررات متاحة إزاي؟": "How are the courses available?",
-  "المقررات الاثنا عشر متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، ومدخل علم البكتيريا، والكيمياء الفيزيائية، والكيمياء العضوية الأليفاتية، والسموم الميكروبية، والتكنولوجيا الحيوية الصناعية والتخمير، وفي ثمانية منها 961 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
-    "All twelve courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry, Microbial Toxins and Industrial Biotechnology and Fermentation, including 961 documented actual-exam questions in eight of them. Any later paid course will have its price announced before payment.",
+  "المقررات الأحد عشر متاحة الآن بالدروس والأسئلة والبطاقات والمساعد: البيولوجيا الجزيئية، وعلم الحشرات 2، واللافقاريات 2، وفسيولوجي النبات 2، وزراعة الأنسجة 2، والوراثة 2، والفقاريات 2، ومدخل علم البكتيريا، والكيمياء الفيزيائية، والكيمياء العضوية الأليفاتية، والسموم الميكروبية، وفي سبعة منها 883 سؤالًا من امتحانات فعلية موثقة المصدر. أي مقرر مدفوع بعد كده هيتعلن سعره قبل الدفع.":
+    "All eleven courses are available now with lessons, questions, flashcards and the assistant: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins, including 883 documented actual-exam questions in seven of them. Any later paid course will have its price announced before payment.",
   "05 — اطلب مقررك": "05 — Request your course",
-  "مقررات ساينساوي الاثنا عشر: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية والسموم الميكروبية والتكنولوجيا الحيوية الصناعية والتخمير، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
-    "Sciencawy's twelve courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry, Microbial Toxins and Industrial Biotechnology and Fermentation — lessons, questions, flashcards and a study assistant.",
+  "مقررات ساينساوي الأحد عشر: البيولوجيا الجزيئية وعلم الحشرات 2 واللافقاريات 2 وفسيولوجي النبات 2 وزراعة الأنسجة 2 والوراثة 2 والفقاريات 2 ومدخل علم البكتيريا والكيمياء الفيزيائية والكيمياء العضوية الأليفاتية والسموم الميكروبية، دروس وأسئلة وبطاقات ومساعد مذاكرة.":
+    "Sciencawy's eleven courses: Molecular Biology, Entomology 2, Invertebrates 2, Plant Physiology 2, Tissue Culture 2, Genetics 2, Vertebrates 2, Introduction to Bacteriology, Physical Chemistry, Aliphatic Organic Chemistry and Microbial Toxins — lessons, questions, flashcards and a study assistant.",
   "18 درسًا و664 سؤالًا و72 بطاقة مراجعة، مع أسئلة امتحانات سابقة وأسئلة تدريبية إضافية.":
     "18 lessons, 664 questions and 72 review flashcards, with past exam questions and extra practice questions.",
   "17 درسًا و563 سؤالًا و102 بطاقة مراجعة، من تركيب الحشرة لحد التحول والتشريح الداخلي.":
@@ -503,8 +503,8 @@ window.SCIENCAWY_I18N = {
   "132 بطاقة": "132 cards",
   "138 بطاقة": "138 cards",
   "مقرر تاني؟": "Another course?",
-  "المقررات الاثنا عشر جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
-    "All twelve courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
+  "المقررات الأحد عشر جاهزة الآن بالدروس والأسئلة والبطاقات والمساعد. لو محتاج مقررًا تانيًا، قولنا في نموذج الرأي وهنرتبه حسب طلب الطلاب.":
+    "All eleven courses are ready now with lessons, questions, flashcards and the assistant. If you need another course, tell us in the feedback form and we will prioritize by student demand.",
   "المساعد يبحث في دروس المقرر الذي تختاره ويذكر مصدر كل إجابة.":
     "The assistant searches the lessons of the course you choose and cites every answer's source.",
 
@@ -549,7 +549,7 @@ window.SCIENCAWY_I18N = {
   "تقدمك في ساينساوي: دروس منجزة ومحاولات امتحان وأخطاء ترجع تحلها وتصلحها.": "Your Sciencawy progress: finished lessons, exam attempts and mistakes to revisit and fix.",
   "التدريب الذكي": "Smart training",
   "مش ملخصات وبس: تدريب على الامتحان نفسه": "Not just summaries: training for the exam itself",
-  "961 سؤالًا من امتحانات فعلية في ثمانية من المقررات، كل سؤال مذكور مصدره، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "961 questions from actual past exams across eight of the courses, each with its source cited, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
+  "883 سؤالًا من امتحانات فعلية في سبعة من المقررات، كل سؤال مذكور مصدره، وأخطاؤك ترجع لك على فترات لحد ما تتقنها، وخطة على تاريخ امتحانك، واختبار مستوى يقولك تركز فين.": "883 questions from actual past exams across seven of the courses, each with its source cited, mistakes that return at intervals until mastered, a plan built on your exam date, and a level test that tells you where to focus.",
   "أسئلة امتحانات فعلية بمصدرها": "Sourced past-exam questions",
   "اتدرب على اللي جه فعلًا، مع نقاط الامتحان محسوبة من توزيعها على الدروس.": "Train on what actually came, with exam points computed from their spread across lessons.",
   "اتدرب على الفعلي ←": "Train on past exams →",

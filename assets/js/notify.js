@@ -27,8 +27,7 @@
     "bacteriology-2": ["مدخل علم البكتيريا", "Introduction to Bacteriology"],
     "physical-chemistry-2": ["الكيمياء الفيزيائية", "Physical Chemistry"],
     "organic-chemistry-2": ["الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry"],
-    "microbial-toxins": ["السموم الميكروبية", "Microbial Toxins"],
-    "industrial-biotechnology": ["التكنولوجيا الحيوية الصناعية والتخمير", "Industrial Biotechnology and Fermentation"]
+    "microbial-toxins": ["السموم الميكروبية", "Microbial Toxins"]
   };
 
   // ---------- منطق نقي (قابل للاختبار بـ node) ----------

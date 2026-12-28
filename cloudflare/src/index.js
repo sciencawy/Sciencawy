@@ -17,7 +17,7 @@ const DEFAULTS = {
   MIN_SIMILARITY: "0.35",
   MAX_QUESTION_CHARS: "1000",
   MAX_INGEST_CHARS: "200000",
-  ALLOWED_ORIGINS: "https://sciencawy.github.io",
+  ALLOWED_ORIGINS: "https://sciencawy.github.io"
 };
 
 function cfg(env, key) {
@@ -42,7 +42,7 @@ function corsHeaders(request, env) {
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key",
     "Access-Control-Max-Age": "86400",
-    Vary: "Origin",
+    Vary: "Origin"
   };
   if (origin && allowed.includes(origin)) {
     headers["Access-Control-Allow-Origin"] = origin;
@@ -68,7 +68,7 @@ async function supabase(env, path, options = {}) {
       apikey: env.SUPABASE_SERVICE_ROLE_KEY,
       ...(String(env.SUPABASE_SERVICE_ROLE_KEY).startsWith("sb_") ? {} : { Authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` }),
       "Content-Type": "application/json",
-      ...(options.headers || {}),
+      ...(options.headers || {})
     },
   });
   const text = await res.text();
@@ -286,9 +286,9 @@ async function handleAsk(request, env) {
             ? "You are a study assistant for Faculty of Science students. Answer in simple English using only the supplied course excerpts, with no information from outside them. If the excerpts are not sufficient, say so clearly. Keep the answer focused and direct."
             : "إنت مساعد مذاكرة لطلاب كلية العلوم. جاوب بالعربي البسيط من المقاطع المعطاة فقط، " +
               "من غير أي معلومة من بره المقاطع. لو المقاطع مش كافية للإجابة قول كده صراحة. " +
-              "اذكر المصطلح الإنجليزي بين قوسين عند الحاجة، وخلي الإجابة مركزة ومباشرة.",
+              "اذكر المصطلح الإنجليزي بين قوسين عند الحاجة، وخلي الإجابة مركزة ومباشرة."
         },
-        { role: "user", content: `المقاطع من المقرر:\n${context}\n\nسؤال الطالب: ${question}` },
+        { role: "user", content: `المقاطع من المقرر:\n${context}\n\nسؤال الطالب: ${question}` }
       ],
       max_tokens: 700,
       temperature: 0.2,
@@ -464,8 +464,7 @@ const SEED_DATA_URLS = {
   "bacteriology-2": "https://sciencawy.github.io/Sciencawy/data/bacteriology-2.json",
   "physical-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/physical-chemistry-2.json",
   "organic-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/organic-chemistry-2.json",
-  "microbial-toxins": "https://sciencawy.github.io/Sciencawy/data/microbial-toxins.json",
-  "industrial-biotechnology": "https://sciencawy.github.io/Sciencawy/data/industrial-biotechnology.json",
+  "microbial-toxins": "https://sciencawy.github.io/Sciencawy/data/microbial-toxins.json"
 };
 
 // نفس منطق lesson_body في scripts/make_seed.py
@@ -676,14 +675,14 @@ function parseFeedbackRow(row) {
       course: parsed.course || "", cohort: parsed.cohort || "",
       payment: parsed.payment || "", feature: parsed.feature || "",
       notes: parsed.notes || "", lang: parsed.lang || "ar",
-      read: Boolean(parsed.read),
+      read: Boolean(parsed.read)
     };
   }
   // رسائل قديمة/حرة: تتعرض كنص في الملاحظات من غير ما تضيع.
   return {
     id: row.id, created_at: row.created_at, course: "", cohort: "",
     payment: "", feature: "", notes: String(row.message || ""),
-    lang: "ar", read: false,
+    lang: "ar", read: false
   };
 }
 
@@ -701,7 +700,7 @@ async function handleFeedbackSubmit(request, env) {
     cohort: cleanField(body.cohort, FEEDBACK_LIMITS.cohort),
     payment: cleanField(body.payment, FEEDBACK_LIMITS.payment),
     feature: cleanField(body.feature, FEEDBACK_LIMITS.feature),
-    notes: String(body.notes || "").trim().slice(0, FEEDBACK_LIMITS.notes),
+    notes: String(body.notes || "").trim().slice(0, FEEDBACK_LIMITS.notes)
   };
   if (!fields.course && !fields.notes) {
     return fail(request, env, 400, "اكتب اسم المقرر اللي محتاجه أو ملاحظاتك الأول.");
@@ -850,5 +849,5 @@ export default {
     } catch (err) {
       return fail(request, env, 500, "حصلت مشكلة غير متوقعة في الخدمة. حاول بعد شوية.");
     }
-  },
+  }
 };
