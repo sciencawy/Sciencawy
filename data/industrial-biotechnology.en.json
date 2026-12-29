@@ -4191,9 +4191,9 @@
    "question": "Batch fermentation may be used to produce:",
    "choices": [
     "Biomass, primary and secondary metabolites",
-    "Single cell protein",
-    "Organic solvents",
-    "Penicillin"
+    "Single cell protein alone, with no other product",
+    "Organic solvents alone, with no other product",
+    "Penicillin alone, with no other product"
    ],
    "correctIndex": 0,
    "explanation": "Biomass, primary metabolites and secondary metabolites. Repeated topic in past exams/quizzes.",
@@ -4997,7 +4997,7 @@
    "question": "Define / write on: Distinguish homolactic from heterolactic fermentation (organisms and products).",
    "choices": [],
    "correctIndex": null,
-   "explanation": "Homolactic: Lactococcus, Enterococcus, Streptococcus, Pediococcus, some Lactobacillus; glucose → 2 lactic acid only. Heterolactic: Leuconostoc, Oenococcus, Weissella, heterofermentative lactobacilli; glucose → 2 lactic acid + acetic acid or ethyl alcohol (alternatives according to the reoxidation branch) + CO₂ + water.",
+   "explanation": "Homolactic: Lactococcus, Enterococcus, Streptococcus, Pediococcus, some Lactobacillus; glucose → 2 lactic acid only. Heterolactic: Leuconostoc, Oenococcus, Weissella, heterofermentative lactobacilli; glucose → lactic acid + acetic acid or ethyl alcohol (alternatives according to the reoxidation branch) + CO₂.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -5165,7 +5165,7 @@
    "question": "Write on the final products of anaerobic fermentation (lactic homo/hetero, propionic, diacetyl/2,3-butylene glycol, alcoholic, butyric).",
    "choices": [],
    "correctIndex": null,
-   "explanation": "(1) Homolactic: glucose → 2 lactic acid (Lactococcus etc.). (2) Heterolactic: glucose → lactic + acetic acid + ethyl alcohol + 2CO₂ + H₂O (Leuconostoc etc.). (3) Propionic: glucose → lactic + propionic + acetic acid + CO₂ + H₂O (Propionibacterium, C. propionicum; sugar/lactate; EMP → pyruvate → oxaloacetate → malate/fumarate/succinate → propionate). (4) Diacetyl/2,3-butylene glycol: citric acid → pyruvic acid + acetylmethylcarbinol (acetoin) → diacetyl / 2,3-butylene glycol → diacetyl / 2,3-butylene glycol (Enterobacter, Erwinia, Hafnia, Klebsiella, Serratia; double decarboxylation). (5) Alcoholic: glucose → ethyl alcohol (yeasts etc.; EMP/ED; NAD⁺ regenerated). (6) Butyric: glucose → acetic + butyric acid (Clostridium; pyruvate → acetyl-CoA + CO₂ + H₂, part to acetic acid + ATP; C. acetobutylicum → acetone-butanol).",
+   "explanation": "(1) Homolactic: glucose → 2 lactic acid (Lactococcus etc.). (2) Heterolactic: glucose → lactic acid + acetic acid or ethyl alcohol (alternatives according to the reoxidation branch) + CO₂ (Leuconostoc etc.). (3) Propionic: 3 lactate → 2 propionate + acetate + CO₂ + H₂O (Propionibacterium, C. propionicum; sugar/lactate; EMP → pyruvate → oxaloacetate → malate/fumarate/succinate → propionate). (4) Diacetyl/2,3-butylene glycol: 2 pyruvate → α-acetolactate → acetoin + 2CO₂ (the book diagram starts from citric acid; accurately, citrate feeds diacetyl formation in lactic acid bacteria) → diacetyl / 2,3-butylene glycol → diacetyl / 2,3-butylene glycol (Enterobacter, Erwinia, Hafnia, Klebsiella, Serratia; double decarboxylation). (5) Alcoholic: glucose → ethyl alcohol (yeasts etc.; EMP/ED; NAD⁺ regenerated). (6) Butyric: glucose → acetic + butyric acid (Clostridium; pyruvate → acetyl-CoA + CO₂ + H₂, part to acetic acid + ATP; C. acetobutylicum → acetone-butanol).",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -5981,7 +5981,7 @@
    "question": "Define / write on: Natural vs artificial culture media.",
    "choices": [],
    "correctIndex": null,
-   "explanation": "Natural: naturally occurring biological fluids — (1) coagulants/clots (plasma from heparinized chicken/other animal blood), (2) biological fluids (plasma, serum lymph, amniotic/pleural fluid, insect hemolymph, fetal calf serum, after toxicity/sterility testing), (3) tissue extracts (liver, spleen, bone marrow, leucocytes; chicken embryo extract most common). Artificial: partly/fully defined components with balanced salt solution of specific pH and osmotic pressure; supplemented with serum or organic formulations it supports prolonged survival; classes are serum-containing, serum-free, chemically defined, and protein-free media.",
+   "explanation": "Natural: naturally occurring biological fluids — (1) coagulants/clots (plasma from heparinized chicken/other animal blood), (2) biological fluids (plasma, serum, lymph, amniotic/pleural fluid, insect hemolymph, fetal calf serum, after toxicity/sterility testing), (3) tissue extracts (liver, spleen, bone marrow, leucocytes; chicken embryo extract most common). Artificial: partly/fully defined components with balanced salt solution of specific pH and osmotic pressure; supplemented with serum or organic formulations it supports prolonged survival; classes are serum-containing, serum-free, chemically defined, and protein-free media.",
    "tag": "course",
    "type": "short-answer",
    "difficulty": "hard"
@@ -6766,7 +6766,7 @@
    "id": "tr-296",
    "lessonId": "protein-purification",
    "topic": "Protein purification & analysis",
-   "question": "Ion-exchange proteins bind to charged resins and are eluted by increasing ______ strength or changing buffer ______.",
+   "question": "In ion-exchange chromatography, proteins bind to charged resins and are eluted by increasing ______ strength or changing buffer ______.",
    "choices": [],
    "correctIndex": null,
    "explanation": "Ionic; pH.",

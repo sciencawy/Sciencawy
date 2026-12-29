@@ -99,7 +99,7 @@
          ["plant-physiology-2", S.t("فسيولوجي النبات 2", "Plant Physiology 2")],
          ["tissue-culture-2", S.t("زراعة الأنسجة 2", "Tissue Culture 2")],
          ["genetics-2", S.t("الوراثة 2", "Genetics 2")],
-         ["vertebrates-2", S.t("الفقاريات 2", "Vertebrates 2")], ["bacteriology-2", S.t("مدخل علم البكتيريا", "Introduction to Bacteriology")], ["physical-chemistry-2", S.t("الكيمياء الفيزيائية", "Physical Chemistry")], ["organic-chemistry-2", S.t("الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry")], ["microbial-toxins", S.t("السموم الميكروبية", "Microbial Toxins")]].map(function (pair) {
+         ["vertebrates-2", S.t("الفقاريات 2", "Vertebrates 2")], ["bacteriology-2", S.t("مدخل علم البكتيريا", "Introduction to Bacteriology")], ["physical-chemistry-2", S.t("الكيمياء الفيزيائية", "Physical Chemistry")], ["organic-chemistry-2", S.t("الكيمياء العضوية الأليفاتية", "Aliphatic Organic Chemistry")], ["microbial-toxins", S.t("السموم الميكروبية", "Microbial Toxins")], ["industrial-biotechnology", S.t("التكنولوجيا الحيوية الصناعية والتخمير", "Industrial Biotechnology and Fermentation")]].map(function (pair) {
           return '<option value="' + pair[0] + '"' + (pair[0] === state.slug ? " selected" : "") +
             ">" + esc(pair[1]) + "</option>";
         }).join("") + "</select></div>";
