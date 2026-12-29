@@ -4,7 +4,7 @@
   var S = window.Sciencawy;
   if (!S) return;
   function esc(x) { return S.escapeHtml(x); }
-  var KNOWN = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins"];
+  var KNOWN = ["molecular-biology", "entomology-2", "invertebrates-2", "plant-physiology-2", "tissue-culture-2", "genetics-2", "vertebrates-2", "bacteriology-2", "physical-chemistry-2", "organic-chemistry-2", "microbial-toxins", "industrial-biotechnology"];
   function slugFromUrl() {
     var slug = new URLSearchParams(location.search).get("slug");
     return KNOWN.indexOf(slug) !== -1 ? slug : null;

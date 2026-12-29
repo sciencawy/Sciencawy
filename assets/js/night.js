@@ -15,7 +15,8 @@
     { slug: "bacteriology-2", title: "مدخل علم البكتيريا", title_en: "Introduction to Bacteriology" },
     { slug: "physical-chemistry-2", title: "الكيمياء الفيزيائية", title_en: "Physical Chemistry" },
     { slug: "organic-chemistry-2", title: "الكيمياء العضوية الأليفاتية", title_en: "Aliphatic Organic Chemistry" },
-    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins" }
+    { slug: "microbial-toxins", title: "السموم الميكروبية", title_en: "Microbial Toxins" },
+    { slug: "industrial-biotechnology", title: "التكنولوجيا الحيوية الصناعية والتخمير", title_en: "Industrial Biotechnology and Fermentation" }
   ];
   var MAX_QUESTIONS = 20;
   var MAX_KEY_POINTS = 3;

@@ -464,7 +464,8 @@ const SEED_DATA_URLS = {
   "bacteriology-2": "https://sciencawy.github.io/Sciencawy/data/bacteriology-2.json",
   "physical-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/physical-chemistry-2.json",
   "organic-chemistry-2": "https://sciencawy.github.io/Sciencawy/data/organic-chemistry-2.json",
-  "microbial-toxins": "https://sciencawy.github.io/Sciencawy/data/microbial-toxins.json"
+  "microbial-toxins": "https://sciencawy.github.io/Sciencawy/data/microbial-toxins.json",
+  "industrial-biotechnology": "https://sciencawy.github.io/Sciencawy/data/industrial-biotechnology.json"
 };
 
 // نفس منطق lesson_body في scripts/make_seed.py
